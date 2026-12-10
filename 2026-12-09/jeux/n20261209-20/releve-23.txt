@@ -1,0 +1,101 @@
+ONGLET : Documenter
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « /rapport, dans les outils, en fait un document /rapport, dans les outils, en fait un document »
+ERREUR : aucune
+FICHE « Précisions »
+  question « Quelle piste approfondir ? — plusieurs choix »
+  [1] case « Recherche : « pollinator diversity apple crop yield stability field experiment 2 »
+  [2] case « Recherche : « meta-analysis pollinator species richness crop yield variability c » (ouvert)
+  [3] case « Recherche : « wild bee diversity apple yield variability field trial 3 years 5 y »
+  [4] case « Recherche : « pollinator diversity agricultural resilience meta-analysis 2020 20 »
+  [5] case « Recherche : « buzz pollination bumblebee apple yield variability field experimen »
+  [6] bouton « Passer »
+  [7] bouton « Envoyer » (recommandé)
+SAISIE
+  [8] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [9] bouton « Plus d'actions »
+  [10] bouton « Écouter »
+  [11] bouton « Dicter »
+PAGE
+  [12] bouton « Maximiser : mode concentration »
+  [13] bouton « Aa à empattements » (ouvert)
+  [14] bouton « Aa sans empattements »
+  [15] bouton « Objectif »
+  [16] champ « Objectif » (« approfondir deux pistes — méta-analyse r… »)
+  [17] bouton « Contraintes »
+  [18] champ « Contraintes » (« sources fiables numérotées, dans une not… »)
+  [19] bouton « Hypothèses »
+  [20] champ « Hypothèses » (« la recherche web étant en panne, aucune … »)
+  [21] bouton « Période : Toute période · Sites : tout le web »
+  [22] bouton « Vérifier » (plus bas, faire défiler)
+  [23] bouton « Vérifier » (plus bas, faire défiler)
+  [24] bouton « Vérifier » (plus bas, faire défiler)
+  [25] bouton « Vérifier » (plus bas, faire défiler)
+  [26] bouton « Vérifier » (plus bas, faire défiler)
+  [27] bouton « Vérifier » (plus bas, faire défiler)
+  [28] bouton « Approfondir » (plus bas, faire défiler)
+FIL (fin) : « r diversity agricultural resilience meta-analysis 2020 2025 » Recherche : « buzz pollination bumblebee apple yield variability field experiment » Passer Envoyer »
+  [29] bouton « Éditer » (plus haut, faire défiler)
+  [30] bouton « Annoter » (plus haut, faire défiler)
+  [31] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [32] bouton « Écouter » (plus haut, faire défiler)
+  [33] bouton « Éditer » (plus haut, faire défiler)
+  [34] bouton « Annoter » (plus haut, faire défiler)
+  [35] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [36] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [37] bouton « Écouter » (plus haut, faire défiler)
+  [38] bouton « Éditer » (plus haut, faire défiler)
+  [39] bouton « Annoter » (plus haut, faire défiler)
+  [40] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [41] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [42] bouton « Écouter » (plus haut, faire défiler)
+  [43] bouton « Éditer » (plus haut, faire défiler)
+  [44] bouton « Annoter » (plus haut, faire défiler)
+  [45] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [46] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [47] bouton « Écouter » (plus haut, faire défiler)
+  [48] bouton « Éditer » (plus haut, faire défiler)
+  [49] bouton « Annoter » (plus haut, faire défiler)
+  [50] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [51] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [52] bouton « Écouter » (plus haut, faire défiler)
+  [53] bouton « Éditer » (plus haut, faire défiler)
+  [54] bouton « Annoter » (plus haut, faire défiler)
+  [55] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [56] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [57] bouton « Écouter » (plus haut, faire défiler)
+  [58] bouton « Éditer »
+  [59] bouton « Annoter »
+  [60] bouton « Faire de cette réponse un plan »
+  [61] bouton « Copier la réponse (Markdown) »
+  [62] bouton « Écouter »
+ONGLETS
+  [63] onglet « Paramètres »
+  [64] onglet « Ma bibliothèque »
+  [65] onglet « La Une »
+  [66] onglet « Contexte projet »
+  [67] onglet « Notes »
+  [68] onglet « Plan »
+  [69] onglet « Carte »
+  [70] onglet « Documenter » (ouvert)
+  [71] onglet « Sommaire »
+  [72] onglet « Produire »
+  [73] onglet « Illustrer »
+BANDEAU
+  [74] bouton « Crédits : 2 299 / 5 500 »
+  [75] bouton « Abeilles sauvages contre domestiques en pollination »
+  [76] case « Mode clair ou sombre » (ouvert)
+  [77] bouton « Menu utilisateur — compte connecté »
+  [78] bouton « Aide du mode Documenter »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 484 773 jetons Jetons de cette conversation : entrée, sortie — »
+  [79] bouton « Azoth · MAESTRO_A »
+  [80] bouton « Inconnu »
+  [81] bouton « Web »
+  [82] bouton « 484 773 jetons »
+  [83] case « Modèle local ou API » (ouvert)
+  [84] case « Pseudonymisation »
+AUTRE
+  [85] bouton « Afficher le menu »
+  [86] bouton « Fils et projets »
+  [87] bouton « Outils »

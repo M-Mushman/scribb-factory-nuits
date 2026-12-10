@@ -1,0 +1,90 @@
+ONGLET : Documenter
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta réponse est prête /rapport, dans les outils, en fait un document »
+ERREUR : aucune
+FICHE « Précisions »
+  question « Quelle piste approfondir ? — plusieurs choix »
+  [1] case « « "jardins partagés" "analyse coût-bénéfice" "valeur des services écosystèmes" " »
+  [2] case « « "jardin partagé" "coût d'aménagement" "coût de fonctionnement" "municipal" "bu »
+  [3] case « « "coûts évités" "services environnementaux" "urbanisme" "analyse coût-bénéfice" »
+  [4] case « Relancer la lecture intégrale de la page Cour des comptes et de l'audit de Paris »
+  [5] case « « "jardins partagés" "bénéfices sociaux" "monétisation" "externalités" » : vérif »
+  [6] bouton « Passer » (plus bas, faire défiler)
+  [7] bouton « Envoyer » (désactivé) (recommandé) (plus bas, faire défiler)
+SAISIE
+  [8] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [9] bouton « Plus d'actions »
+  [10] bouton « Écouter »
+  [11] bouton « Dicter »
+PAGE
+  [12] bouton « Maximiser : mode concentration »
+  [13] bouton « n° 1 »
+  [14] bouton « n° 2 »
+  [15] bouton « n° 3 » (ouvert)
+  [16] bouton « Écouter »
+  [17] bouton « Voix »
+  [18] bouton « Aa à empattements » (ouvert)
+  [19] bouton « Aa sans empattements »
+  [20] bouton « Objectif »
+  [21] champ « Objectif » (« approfondir la piste sur les coûts et bé… »)
+  [22] bouton « Contraintes »
+  [23] champ « Contraintes » (« exporter plus tard en PDF ; ne pas inven… »)
+  [24] bouton « Hypothèses »
+  [25] champ « Hypothèses » (« la recherche web est l'outil approprié ;… »)
+  [26] bouton « Période : Toute période · Sites : tout le web »
+  [27] bouton « Exporter les données » (plus bas, faire défiler)
+  [28] bouton « Copier » (plus bas, faire défiler)
+  [29] bouton « CSV » (plus bas, faire défiler)
+  [30] bouton « Vérifier » (plus bas, faire défiler)
+  [31] bouton « Vérifier » (plus bas, faire défiler)
+  [32] bouton « Vérifier » (plus bas, faire défiler)
+  [33] bouton « Vérifier » (plus bas, faire défiler)
+  [34] bouton « Vérifier » (plus bas, faire défiler)
+  [35] bouton « Approfondir » (plus bas, faire défiler)
+FIL (fin) : «  "externalités" » : vérifier si des travaux ont tenté de chiffrer la valeur des effets sociaux (cohésion, lien intergénérationnel) pour les intég Passer Envoyer »
+  [36] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [37] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [38] bouton « Écouter » (plus haut, faire défiler)
+  [39] bouton « 10 sources » (plus haut, faire défiler)
+  [40] bouton « Éditer » (plus haut, faire défiler)
+  [41] bouton « Annoter » (plus haut, faire défiler)
+  [42] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [43] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [44] bouton « Écouter » (plus haut, faire défiler)
+  [45] bouton « 9 sources » (plus haut, faire défiler)
+  [46] bouton « Éditer » (plus haut, faire défiler)
+  [47] bouton « Annoter » (plus haut, faire défiler)
+  [48] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [49] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [50] bouton « Écouter » (plus haut, faire défiler)
+  [51] bouton « 14 sources » (plus haut, faire défiler)
+ONGLETS
+  [52] onglet « Paramètres »
+  [53] onglet « Ma bibliothèque »
+  [54] onglet « La Une »
+  [55] onglet « Contexte projet »
+  [56] onglet « Notes »
+  [57] onglet « Plan »
+  [58] onglet « Carte »
+  [59] onglet « Documenter » (ouvert)
+  [60] onglet « Sommaire »
+  [61] onglet « Produire »
+  [62] onglet « Illustrer »
+BANDEAU
+  [63] bouton « Crédits : 2 299 / 5 500 »
+  [64] bouton « Comparaison bienfaits jardins partagés en ville »
+  [65] case « Mode clair ou sombre »
+  [66] bouton « Menu utilisateur — compte connecté »
+  [67] bouton « Aide du mode Documenter »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 640 394 jetons Jetons de cette conversation : entrée, sortie — »
+  [68] bouton « Azoth · MAESTRO_A »
+  [69] bouton « Inconnu »
+  [70] bouton « Web »
+  [71] bouton « 640 394 jetons »
+  [72] case « Modèle local ou API » (ouvert)
+  [73] case « Pseudonymisation »
+AUTRE
+  [74] bouton « Afficher le menu »
+  [75] bouton « Fils et projets »
+  [76] bouton « Outils »

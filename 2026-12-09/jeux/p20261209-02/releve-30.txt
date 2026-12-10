@@ -1,0 +1,85 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Réponds pour affiner ton document Réponds pour affiner ton document »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Retour au contexte du fil »
+  [7] bouton « Aa à empattements » (ouvert)
+  [8] bouton « Aa sans empattements »
+FIL (fin) : « éjà repérée au sommet). 8 Ajoute une image du col pour la couverture du guide. Je transfère la demande d'image du col vers l'onglet Illustrer. 7 Génère l'image. »
+  [9] bouton « Lire la réponse » (plus haut, faire défiler)
+  [10] bouton « Éditer » (plus haut, faire défiler)
+  [11] bouton « Annoter » (plus haut, faire défiler)
+  [12] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [13] bouton « Écouter » (plus haut, faire défiler)
+  [14] bouton « Éditer » (plus haut, faire défiler)
+  [15] bouton « Annoter » (plus haut, faire défiler)
+  [16] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [17] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [18] bouton « Écouter » (plus haut, faire défiler)
+  [19] bouton « 1 source » (plus haut, faire défiler)
+  [20] bouton « Éditer » (plus haut, faire défiler)
+  [21] bouton « Annoter » (plus haut, faire défiler)
+  [22] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [23] bouton « Écouter » (plus haut, faire défiler)
+  [24] bouton « 1 source » (plus haut, faire défiler)
+  [25] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [26] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [27] bouton « Écouter » (plus haut, faire défiler)
+  [28] bouton « 18 sources » (plus haut, faire défiler)
+  [29] bouton « Éditer » (plus haut, faire défiler)
+  [30] bouton « Annoter » (plus haut, faire défiler)
+  [31] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [32] bouton « Écouter » (plus haut, faire défiler)
+  [33] bouton « 10 sources » (plus haut, faire défiler)
+  [34] bouton « Éditer » (plus haut, faire défiler)
+  [35] bouton « Annoter » (plus haut, faire défiler)
+  [36] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [37] bouton « Écouter » (plus haut, faire défiler)
+  [38] bouton « 6 sources » (plus haut, faire défiler)
+  [39] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [40] bouton « Écouter » (plus haut, faire défiler)
+  [41] bouton « 8 sources » (plus haut, faire défiler)
+  [42] bouton « Éditer » (plus haut, faire défiler)
+  [43] bouton « Annoter » (plus haut, faire défiler)
+  [44] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [45] bouton « Écouter » (plus haut, faire défiler)
+  [46] bouton « 7 sources » (plus haut, faire défiler)
+  [47] bouton « Copier l'image »
+ONGLETS
+  [48] onglet « Paramètres »
+  [49] onglet « Ma bibliothèque »
+  [50] onglet « La Une »
+  [51] onglet « Contexte projet »
+  [52] onglet « Notes »
+  [53] onglet « Plan » (ouvert)
+  [54] onglet « Carte »
+  [55] onglet « Documenter »
+  [56] onglet « Sommaire »
+  [57] onglet « Produire »
+  [58] onglet « Illustrer »
+BANDEAU
+  [59] bouton « Crédits : 2 299 / 5 500 »
+  [60] bouton « GUIDE DE RANDONNÉE POUR DÉBUTANTS »
+  [61] case « Mode clair ou sombre »
+  [62] bouton « Menu utilisateur — compte connecté »
+  [63] bouton « Aide du mode Plan »
+  [64] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 529 224 jetons Jetons de cette conversation : entrée, sortie — »
+  [65] bouton « Azoth · MAESTRO_A »
+  [66] bouton « Inconnu »
+  [67] bouton « Web »
+  [68] bouton « 529 224 jetons »
+  [69] case « Modèle local ou API » (ouvert)
+  [70] case « Pseudonymisation »
+AUTRE
+  [71] bouton « Afficher le menu »
+  [72] bouton « Fils et projets »
+  [73] bouton « Outils »

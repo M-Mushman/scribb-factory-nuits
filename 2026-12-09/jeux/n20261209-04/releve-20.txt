@@ -1,0 +1,66 @@
+ONGLET : Produire
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta réponse est prête Choisis un style à droite, puis exporte depuis Outils »
+ERREUR : aucune
+FICHE « Précisions »
+  question « Le document est prêt : on l'exporte ? »
+  [1] choix « Exporter le document (recommandé) » (choisi)
+  [2] choix « Rester dans Produire »
+  [3] bouton « Envoyer » (recommandé)
+SAISIE
+  [4] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [5] bouton « Plus d'actions »
+  [6] bouton « Écouter »
+  [7] bouton « Dicter »
+PAGE
+  [8] bouton « Maximiser : mode concentration »
+  [9] bouton « Texte »
+  [10] bouton « Image »
+  [11] bouton « Monter le bloc »
+  [12] bouton « Descendre le bloc »
+  [13] bouton « Monter le paragraphe »
+  [14] bouton « Descendre le paragraphe »
+  [15] bouton « Qui nous sommes »
+  [16] lien « Qui nous sommes » (plus bas, faire défiler)
+  [17] lien « Nos activités » (plus bas, faire défiler)
+  [18] lien « Comment adhérer » (plus bas, faire défiler)
+  [19] bouton « Nos activités » (plus bas, faire défiler)
+  [20] bouton « Comment adhérer » (plus bas, faire défiler)
+FIL (fin) : « nsemble. 1 Précisions Le document est prêt : on l'exporte ? Le document est prêt : on l'exporte ? Exporter le document (recommandé) Rester dans Produire Envoyer »
+  [21] lien « jardins.tilleul@exemple.fr »
+  [22] bouton « Éditer »
+  [23] bouton « Annoter »
+  [24] bouton « Faire de cette réponse un plan »
+  [25] bouton « Copier la réponse (Markdown) »
+  [26] bouton « Écouter »
+  [27] bouton « 1 source »
+ONGLETS
+  [28] onglet « Paramètres »
+  [29] onglet « Ma bibliothèque »
+  [30] onglet « La Une »
+  [31] onglet « Contexte projet »
+  [32] onglet « Notes »
+  [33] onglet « Plan »
+  [34] onglet « Carte »
+  [35] onglet « Documenter »
+  [36] onglet « Sommaire »
+  [37] onglet « Produire » (ouvert)
+  [38] onglet « Format »
+  [39] onglet « Illustrer »
+BANDEAU
+  [40] bouton « Crédits : 2 299 / 5 500 »
+  [41] bouton « Page de présentation association jardiniers »
+  [42] case « Mode clair ou sombre » (ouvert)
+  [43] bouton « Menu utilisateur — compte connecté »
+  [44] bouton « Aide du mode Produire »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 87 883 jetons Jetons de cette conversation : entrée, sortie — Conver »
+  [45] bouton « Azoth · MAESTRO_A »
+  [46] bouton « Inconnu »
+  [47] bouton « 87 883 jetons »
+  [48] case « Modèle local ou API » (ouvert)
+  [49] case « Pseudonymisation »
+AUTRE
+  [50] bouton « Afficher le menu »
+  [51] bouton « Fils et projets »
+  [52] bouton « Outils »

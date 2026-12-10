@@ -1,0 +1,43 @@
+{
+ "id": "n20261209-08",
+ "intention": "recherche-comparer-sources",
+ "persona": "methodique",
+ "meneur": "azoth",
+ "modele": "MAESTRO_A",
+ "abouti": false,
+ "fin": "temps",
+ "gestes": 14,
+ "invalides": 0,
+ "credits_depenses": 0,
+ "jalons_atteints": 2,
+ "jalons_total": 3,
+ "restants": [
+  {
+   "export": {
+    "ext": "pdf",
+    "pages_min": 1,
+    "sources": true
+   }
+  }
+ ],
+ "detours": {
+  "annonces": [],
+  "joues": []
+ },
+ "duree_s": 908,
+ "duree_sans_blocage_s": 908,
+ "signaux": [
+  {
+   "detecteur": "attente_sans_fin",
+   "gravite": "majeur",
+   "detail": "occupé plus de 180 s",
+   "pas": 7
+  },
+  {
+   "detecteur": "livrable_manquant",
+   "gravite": "bloquant",
+   "detail": "{\"export\":{\"ext\":\"pdf\",\"pages_min\":1,\"sources\":true}}",
+   "pas": 14
+  }
+ ]
+}

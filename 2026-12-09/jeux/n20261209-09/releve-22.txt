@@ -1,0 +1,48 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta réponse est prête Clique un passage pour l'éditer »
+ERREUR : aucune
+PAGE
+  [1] bouton « 3 Rédaction » (ouvert)
+  [2] bouton « Maximiser : mode concentration »
+  [3] lien « Étape 1 – La plante »
+  [4] lien « Étape 2 – L’attente »
+ONGLETS
+  [5] onglet « Paramètres »
+  [6] onglet « Ma bibliothèque »
+  [7] onglet « La Une »
+  [8] onglet « Contexte projet »
+  [9] onglet « Notes »
+  [10] onglet « Plan » (ouvert)
+  [11] onglet « Carte »
+  [12] onglet « Documenter »
+  [13] onglet « Sommaire »
+  [14] onglet « Produire »
+  [15] onglet « Illustrer »
+BANDEAU
+  [16] bouton « Crédits : 2 299 / 5 500 »
+  [17] bouton « Affiche expérience germination haricots »
+  [18] case « Mode clair ou sombre » (ouvert)
+  [19] bouton « Menu utilisateur — compte connecté »
+  [20] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 79 mots | 355 520 jetons Jetons de cette conversation : entrée, sort »
+  [21] bouton « Azoth · MAESTRO_A »
+  [22] bouton « Inconnu »
+  [23] bouton « 79 mots »
+  [24] bouton « 355 520 jetons »
+  [25] case « Modèle local ou API » (ouvert)
+  [26] case « Pseudonymisation »
+AUTRE
+  [27] bouton « Afficher le menu »
+  [28] bouton « Fils et projets »
+  [29] bouton « Outils »
+  [30] bouton « Fermer »
+  [31] bouton « Appliquer au bloc « Étape 1 – La plante » »
+  [32] bouton « Appliquer au bloc « Étape 2 – L’attente » »
+  [33] bouton « Appliquer au bloc « Partie 3 » »
+  [34] bouton « Effacer »
+  [35] champ « Demander au modèle » (vide)
+  [36] bouton « Plus d'actions »
+  [37] bouton « Écouter »
+  [38] bouton « Envoyer » (désactivé)

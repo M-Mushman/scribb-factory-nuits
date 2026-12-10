@@ -1,0 +1,97 @@
+ONGLET : Documenter
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta réponse est prête /rapport, dans les outils, en fait un document »
+ERREUR : aucune
+FICHE « Précisions »
+  question « Quelle piste approfondir ? — plusieurs choix »
+  [1] case « Recherche : « meta-analysis pollinator diversity crop yield variability 2023 202 »
+  [2] case « Recherche : « pollinator richness equity crop yield stability meta-analysis » »
+  [3] case « Recherche : « wild bee diversity apple yield variability field experiment 2024 » »
+  [4] case « Recherche : « pollinator diversity agricultural resilience meta-analysis 2020 20 »
+  [5] bouton « Passer »
+  [6] bouton « Envoyer » (désactivé) (recommandé)
+SAISIE
+  [7] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [8] bouton « Plus d'actions »
+  [9] bouton « Écouter »
+  [10] bouton « Dicter »
+PAGE
+  [11] bouton « Maximiser : mode concentration »
+  [12] bouton « Écouter »
+  [13] bouton « Voix »
+  [14] bouton « Aa à empattements » (ouvert)
+  [15] bouton « Aa sans empattements »
+  [16] bouton « Objectif »
+  [17] champ « Objectif » (« approfondir la piste des méta-analyses r… »)
+  [18] bouton « Contraintes »
+  [19] champ « Contraintes » (« sources fiables numérotées, dans une not… »)
+  [20] bouton « Hypothèses »
+  [21] champ « Hypothèses » (« la recherche web étant en panne, aucune … »)
+  [22] bouton « Période : Toute période · Sites : tout le web » (plus bas, faire défiler)
+  [23] bouton « Vérifier » (plus bas, faire défiler)
+  [24] bouton « Vérifier » (plus bas, faire défiler)
+  [25] bouton « Vérifier » (plus bas, faire défiler)
+  [26] bouton « Vérifier » (plus bas, faire défiler)
+  [27] bouton « Vérifier » (plus bas, faire défiler)
+  [28] bouton « Vérifier » (plus bas, faire défiler)
+  [29] bouton « Approfondir » (plus bas, faire défiler)
+FIL (fin) : « ee diversity apple yield variability field experiment 2024 » Recherche : « pollinator diversity agricultural resilience meta-analysis 2020 2025 » Passer Envoyer »
+  [30] bouton « Éditer » (plus haut, faire défiler)
+  [31] bouton « Annoter » (plus haut, faire défiler)
+  [32] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [33] bouton « Écouter » (plus haut, faire défiler)
+  [34] bouton « Éditer » (plus haut, faire défiler)
+  [35] bouton « Annoter » (plus haut, faire défiler)
+  [36] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [37] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [38] bouton « Écouter » (plus haut, faire défiler)
+  [39] bouton « Éditer » (plus haut, faire défiler)
+  [40] bouton « Annoter » (plus haut, faire défiler)
+  [41] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [42] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [43] bouton « Écouter » (plus haut, faire défiler)
+  [44] bouton « Éditer » (plus haut, faire défiler)
+  [45] bouton « Annoter » (plus haut, faire défiler)
+  [46] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [47] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [48] bouton « Écouter » (plus haut, faire défiler)
+  [49] bouton « Éditer » (plus haut, faire défiler)
+  [50] bouton « Annoter » (plus haut, faire défiler)
+  [51] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [52] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [53] bouton « Écouter » (plus haut, faire défiler)
+  [54] bouton « Éditer »
+  [55] bouton « Annoter »
+  [56] bouton « Faire de cette réponse un plan »
+  [57] bouton « Copier la réponse (Markdown) »
+  [58] bouton « Écouter »
+ONGLETS
+  [59] onglet « Paramètres »
+  [60] onglet « Ma bibliothèque »
+  [61] onglet « La Une »
+  [62] onglet « Contexte projet »
+  [63] onglet « Notes »
+  [64] onglet « Plan »
+  [65] onglet « Carte »
+  [66] onglet « Documenter » (ouvert)
+  [67] onglet « Sommaire »
+  [68] onglet « Produire »
+  [69] onglet « Illustrer »
+BANDEAU
+  [70] bouton « Crédits : 2 299 / 5 500 »
+  [71] bouton « Abeilles sauvages contre domestiques en pollination »
+  [72] case « Mode clair ou sombre » (ouvert)
+  [73] bouton « Menu utilisateur — compte connecté »
+  [74] bouton « Aide du mode Documenter »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 377 117 jetons Jetons de cette conversation : entrée, sortie — »
+  [75] bouton « Azoth · MAESTRO_A »
+  [76] bouton « Inconnu »
+  [77] bouton « Web »
+  [78] bouton « 377 117 jetons »
+  [79] case « Modèle local ou API » (ouvert)
+  [80] case « Pseudonymisation »
+AUTRE
+  [81] bouton « Afficher le menu »
+  [82] bouton « Fils et projets »
+  [83] bouton « Outils »

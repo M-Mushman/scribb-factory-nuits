@@ -1,0 +1,58 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta réponse est prête Ta demande va mieux dans un autre onglet »
+ERREUR : aucune
+FICHE « Précisions »
+  question « On passe dans Illustrer. On y va ? »
+  [1] choix « Go (recommandé) » (choisi)
+  [2] choix « Rester dans La Une »
+  [3] bouton « Envoyer » (recommandé)
+SAISIE
+  [4] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [5] bouton « Plus d'actions »
+  [6] bouton « Écouter »
+  [7] bouton « Dicter »
+PAGE
+  [8] bouton « message · carte · petit »
+  [9] bouton « Garder la Une »
+  [10] bouton « Écouter »
+  [11] bouton « Voix »
+  [12] bouton « Mots » (ouvert)
+  [13] bouton « message »
+  [14] bouton « carte »
+  [15] bouton « petit »
+FIL (fin) : « age ci-dessus pourra y être inscrit. Précisions On passe dans Illustrer. On y va ? On passe dans Illustrer. On y va ? Go (recommandé) Rester dans La Une Envoyer »
+  [16] bouton « Éditer »
+  [17] bouton « Annoter »
+  [18] bouton « Copier la réponse (Markdown) »
+  [19] bouton « Écouter »
+ONGLETS
+  [20] onglet « Paramètres »
+  [21] onglet « Ma bibliothèque »
+  [22] onglet « La Une » (ouvert)
+  [23] onglet « Contexte projet »
+  [24] onglet « Notes »
+  [25] onglet « Plan »
+  [26] onglet « Carte »
+  [27] onglet « Documenter »
+  [28] onglet « Sommaire »
+  [29] onglet « Produire »
+  [30] onglet « Illustrer »
+BANDEAU
+  [31] bouton « Crédits : 2 299 / 5 500 »
+  [32] bouton « Fais-moi une carte d'anniversaire pour l… »
+  [33] case « Mode clair ou sombre »
+  [34] bouton « Menu utilisateur — compte connecté »
+  [35] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 43 204 jetons Jetons de cette conversation : entrée, sortie —  »
+  [36] bouton « Azoth · MAESTRO_A »
+  [37] bouton « Inconnu »
+  [38] bouton « Web » (ouvert)
+  [39] bouton « 43 204 jetons »
+  [40] case « Modèle local ou API » (ouvert)
+  [41] case « Pseudonymisation »
+AUTRE
+  [42] bouton « Afficher le menu »
+  [43] bouton « Fils et projets »
+  [44] bouton « Outils »

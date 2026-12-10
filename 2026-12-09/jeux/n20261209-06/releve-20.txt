@@ -1,0 +1,91 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Réponds pour affiner ton document Réponds pour affiner ton document »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Texte » (ouvert)
+  [7] bouton « Map »
+  [8] bouton « Nodes »
+  [9] bouton « Ajouter »
+  [10] bouton « Écouter »
+  [11] bouton « Voix »
+  [12] bouton « Aa à empattements » (ouvert)
+  [13] bouton « Aa sans empattements »
+  [14] champ « Titre du plan » (« Le Chat Grisé »)
+  [15] champ « Titre de la partie 1 » (« 1 — Comment on prépare »)
+  [16] bouton « Avancer la partie » (désactivé)
+  [17] bouton « Reculer la partie »
+  [18] bouton « Retirer la partie »
+  [19] champ « Résumé de la partie 1 » (« **Ce qu'il faut** Le paquet compte vingt… »)
+  [20] champ « Titre de la partie 2 » (« 2 — Comment on joue ») (plus bas, faire défiler)
+  [21] bouton « Avancer la partie » (plus bas, faire défiler)
+  [22] bouton « Reculer la partie » (plus bas, faire défiler)
+  [23] bouton « Retirer la partie » (plus bas, faire défiler)
+  [24] champ « Résumé de la partie 2 » (« Le jeu se joue par tour, dans le sens de… ») (plus bas, faire défiler)
+  [25] champ « Titre de la partie 3 » (« 3 — Comment on gagne ») (plus bas, faire défiler)
+  [26] bouton « Avancer la partie » (plus bas, faire défiler)
+  [27] bouton « Reculer la partie » (plus bas, faire défiler)
+  [28] bouton « Retirer la partie » (plus bas, faire défiler)
+  [29] champ « Résumé de la partie 3 » (« Le premier enfant qui a **deux trios** f… ») (plus bas, faire défiler)
+  [30] champ « Titre de la partie 4 » (« 4 — Les règles spéciales ») (plus bas, faire défiler)
+  [31] bouton « Avancer la partie » (plus bas, faire défiler)
+  [32] bouton « Reculer la partie » (désactivé) (plus bas, faire défiler)
+  [33] bouton « Retirer la partie » (plus bas, faire défiler)
+  [34] champ « Résumé de la partie 4 » (« **Pour les plus petits (6 ans)** On enlè… ») (plus bas, faire défiler)
+FIL (fin) : « s répéter. S'il ne veut pas jouer comme la règle dit, on lui demande de montrer quoi il voudrait faire. On joue le jeu, pas le désaccord. Précisions · répondues »
+  [35] bouton « Précisions · répondues » (plus haut, faire défiler)
+  [36] bouton « Éditer » (plus haut, faire défiler)
+  [37] bouton « Annoter » (plus haut, faire défiler)
+  [38] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [39] bouton « Écouter » (plus haut, faire défiler)
+  [40] bouton « Précisions · répondues » (plus haut, faire défiler)
+  [41] bouton « Éditer » (plus haut, faire défiler)
+  [42] bouton « Annoter » (plus haut, faire défiler)
+  [43] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [44] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [45] bouton « Écouter » (plus haut, faire défiler)
+  [46] bouton « Éditer » (plus haut, faire défiler)
+  [47] bouton « Annoter » (plus haut, faire défiler)
+  [48] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [49] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [50] bouton « Écouter » (plus haut, faire défiler)
+  [51] bouton « Précisions · répondues »
+  [52] bouton « Éditer »
+  [53] bouton « Annoter »
+  [54] bouton « Copier la réponse (Markdown) »
+  [55] bouton « Écouter »
+ONGLETS
+  [56] onglet « Paramètres »
+  [57] onglet « Ma bibliothèque »
+  [58] onglet « La Une »
+  [59] onglet « Contexte projet »
+  [60] onglet « Notes »
+  [61] onglet « Plan » (ouvert)
+  [62] onglet « Carte »
+  [63] onglet « Documenter »
+  [64] onglet « Sommaire »
+  [65] onglet « Produire »
+  [66] onglet « Illustrer »
+BANDEAU
+  [67] bouton « Crédits : 2 299 / 5 500 »
+  [68] bouton « Jeu de cartes inventé pour les enfants »
+  [69] case « Mode clair ou sombre »
+  [70] bouton « Menu utilisateur — compte connecté »
+  [71] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 375 059 jetons Jetons de cette conversation : entrée, sortie — Conve »
+  [72] bouton « Azoth · MAESTRO_A »
+  [73] bouton « Inconnu »
+  [74] bouton « 375 059 jetons »
+  [75] case « Modèle local ou API » (ouvert)
+  [76] case « Pseudonymisation »
+AUTRE
+  [77] bouton « Afficher le menu »
+  [78] bouton « Fils et projets »
+  [79] bouton « Outils »

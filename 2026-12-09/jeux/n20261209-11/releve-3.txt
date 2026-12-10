@@ -1,0 +1,82 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Je dois y voir plus clair. Attends la fin, ou ARRÊTER pour couper »
+ERREUR : aucune
+FICHE « Précisions »
+  [1] bouton « Réduire »
+  question « Tu as dit « voici un article en anglais » mais il n'est pas dans ton message. Que fais-tu ? »
+  [2] choix « Je le colle en réponse (recommandé) » (choisi)
+  [3] choix « Travailler sans lui »
+  [4] choix « Autre »
+  [5] bouton « Annuler »
+  [6] bouton « Passer »
+  [7] bouton « Envoyer » (recommandé)
+SAISIE
+  [8] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (désactivé)
+  [9] bouton « Plus d'actions » (désactivé)
+  [10] bouton « Arrêter »
+PAGE
+  [11] bouton « Résumé français d'article en anglais »
+  [12] bouton « Garder la Une »
+  [13] bouton « Écouter »
+  [14] bouton « Voix »
+  [15] bouton « Positions » (ouvert)
+  [16] bouton « Citations » (ouvert)
+  [17] bouton « Texte complet collé »
+  [18] bouton « « Voici un article en anglais. Je veux son résumé en français, en dix lignes, ga »
+  [19] bouton « Article très long »
+  [20] bouton « Article court »
+  [21] bouton « Article technique »
+  [22] bouton « Mots » (ouvert)
+  [23] bouton « article »
+  [24] bouton « français »
+  [25] bouton « gardé »
+  [26] bouton « lignes »
+  [27] bouton « anglais »
+  [28] bouton « Questions ouvertes » (ouvert)
+  [29] bouton « Sujets annexes » (ouvert)
+  [30] bouton « Quel article dois-je résumer ? »
+  [31] bouton « Note de résumé »
+  [32] bouton « Synthèse bilingue »
+  [33] bouton « Dans quelle langue est écrit l'article ? »
+  [34] bouton « Article en anglais »
+  [35] bouton « Note à conserver »
+  [36] bouton « Résumé court »
+  [37] bouton « Quelle est la longueur du document ? »
+FIL (fin) : « i un article en anglais » mais il n'est pas dans ton message. Que fais-tu ? Je le colle en réponse (recommandé) Travailler sans lui Autre Annuler Passer Envoyer »
+  [38] bouton « Précisions · répondues » (plus haut, faire défiler)
+  [39] bouton « Éditer » (désactivé) (plus haut, faire défiler)
+  [40] bouton « Annoter » (désactivé) (plus haut, faire défiler)
+  [41] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [42] bouton « Écouter » (désactivé) (plus haut, faire défiler)
+  [43] bouton « Précisions · en attente »
+ONGLETS
+  [44] onglet « Paramètres » (désactivé)
+  [45] onglet « Ma bibliothèque »
+  [46] onglet « La Une » (désactivé)
+  [47] onglet « Contexte projet »
+  [48] onglet « Notes » (désactivé)
+  [49] onglet « Plan » (désactivé)
+  [50] onglet « Carte »
+  [51] onglet « Documenter » (désactivé)
+  [52] onglet « Sommaire »
+  [53] onglet « Produire » (désactivé)
+  [54] onglet « Illustrer » (désactivé)
+BANDEAU
+  [55] bouton « Crédits : 2 299 / 5 500 »
+  [56] bouton « Résumé français d'article en anglais »
+  [57] case « Mode clair ou sombre » (ouvert)
+  [58] bouton « Menu utilisateur — compte connecté »
+  [59] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 28 944 jetons Jetons de cette conversation : entrée, sortie —  »
+  [60] bouton « Azoth · MAESTRO_A »
+  [61] bouton « Inconnu »
+  [62] bouton « Web »
+  [63] bouton « 28 944 jetons »
+  [64] case « Modèle local ou API » (désactivé)
+  [65] case « Pseudonymisation »
+AUTRE
+  [66] bouton « Afficher le menu »
+  [67] bouton « Fils et projets »
+  [68] bouton « Outils » (désactivé)

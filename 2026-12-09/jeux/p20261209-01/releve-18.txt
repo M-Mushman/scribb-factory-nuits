@@ -1,0 +1,21 @@
+ONGLET : Notes
+FENÊTRE : aucune
+OCCUPÉ : oui
+BULLE DE SAFO : « Attends la fin, ou ARRÊTER pour couper Attends la fin, ou ARRÊTER pour couper »
+ERREUR : aucune
+FIL (fin) : « pléter ma note avec ce qu'elles disent sur le travail du meunier ? Je fais un plan… clarifier · fait intention · fait texte · en cours · 4/8 · Réflexion · moyen »
+  [1] bouton « Éditer » (désactivé) (plus haut, faire défiler)
+  [2] bouton « Annoter » (désactivé) (plus haut, faire défiler)
+  [3] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [4] bouton « Écouter » (désactivé) (plus haut, faire défiler)
+  [5] bouton « Précisions · répondues » (plus haut, faire défiler)
+  [6] bouton « Faire de cette réponse un plan » (désactivé) (plus haut, faire défiler)
+  [7] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [8] bouton « Écouter » (désactivé) (plus haut, faire défiler)
+  [9] bouton « Éditer » (désactivé) (plus haut, faire défiler)
+  [10] bouton « Annoter » (désactivé) (plus haut, faire défiler)
+  [11] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [12] bouton « Écouter » (désactivé) (plus haut, faire défiler)
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 17 mots | Web | 204 740 jetons Jetons de cette conversation : entrée »
+AUTRE
+  [13] bouton « Arrêter »

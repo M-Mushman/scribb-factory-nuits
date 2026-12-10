@@ -1,0 +1,82 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Joins un fichier ou change de modèle Continue, ou édite la réponse »
+ERREUR : aucune
+MENU
+  [1] menu « Modèle »
+  [2] menu « Ajouter des fichiers »
+  [3] menu « Ajouter au projet » (désactivé)
+  [4] menu « Connecteurs (MCP) »
+  [5] bouton « Réflexion »
+  [6] bouton « Recherche Web » (ouvert)
+SAISIE
+  [7] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [8] bouton « Plus d'actions » (ouvert)
+  [9] bouton « Écouter »
+  [10] bouton « Dicter »
+PAGE
+  [11] bouton « Histoire générale des moulins à eau villageois »
+  [12] bouton « Garder la Une »
+  [13] bouton « Écouter »
+  [14] bouton « Voix »
+  [15] bouton « Questions ouvertes » (ouvert)
+  [16] bouton « Référence » (ouvert)
+  [17] bouton « Où et à quelle époque se trouve notre moulin ? »
+  [18] bouton « W fr.wikipedia.org Moulins (Allier) Moulins, parfois dénommée Moulins-sur-Allier »
+  [19] bouton « Quelles photos ou illustrations peut-on utiliser ? »
+  [20] bouton « Quelle longueur de dossier est attendue ? »
+  [21] bouton « Citations » (ouvert)
+  [22] bouton « « Dis-moi ce qu'on sait en général de l'histoire des moulins à eau dans les vill »
+  [23] bouton « « La révolution industrielle, à partir du XIXe siècle, pousse la plupart d'entre »
+  [24] bouton « Au contexte » (plus bas, faire défiler)
+  [25] bouton « Approfondir en Documenter » (plus bas, faire défiler)
+  [26] bouton « Images du sujet » (ouvert) (plus bas, faire défiler)
+  [27] bouton « Mots » (ouvert) (plus bas, faire défiler)
+  [28] bouton « moulin » (plus bas, faire défiler)
+  [29] bouton « dossier » (plus bas, faire défiler)
+  [30] bouton « histoire » (plus bas, faire défiler)
+  [31] bouton « villages » (plus bas, faire défiler)
+  [32] bouton « petit » (plus bas, faire défiler)
+  [33] bouton « général » (plus bas, faire défiler)
+  [34] bouton « lieu » (plus bas, faire défiler)
+  [35] bouton « Positions » (ouvert) (plus bas, faire défiler)
+  [36] bouton « moulin actif ou abandonné » (plus bas, faire défiler)
+  [37] bouton « moulin médiéval ou plus récent » (plus bas, faire défiler)
+  [38] bouton « dossier court ou approfondi » (plus bas, faire défiler)
+  [39] bouton « Sujets annexes » (ouvert) (plus bas, faire défiler)
+  [40] bouton « patrimoine hydraulique français » (plus bas, faire défiler)
+  [41] bouton « architecture des moulins » (plus bas, faire défiler)
+  [42] bouton « usage agricole historique » (plus bas, faire défiler)
+  [43] bouton « valorisation touristique des moulins » (plus bas, faire défiler)
+  [44] bouton « documents anciens villageois » (plus bas, faire défiler)
+FIL (fin) : « ielle, à partir du XIXe siècle, pousse la plupart d'entre eux dans l'oubli. Pour ancrer votre dossier : à quelle époque et quelle région se situe votre moulin ? »
+ONGLETS
+  [45] onglet « Paramètres »
+  [46] onglet « Ma bibliothèque »
+  [47] onglet « La Une » (ouvert)
+  [48] onglet « Contexte projet »
+  [49] onglet « Notes »
+  [50] onglet « Plan »
+  [51] onglet « Carte »
+  [52] onglet « Documenter »
+  [53] onglet « Sommaire »
+  [54] onglet « Produire »
+  [55] onglet « Illustrer »
+BANDEAU
+  [56] bouton « Crédits : 2 299 / 5 500 »
+  [57] bouton « Histoire générale des moulins à eau villageois »
+  [58] case « Mode clair ou sombre » (ouvert)
+  [59] bouton « Menu utilisateur — compte connecté »
+  [60] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 17 376 jetons Jetons de cette conversation : entrée, sortie —  »
+  [61] bouton « Azoth · MAESTRO_A »
+  [62] bouton « Inconnu »
+  [63] bouton « Web » (ouvert)
+  [64] bouton « 17 376 jetons »
+  [65] case « Modèle local ou API » (ouvert)
+  [66] case « Pseudonymisation »
+AUTRE
+  [67] bouton « Afficher le menu »
+  [68] bouton « Fils et projets »
+  [69] bouton « Outils »

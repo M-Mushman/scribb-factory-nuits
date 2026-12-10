@@ -1,0 +1,59 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ajoute une partie par +, ou fais d'une réponse un plan Ajoute une partie par +, ou fais d'une réponse un plan »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Aa à empattements » (ouvert)
+  [7] bouton « Aa sans empattements »
+FIL (fin) : « nts, en quatre parties claires. J'ai déjà les idées notées, maintenant il faut que tu m'écrives le texte. Jeu de cartes pour 3 à 5 joueurs, à partir de six ans. »
+  [8] bouton « Précisions · répondues » (plus bas, faire défiler)
+  [9] bouton « Éditer » (plus bas, faire défiler)
+  [10] bouton « Annoter » (plus bas, faire défiler)
+  [11] bouton « Copier la réponse (Markdown) » (plus bas, faire défiler)
+  [12] bouton « Écouter » (plus bas, faire défiler)
+  [13] bouton « Précisions · répondues » (plus bas, faire défiler)
+  [14] bouton « Éditer » (plus bas, faire défiler)
+  [15] bouton « Annoter » (plus bas, faire défiler)
+  [16] bouton « Faire de cette réponse un plan » (plus bas, faire défiler)
+  [17] bouton « Copier la réponse (Markdown) » (plus bas, faire défiler)
+  [18] bouton « Écouter » (plus bas, faire défiler)
+  [19] bouton « Éditer » (plus bas, faire défiler)
+  [20] bouton « Annoter » (plus bas, faire défiler)
+  [21] bouton « Faire de cette réponse un plan » (plus bas, faire défiler)
+  [22] bouton « Copier la réponse (Markdown) » (plus bas, faire défiler)
+  [23] bouton « Écouter » (plus bas, faire défiler)
+ONGLETS
+  [24] onglet « Paramètres »
+  [25] onglet « Ma bibliothèque »
+  [26] onglet « La Une »
+  [27] onglet « Contexte projet »
+  [28] onglet « Notes »
+  [29] onglet « Plan » (ouvert)
+  [30] onglet « Carte »
+  [31] onglet « Documenter »
+  [32] onglet « Produire »
+  [33] onglet « Illustrer »
+BANDEAU
+  [34] bouton « Crédits : 2 299 / 5 500 »
+  [35] bouton « Jeu de cartes inventé pour les enfants »
+  [36] case « Mode clair ou sombre »
+  [37] bouton « Menu utilisateur — compte connecté »
+  [38] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 312 376 jetons Jetons de cette conversation : entrée, sortie — »
+  [39] bouton « Azoth · MAESTRO_A »
+  [40] bouton « Inconnu »
+  [41] bouton « Web »
+  [42] bouton « 312 376 jetons »
+  [43] case « Modèle local ou API » (ouvert)
+  [44] case « Pseudonymisation »
+AUTRE
+  [45] bouton « Afficher le menu »
+  [46] bouton « Fils et projets »
+  [47] bouton « Outils »

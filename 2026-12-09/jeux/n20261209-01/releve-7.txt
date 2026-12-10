@@ -1,0 +1,56 @@
+ONGLET : Produire
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ton document est rédigé Illustre une figure, ou exporte depuis Outils »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Texte »
+  [7] bouton « Image »
+  [8] bouton « Monter le bloc »
+  [9] bouton « Descendre le bloc »
+  [10] bouton « Monter le paragraphe »
+  [11] bouton « Descendre le paragraphe »
+  [12] bouton « Démarrer son compost : les 5 étapes essentielles »
+  [13] bouton « Démarrer son compost : les 5 étapes essentielles » (plus bas, faire défiler)
+  [14] bouton « Démarrer son compost : les 5 étapes essentielles » (plus bas, faire défiler)
+  [15] lien « Commencer la décomposition » (plus bas, faire défiler)
+  [16] lien « ⚙️ Étape 5 : Entretenir et surveiller le compost » (plus bas, faire défiler)
+  [17] bouton « **Commencer la décomposition** » (plus bas, faire défiler)
+  [18] bouton « **⚙️ Étape 5 : Entretenir et surveiller le compost** » (plus bas, faire défiler)
+FIL (fin) : « Je veux un carrousel Instagram de cinq images avec les étapes pour démarrer son compost, une étape par image. Fais d'abord un plan avec au moins quatre parties. »
+ONGLETS
+  [19] onglet « Paramètres »
+  [20] onglet « Ma bibliothèque »
+  [21] onglet « La Une »
+  [22] onglet « Contexte projet »
+  [23] onglet « Notes »
+  [24] onglet « Plan »
+  [25] onglet « Carte »
+  [26] onglet « Documenter »
+  [27] onglet « Sommaire »
+  [28] onglet « Produire » (ouvert)
+  [29] onglet « Format »
+  [30] onglet « Illustrer »
+BANDEAU
+  [31] bouton « Crédits : 2 299 / 5 500 »
+  [32] bouton « Cinq étapes pour débuter son compost »
+  [33] case « Mode clair ou sombre » (ouvert)
+  [34] bouton « Menu utilisateur — compte connecté »
+  [35] bouton « Aide du mode Produire »
+PIED : « SAFO Choisir le modèle — Hébergé en Suisse | CH | Crédits 2 299 −10 Solde de crédits du compte, relu après chaque réponse Pack suisse : modèles hébergés en Suis »
+  [36] bouton « SAFO »
+  [37] bouton « CH »
+  [38] bouton « Crédits 2 299 −10 »
+  [39] bouton « 60 409 jetons »
+  [40] case « Modèle local ou API » (ouvert)
+  [41] case « Pseudonymisation »
+AUTRE
+  [42] bouton « Afficher le menu »
+  [43] bouton « Fils et projets »
+  [44] bouton « Outils »

@@ -1,0 +1,68 @@
+ONGLET : Produire
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Décline ce contenu dans un autre format : DÉCLINER Choisis un style à droite, puis exporte depuis Outils »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Texte »
+  [7] bouton « Image »
+  [8] bouton « Monter le bloc »
+  [9] bouton « Descendre le bloc »
+  [10] bouton « Monter le paragraphe »
+  [11] bouton « Descendre le paragraphe »
+  [12] bouton « Qui nous sommes » (ouvert)
+  [13] bouton « Enregistrer l'image sur l'ordinateur »
+  [14] bouton « Remplacer par une image de l'ordinateur »
+  [15] bouton « Retirer »
+  [16] champ « Légende » (« Qui nous sommes »)
+  [17] lien « Qui nous sommes » (plus bas, faire défiler)
+  [18] lien « Nos activités » (plus bas, faire défiler)
+  [19] lien « Comment adhérer » (plus bas, faire défiler)
+  [20] bouton « Nos activités » (plus bas, faire défiler)
+  [21] bouton « Comment adhérer » (plus bas, faire défiler)
+FIL (fin) : «  web jardinsdu tilleul.fr. Venez à une première rencontre pour faire connaissance et commencer ensemble. 1 Modèle d'image : Azoth · image/flux2-klein-4b Générer »
+  [22] lien « jardins.tilleul@exemple.fr »
+  [23] bouton « Éditer »
+  [24] bouton « Annoter »
+  [25] bouton « Faire de cette réponse un plan »
+  [26] bouton « Copier la réponse (Markdown) »
+  [27] bouton « Écouter »
+  [28] bouton « 1 source »
+  [29] bouton « Modèle d'image : Azoth · image/flux2-klein-4b » (plus bas, faire défiler)
+  [30] champ « Décrire l'image » (vide) (plus bas, faire défiler)
+  [31] bouton « Générer » (désactivé) (plus bas, faire défiler)
+ONGLETS
+  [32] onglet « Paramètres »
+  [33] onglet « Ma bibliothèque »
+  [34] onglet « La Une »
+  [35] onglet « Contexte projet »
+  [36] onglet « Notes »
+  [37] onglet « Plan »
+  [38] onglet « Carte »
+  [39] onglet « Documenter »
+  [40] onglet « Sommaire »
+  [41] onglet « Produire » (ouvert)
+  [42] onglet « Format »
+  [43] onglet « Illustrer »
+BANDEAU
+  [44] bouton « Crédits : 2 299 / 5 500 »
+  [45] bouton « Page de présentation association jardiniers »
+  [46] case « Mode clair ou sombre » (ouvert)
+  [47] bouton « Menu utilisateur — compte connecté »
+  [48] bouton « Aide du mode Produire »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 87 883 jetons Jetons de cette conversation : entrée, sortie — Conver »
+  [49] bouton « Azoth · MAESTRO_A »
+  [50] bouton « Inconnu »
+  [51] bouton « 87 883 jetons »
+  [52] case « Modèle local ou API » (ouvert)
+  [53] case « Pseudonymisation »
+AUTRE
+  [54] bouton « Afficher le menu »
+  [55] bouton « Fils et projets »
+  [56] bouton « Outils »

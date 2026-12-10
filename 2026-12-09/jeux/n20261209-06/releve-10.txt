@@ -1,0 +1,63 @@
+ONGLET : Documenter
+FENÊTRE : aucune
+OCCUPÉ : oui
+BULLE DE SAFO : « Attends la fin, ou ARRÊTER pour couper Attends la fin, ou ARRÊTER pour couper »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (désactivé)
+  [2] bouton « Plus d'actions » (désactivé)
+  [3] bouton « Arrêter »
+PAGE
+  [4] bouton « Maximiser : mode concentration »
+  [5] bouton « Écouter »
+  [6] bouton « Voix »
+  [7] bouton « Aa à empattements » (ouvert)
+  [8] bouton « Aa sans empattements »
+  [9] bouton « Objectif »
+  [10] champ « Objectif » (désactivé)
+  [11] bouton « Contraintes »
+  [12] champ « Contraintes » (désactivé)
+  [13] bouton « Hypothèses »
+  [14] champ « Hypothèses » (désactivé)
+  [15] bouton « Période : Toute période · Sites : tout le web » (plus bas, faire défiler)
+FIL (fin) : «  idées notées, maintenant il faut que tu m'écrives le texte. Je prépare ma réponse… clarifier · fait intention · fait texte · en cours · 4/8 · Réflexion · moyen »
+  [16] bouton « Précisions · répondues » (plus haut, faire défiler)
+  [17] bouton « Éditer » (désactivé) (plus haut, faire défiler)
+  [18] bouton « Annoter » (désactivé) (plus haut, faire défiler)
+  [19] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [20] bouton « Écouter » (désactivé) (plus haut, faire défiler)
+  [21] bouton « Précisions · répondues »
+  [22] bouton « Éditer » (désactivé)
+  [23] bouton « Annoter » (désactivé)
+  [24] bouton « Faire de cette réponse un plan » (désactivé)
+  [25] bouton « Copier la réponse (Markdown) »
+  [26] bouton « Écouter » (désactivé)
+ONGLETS
+  [27] onglet « Paramètres » (désactivé)
+  [28] onglet « Ma bibliothèque »
+  [29] onglet « La Une » (désactivé)
+  [30] onglet « Contexte projet »
+  [31] onglet « Notes » (désactivé)
+  [32] onglet « Plan » (désactivé)
+  [33] onglet « Carte »
+  [34] onglet « Documenter » (désactivé)
+  [35] onglet « Sommaire »
+  [36] onglet « Produire » (désactivé)
+  [37] onglet « Illustrer » (désactivé)
+BANDEAU
+  [38] bouton « Crédits : 2 299 / 5 500 »
+  [39] bouton « Jeu de cartes inventé pour les enfants »
+  [40] case « Mode clair ou sombre »
+  [41] bouton « Menu utilisateur — compte connecté »
+  [42] bouton « Aide du mode Documenter »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 118 855 jetons Jetons de cette conversation : entrée, sortie — »
+  [43] bouton « Azoth · MAESTRO_A »
+  [44] bouton « Inconnu »
+  [45] bouton « Web »
+  [46] bouton « 118 855 jetons »
+  [47] case « Modèle local ou API » (désactivé)
+  [48] case « Pseudonymisation »
+AUTRE
+  [49] bouton « Afficher le menu »
+  [50] bouton « Fils et projets »
+  [51] bouton « Outils » (désactivé)

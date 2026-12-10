@@ -1,0 +1,56 @@
+ONGLET : Produire
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Illustre une figure, ou exporte depuis Outils Illustre une figure, ou exporte depuis Outils »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (« Créer la vignette YouTube « Mon premier … »)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+  [5] bouton « Envoyer »
+PAGE
+  [6] bouton « Maximiser : mode concentration »
+  [7] bouton « Texte »
+  [8] bouton « Image »
+  [9] bouton « Monter le bloc »
+  [10] bouton « Descendre le bloc »
+  [11] bouton « Monter le paragraphe »
+  [12] bouton « Descendre le paragraphe »
+  [13] bouton « Grille des faces »
+  [14] champ « Retoucher la face 1 : une phrase » (vide)
+  [15] bouton « Retoucher » (désactivé)
+FIL (fin) : « t au travail, image et titre lisible. Génère l'image. Produire · Vignette YouTube — Vignette YouTube potage en carrés — Le sujet est la création d'une vignette… »
+  [16] bouton « Éditer » (plus haut, faire défiler)
+  [17] bouton « Annoter » (plus haut, faire défiler)
+  [18] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [19] bouton « Écouter » (plus haut, faire défiler)
+  [20] bouton « Copier l'image »
+ONGLETS
+  [21] onglet « Paramètres »
+  [22] onglet « Ma bibliothèque »
+  [23] onglet « La Une »
+  [24] onglet « Contexte projet »
+  [25] onglet « Notes »
+  [26] onglet « Plan »
+  [27] onglet « Carte »
+  [28] onglet « Documenter »
+  [29] onglet « Format »
+  [30] onglet « Produire » (ouvert)
+  [31] onglet « Illustrer »
+BANDEAU
+  [32] bouton « Crédits : 2 299 / 5 500 »
+  [33] bouton « Vignette YouTube potage en carrés »
+  [34] case « Mode clair ou sombre »
+  [35] bouton « Menu utilisateur — compte connecté »
+  [36] bouton « Aide du mode Produire »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 64 690 jetons Jetons de cette conversation : entrée, sortie — Conver »
+  [37] bouton « Azoth · MAESTRO_A »
+  [38] bouton « Inconnu »
+  [39] bouton « 64 690 jetons »
+  [40] case « Modèle local ou API » (ouvert)
+  [41] case « Pseudonymisation »
+AUTRE
+  [42] bouton « Afficher le menu »
+  [43] bouton « Fils et projets »
+  [44] bouton « Outils »

@@ -1,0 +1,58 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Écris ici, puis Entrée pour envoyer Ta demande va mieux dans un autre onglet »
+ERREUR : aucune
+FICHE « Précisions »
+  question « On passe dans Documenter. On y va ? »
+  [1] choix « Go (recommandé) » (choisi)
+  [2] choix « Rester dans La Une »
+  [3] bouton « Envoyer » (recommandé)
+SAISIE
+  [4] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (« Cherche-moi au moins quatre sources fiab… »)
+  [5] bouton « Plus d'actions »
+  [6] bouton « Écouter »
+  [7] bouton « Dicter »
+  [8] bouton « Envoyer »
+PAGE
+  [9] bouton « Maximiser : mode concentration »
+  [10] bouton « Revenir à la Une »
+  [11] bouton « Aa à empattements » (ouvert)
+  [12] bouton « Aa sans empattements »
+FIL (fin) : « u vérifier en li… Revenir à la Une Précisions On passe dans Documenter. On y va ? On passe dans Documenter. On y va ? Go (recommandé) Rester dans La Une Envoyer »
+  [13] bouton « Revenir à la Une » (ouvert)
+  [14] bouton « Éditer »
+  [15] bouton « Annoter »
+  [16] bouton « Faire de cette réponse un plan »
+  [17] bouton « Copier la réponse (Markdown) »
+  [18] bouton « Écouter »
+ONGLETS
+  [19] onglet « Paramètres »
+  [20] onglet « Ma bibliothèque »
+  [21] onglet « La Une » (ouvert)
+  [22] onglet « Contexte projet »
+  [23] onglet « Notes »
+  [24] onglet « Plan »
+  [25] onglet « Carte »
+  [26] onglet « Documenter »
+  [27] onglet « Sommaire »
+  [28] onglet « Produire »
+  [29] onglet « Illustrer »
+BANDEAU
+  [30] bouton « Crédits : 2 299 / 5 500 »
+  [31] bouton « TOITS VÉGÉTALISÉS EN VILLE »
+  [32] case « Mode clair ou sombre »
+  [33] bouton « Menu utilisateur — compte connecté »
+  [34] bouton « Aide du mode La Une »
+  [35] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 42 101 jetons Jetons de cette conversation : entrée, sortie —  »
+  [36] bouton « Azoth · MAESTRO_A »
+  [37] bouton « Inconnu »
+  [38] bouton « Web » (ouvert)
+  [39] bouton « 42 101 jetons »
+  [40] case « Modèle local ou API » (ouvert)
+  [41] case « Pseudonymisation »
+AUTRE
+  [42] bouton « Afficher le menu »
+  [43] bouton « Fils et projets »
+  [44] bouton « Outils »

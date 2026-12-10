@@ -1,0 +1,13 @@
+ONGLET : Illustrer
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Dis-moi l'image : j'écris sa consigne en bas Dis-moi l'image : j'écris sa consigne en bas »
+ERREUR : aucune
+MENU
+  [1] menu « export » (désactivé)
+  [2] menu « proportion »
+PAGE
+  [3] bouton « Générer » (désactivé) (plus bas, faire défiler)
+  [4] bouton « Enregistré » (ouvert) (plus bas, faire défiler)
+FIL (fin) : « Re-bonjour Léa. On reprend ? »
+PIED : « Modèles SCRIBB Choisir le modèle — Hébergé en Suisse | CH | Crédits 2 364 Solde de crédits du compte, relu après chaque réponse Pack suisse : modèles hébergés e »

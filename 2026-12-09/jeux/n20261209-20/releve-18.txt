@@ -1,0 +1,90 @@
+ONGLET : Documenter
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « /rapport, dans les outils, en fait un document /rapport, dans les outils, en fait un document »
+ERREUR : aucune
+FICHE « Précisions »
+  question « Quelle piste approfondir ? — plusieurs choix »
+  [1] case « Recherche : « pollinator species richness yield variability meta-analysis crop p »
+  [2] case « Recherche : « effect of wild bee diversity on apple crop yield variability study »
+  [3] case « Recherche : « pollinator diversity agricultural resilience meta-analysis 2020 20 »
+  [4] case « Recherche : « meta-analysis pollinator diversity crop yield variability 2023 202 » (ouvert)
+  [5] case « Recherche : « wild bee diversity apple yield variability field experiment » »
+  [6] bouton « Passer »
+  [7] bouton « Envoyer » (recommandé)
+SAISIE
+  [8] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [9] bouton « Plus d'actions »
+  [10] bouton « Écouter »
+  [11] bouton « Dicter »
+PAGE
+  [12] bouton « Maximiser : mode concentration »
+  [13] bouton « Aa à empattements » (ouvert)
+  [14] bouton « Aa sans empattements »
+  [15] bouton « Objectif »
+  [16] champ « Objectif » (« approfondir trois pistes — méta-analyse … »)
+  [17] bouton « Contraintes »
+  [18] champ « Contraintes » (« sources fiables numérotées, dans une not… »)
+  [19] bouton « Hypothèses »
+  [20] champ « Hypothèses » (« la recherche web étant en panne, aucune … »)
+  [21] bouton « Période : Toute période · Sites : tout le web » (plus bas, faire défiler)
+  [22] bouton « Vérifier » (plus bas, faire défiler)
+  [23] bouton « Vérifier » (plus bas, faire défiler)
+  [24] bouton « Vérifier » (plus bas, faire défiler)
+  [25] bouton « Vérifier » (plus bas, faire défiler)
+  [26] bouton « Vérifier » (plus bas, faire défiler)
+  [27] bouton « Approfondir » (plus bas, faire défiler)
+FIL (fin) : « analysis pollinator diversity crop yield variability 2023 2024 2025 » Recherche : « wild bee diversity apple yield variability field experiment » Passer Envoyer »
+  [28] bouton « Éditer » (plus haut, faire défiler)
+  [29] bouton « Annoter » (plus haut, faire défiler)
+  [30] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [31] bouton « Écouter » (plus haut, faire défiler)
+  [32] bouton « Éditer » (plus haut, faire défiler)
+  [33] bouton « Annoter » (plus haut, faire défiler)
+  [34] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [35] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [36] bouton « Écouter » (plus haut, faire défiler)
+  [37] bouton « Éditer » (plus haut, faire défiler)
+  [38] bouton « Annoter » (plus haut, faire défiler)
+  [39] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [40] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [41] bouton « Écouter » (plus haut, faire défiler)
+  [42] bouton « Éditer » (plus haut, faire défiler)
+  [43] bouton « Annoter » (plus haut, faire défiler)
+  [44] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [45] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [46] bouton « Écouter » (plus haut, faire défiler)
+  [47] bouton « Éditer »
+  [48] bouton « Annoter »
+  [49] bouton « Faire de cette réponse un plan »
+  [50] bouton « Copier la réponse (Markdown) »
+  [51] bouton « Écouter »
+ONGLETS
+  [52] onglet « Paramètres »
+  [53] onglet « Ma bibliothèque »
+  [54] onglet « La Une »
+  [55] onglet « Contexte projet »
+  [56] onglet « Notes »
+  [57] onglet « Plan »
+  [58] onglet « Carte »
+  [59] onglet « Documenter » (ouvert)
+  [60] onglet « Sommaire »
+  [61] onglet « Produire »
+  [62] onglet « Illustrer »
+BANDEAU
+  [63] bouton « Crédits : 2 299 / 5 500 »
+  [64] bouton « Abeilles sauvages contre domestiques en pollination »
+  [65] case « Mode clair ou sombre » (ouvert)
+  [66] bouton « Menu utilisateur — compte connecté »
+  [67] bouton « Aide du mode Documenter »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 284 412 jetons Jetons de cette conversation : entrée, sortie — »
+  [68] bouton « Azoth · MAESTRO_A »
+  [69] bouton « Inconnu »
+  [70] bouton « Web »
+  [71] bouton « 284 412 jetons »
+  [72] case « Modèle local ou API » (ouvert)
+  [73] case « Pseudonymisation »
+AUTRE
+  [74] bouton « Afficher le menu »
+  [75] bouton « Fils et projets »
+  [76] bouton « Outils »

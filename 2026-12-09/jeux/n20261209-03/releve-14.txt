@@ -1,0 +1,22 @@
+ONGLET : Produire
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Choisis un style à droite, puis exporte depuis Outils Choisis un style à droite, puis exporte depuis Outils »
+ERREUR : aucune
+MENU
+  [1] menu « images » (désactivé)
+  [2] menu « réécrire »
+  [3] menu « remplace »
+  [4] menu « face »
+  [5] menu « décline »
+  [6] menu « export »
+  [7] menu « bibliographie »
+  [8] menu « version »
+FIL (fin) : «  La fiche de poste est rédigée et prête. Dans cet onglet Produire, utilisez le bouton d'export (Produire → Export, format Word / .docx) pour générer le fichier. »
+  [9] bouton « Lire la réponse » (plus haut, faire défiler)
+  [10] bouton « Éditer » (plus haut, faire défiler)
+  [11] bouton « Annoter » (plus haut, faire défiler)
+  [12] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [13] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [14] bouton « Écouter » (plus haut, faire défiler)
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 131 503 jetons Jetons de cette conversation : entrée, sortie — Conve »

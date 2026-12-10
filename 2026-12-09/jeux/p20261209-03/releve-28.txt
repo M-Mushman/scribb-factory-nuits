@@ -1,0 +1,50 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Attends la fin, ou ARRÊTER pour couper Attends la fin, ou ARRÊTER pour couper »
+ERREUR : aucune
+PAGE
+  [1] lien « L’élan, planter trop vite » (plus haut, faire défiler)
+  [2] bouton « 3 Rédaction » (ouvert)
+  [3] bouton « Maximiser : mode concentration »
+ONGLETS
+  [4] onglet « Paramètres » (désactivé)
+  [5] onglet « Ma bibliothèque »
+  [6] onglet « La Une » (désactivé)
+  [7] onglet « Contexte projet »
+  [8] onglet « Notes » (désactivé)
+  [9] onglet « Plan » (désactivé)
+  [10] onglet « Carte »
+  [11] onglet « Documenter » (désactivé)
+  [12] onglet « Sommaire »
+  [13] onglet « Produire » (désactivé)
+  [14] onglet « Illustrer » (désactivé)
+BANDEAU
+  [15] bouton « Crédits : 2 299 / 5 500 »
+  [16] bouton « Erreurs du carnet de jardin »
+  [17] case « Mode clair ou sombre » (ouvert)
+  [18] bouton « Menu utilisateur — compte connecté »
+  [19] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 289 mots | 350 732 jetons Jetons de cette conversation : entrée, sor »
+  [20] bouton « Azoth · MAESTRO_A »
+  [21] bouton « Inconnu »
+  [22] bouton « 289 mots »
+  [23] bouton « 350 732 jetons »
+  [24] case « Modèle local ou API » (désactivé)
+  [25] case « Pseudonymisation »
+AUTRE
+  [26] lien « azoth.tailaae476.ts.net:8443 » (plus haut, faire défiler)
+  [27] bouton « Afficher le menu »
+  [28] bouton « Fils et projets »
+  [29] bouton « Outils » (désactivé)
+  [30] bouton « Fermer »
+  [31] bouton « Appliquer au bloc « L'élan, planter trop vite » » (désactivé)
+  [32] bouton « Appliquer au bloc « Partie 2 » » (désactivé)
+  [33] bouton « Appliquer au bloc « Partie 3 » » (désactivé)
+  [34] bouton « Appliquer au bloc « Partie 4 » » (désactivé)
+  [35] bouton « Appliquer au bloc « Partie 5 » » (désactivé)
+  [36] bouton « Effacer »
+  [37] champ « Demander au modèle » (désactivé)
+  [38] bouton « Plus d'actions » (désactivé)
+  [39] bouton « Écouter »
+  [40] bouton « Envoyer » (désactivé)

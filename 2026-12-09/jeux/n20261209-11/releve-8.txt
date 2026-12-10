@@ -1,0 +1,89 @@
+ONGLET : Notes
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Réponds pour affiner ton document Réponds pour affiner ton document »
+ERREUR : aucune
+FICHE « Précisions »
+  question « La complétion de vos phrases, en grisé pendant que vous écrivez, est éteinte sur ce poste. L'allumer »
+  [1] choix « Sur cet ordinateur »
+  [2] choix « En ligne (crédits) »
+  [3] choix « Non merci »
+  [4] bouton « Non »
+  [5] bouton « Confirmer » (désactivé) (recommandé)
+SAISIE
+  [6] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [7] bouton « Plus d'actions »
+  [8] bouton « Écouter »
+  [9] bouton « Dicter »
+PAGE
+  [10] bouton « Maximiser : mode concentration »
+  [11] bouton « Titre 2 »
+  [12] bouton « Gras »
+  [13] bouton « Italique »
+  [14] bouton « Souligné »
+  [15] bouton « Aligner à gauche » (ouvert)
+  [16] bouton « Centrer »
+  [17] bouton « Aligner à droite »
+  [18] bouton « Justifier »
+  [19] bouton « Citation »
+  [20] bouton « Lien » (désactivé)
+  [21] bouton « Annuler la frappe » (désactivé)
+  [22] bouton « Rétablir la frappe » (désactivé)
+  [23] bouton « Ajouter une photo »
+  [24] bouton « Source Markdown »
+  [25] bouton « Aa à empattements » (ouvert)
+  [26] bouton « Aa sans empattements »
+  [27] champ « Titre de la note » (« Résumé français d'article en anglais »)
+  [28] bouton « Enregistrer »
+  [29] bouton « Écouter »
+  [30] bouton « Voix »
+  [31] champ « sans nom » (« L’article rappelle que l’histoire du cal… »)
+FIL (fin) : « omplétion de vos phrases, en grisé pendant que vous écrivez, est éteinte sur ce poste. L'allumer ? Sur cet ordinateur En ligne (crédits) Non merci Non Confirmer »
+  [32] bouton « Précisions · répondues » (plus haut, faire défiler)
+  [33] bouton « Éditer » (plus haut, faire défiler)
+  [34] bouton « Annoter » (plus haut, faire défiler)
+  [35] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [36] bouton « Écouter » (plus haut, faire défiler)
+  [37] bouton « Précisions · répondues » (plus haut, faire défiler)
+  [38] bouton « Éditer » (plus haut, faire défiler)
+  [39] bouton « Annoter » (plus haut, faire défiler)
+  [40] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [41] bouton « Écouter » (plus haut, faire défiler)
+  [42] bouton « Éditer » (plus haut, faire défiler)
+  [43] bouton « Annoter » (plus haut, faire défiler)
+  [44] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [45] bouton « Écouter » (plus haut, faire défiler)
+  [46] bouton « Lire la réponse »
+  [47] bouton « Éditer »
+  [48] bouton « Annoter »
+  [49] bouton « Copier la réponse (Markdown) »
+  [50] bouton « Écouter »
+ONGLETS
+  [51] onglet « Paramètres »
+  [52] onglet « Ma bibliothèque »
+  [53] onglet « La Une »
+  [54] onglet « Contexte projet »
+  [55] onglet « Notes » (ouvert)
+  [56] onglet « Plan »
+  [57] onglet « Carte »
+  [58] onglet « Documenter »
+  [59] onglet « Produire »
+  [60] onglet « Illustrer »
+BANDEAU
+  [61] bouton « Crédits : 2 299 / 5 500 »
+  [62] bouton « RÉSUMÉ FRANÇAIS D'ARTICLE EN ANGLAIS »
+  [63] case « Mode clair ou sombre » (ouvert)
+  [64] bouton « Menu utilisateur — compte connecté »
+  [65] bouton « Aide du mode Notes »
+  [66] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 130 mots | 99 887 jetons Jetons de cette conversation : entrée, sort »
+  [67] bouton « Azoth · MAESTRO_A »
+  [68] bouton « Inconnu »
+  [69] bouton « 130 mots »
+  [70] bouton « 99 887 jetons »
+  [71] case « Modèle local ou API » (ouvert)
+  [72] case « Pseudonymisation »
+AUTRE
+  [73] bouton « Afficher le menu »
+  [74] bouton « Fils et projets »
+  [75] bouton « Outils »

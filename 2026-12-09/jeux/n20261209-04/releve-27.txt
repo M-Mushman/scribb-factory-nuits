@@ -1,0 +1,22 @@
+ONGLET : Produire
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Décline ce contenu dans un autre format : DÉCLINER Choisis un style à droite, puis exporte depuis Outils »
+ERREUR : aucune
+MENU
+  [1] menu « images » (désactivé)
+  [2] menu « réécrire »
+  [3] menu « remplace »
+  [4] menu « face »
+  [5] menu « décline »
+  [6] menu « export »
+  [7] menu « bibliographie » (désactivé)
+  [8] menu « version »
+PAGE
+  [9] lien « Qui nous sommes » (plus bas, faire défiler)
+  [10] lien « Nos activités » (plus bas, faire défiler)
+  [11] lien « Comment adhérer » (plus bas, faire défiler)
+  [12] bouton « Nos activités » (plus bas, faire défiler)
+  [13] bouton « Comment adhérer » (plus bas, faire défiler)
+FIL (fin) : « ins.tilleul@exemple.fr, ou nous trouver sur notre page web jardinsdu tilleul.fr. Venez à une première rencontre pour faire connaissance et commencer ensemble. 1 »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 87 883 jetons Jetons de cette conversation : entrée, sortie — Conver »

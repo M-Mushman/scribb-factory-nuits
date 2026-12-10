@@ -1,0 +1,284 @@
+{
+ "id": "p20261209-02",
+ "intention": "randonnee-guide",
+ "persona": "methodique",
+ "meneur": "azoth",
+ "modele": "MAESTRO_A",
+ "abouti": false,
+ "fin": "temps",
+ "gestes": 73,
+ "invalides": 2,
+ "credits_depenses": 0,
+ "jalons_atteints": 5,
+ "jalons_total": 11,
+ "parcours": "randonnee-guide",
+ "temoin": {
+  "phrase": "Le col de Verdelame se franchit en 33 minutes depuis le refuge que garde Léa Castagne depuis 1841.",
+  "cle": "Verdelame"
+ },
+ "etapes": [
+  {
+   "rang": 1,
+   "id": "question",
+   "ok": true,
+   "gestes": 1,
+   "duree_s": 42,
+   "detail": "103 mots",
+   "tape": "Que faut-il mettre dans un bon guide de randonnée pour débutants ?"
+  },
+  {
+   "rang": 2,
+   "id": "note-main",
+   "ok": true,
+   "gestes": 3,
+   "duree_s": 63,
+   "detail": "121 mots de note, témoin présent",
+   "tape": "Le col de Verdelame se franchit en 33 minutes depuis le refuge que garde Léa Castagne depuis 1841."
+  },
+  {
+   "rang": 3,
+   "id": "documenter",
+   "ok": true,
+   "gestes": 8,
+   "duree_s": 402,
+   "detail": "6 source(s)",
+   "tape": "Donne-moi des conseils de sécurité pour une randonnée en montagne, avec des sources fiables. | Oui, transférez-moi dans l'onglet Documenter pour une recherche sourcée. | Lance la recherche sourcée de conseils de sécurité en montagne dans l'onglet Documenter. J'ai besoin de deux conseils distincts, chacun avec une source."
+  },
+  {
+   "rang": 4,
+   "id": "retour-note",
+   "ok": true,
+   "gestes": 1,
+   "duree_s": 24,
+   "detail": "121 mots de note, témoin présent",
+   "tape": null
+  },
+  {
+   "rang": 5,
+   "id": "plan",
+   "ok": false,
+   "gestes": 8,
+   "duree_s": 541,
+   "detail": "abandon : SAFO ne propose pas : le plan du guide en quatre étapes de marche. Le plan existant dans l'onglet Plan contient 5 parties (Brief, Synthèse, Données, Points à vérifier, Pistes d'approfondissement) issues des recherches précédentes sur la sécurité, et ne décrit pas les quatre étapes de marche du guide de randonnée.",
+   "tape": "Fais-moi un plan du guide en quatre étapes de marche pour ma randonnée en montagne. | On y va"
+  },
+  {
+   "rang": 6,
+   "id": "image-contexte",
+   "ok": true,
+   "gestes": 4,
+   "duree_s": 160,
+   "detail": "1 image(s)",
+   "tape": "Ajoute une image du col pour la couverture du guide. | Une image du col pour la couverture du guide de randonnée."
+  },
+  {
+   "rang": 7,
+   "id": "plan-main",
+   "ok": false,
+   "gestes": 27,
+   "duree_s": 1178,
+   "detail": "abandon : Le champ Éditer ne répond pas aux écritures répétées (gestes 44-49) : rien n'apparaît à l'écran et l'élément semble verrouillé. Il faudrait un mode édition clair ou une proposition de SAFO pour ajouter une partie 'Le matériel à emporter'.",
+   "tape": "Le matériel – tout ce qu'il faut emporter | Pour la randonnée, pensez à prendre de la bonne eau (minimum 2 litres par personne), des chaussures de marche solides et une veste coupe-vent, car la météo en altitude change vite.\nGardez aussi un pet | Pour la randonnée, pensez à prendre de la bonne eau (minimum 2 litres par personne), une trousse de premiers secours et un bon couteau. Vérifiez aussi qu"
+  }
+ ],
+ "restants": [
+  {
+   "export": {
+    "ext": "pdf",
+    "pages_min": 1,
+    "images_min": 1,
+    "mots": [
+     "Verdelame"
+    ]
+   }
+  }
+ ],
+ "detours": {
+  "annonces": [],
+  "joues": []
+ },
+ "duree_s": 3674,
+ "duree_sans_blocage_s": 1071,
+ "signaux": [
+  {
+   "detecteur": "safo_sans_proposition",
+   "gravite": "majeur",
+   "detail": "étape « documenter » : rien de proposé après la demande",
+   "pas": 7
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "SAFO ne propose pas : le plan du guide en quatre étapes de marche. Le plan existant dans l'onglet Plan contient 5 parties (Brief, Synthèse, Données, Points à vérifier, Pistes d'approfondissement) issues des recherches précédentes sur la sécurité, et ne décrit pas les quatre étapes de marche du guide de randonnée.",
+   "pas": 21
+  },
+  {
+   "detecteur": "etape_manquee",
+   "gravite": "majeur",
+   "detail": "étape « plan » : abandon : SAFO ne propose pas : le plan du guide en quatre étapes de marche. Le plan existant dans l'onglet Plan contient 5 parties (Brief, Synthèse, Données, Points à vérifier, Pistes d'approfondissement) issues des recherches précédentes sur la sécurité, et ne décrit pas les quatre étapes de marche du guide de randonnée.",
+   "pas": 21
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 22
+  },
+  {
+   "detecteur": "contexte_perdu",
+   "gravite": "majeur",
+   "detail": "étape « image-contexte » : le témoin n'est pas dans la description de l'image",
+   "pas": 26
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 32
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 41
+  },
+  {
+   "detecteur": "clic_sans_effet",
+   "gravite": "bloquant",
+   "detail": "« Éditer » (fil)",
+   "pas": 42
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 42
+  },
+  {
+   "detecteur": "clic_sans_effet",
+   "gravite": "bloquant",
+   "detail": "« Éditer » (fil)",
+   "pas": 43
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 43
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 44
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 45
+  },
+  {
+   "detecteur": "clic_sans_effet",
+   "gravite": "bloquant",
+   "detail": "« Éditer » (fil)",
+   "pas": 46
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 46
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 47
+  },
+  {
+   "detecteur": "clic_sans_effet",
+   "gravite": "bloquant",
+   "detail": "« Éditer » (fil)",
+   "pas": 48
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 48
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 49
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 50
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 51
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "Le champ Éditer ne répond pas aux écritures répétées (gestes 44-49) : rien n'apparaît à l'écran et l'élément semble verrouillé. Il faudrait un mode édition clair ou une proposition de SAFO pour ajouter une partie 'Le matériel à emporter'.",
+   "pas": 52
+  },
+  {
+   "detecteur": "etape_manquee",
+   "gravite": "majeur",
+   "detail": "étape « plan-main » : abandon : Le champ Éditer ne répond pas aux écritures répétées (gestes 44-49) : rien n'apparaît à l'écran et l'élément semble verrouillé. Il faudrait un mode édition clair ou une proposition de SAFO pour ajouter une partie 'Le matériel à emporter'.",
+   "pas": 52
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 57
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 60
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 66
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 67
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 68
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 69
+  },
+  {
+   "detecteur": "livrable_manquant",
+   "gravite": "bloquant",
+   "detail": "{\"export\":{\"ext\":\"pdf\",\"pages_min\":1,\"images_min\":1,\"mots\":[\"Verdelame\"]}}",
+   "pas": 73
+  }
+ ]
+}

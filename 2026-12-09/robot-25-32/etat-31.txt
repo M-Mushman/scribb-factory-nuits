@@ -1,0 +1,17 @@
+ONGLET : Notes
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Décris ton document, ou écris sur la feuille Décris ton document, ou écris sur la feuille »
+ERREUR : Une note a besoin d'un titre pour être enregistrée
+MENU
+  [1] menu « plan »
+  [2] menu « résume »
+  [3] menu « insert » (désactivé)
+  [4] menu « complète »
+  [5] menu « traduis »
+  [6] menu « export »
+  [7] menu « bibliographie » (désactivé)
+  [8] menu « ranger dans le plan » (désactivé)
+  [9] menu « en carte » (désactivé)
+FIL (fin) : « Re-bonjour Léa. On reprend ? »
+PIED : « SAFO Choisir le modèle — Hébergé en Suisse | CH | 14 mots | Crédits 2 364 Solde de crédits du compte, relu après chaque réponse Pack suisse : modèles hébergés e »

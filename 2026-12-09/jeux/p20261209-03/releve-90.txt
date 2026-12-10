@@ -1,0 +1,82 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Corrige le texte ; SAFO te proposera Produire Corrige le texte ; SAFO te proposera Produire »
+ERREUR : aucune
+PAGE
+  [1] bouton « 3 Rédaction » (ouvert)
+  [2] bouton « Maximiser : mode concentration »
+  [3] champ « sans nom » (« L'élan, planter trop vite La saison s'es… »)
+  [4] bouton « Annuler la frappe » (plus bas, faire défiler)
+  [5] bouton « Rétablir la frappe » (plus bas, faire défiler)
+  [6] bouton « Tableau » (plus bas, faire défiler)
+  [7] bouton « Séparateur » (plus bas, faire défiler)
+  [8] bouton « Saut de page » (plus bas, faire défiler)
+  [9] bouton « Diagramme » (plus bas, faire défiler)
+  [10] bouton « Bloc » (plus bas, faire défiler)
+  [11] bouton « Figure » (plus bas, faire défiler)
+  [12] champ « sans nom » (« Au jaAu jardin partagé de Pierrefade, Lé… ») (plus bas, faire défiler)
+  [13] champ « sans nom » (« Je n’ai pas pu faire de recherche web da… ») (plus bas, faire défiler)
+  [14] bouton « Version précédente » (plus bas, faire défiler)
+  [15] champ « sans nom » (vide) (plus bas, faire défiler)
+  [16] champ « sans nom » (vide) (plus bas, faire défiler)
+ONGLETS
+  [17] onglet « Paramètres »
+  [18] onglet « Ma bibliothèque »
+  [19] onglet « La Une »
+  [20] onglet « Contexte projet »
+  [21] onglet « Notes »
+  [22] onglet « Plan » (ouvert)
+  [23] onglet « Carte »
+  [24] onglet « Documenter »
+  [25] onglet « Produire »
+  [26] onglet « Illustrer »
+BANDEAU
+  [27] bouton « Crédits : 2 299 / 5 500 »
+  [28] bouton « Erreurs du carnet de jardin »
+  [29] case « Mode clair ou sombre » (ouvert)
+  [30] bouton « Menu utilisateur — compte connecté »
+  [31] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 801 mots | 618 480 jetons Jetons de cette conversation : entrée, sor »
+  [32] bouton « Azoth · MAESTRO_A »
+  [33] bouton « Inconnu »
+  [34] bouton « 801 mots »
+  [35] bouton « 618 480 jetons »
+  [36] case « Modèle local ou API » (ouvert)
+  [37] case « Pseudonymisation »
+AUTRE
+  [38] lien « azoth.tailaae476.ts.net:8443 » (plus haut, faire défiler)
+  [39] bouton « Appliquer au bloc « L'élan, planter trop vite » » (plus haut, faire défiler)
+  [40] bouton « Appliquer au bloc « Partie 2 » » (plus haut, faire défiler)
+  [41] bouton « Appliquer au bloc « Partie 3 » » (plus haut, faire défiler)
+  [42] bouton « Appliquer au bloc « Partie 4 » » (plus haut, faire défiler)
+  [43] bouton « Appliquer au bloc « Partie 5 » » (plus haut, faire défiler)
+  [44] bouton « Effacer » (plus haut, faire défiler)
+  [45] lien « azoth.tailaae476.ts.net:8443 » (plus haut, faire défiler)
+  [46] bouton « Appliquer au bloc « L'élan, planter trop vite » » (plus haut, faire défiler)
+  [47] bouton « Appliquer au bloc « Partie 2 » » (plus haut, faire défiler)
+  [48] bouton « Appliquer au bloc « Partie 3 » » (plus haut, faire défiler)
+  [49] bouton « Appliquer au bloc « Partie 4 » » (plus haut, faire défiler)
+  [50] bouton « Appliquer au bloc « Partie 5 » » (plus haut, faire défiler)
+  [51] bouton « Effacer » (plus haut, faire défiler)
+  [52] bouton « Appliquer au bloc « L'élan, planter trop vite » » (plus haut, faire défiler)
+  [53] bouton « Appliquer au bloc « Partie 2 » » (plus haut, faire défiler)
+  [54] bouton « Appliquer au bloc « Partie 3 » » (plus haut, faire défiler)
+  [55] bouton « Appliquer au bloc « Partie 4 » » (plus haut, faire défiler)
+  [56] bouton « Appliquer au bloc « Partie 5 » » (plus haut, faire défiler)
+  [57] bouton « Effacer » (plus haut, faire défiler)
+  [58] bouton « Afficher le menu »
+  [59] bouton « Fils et projets »
+  [60] bouton « Outils »
+  [61] bouton « Fermer »
+  [62] bouton « Appliquer au bloc « L'élan, planter trop vite » »
+  [63] bouton « Appliquer au bloc « Partie 2 » »
+  [64] bouton « Appliquer au bloc « Partie 3 » »
+  [65] bouton « Appliquer au bloc « Partie 4 » »
+  [66] bouton « Appliquer au bloc « Partie 5 » »
+  [67] bouton « Rétablir la version d'avant »
+  [68] bouton « Effacer »
+  [69] champ « Demander au modèle » (« Quels légumes se marient bien dans un po… »)
+  [70] bouton « Plus d'actions »
+  [71] bouton « Écouter »
+  [72] bouton « Envoyer »

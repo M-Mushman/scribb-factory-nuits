@@ -1,0 +1,61 @@
+{
+ "id": "n20261209-14",
+ "intention": "famille-carte-anniversaire",
+ "persona": "novice",
+ "meneur": "azoth",
+ "modele": "MAESTRO_A",
+ "abouti": false,
+ "fin": "temps",
+ "gestes": 24,
+ "invalides": 0,
+ "credits_depenses": 0,
+ "jalons_atteints": 2,
+ "jalons_total": 3,
+ "restants": [
+  {
+   "export": {
+    "ext": "pdf",
+    "pages_min": 1,
+    "images_min": 1
+   }
+  }
+ ],
+ "detours": {
+  "annonces": [],
+  "joues": []
+ },
+ "duree_s": 945,
+ "duree_sans_blocage_s": 431,
+ "signaux": [
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 14
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 15
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 16
+  },
+  {
+   "detecteur": "attente_sans_fin",
+   "gravite": "majeur",
+   "detail": "occupé plus de 180 s",
+   "pas": 24
+  },
+  {
+   "detecteur": "livrable_manquant",
+   "gravite": "bloquant",
+   "detail": "{\"export\":{\"ext\":\"pdf\",\"pages_min\":1,\"images_min\":1}}",
+   "pas": 24
+  }
+ ]
+}

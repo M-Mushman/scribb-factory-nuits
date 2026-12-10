@@ -1,0 +1,61 @@
+ONGLET : Produire
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Décline ce contenu dans un autre format : DÉCLINER Choisis un style à droite, puis exporte depuis Outils »
+ERREUR : aucune
+MENU
+  [1] menu « Nouveau projet avec ce fil »
+SAISIE
+  [2] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [3] bouton « Plus d'actions »
+  [4] bouton « Écouter »
+  [5] bouton « Dicter »
+PAGE
+  [6] bouton « Maximiser : mode concentration »
+  [7] bouton « Texte »
+  [8] bouton « Image »
+  [9] bouton « Monter le bloc »
+  [10] bouton « Descendre le bloc »
+  [11] bouton « Monter le paragraphe »
+  [12] bouton « Descendre le paragraphe »
+  [13] lien « Étape 1 – La plante »
+  [14] lien « Étape 2 – L’attente »
+FIL (fin) : « aricots avec une image de jeune pousse, dans un style scolaire clair et simple avec des couleurs vives ; SCRIBB te demandera « Je le fais ? » avant de lancer. 1 »
+  [15] bouton « Éditer » (plus haut, faire défiler)
+  [16] bouton « Annoter » (plus haut, faire défiler)
+  [17] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [18] bouton « Écouter » (plus haut, faire défiler)
+  [19] bouton « Éditer »
+  [20] bouton « Annoter »
+  [21] bouton « Copier la réponse (Markdown) »
+  [22] bouton « Écouter »
+  [23] bouton « 1 source »
+ONGLETS
+  [24] onglet « Paramètres »
+  [25] onglet « Ma bibliothèque »
+  [26] onglet « La Une »
+  [27] onglet « Contexte projet »
+  [28] onglet « Notes »
+  [29] onglet « Plan »
+  [30] onglet « Carte »
+  [31] onglet « Documenter »
+  [32] onglet « Sommaire »
+  [33] onglet « Produire » (ouvert)
+  [34] onglet « Format »
+  [35] onglet « Illustrer »
+BANDEAU
+  [36] bouton « Crédits : 2 299 / 5 500 »
+  [37] bouton « Affiche expérience germination haricots » (ouvert)
+  [38] case « Mode clair ou sombre » (ouvert)
+  [39] bouton « Menu utilisateur — compte connecté »
+  [40] bouton « Aide du mode Produire »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 400 685 jetons Jetons de cette conversation : entrée, sortie — Conve »
+  [41] bouton « Azoth · MAESTRO_A »
+  [42] bouton « Inconnu »
+  [43] bouton « 400 685 jetons »
+  [44] case « Modèle local ou API » (ouvert)
+  [45] case « Pseudonymisation »
+AUTRE
+  [46] bouton « Afficher le menu »
+  [47] bouton « Fils et projets »
+  [48] bouton « Outils »

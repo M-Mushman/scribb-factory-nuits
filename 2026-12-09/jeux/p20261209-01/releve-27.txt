@@ -1,0 +1,102 @@
+ONGLET : Notes
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Réponds pour affiner ton document Réponds pour affiner ton document »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Titre 2 »
+  [7] bouton « Gras »
+  [8] bouton « Italique »
+  [9] bouton « Souligné »
+  [10] bouton « Aligner à gauche » (ouvert)
+  [11] bouton « Centrer »
+  [12] bouton « Aligner à droite »
+  [13] bouton « Justifier »
+  [14] bouton « Citation »
+  [15] bouton « Lien » (désactivé)
+  [16] bouton « Annuler la frappe »
+  [17] bouton « Rétablir la frappe » (désactivé)
+  [18] bouton « Ajouter une photo »
+  [19] bouton « Source Markdown »
+  [20] bouton « Aa à empattements » (ouvert)
+  [21] bouton « Aa sans empattements »
+  [22] champ « Titre de la note » (« Histoire générale des moulins à eau vill… »)
+  [23] bouton « Enregistrer »
+  [24] bouton « Écouter »
+  [25] bouton « Voix »
+  [26] champ « sans nom » (« Le moulin de Belcastrel a été construit … »)
+FIL (fin) : «  comme patrimoine. Le texte ne mentionne ni les adresses, ni les sources, ni les références : il est prêt à l'emploi dans votre dossier illustré. Je le fais ? 7 »
+  [27] bouton « Éditer » (plus haut, faire défiler)
+  [28] bouton « Annoter » (plus haut, faire défiler)
+  [29] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [30] bouton « Écouter » (plus haut, faire défiler)
+  [31] bouton « Précisions · répondues » (plus haut, faire défiler)
+  [32] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [33] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [34] bouton « Écouter » (plus haut, faire défiler)
+  [35] bouton « Éditer » (plus haut, faire défiler)
+  [36] bouton « Annoter » (plus haut, faire défiler)
+  [37] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [38] bouton « Écouter » (plus haut, faire défiler)
+  [39] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [40] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [41] bouton « Écouter » (plus haut, faire défiler)
+  [42] bouton « 18 sources » (plus haut, faire défiler)
+  [43] lien « berose.fr » (plus haut, faire défiler)
+  [44] bouton « Éditer » (plus haut, faire défiler)
+  [45] bouton « Annoter » (plus haut, faire défiler)
+  [46] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [47] bouton « Écouter » (plus haut, faire défiler)
+  [48] bouton « 13 sources » (plus haut, faire défiler)
+  [49] lien « tharva.fr » (plus haut, faire défiler)
+  [50] lien « aouste-a-coeur.fr » (plus haut, faire défiler)
+  [51] lien « lignerolles-03.fr » (plus haut, faire défiler)
+  [52] lien « guyenne.fr » (plus haut, faire défiler)
+  [53] lien « facebook.com » (plus haut, faire défiler)
+  [54] lien « moulinsdefrance.org » (plus haut, faire défiler)
+  [55] bouton « Éditer » (plus haut, faire défiler)
+  [56] bouton « Annoter » (plus haut, faire défiler)
+  [57] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [58] bouton « Écouter » (plus haut, faire défiler)
+  [59] bouton « 26 sources » (plus haut, faire défiler)
+  [60] bouton « Éditer »
+  [61] bouton « Annoter »
+  [62] bouton « Copier la réponse (Markdown) »
+  [63] bouton « Écouter »
+  [64] bouton « 7 sources »
+ONGLETS
+  [65] onglet « Paramètres »
+  [66] onglet « Ma bibliothèque »
+  [67] onglet « La Une »
+  [68] onglet « Contexte projet »
+  [69] onglet « Notes » (ouvert)
+  [70] onglet « Plan »
+  [71] onglet « Carte »
+  [72] onglet « Documenter »
+  [73] onglet « Produire »
+  [74] onglet « Illustrer »
+BANDEAU
+  [75] bouton « Crédits : 2 299 / 5 500 »
+  [76] bouton « HISTOIRE GÉNÉRALE DES MOULINS À EAU VILLAGEOIS »
+  [77] case « Mode clair ou sombre » (ouvert)
+  [78] bouton « Menu utilisateur — compte connecté »
+  [79] bouton « Aide du mode Notes »
+  [80] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 17 mots | Web | 731 658 jetons Jetons de cette conversation : entrée »
+  [81] bouton « Azoth · MAESTRO_A »
+  [82] bouton « Inconnu »
+  [83] bouton « 17 mots »
+  [84] bouton « Web »
+  [85] bouton « 731 658 jetons »
+  [86] case « Modèle local ou API » (ouvert)
+  [87] case « Pseudonymisation »
+AUTRE
+  [88] bouton « Afficher le menu »
+  [89] bouton « Fils et projets »
+  [90] bouton « Outils »

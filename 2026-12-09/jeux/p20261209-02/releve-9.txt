@@ -1,0 +1,84 @@
+ONGLET : Notes
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ton plan est prêt Ta demande va mieux dans un autre onglet »
+ERREUR : aucune
+FICHE « Précisions »
+  question « On passe dans Documenter. On y va ? »
+  [1] choix « Go (recommandé) » (choisi)
+  [2] choix « Rester dans Notes »
+  [3] bouton « Envoyer » (recommandé)
+SAISIE
+  [4] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [5] bouton « Plus d'actions »
+  [6] bouton « Écouter »
+  [7] bouton « Dicter »
+PAGE
+  [8] bouton « Maximiser : mode concentration »
+  [9] bouton « Titre 2 »
+  [10] bouton « Gras »
+  [11] bouton « Italique »
+  [12] bouton « Souligné »
+  [13] bouton « Aligner à gauche » (ouvert)
+  [14] bouton « Centrer »
+  [15] bouton « Aligner à droite »
+  [16] bouton « Justifier »
+  [17] bouton « Citation »
+  [18] bouton « Lien » (désactivé)
+  [19] bouton « Annuler la frappe »
+  [20] bouton « Rétablir la frappe » (désactivé)
+  [21] bouton « Ajouter une photo »
+  [22] bouton « Source Markdown »
+  [23] bouton « Aa à empattements » (ouvert)
+  [24] bouton « Aa sans empattements »
+  [25] champ « Titre de la note » (« Guide de randonnée pour débutants »)
+  [26] bouton « Enregistrer »
+  [27] bouton « Écouter »
+  [28] bouton « Voix »
+  [29] champ « sans nom » (« Un bon guide de randonnée pour débutants… »)
+FIL (fin) : « e lance dans l'onglet Documenter. 1 Précisions On passe dans Documenter. On y va ? On passe dans Documenter. On y va ? Go (recommandé) Rester dans Notes Envoyer »
+  [30] bouton « Lire la réponse » (plus haut, faire défiler)
+  [31] bouton « Éditer » (plus haut, faire défiler)
+  [32] bouton « Annoter » (plus haut, faire défiler)
+  [33] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [34] bouton « Écouter » (plus haut, faire défiler)
+  [35] bouton « Éditer » (plus haut, faire défiler)
+  [36] bouton « Annoter » (plus haut, faire défiler)
+  [37] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [38] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [39] bouton « Écouter » (plus haut, faire défiler)
+  [40] bouton « 1 source » (plus haut, faire défiler)
+  [41] bouton « Éditer »
+  [42] bouton « Annoter »
+  [43] bouton « Copier la réponse (Markdown) »
+  [44] bouton « Écouter »
+  [45] bouton « 1 source »
+ONGLETS
+  [46] onglet « Paramètres »
+  [47] onglet « Ma bibliothèque »
+  [48] onglet « La Une »
+  [49] onglet « Contexte projet »
+  [50] onglet « Notes » (ouvert)
+  [51] onglet « Plan »
+  [52] onglet « Carte »
+  [53] onglet « Documenter »
+  [54] onglet « Produire »
+  [55] onglet « Illustrer »
+BANDEAU
+  [56] bouton « Crédits : 2 299 / 5 500 »
+  [57] bouton « GUIDE DE RANDONNÉE POUR DÉBUTANTS »
+  [58] case « Mode clair ou sombre »
+  [59] bouton « Menu utilisateur — compte connecté »
+  [60] bouton « Aide du mode Notes »
+  [61] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 121 mots | 80 519 jetons Jetons de cette conversation : entrée, sort »
+  [62] bouton « Azoth · MAESTRO_A »
+  [63] bouton « Inconnu »
+  [64] bouton « 121 mots »
+  [65] bouton « 80 519 jetons »
+  [66] case « Modèle local ou API » (ouvert)
+  [67] case « Pseudonymisation »
+AUTRE
+  [68] bouton « Afficher le menu »
+  [69] bouton « Fils et projets »
+  [70] bouton « Outils »

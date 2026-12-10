@@ -1,0 +1,20 @@
+ONGLET : Produire
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « La poignée du haut : les outils de cet onglet Choisis un style à droite, puis exporte depuis Outils »
+ERREUR : aucune
+MENU
+  [1] menu « images » (désactivé)
+  [2] menu « réécrire »
+  [3] menu « remplace »
+  [4] menu « face »
+  [5] menu « décline »
+  [6] menu « export »
+  [7] menu « bibliographie » (désactivé)
+  [8] menu « version »
+FIL (fin) : « air avec couleurs vives. Je le fais ? L'affiche (poster) est programmée avec les trois étapes et une image de jeune pousse, style scolaire aux couleurs vives. 1 »
+  [9] bouton « Éditer » (plus haut, faire défiler)
+  [10] bouton « Annoter » (plus haut, faire défiler)
+  [11] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [12] bouton « Écouter » (plus haut, faire défiler)
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 435 699 jetons Jetons de cette conversation : entrée, sortie — Conve »

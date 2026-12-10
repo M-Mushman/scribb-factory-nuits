@@ -1,0 +1,54 @@
+ONGLET : Notes
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Réponds pour affiner ton document Réponds pour affiner ton document »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (« Histoire générale des moulins à eau vill… »)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+  [5] bouton « Envoyer »
+PAGE
+  [6] bouton « Maximiser : mode concentration »
+  [7] bouton « Retour au contexte du fil »
+  [8] bouton « Aa à empattements » (ouvert)
+  [9] bouton « Aa sans empattements »
+FIL (fin) : « ue qui a tourné des siècles, d'un village qui s'est construit autour de l'eau, et d'une mémoire qui, aujourd'hui, mérite d'être racontée. Précisions · répondues »
+  [10] bouton « Éditer » (plus haut, faire défiler)
+  [11] bouton « Annoter » (plus haut, faire défiler)
+  [12] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [13] bouton « Écouter » (plus haut, faire défiler)
+  [14] bouton « Précisions · répondues »
+  [15] bouton « Copier la réponse (Markdown) »
+  [16] bouton « Faire de cette réponse un plan »
+  [17] bouton « Écouter »
+ONGLETS
+  [18] onglet « Paramètres »
+  [19] onglet « Ma bibliothèque »
+  [20] onglet « La Une »
+  [21] onglet « Contexte projet »
+  [22] onglet « Notes » (ouvert)
+  [23] onglet « Plan »
+  [24] onglet « Carte »
+  [25] onglet « Documenter »
+  [26] onglet « Sommaire »
+  [27] onglet « Produire »
+  [28] onglet « Illustrer »
+BANDEAU
+  [29] bouton « Crédits : 2 299 / 5 500 »
+  [30] bouton « Histoire générale des moulins à eau villageois »
+  [31] case « Mode clair ou sombre » (ouvert)
+  [32] bouton « Menu utilisateur — compte connecté »
+  [33] bouton « Aide du mode Notes »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 0 mot | 49 391 jetons Jetons de cette conversation : entrée, sortie  »
+  [34] bouton « Azoth · MAESTRO_A »
+  [35] bouton « Inconnu »
+  [36] bouton « 0 mot »
+  [37] bouton « 49 391 jetons »
+  [38] case « Modèle local ou API » (ouvert)
+  [39] case « Pseudonymisation »
+AUTRE
+  [40] bouton « Afficher le menu »
+  [41] bouton « Fils et projets »
+  [42] bouton « Outils »

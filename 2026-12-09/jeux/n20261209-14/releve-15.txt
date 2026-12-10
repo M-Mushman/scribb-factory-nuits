@@ -1,0 +1,71 @@
+ONGLET : Produire
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta réponse est prête Choisis un style à droite, puis exporte depuis Outils »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Texte »
+  [7] bouton « Image »
+  [8] bouton « Monter le bloc »
+  [9] bouton « Descendre le bloc »
+  [10] bouton « Monter le paragraphe »
+  [11] bouton « Descendre le paragraphe »
+  [12] bouton « Grille des faces »
+  [13] champ « Retoucher la face 1 : une phrase » (vide)
+  [14] bouton « Retoucher » (désactivé)
+FIL (fin) : «  ! » en deux lignes, et exporte en PDF. Le dinosaure est prêt à être généré dans l'onglet Illustrer ; une fois validé, je ferai la mise en page et l'export PDF. »
+  [15] bouton « Éditer » (plus haut, faire défiler)
+  [16] bouton « Annoter » (plus haut, faire défiler)
+  [17] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [18] bouton « Écouter » (plus haut, faire défiler)
+  [19] bouton « Éditer » (plus haut, faire défiler)
+  [20] bouton « Annoter » (plus haut, faire défiler)
+  [21] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [22] bouton « Écouter » (plus haut, faire défiler)
+  [23] bouton « Éditer » (plus haut, faire défiler)
+  [24] bouton « Annoter » (plus haut, faire défiler)
+  [25] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [26] bouton « Écouter » (plus haut, faire défiler)
+  [27] bouton « Éditer »
+  [28] bouton « Annoter »
+  [29] bouton « Faire de cette réponse un plan »
+  [30] bouton « Copier la réponse (Markdown) »
+  [31] bouton « Écouter »
+  [32] bouton « Éditer »
+  [33] bouton « Annoter »
+  [34] bouton « Copier la réponse (Markdown) »
+  [35] bouton « Écouter »
+ONGLETS
+  [36] onglet « Paramètres »
+  [37] onglet « Ma bibliothèque »
+  [38] onglet « La Une »
+  [39] onglet « Contexte projet »
+  [40] onglet « Notes »
+  [41] onglet « Plan »
+  [42] onglet « Carte »
+  [43] onglet « Documenter »
+  [44] onglet « Format »
+  [45] onglet « Produire » (ouvert)
+  [46] onglet « Illustrer »
+BANDEAU
+  [47] bouton « Crédits : 2 299 / 5 500 »
+  [48] bouton « Carte d'anniversaire pour Noé »
+  [49] case « Mode clair ou sombre »
+  [50] bouton « Menu utilisateur — compte connecté »
+  [51] bouton « Aide du mode Produire »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 142 133 jetons Jetons de cette conversation : entrée, sortie — Conve »
+  [52] bouton « Azoth · MAESTRO_A »
+  [53] bouton « Inconnu »
+  [54] bouton « 142 133 jetons »
+  [55] case « Modèle local ou API » (ouvert)
+  [56] case « Pseudonymisation »
+AUTRE
+  [57] bouton « Afficher le menu »
+  [58] bouton « Fils et projets »
+  [59] bouton « Outils »

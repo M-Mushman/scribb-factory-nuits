@@ -1,0 +1,49 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Attends, attends, je ne suis pas sûre... Attends la fin, ou ARRÊTER pour couper »
+ERREUR : aucune
+FICHE « Précisions »
+  [1] bouton « Réduire »
+  question « Je ne vois pas le texte de tes statuts dans la conversation. Veux-tu le coller ici pour que j'en tir »
+  [2] choix « Je les colle en réponse (recommandé) Tu colles le texte intégral des statuts pou » (choisi)
+  [3] choix « Travailler sans eux Je t'aide avec une trame générique à compléter à partir de c »
+  [4] choix « Autre »
+  [5] bouton « Annuler »
+  [6] bouton « Passer »
+  [7] bouton « Envoyer » (recommandé)
+SAISIE
+  [8] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (désactivé)
+  [9] bouton « Plus d'actions » (désactivé)
+  [10] bouton « Arrêter »
+PAGE
+  [11] bouton « Voici les statuts de mon association (je… »
+FIL (fin) : « ait les dix lignes essentielles. Travailler sans eux Je t'aide avec une trame générique à compléter à partir de ce que tu me diras. Autre Annuler Passer Envoyer »
+  [12] bouton « Précisions · en attente »
+ONGLETS
+  [13] onglet « Paramètres » (désactivé)
+  [14] onglet « Ma bibliothèque »
+  [15] onglet « La Une » (désactivé)
+  [16] onglet « Contexte projet »
+  [17] onglet « Notes » (désactivé)
+  [18] onglet « Plan » (désactivé)
+  [19] onglet « Carte »
+  [20] onglet « Documenter » (désactivé)
+  [21] onglet « Produire » (désactivé)
+  [22] onglet « Illustrer » (désactivé)
+BANDEAU
+  [23] bouton « Crédits : 2 299 / 5 500 »
+  [24] bouton « Voici les statuts de mon association (je… »
+  [25] case « Mode clair ou sombre »
+  [26] bouton « Menu utilisateur — compte connecté »
+  [27] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web Local API Privé Public »
+  [28] bouton « Azoth · MAESTRO_A »
+  [29] bouton « Inconnu »
+  [30] bouton « Web » (ouvert)
+  [31] case « Modèle local ou API » (désactivé)
+  [32] case « Pseudonymisation »
+AUTRE
+  [33] bouton « Afficher le menu »
+  [34] bouton « Fils et projets »
+  [35] bouton « Outils » (désactivé)

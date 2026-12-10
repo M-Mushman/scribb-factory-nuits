@@ -1,0 +1,62 @@
+ONGLET : Notes
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « La poignée du haut : les outils de cet onglet Réponds pour affiner ton document »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Retour au contexte du fil »
+  [7] bouton « Aa sans empattements » (ouvert)
+  [8] bouton « Aa à empattements »
+FIL (fin) : « ans la note. Je propose d'enrichir ta note en y intégrant les trois sources sur les fontaines publiques. Sources Aucune source n'est citée dans cette réponse. 7 »
+  [9] bouton « Éditer » (plus haut, faire défiler)
+  [10] bouton « Annoter » (plus haut, faire défiler)
+  [11] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [12] bouton « Écouter » (plus haut, faire défiler)
+  [13] bouton « Éditer » (plus haut, faire défiler)
+  [14] bouton « Annoter » (plus haut, faire défiler)
+  [15] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [16] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [17] bouton « Écouter » (plus haut, faire défiler)
+  [18] bouton « Faire de cette réponse un plan »
+  [19] bouton « Copier la réponse (Markdown) »
+  [20] bouton « Écouter »
+  [21] bouton « 6 sources »
+  [22] bouton « Copier la réponse (Markdown) »
+  [23] bouton « Écouter »
+  [24] bouton « 7 sources »
+ONGLETS
+  [25] onglet « Paramètres »
+  [26] onglet « Ma bibliothèque »
+  [27] onglet « La Une »
+  [28] onglet « Contexte projet »
+  [29] onglet « Notes » (ouvert)
+  [30] onglet « Plan »
+  [31] onglet « Carte »
+  [32] onglet « Documenter »
+  [33] onglet « Produire »
+  [34] onglet « Illustrer »
+BANDEAU
+  [35] bouton « Crédits : 2 299 / 5 500 »
+  [36] bouton « QUESTIONS SUR L'EAU URBAINE »
+  [37] case « Mode clair ou sombre » (ouvert)
+  [38] bouton « Menu utilisateur — compte connecté »
+  [39] bouton « Aide du mode Notes »
+  [40] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 16 mots | Web | 424 146 jetons Jetons de cette conversation : entrée »
+  [41] bouton « Azoth · MAESTRO_A »
+  [42] bouton « Inconnu »
+  [43] bouton « 16 mots »
+  [44] bouton « Web »
+  [45] bouton « 424 146 jetons »
+  [46] case « Modèle local ou API » (ouvert)
+  [47] case « Pseudonymisation »
+AUTRE
+  [48] bouton « Afficher le menu »
+  [49] bouton « Fils et projets »
+  [50] bouton « Outils »

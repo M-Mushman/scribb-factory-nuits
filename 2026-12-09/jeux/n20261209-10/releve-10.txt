@@ -1,0 +1,80 @@
+ONGLET : Notes
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Réponds pour affiner ton document Réponds pour affiner ton document »
+ERREUR : aucune
+FICHE « Précisions »
+  question « Un document : par où commencer ? »
+  [1] choix « Commencer par un plan (recommandé) » (choisi)
+  [2] choix « Répondre ici, sur la feuille »
+  [3] bouton « Annuler »
+  [4] bouton « Envoyer » (recommandé)
+SAISIE
+  [5] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [6] bouton « Plus d'actions »
+  [7] bouton « Écouter »
+  [8] bouton « Dicter »
+PAGE
+  [9] bouton « Aa à empattements » (ouvert) (plus haut, faire défiler)
+  [10] bouton « Aa sans empattements » (plus haut, faire défiler)
+  [11] champ « Titre de la note » (« Je veux savoir où en sont les toits végé… ») (plus haut, faire défiler)
+  [12] bouton « Enregistrer » (plus haut, faire défiler)
+  [13] bouton « Écouter » (plus haut, faire défiler)
+  [14] bouton « Voix » (plus haut, faire défiler)
+  [15] champ « sans nom » (« La recherche web est en panne actuelleme… »)
+  [16] bouton « Maximiser : mode concentration »
+  [17] bouton « Titre 2 »
+  [18] bouton « Gras »
+  [19] bouton « Italique »
+  [20] bouton « Souligné »
+  [21] bouton « Aligner à gauche » (ouvert)
+  [22] bouton « Centrer »
+  [23] bouton « Aligner à droite »
+  [24] bouton « Justifier »
+  [25] bouton « Citation »
+  [26] bouton « Lien » (désactivé)
+  [27] bouton « Annuler la frappe » (désactivé)
+  [28] bouton « Rétablir la frappe » (désactivé)
+  [29] bouton « Ajouter une photo »
+  [30] bouton « Source Markdown »
+FIL (fin) : « ns. Précisions Un document : par où commencer ? Un document : par où commencer ? Commencer par un plan (recommandé) Répondre ici, sur la feuille Annuler Envoyer »
+  [31] bouton « Lire la réponse » (plus haut, faire défiler)
+  [32] bouton « Éditer » (plus haut, faire défiler)
+  [33] bouton « Annoter » (plus haut, faire défiler)
+  [34] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [35] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [36] bouton « Écouter » (plus haut, faire défiler)
+  [37] bouton « Éditer »
+  [38] bouton « Annoter »
+  [39] bouton « Copier la réponse (Markdown) »
+  [40] bouton « Écouter »
+ONGLETS
+  [41] onglet « Paramètres »
+  [42] onglet « Ma bibliothèque »
+  [43] onglet « La Une »
+  [44] onglet « Contexte projet »
+  [45] onglet « Notes » (ouvert)
+  [46] onglet « Plan »
+  [47] onglet « Carte »
+  [48] onglet « Documenter »
+  [49] onglet « Sommaire »
+  [50] onglet « Produire »
+  [51] onglet « Illustrer »
+BANDEAU
+  [52] bouton « Crédits : 2 299 / 5 500 »
+  [53] bouton « TOITS VÉGÉTALISÉS EN VILLE »
+  [54] case « Mode clair ou sombre »
+  [55] bouton « Menu utilisateur — compte connecté »
+  [56] bouton « Aide du mode Notes »
+  [57] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 330 mots | 85 064 jetons Jetons de cette conversation : entrée, sort »
+  [58] bouton « Azoth · MAESTRO_A »
+  [59] bouton « Inconnu »
+  [60] bouton « 330 mots »
+  [61] bouton « 85 064 jetons »
+  [62] case « Modèle local ou API » (ouvert)
+  [63] case « Pseudonymisation »
+AUTRE
+  [64] bouton « Afficher le menu »
+  [65] bouton « Fils et projets »
+  [66] bouton « Outils »

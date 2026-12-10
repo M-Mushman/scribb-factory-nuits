@@ -1,0 +1,69 @@
+ONGLET : Documenter
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « /rapport, dans les outils, en fait un document /rapport, dans les outils, en fait un document »
+ERREUR : aucune
+FICHE « Précisions »
+  question « Quelle piste approfondir ? — plusieurs choix »
+  [1] case « Recherche : « comparative pollination effectiveness wild bees honey bees crop yi » (ouvert)
+  [2] case « Recherche : « wild bees honey bees pollination quality reliability agricultural  » (ouvert)
+  [3] case « Recherche : « diversity of pollinators crop yield resilience study » » (ouvert)
+  [4] case « Recherche : « solitary wild bees honeybees pollination effectiveness tomato stra » (ouvert)
+  [5] bouton « Passer »
+  [6] bouton « Envoyer » (recommandé)
+SAISIE
+  [7] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [8] bouton « Plus d'actions »
+  [9] bouton « Écouter »
+  [10] bouton « Dicter »
+PAGE
+  [11] bouton « Maximiser : mode concentration »
+  [12] bouton « Écouter »
+  [13] bouton « Voix »
+  [14] bouton « Aa à empattements » (ouvert)
+  [15] bouton « Aa sans empattements »
+  [16] bouton « Objectif »
+  [17] champ « Objectif » (« savoir si les abeilles sauvages pollinis… »)
+  [18] bouton « Contraintes »
+  [19] champ « Contraintes » (« réponse dans une note ; sources web fiab… »)
+  [20] bouton « Hypothèses »
+  [21] champ « Hypothèses » (« « mieux » = efficacité de la pollination… »)
+  [22] bouton « Période : Toute période · Sites : tout le web »
+  [23] bouton « Vérifier » (plus bas, faire défiler)
+  [24] bouton « Vérifier » (plus bas, faire défiler)
+  [25] bouton « Vérifier » (plus bas, faire défiler)
+  [26] bouton « Approfondir » (plus bas, faire défiler)
+FIL (fin) : « « diversity of pollinators crop yield resilience study » Recherche : « solitary wild bees honeybees pollination effectiveness tomato strawberry » Passer Envoyer »
+  [27] bouton « Éditer »
+  [28] bouton « Annoter »
+  [29] bouton « Copier la réponse (Markdown) »
+  [30] bouton « Écouter »
+ONGLETS
+  [31] onglet « Paramètres »
+  [32] onglet « Ma bibliothèque »
+  [33] onglet « La Une »
+  [34] onglet « Contexte projet »
+  [35] onglet « Notes »
+  [36] onglet « Plan »
+  [37] onglet « Carte »
+  [38] onglet « Documenter » (ouvert)
+  [39] onglet « Sommaire »
+  [40] onglet « Produire »
+  [41] onglet « Illustrer »
+BANDEAU
+  [42] bouton « Crédits : 2 299 / 5 500 »
+  [43] bouton « Abeilles sauvages contre domestiques en pollination »
+  [44] case « Mode clair ou sombre » (ouvert)
+  [45] bouton « Menu utilisateur — compte connecté »
+  [46] bouton « Aide du mode Documenter »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 47 768 jetons Jetons de cette conversation : entrée, sortie —  »
+  [47] bouton « Azoth · MAESTRO_A »
+  [48] bouton « Inconnu »
+  [49] bouton « Web »
+  [50] bouton « 47 768 jetons »
+  [51] case « Modèle local ou API » (ouvert)
+  [52] case « Pseudonymisation »
+AUTRE
+  [53] bouton « Afficher le menu »
+  [54] bouton « Fils et projets »
+  [55] bouton « Outils »

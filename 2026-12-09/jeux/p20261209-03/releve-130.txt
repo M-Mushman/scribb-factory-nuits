@@ -1,0 +1,31 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Corrige le texte ; SAFO te proposera ProduireCorrige le texte ; SAFO te proposera Produire »
+ERREUR : aucune
+PAGE
+  [1] champ « sans nom » (« L'élan, planter trop vite La saison s'es… ») (plus haut, faire défiler)
+  [2] champ « sans nom » (« Au jaAu jardin partagé de Pierrefade, Lé… ») (plus haut, faire défiler)
+  [3] champ « sans nom » (« Je n’ai pas pu faire de recherche web da… ») (plus haut, faire défiler)
+  [4] bouton « Version précédente » (plus haut, faire défiler)
+  [5] champ « sans nom » (« Plan d’article de blog — Quatre parties … »)
+  [6] bouton « 3 Rédaction » (ouvert)
+  [7] bouton « Réduire : quitter le mode concentration (Échap) »
+  [8] bouton « Version précédente »
+  [9] bouton « Annuler la frappe »
+  [10] bouton « Rétablir la frappe »
+  [11] bouton « Tableau »
+  [12] bouton « Séparateur »
+  [13] bouton « Saut de page »
+  [14] bouton « Diagramme »
+  [15] bouton « Bloc »
+  [16] bouton « Figure »
+  [17] champ « sans nom » (« Demande un plan d'article en quatre part… »)
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 1 091 mots | Web | 1 019 609 jetons Jetons de cette conversation : e »
+  [18] bouton « Azoth · MAESTRO_A »
+  [19] bouton « Inconnu »
+  [20] bouton « 1 091 mots »
+  [21] bouton « Web »
+  [22] bouton « 1 019 609 jetons »
+  [23] case « Modèle local ou API » (ouvert)
+  [24] case « Pseudonymisation »

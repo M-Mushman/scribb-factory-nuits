@@ -1,0 +1,96 @@
+{
+ "id": "n20261209-17",
+ "intention": "reseaux-carrousel-instagram",
+ "persona": "methodique",
+ "meneur": "azoth",
+ "modele": "MAESTRO_A",
+ "abouti": false,
+ "fin": "abandon",
+ "gestes": 12,
+ "invalides": 1,
+ "credits_depenses": 0,
+ "jalons_atteints": 0,
+ "jalons_total": 3,
+ "restants": [
+  {
+   "plan": {
+    "parties_min": 4
+   }
+  },
+  {
+   "production": {
+    "formats": [
+     "format:instagram-carousel",
+     "format:carousel-square"
+    ]
+   }
+  },
+  {
+   "export": {
+    "ext": "png"
+   }
+  }
+ ],
+ "detours": {
+  "annonces": [],
+  "joues": []
+ },
+ "duree_s": 184,
+ "duree_sans_blocage_s": 134,
+ "signaux": [
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 7
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 8
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 9
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 10
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 11
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "SAFO ne propose pas : « carrousel Instagram de cinq images ».",
+   "pas": 12
+  },
+  {
+   "detecteur": "livrable_manquant",
+   "gravite": "bloquant",
+   "detail": "{\"plan\":{\"parties_min\":4}}",
+   "pas": 12
+  },
+  {
+   "detecteur": "livrable_manquant",
+   "gravite": "bloquant",
+   "detail": "{\"production\":{\"formats\":[\"format:instagram-carousel\",\"format:carousel-square\"]}}",
+   "pas": 12
+  },
+  {
+   "detecteur": "livrable_manquant",
+   "gravite": "bloquant",
+   "detail": "{\"export\":{\"ext\":\"png\"}}",
+   "pas": 12
+  }
+ ]
+}

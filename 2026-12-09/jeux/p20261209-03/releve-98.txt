@@ -1,0 +1,105 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Corrige le texte ; SAFO te proposera Produire Corrige le texte ; SAFO te proposera Produire »
+ERREUR : aucune
+PAGE
+  [1] bouton « 3 Rédaction » (ouvert)
+  [2] bouton « Maximiser : mode concentration »
+  [3] bouton « Annuler la frappe »
+  [4] bouton « Rétablir la frappe »
+  [5] bouton « Tableau » (ouvert)
+  [6] bouton « Séparateur »
+  [7] bouton « Saut de page »
+  [8] bouton « Diagramme »
+  [9] bouton « Bloc »
+  [10] bouton « Figure »
+  [11] bouton « Insérer »
+  [12] champ « Lignes » (« 3 »)
+  [13] champ « Colonnes » (« 3 »)
+  [14] champ « sans nom » (« L'élan, planter trop vite La saison s'es… »)
+  [15] champ « sans nom » (« Au jaAu jardin partagé de Pierrefade, Lé… ») (plus bas, faire défiler)
+  [16] champ « sans nom » (« Je n’ai pas pu faire de recherche web da… ») (plus bas, faire défiler)
+  [17] bouton « Version précédente » (plus bas, faire défiler)
+  [18] champ « sans nom » (vide) (plus bas, faire défiler)
+  [19] champ « sans nom » (vide) (plus bas, faire défiler)
+ONGLETS
+  [20] onglet « Paramètres »
+  [21] onglet « Ma bibliothèque »
+  [22] onglet « La Une »
+  [23] onglet « Contexte projet »
+  [24] onglet « Notes »
+  [25] onglet « Plan » (ouvert)
+  [26] onglet « Carte »
+  [27] onglet « Documenter »
+  [28] onglet « Produire »
+  [29] onglet « Illustrer »
+BANDEAU
+  [30] bouton « Crédits : 2 299 / 5 500 »
+  [31] bouton « Erreurs du carnet de jardin »
+  [32] case « Mode clair ou sombre » (ouvert)
+  [33] bouton « Menu utilisateur — compte connecté »
+  [34] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 801 mots | 708 914 jetons Jetons de cette conversation : entrée, sor »
+  [35] bouton « Azoth · MAESTRO_A »
+  [36] bouton « Inconnu »
+  [37] bouton « 801 mots »
+  [38] bouton « 708 914 jetons »
+  [39] case « Modèle local ou API » (ouvert)
+  [40] case « Pseudonymisation »
+AUTRE
+  [41] lien « azoth.tailaae476.ts.net:8443 » (plus haut, faire défiler)
+  [42] bouton « Appliquer au bloc « L'élan, planter trop vite » » (plus haut, faire défiler)
+  [43] bouton « Appliquer au bloc « Partie 2 » » (plus haut, faire défiler)
+  [44] bouton « Appliquer au bloc « Partie 3 » » (plus haut, faire défiler)
+  [45] bouton « Appliquer au bloc « Partie 4 » » (plus haut, faire défiler)
+  [46] bouton « Appliquer au bloc « Partie 5 » » (plus haut, faire défiler)
+  [47] bouton « Effacer » (plus haut, faire défiler)
+  [48] lien « azoth.tailaae476.ts.net:8443 » (plus haut, faire défiler)
+  [49] bouton « Appliquer au bloc « L'élan, planter trop vite » » (plus haut, faire défiler)
+  [50] bouton « Appliquer au bloc « Partie 2 » » (plus haut, faire défiler)
+  [51] bouton « Appliquer au bloc « Partie 3 » » (plus haut, faire défiler)
+  [52] bouton « Appliquer au bloc « Partie 4 » » (plus haut, faire défiler)
+  [53] bouton « Appliquer au bloc « Partie 5 » » (plus haut, faire défiler)
+  [54] bouton « Effacer » (plus haut, faire défiler)
+  [55] bouton « Appliquer au bloc « L'élan, planter trop vite » » (plus haut, faire défiler)
+  [56] bouton « Appliquer au bloc « Partie 2 » » (plus haut, faire défiler)
+  [57] bouton « Appliquer au bloc « Partie 3 » » (plus haut, faire défiler)
+  [58] bouton « Appliquer au bloc « Partie 4 » » (plus haut, faire défiler)
+  [59] bouton « Appliquer au bloc « Partie 5 » » (plus haut, faire défiler)
+  [60] bouton « Effacer » (plus haut, faire défiler)
+  [61] bouton « Appliquer au bloc « L'élan, planter trop vite » » (plus haut, faire défiler)
+  [62] bouton « Appliquer au bloc « Partie 2 » » (plus haut, faire défiler)
+  [63] bouton « Appliquer au bloc « Partie 3 » » (plus haut, faire défiler)
+  [64] bouton « Appliquer au bloc « Partie 4 » » (plus haut, faire défiler)
+  [65] bouton « Appliquer au bloc « Partie 5 » » (plus haut, faire défiler)
+  [66] bouton « Rétablir la version d'avant » (plus haut, faire défiler)
+  [67] bouton « Effacer » (plus haut, faire défiler)
+  [68] bouton « Afficher le menu »
+  [69] bouton « Fils et projets »
+  [70] bouton « Outils »
+  [71] bouton « Fermer »
+  [72] bouton « Appliquer au bloc « L'élan, planter trop vite » »
+  [73] bouton « Appliquer au bloc « Partie 2 » »
+  [74] bouton « Appliquer au bloc « Partie 3 » »
+  [75] bouton « Appliquer au bloc « Partie 4 » »
+  [76] bouton « Appliquer au bloc « Partie 5 » »
+  [77] bouton « Gras »
+  [78] bouton « Italique »
+  [79] bouton « Souligné »
+  [80] bouton « Barré »
+  [81] bouton « Code »
+  [82] bouton « Exposant »
+  [83] bouton « Indice »
+  [84] bouton « Couleur du texte »
+  [85] bouton « Surlignage »
+  [86] bouton « Effacer la mise en forme » (désactivé)
+  [87] bouton « Lien » (désactivé)
+  [88] bouton « Titres »
+  [89] bouton « Listes »
+  [90] bouton « Paragraphe »
+  [91] bouton « Effacer »
+  [92] champ « Demander au modèle » (vide)
+  [93] bouton « Plus d'actions »
+  [94] bouton « Écouter »
+  [95] bouton « Envoyer » (désactivé)

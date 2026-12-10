@@ -1,0 +1,444 @@
+{
+ "id": "p20261209-03",
+ "intention": "coffre-blog",
+ "persona": "distrait",
+ "meneur": "azoth",
+ "modele": "MAESTRO_A",
+ "abouti": false,
+ "fin": "temps",
+ "gestes": 135,
+ "invalides": 1,
+ "credits_depenses": 0,
+ "jalons_atteints": 1,
+ "jalons_total": 10,
+ "parcours": "coffre-blog",
+ "temoin": {
+  "phrase": "Au jardin partagé de Pierrefade, Léa Castagne a planté 23 rangs de haricots au printemps 1855.",
+  "cle": "Pierrefade"
+ },
+ "etapes": [
+  {
+   "rang": 1,
+   "id": "chercher-notes",
+   "ok": false,
+   "gestes": 40,
+   "duree_s": 1356,
+   "detail": "0 source(s), dont 0 de ses notes",
+   "tape": "Regarde mes notes du carnet de jardin et dis-moi ce qu'elles racontent de mes erreurs cette année. | Dis-moi ce que mes notes du carnet de jardin racontent de mes erreurs cette année : les erreurs que j'ai commises, ce que j'ai compris, et comment j'ai réagi. | Dis-moi ce que mes notes du carnet de jardin racontent de mes erreurs cette année, avec les leçons que j'en ai tirées. | Qu'est-ce que mes"
+  },
+  {
+   "rang": 2,
+   "id": "note-main",
+   "ok": false,
+   "gestes": 40,
+   "duree_s": 786,
+   "detail": "0 mots de note, témoin absent",
+   "tape": "Au jardin partagé de Pierrefade, Léa Castagne a planté 23 rangs de haricots au printemps 1855. | Au jardin partagé de Pierrefade, Léa Castagne a planté 23 rangs de haricots au printemps 1855. | Au jardin partagé de Pierrefade, Léa Castagne a planté 23 rangs de haricots au printemps 1855. | Au jardin partagé de Pierrefade, Léa Castagne a planté 23 rangs de haricots au printemps 1855. | Au jardin pa"
+  },
+  {
+   "rang": 3,
+   "id": "complement",
+   "ok": true,
+   "gestes": 27,
+   "duree_s": 840,
+   "detail": "5 source(s)",
+   "tape": "Quels légumes conseillerez-vous de planter ensemble dans un potager ? Fais une recherche sur le web pour m'aider, avec une source que je pourrai garder. | Quels légumes se marient bien dans un potager, selon des conseils de jardiniers, et peux-tu me donner une source du web pour la garder dans mon article ? | Que me conseilles-tu pour associer les légumes dans mon potager ? Cherche une source web "
+  }
+ ],
+ "restants": [
+  {
+   "export": {
+    "ext": "docx",
+    "mots": [
+     "Pierrefade"
+    ]
+   }
+  }
+ ],
+ "detours": {
+  "annonces": [],
+  "joues": []
+ },
+ "duree_s": 3605,
+ "duree_sans_blocage_s": 822,
+ "signaux": [
+  {
+   "detecteur": "outil_direct",
+   "gravite": "majeur",
+   "detail": "outil « rapport », sur le conseil de SAFO",
+   "pas": 12
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 15
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 16
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 17
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 22
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 23
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 29
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 32
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 40
+  },
+  {
+   "detecteur": "etape_manquee",
+   "gravite": "majeur",
+   "detail": "étape « chercher-notes » : 0 source(s), dont 0 de ses notes",
+   "pas": 41
+  },
+  {
+   "detecteur": "outil_absent",
+   "gravite": "majeur",
+   "detail": "étape « chercher-notes » : tool:library_search, tool:babbel_lire jamais proposé",
+   "pas": 41
+  },
+  {
+   "detecteur": "clic_sans_effet",
+   "gravite": "bloquant",
+   "detail": "«  » (page)",
+   "pas": 51
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 51
+  },
+  {
+   "detecteur": "clic_sans_effet",
+   "gravite": "bloquant",
+   "detail": "«  » (page)",
+   "pas": 52
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 52
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 53
+  },
+  {
+   "detecteur": "clic_sans_effet",
+   "gravite": "bloquant",
+   "detail": "«  » (page)",
+   "pas": 54
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 54
+  },
+  {
+   "detecteur": "clic_sans_effet",
+   "gravite": "bloquant",
+   "detail": "«  » (page)",
+   "pas": 57
+  },
+  {
+   "detecteur": "clic_sans_effet",
+   "gravite": "bloquant",
+   "detail": "«  » (page)",
+   "pas": 62
+  },
+  {
+   "detecteur": "clic_sans_effet",
+   "gravite": "bloquant",
+   "detail": "«  » (page)",
+   "pas": 66
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« 3 Rédaction » et « Tableau »",
+   "pas": 66
+  },
+  {
+   "detecteur": "clic_sans_effet",
+   "gravite": "bloquant",
+   "detail": "«  » (page)",
+   "pas": 67
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 67
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« 3 Rédaction » et « Tableau »",
+   "pas": 67
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« 3 Rédaction » et « Tableau »",
+   "pas": 68
+  },
+  {
+   "detecteur": "clic_sans_effet",
+   "gravite": "bloquant",
+   "detail": "«  » (page)",
+   "pas": 71
+  },
+  {
+   "detecteur": "clic_sans_effet",
+   "gravite": "bloquant",
+   "detail": "«  » (page)",
+   "pas": 72
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 72
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "«  » et « 3 Rédaction »",
+   "pas": 75
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "«  » et « 3 Rédaction »",
+   "pas": 76
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 77
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "«  » et « 3 Rédaction »",
+   "pas": 77
+  },
+  {
+   "detecteur": "clic_sans_effet",
+   "gravite": "bloquant",
+   "detail": "«  » (page)",
+   "pas": 78
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 78
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "«  » et « 3 Rédaction »",
+   "pas": 78
+  },
+  {
+   "detecteur": "clic_sans_effet",
+   "gravite": "bloquant",
+   "detail": "«  » (page)",
+   "pas": 79
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 79
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "«  » et « 3 Rédaction »",
+   "pas": 79
+  },
+  {
+   "detecteur": "clic_sans_effet",
+   "gravite": "bloquant",
+   "detail": "«  » (page)",
+   "pas": 80
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 80
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "«  » et « 3 Rédaction »",
+   "pas": 80
+  },
+  {
+   "detecteur": "etape_manquee",
+   "gravite": "majeur",
+   "detail": "étape « note-main » : 0 mots de note, témoin absent",
+   "pas": 81
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "«  » et « 3 Rédaction »",
+   "pas": 81
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "«  » et « 3 Rédaction »",
+   "pas": 82
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "«  » et « 3 Rédaction »",
+   "pas": 83
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 84
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "«  » et « 3 Rédaction »",
+   "pas": 84
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 85
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "«  » et « 3 Rédaction »",
+   "pas": 85
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "«  » et « 3 Rédaction »",
+   "pas": 86
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "«  » et « 3 Rédaction »",
+   "pas": 87
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 93
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 94
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 95
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Insérer » et «  »",
+   "pas": 98
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Lignes » et «  »",
+   "pas": 98
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Colonnes » et «  »",
+   "pas": 98
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 102
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "«  » et « 3 Rédaction »",
+   "pas": 104
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 116
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "«  » et « 3 Rédaction »",
+   "pas": 120
+  },
+  {
+   "detecteur": "livrable_manquant",
+   "gravite": "bloquant",
+   "detail": "{\"export\":{\"ext\":\"docx\",\"mots\":[\"Pierrefade\"]}}",
+   "pas": 135
+  }
+ ]
+}

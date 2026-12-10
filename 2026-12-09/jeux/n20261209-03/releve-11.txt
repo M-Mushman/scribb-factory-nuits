@@ -1,0 +1,75 @@
+ONGLET : Produire
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « La poignée du haut : les outils de cet onglet Choisis un style à droite, puis exporte depuis Outils »
+ERREUR : aucune
+FICHE « Précisions »
+  question « Choisir le format »
+  [1] choix « PDF (recommandé) » (choisi)
+  [2] choix « PDF imprimeur »
+  [3] choix « Word »
+  [4] choix « OpenDocument »
+  [5] choix « Markdown »
+  [6] choix « PNG »
+  [7] choix « JPEG »
+  [8] bouton « Annuler »
+  [9] bouton « Passer »
+  [10] bouton « Envoyer » (recommandé)
+SAISIE
+  [11] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [12] bouton « Plus d'actions »
+  [13] bouton « Écouter »
+  [14] bouton « Dicter »
+PAGE
+  [15] bouton « Maximiser : mode concentration »
+  [16] bouton « Texte »
+  [17] bouton « Image »
+  [18] bouton « Monter le bloc »
+  [19] bouton « Descendre le bloc »
+  [20] bouton « Monter le paragraphe »
+  [21] bouton « Descendre le paragraphe »
+FIL (fin) : « our générer le fichier. Précisions Choisir le format Choisir le format PDF (recommandé) PDF imprimeur Word OpenDocument Markdown PNG JPEG Annuler Passer Envoyer »
+  [22] bouton « Lire la réponse » (plus haut, faire défiler)
+  [23] bouton « Éditer » (plus haut, faire défiler)
+  [24] bouton « Annoter » (plus haut, faire défiler)
+  [25] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [26] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [27] bouton « Écouter » (plus haut, faire défiler)
+  [28] bouton « Éditer » (plus haut, faire défiler)
+  [29] bouton « Annoter » (plus haut, faire défiler)
+  [30] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [31] bouton « Écouter » (plus haut, faire défiler)
+  [32] bouton « 1 source » (plus haut, faire défiler)
+  [33] bouton « Éditer »
+  [34] bouton « Annoter »
+  [35] bouton « Copier la réponse (Markdown) »
+  [36] bouton « Écouter »
+ONGLETS
+  [37] onglet « Paramètres »
+  [38] onglet « Ma bibliothèque »
+  [39] onglet « La Une »
+  [40] onglet « Contexte projet »
+  [41] onglet « Notes »
+  [42] onglet « Plan »
+  [43] onglet « Carte »
+  [44] onglet « Documenter »
+  [45] onglet « Format »
+  [46] onglet « Produire » (ouvert)
+  [47] onglet « Illustrer »
+BANDEAU
+  [48] bouton « Crédits : 2 299 / 5 500 »
+  [49] bouton « FICHE DE POSTE JARDINIER-ANIMATEUR »
+  [50] case « Mode clair ou sombre »
+  [51] bouton « Menu utilisateur — compte connecté »
+  [52] bouton « Aide du mode Produire »
+  [53] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 131 503 jetons Jetons de cette conversation : entrée, sortie — Conve »
+  [54] bouton « Azoth · MAESTRO_A »
+  [55] bouton « Inconnu »
+  [56] bouton « 131 503 jetons »
+  [57] case « Modèle local ou API » (ouvert)
+  [58] case « Pseudonymisation »
+AUTRE
+  [59] bouton « Afficher le menu »
+  [60] bouton « Fils et projets »
+  [61] bouton « Outils »

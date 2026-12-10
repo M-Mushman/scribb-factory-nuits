@@ -1,0 +1,68 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Corrige le texte ; SAFO te proposera Produire Corrige le texte ; SAFO te proposera Produire »
+ERREUR : aucune
+PAGE
+  [1] champ « sans nom » (« Page de présentation de l'association de… ») (plus haut, faire défiler)
+  [2] bouton « Annuler la frappe » (plus haut, faire défiler)
+  [3] bouton « Rétablir la frappe » (plus haut, faire défiler)
+  [4] bouton « Tableau » (plus haut, faire défiler)
+  [5] bouton « Séparateur » (plus haut, faire défiler)
+  [6] bouton « Saut de page » (plus haut, faire défiler)
+  [7] bouton « Diagramme » (plus haut, faire défiler)
+  [8] bouton « Bloc » (plus haut, faire défiler)
+  [9] bouton « Figure » (plus haut, faire défiler)
+  [10] champ « sans nom » (« Qui nous sommes Les Jardins du Tilleul e… »)
+  [11] bouton « 3 Rédaction » (ouvert)
+  [12] bouton « Maximiser : mode concentration »
+  [13] champ « sans nom » (« Nos activités Notre atelier de semis et … ») (plus bas, faire défiler)
+  [14] champ « sans nom » (« Comment adhérer L'adhésion est ouverte à… ») (plus bas, faire défiler)
+ONGLETS
+  [15] onglet « Paramètres »
+  [16] onglet « Ma bibliothèque »
+  [17] onglet « La Une »
+  [18] onglet « Contexte projet »
+  [19] onglet « Notes »
+  [20] onglet « Plan » (ouvert)
+  [21] onglet « Carte »
+  [22] onglet « Documenter »
+  [23] onglet « Sommaire »
+  [24] onglet « Produire »
+  [25] onglet « Illustrer »
+BANDEAU
+  [26] bouton « Crédits : 2 299 / 5 500 »
+  [27] bouton « Page de présentation association jardiniers »
+  [28] case « Mode clair ou sombre » (ouvert)
+  [29] bouton « Menu utilisateur — compte connecté »
+  [30] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 409 mots | 129 795 jetons Jetons de cette conversation : entrée, sor »
+  [31] bouton « Azoth · MAESTRO_A »
+  [32] bouton « Inconnu »
+  [33] bouton « 409 mots »
+  [34] bouton « 129 795 jetons »
+  [35] case « Modèle local ou API » (ouvert)
+  [36] case « Pseudonymisation »
+AUTRE
+  [37] bouton « Afficher le menu »
+  [38] bouton « Fils et projets »
+  [39] bouton « Outils »
+  [40] bouton « Fermer »
+  [41] bouton « Gras »
+  [42] bouton « Italique »
+  [43] bouton « Souligné »
+  [44] bouton « Barré »
+  [45] bouton « Code »
+  [46] bouton « Exposant »
+  [47] bouton « Indice »
+  [48] bouton « Couleur du texte »
+  [49] bouton « Surlignage »
+  [50] bouton « Effacer la mise en forme » (désactivé)
+  [51] bouton « Lien » (désactivé)
+  [52] bouton « Titres »
+  [53] bouton « Listes »
+  [54] bouton « Paragraphe »
+  [55] champ « Demander au modèle » (vide)
+  [56] bouton « Plus d'actions »
+  [57] bouton « Écouter »
+  [58] bouton « Envoyer » (désactivé)

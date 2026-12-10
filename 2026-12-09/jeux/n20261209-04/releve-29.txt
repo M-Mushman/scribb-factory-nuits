@@ -1,0 +1,73 @@
+ONGLET : Produire
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « La poignée du haut : les outils de cet onglet Choisis un style à droite, puis exporte depuis Outils »
+ERREUR : aucune
+FICHE « Précisions »
+  question « Choisir le format »
+  [1] choix « PDF (recommandé) » (choisi)
+  [2] choix « PDF imprimeur »
+  [3] choix « Word »
+  [4] choix « OpenDocument »
+  [5] choix « Markdown »
+  [6] choix « PNG »
+  [7] choix « JPEG »
+  [8] bouton « Annuler »
+  [9] bouton « Passer »
+  [10] bouton « Envoyer » (recommandé)
+SAISIE
+  [11] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [12] bouton « Plus d'actions »
+  [13] bouton « Écouter »
+  [14] bouton « Dicter »
+PAGE
+  [15] bouton « Maximiser : mode concentration »
+  [16] bouton « Texte »
+  [17] bouton « Image »
+  [18] bouton « Monter le bloc »
+  [19] bouton « Descendre le bloc »
+  [20] bouton « Monter le paragraphe »
+  [21] bouton « Descendre le paragraphe »
+  [22] bouton « Qui nous sommes »
+  [23] lien « Qui nous sommes » (plus bas, faire défiler)
+  [24] lien « Nos activités » (plus bas, faire défiler)
+  [25] lien « Comment adhérer » (plus bas, faire défiler)
+  [26] bouton « Nos activités » (plus bas, faire défiler)
+  [27] bouton « Comment adhérer » (plus bas, faire défiler)
+FIL (fin) : « t commencer ensemble. 1 Précisions Choisir le format Choisir le format PDF (recommandé) PDF imprimeur Word OpenDocument Markdown PNG JPEG Annuler Passer Envoyer »
+  [28] lien « jardins.tilleul@exemple.fr » (plus haut, faire défiler)
+  [29] bouton « Éditer »
+  [30] bouton « Annoter »
+  [31] bouton « Faire de cette réponse un plan »
+  [32] bouton « Copier la réponse (Markdown) »
+  [33] bouton « Écouter »
+  [34] bouton « 1 source »
+ONGLETS
+  [35] onglet « Paramètres »
+  [36] onglet « Ma bibliothèque »
+  [37] onglet « La Une »
+  [38] onglet « Contexte projet »
+  [39] onglet « Notes »
+  [40] onglet « Plan »
+  [41] onglet « Carte »
+  [42] onglet « Documenter »
+  [43] onglet « Sommaire »
+  [44] onglet « Produire » (ouvert)
+  [45] onglet « Format »
+  [46] onglet « Illustrer »
+BANDEAU
+  [47] bouton « Crédits : 2 299 / 5 500 »
+  [48] bouton « Page de présentation association jardiniers »
+  [49] case « Mode clair ou sombre » (ouvert)
+  [50] bouton « Menu utilisateur — compte connecté »
+  [51] bouton « Aide du mode Produire »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 87 883 jetons Jetons de cette conversation : entrée, sortie — Conver »
+  [52] bouton « Azoth · MAESTRO_A »
+  [53] bouton « Inconnu »
+  [54] bouton « 87 883 jetons »
+  [55] case « Modèle local ou API » (ouvert)
+  [56] case « Pseudonymisation »
+AUTRE
+  [57] bouton « Afficher le menu »
+  [58] bouton « Fils et projets »
+  [59] bouton « Outils »

@@ -1,0 +1,47 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Mh... pas facile Attends la fin, ou ARRÊTER pour couper »
+ERREUR : aucune
+PAGE
+  [1] bouton « 3 Rédaction » (ouvert)
+  [2] bouton « Maximiser : mode concentration »
+  [3] champ « sans nom » (« Composter sans odeur ni insectes Voici 5… »)
+  [4] champ « sans nom » (vide)
+  [5] champ « sans nom » (vide)
+  [6] champ « sans nom » (vide)
+  [7] champ « sans nom » (vide)
+  [8] champ « sans nom » (vide)
+ONGLETS
+  [9] onglet « Paramètres » (désactivé)
+  [10] onglet « Ma bibliothèque »
+  [11] onglet « La Une » (désactivé)
+  [12] onglet « Contexte projet »
+  [13] onglet « Notes » (désactivé)
+  [14] onglet « Plan » (désactivé)
+  [15] onglet « Carte »
+  [16] onglet « Documenter » (désactivé)
+  [17] onglet « Produire » (désactivé)
+  [18] onglet « Illustrer » (désactivé)
+BANDEAU
+  [19] bouton « Crédits : 2 299 / 5 500 »
+  [20] bouton « Carrousel LinkedIn de six pages sur « ci… »
+  [21] case « Mode clair ou sombre »
+  [22] bouton « Menu utilisateur — compte connecté »
+  [23] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 9 mots | 40 922 jetons Jetons de cette conversation : entrée, sortie »
+  [24] bouton « Azoth · MAESTRO_A »
+  [25] bouton « Inconnu »
+  [26] bouton « 9 mots »
+  [27] bouton « 40 922 jetons »
+  [28] case « Modèle local ou API » (désactivé)
+  [29] case « Pseudonymisation »
+AUTRE
+  [30] bouton « Afficher le menu »
+  [31] bouton « Fils et projets »
+  [32] bouton « Outils » (désactivé)
+  [33] bouton « Fermer »
+  [34] champ « Demander au modèle » (désactivé)
+  [35] bouton « Plus d'actions » (désactivé)
+  [36] bouton « Écouter »
+  [37] bouton « Envoyer » (désactivé)

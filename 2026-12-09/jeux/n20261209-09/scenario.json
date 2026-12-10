@@ -1,0 +1,53 @@
+{
+ "id": "n20261209-09",
+ "graine": 340360641,
+ "intention": "etudes-affiche-experience",
+ "texte": "Je présente mon expérience sur la germination des haricots : je veux une affiche avec les trois étapes de l'expérience et une image de jeune pousse.",
+ "persona": "presse",
+ "matiere": "input:md",
+ "profil": "neuf",
+ "reglages": [
+  "setting:theme=dark",
+  "setting:pseudo=off",
+  "setting:web=on"
+ ],
+ "detours": [
+  "annuler-fiche"
+ ],
+ "detour_pas": [
+  38
+ ],
+ "couverture": [
+  "tool:plan",
+  "tool:insert"
+ ],
+ "jalons": [
+  {
+   "image": {
+    "min": 1
+   }
+  },
+  {
+   "production": {
+    "formats": [
+     "format:poster"
+    ]
+   }
+  },
+  {
+   "export": {
+    "ext": "pdf",
+    "pages_min": 1,
+    "images_min": 1
+   }
+  }
+ ],
+ "publics": [
+  "etudiant"
+ ],
+ "budgets": {
+  "gestes": 80,
+  "minutes": 15,
+  "credits": 40
+ }
+}

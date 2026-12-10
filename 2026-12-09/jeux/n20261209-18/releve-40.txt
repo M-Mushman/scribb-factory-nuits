@@ -1,0 +1,81 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Corrige le texte ; SAFO te proposera Produire Corrige le texte ; SAFO te proposera Produire »
+ERREUR : aucune
+PAGE
+  [1] bouton « 3 Rédaction » (ouvert)
+  [2] bouton « Maximiser : mode concentration »
+  [3] bouton « Annuler la frappe »
+  [4] bouton « Rétablir la frappe »
+  [5] champ « sans nom » (« Cinq conseils pour bien composter en app… ») (plus bas, faire défiler)
+  [6] bouton « Version précédente » (plus bas, faire défiler)
+  [7] champ « sans nom » (« Page 1 — Trouve ton coin compost Un bon … ») (plus bas, faire défiler)
+  [8] bouton « Version précédente » (plus bas, faire défiler)
+  [9] champ « sans nom » (« Page 2 — Trie sans te compliquer Les bas… ») (plus bas, faire défiler)
+  [10] bouton « Version précédente » (plus bas, faire défiler)
+  [11] champ « sans nom » (« Page 3 — Alterne les apports Une couche … ») (plus bas, faire défiler)
+  [12] bouton « Version précédente » (plus bas, faire défiler)
+  [13] champ « sans nom » (« Page 4 — Vérifie l’équilibre Ton compost… ») (plus bas, faire défiler)
+  [14] bouton « Version précédente » (plus bas, faire défiler)
+  [15] champ « sans nom » (« Page 5 — Attends et observe En quelques … ») (plus bas, faire défiler)
+  [16] bouton « Réponse appliquée au bloc. La version d'avant se restaure ici. » (plus bas, faire défiler)
+  [17] bouton « Version précédente » (plus bas, faire défiler)
+ONGLETS
+  [18] onglet « Paramètres »
+  [19] onglet « Ma bibliothèque »
+  [20] onglet « La Une »
+  [21] onglet « Contexte projet »
+  [22] onglet « Notes »
+  [23] onglet « Plan » (ouvert)
+  [24] onglet « Carte »
+  [25] onglet « Documenter »
+  [26] onglet « Sommaire »
+  [27] onglet « Produire »
+  [28] onglet « Illustrer »
+BANDEAU
+  [29] bouton « Crédits : 2 299 / 5 500 »
+  [30] bouton « Carrousel LinkedIn de six pages sur « ci… »
+  [31] case « Mode clair ou sombre »
+  [32] bouton « Menu utilisateur — compte connecté »
+  [33] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 351 mots | 163 895 jetons Jetons de cette conversation : entrée, sor »
+  [34] bouton « Azoth · MAESTRO_A »
+  [35] bouton « Inconnu »
+  [36] bouton « 351 mots »
+  [37] bouton « 163 895 jetons »
+  [38] case « Modèle local ou API » (ouvert)
+  [39] case « Pseudonymisation »
+AUTRE
+  [40] bouton « Afficher le menu »
+  [41] bouton « Fils et projets »
+  [42] bouton « Outils »
+  [43] bouton « Fermer »
+  [44] bouton « Gras »
+  [45] bouton « Italique »
+  [46] bouton « Souligné »
+  [47] bouton « Barré »
+  [48] bouton « Code »
+  [49] bouton « Exposant »
+  [50] bouton « Indice »
+  [51] bouton « Couleur du texte »
+  [52] bouton « Surlignage »
+  [53] bouton « Effacer la mise en forme » (désactivé)
+  [54] bouton « Lien » (désactivé)
+  [55] bouton « Titres »
+  [56] bouton « Listes »
+  [57] bouton « Paragraphe »
+  [58] bouton « Appliquer au bloc « Cinq conseils pour bien composter en appartement » »
+  [59] bouton « Appliquer au bloc « Page 1 — Trouve ton coin compost » »
+  [60] bouton « Appliquer au bloc « Page 2 — Trie sans te compliquer » »
+  [61] bouton « Appliquer au bloc « Page 3 — Alterne les apports » »
+  [62] bouton « Appliquer au bloc « Page 4 — Vérifie l’équilibre » »
+  [63] bouton « Appliquer au bloc « Page 5 — Attends et observe » »
+  [64] bouton « Rétablir la version d'avant »
+  [65] bouton « Effacer »
+  [66] bouton « Écrit dans le document : Cinq conseils pour bien composter en appartement, Parti »
+  [67] bouton « Rétablir la version d'avant »
+  [68] champ « Demander au modèle » (vide)
+  [69] bouton « Plus d'actions »
+  [70] bouton « Écouter »
+  [71] bouton « Envoyer » (désactivé)

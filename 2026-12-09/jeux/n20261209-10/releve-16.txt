@@ -1,0 +1,87 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Écris ici, puis Entrée pour envoyer Attends la fin, ou ARRÊTER pour couper »
+ERREUR : aucune
+FICHE « Précisions »
+  [1] bouton « Réduire »
+  question « La recherche web était en panne dans le fil, je n'ai donc pas de sources conservées avec titres et l »
+  [2] choix « Réessayer la recherche La recherche web est toujours en panne dans le fil précéd »
+  [3] choix « Rédiger sans sources (recommandé) Je rédige la partie 2 en m'appuyant sur des co » (choisi)
+  [4] choix « Autre »
+  [5] bouton « Annuler »
+  [6] bouton « Passer »
+  [7] bouton « Envoyer » (recommandé)
+SAISIE
+  [8] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (désactivé)
+  [9] bouton « Plus d'actions » (désactivé)
+  [10] bouton « Arrêter »
+PAGE
+  [11] bouton « Maximiser : mode concentration »
+  [12] bouton « Texte » (ouvert)
+  [13] bouton « Map »
+  [14] bouton « Nodes »
+  [15] bouton « Ajouter »
+  [16] bouton « Écouter »
+  [17] bouton « Voix »
+  [18] bouton « Aa à empattements » (ouvert)
+  [19] bouton « Aa sans empattements »
+  [20] champ « Titre du plan » (vide)
+  [21] champ « Titre de la partie 1 » (« Une pratique qui s'installe »)
+  [22] bouton « Avancer la partie » (désactivé)
+  [23] bouton « Reculer la partie » (désactivé)
+  [24] bouton « Retirer la partie »
+  [25] champ « Résumé de la partie 1 » (« Un toit végétalisé se compose, de l'inté… »)
+FIL (fin) : « artie 2 en m'appuyant sur des connaissances générales, sans citation ni lien, en précisant clairement qu'aucune source n'est citée. Autre Annuler Passer Envoyer »
+  [26] bouton « Lire la réponse » (plus haut, faire défiler)
+  [27] bouton « Éditer » (désactivé) (plus haut, faire défiler)
+  [28] bouton « Annoter » (désactivé) (plus haut, faire défiler)
+  [29] bouton « Faire de cette réponse un plan » (désactivé) (plus haut, faire défiler)
+  [30] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [31] bouton « Écouter » (désactivé) (plus haut, faire défiler)
+  [32] bouton « Éditer » (désactivé) (plus haut, faire défiler)
+  [33] bouton « Annoter » (désactivé) (plus haut, faire défiler)
+  [34] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [35] bouton « Écouter » (désactivé) (plus haut, faire défiler)
+  [36] bouton « Éditer » (désactivé) (plus haut, faire défiler)
+  [37] bouton « Annoter » (désactivé) (plus haut, faire défiler)
+  [38] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [39] bouton « Écouter » (désactivé) (plus haut, faire défiler)
+  [40] bouton « 1 source » (plus haut, faire défiler)
+  [41] bouton « Éditer » (désactivé) (plus haut, faire défiler)
+  [42] bouton « Annoter » (désactivé) (plus haut, faire défiler)
+  [43] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [44] bouton « Écouter » (désactivé) (plus haut, faire défiler)
+  [45] bouton « Éditer » (désactivé) (plus haut, faire défiler)
+  [46] bouton « Annoter » (désactivé) (plus haut, faire défiler)
+  [47] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [48] bouton « Écouter » (désactivé) (plus haut, faire défiler)
+  [49] bouton « Précisions · en attente »
+ONGLETS
+  [50] onglet « Paramètres » (désactivé)
+  [51] onglet « Ma bibliothèque »
+  [52] onglet « La Une » (désactivé)
+  [53] onglet « Contexte projet »
+  [54] onglet « Notes » (désactivé)
+  [55] onglet « Plan » (désactivé)
+  [56] onglet « Carte »
+  [57] onglet « Documenter » (désactivé)
+  [58] onglet « Produire » (désactivé)
+  [59] onglet « Illustrer » (désactivé)
+BANDEAU
+  [60] bouton « Crédits : 2 299 / 5 500 »
+  [61] bouton « TOITS VÉGÉTALISÉS EN VILLE »
+  [62] case « Mode clair ou sombre »
+  [63] bouton « Menu utilisateur — compte connecté »
+  [64] bouton « Aide du mode Plan »
+  [65] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 176 471 jetons Jetons de cette conversation : entrée, sortie — Conve »
+  [66] bouton « Azoth · MAESTRO_A »
+  [67] bouton « Inconnu »
+  [68] bouton « 176 471 jetons »
+  [69] case « Modèle local ou API » (désactivé)
+  [70] case « Pseudonymisation »
+AUTRE
+  [71] bouton « Afficher le menu »
+  [72] bouton « Fils et projets »
+  [73] bouton « Outils » (désactivé)

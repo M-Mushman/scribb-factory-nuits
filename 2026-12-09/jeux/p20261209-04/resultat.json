@@ -1,0 +1,155 @@
+{
+ "id": "p20261209-04",
+ "intention": "etudes-memoire-eau",
+ "persona": "methodique",
+ "meneur": "azoth",
+ "modele": "MAESTRO_A",
+ "abouti": false,
+ "fin": "temps",
+ "gestes": 50,
+ "invalides": 1,
+ "credits_depenses": 0,
+ "jalons_atteints": 4,
+ "jalons_total": 10,
+ "parcours": "etudes-memoire-eau",
+ "temoin": {
+  "phrase": "La fontaine de Belcastrel alimentait 34 foyers en 1888, selon le registre tenu par Noé Vidalou.",
+  "cle": "Belcastrel"
+ },
+ "etapes": [
+  {
+   "rang": 1,
+   "id": "question",
+   "ok": true,
+   "gestes": 11,
+   "duree_s": 400,
+   "detail": "979 mots",
+   "tape": "Quelles questions peut-on se poser sur la place de l'eau dans la ville ? | Pour mon mémoire de licence sur la place de l'eau dans la ville, je voudrais identifier les questions de recherche principales à poser. Peux-tu me proposer un ensemble de questions structurées, organi"
+  },
+  {
+   "rang": 2,
+   "id": "documenter",
+   "ok": true,
+   "gestes": 1,
+   "duree_s": 93,
+   "detail": "5 source(s)",
+   "tape": "Cherche des travaux récents sur les fontaines publiques dans les villes et garde trois sources."
+  },
+  {
+   "rang": 3,
+   "id": "note-main",
+   "ok": true,
+   "gestes": 3,
+   "duree_s": 56,
+   "detail": "16 mots de note, témoin présent",
+   "tape": "La fontaine de Belcastrel alimentait 34 foyers en 1888, selon le registre tenu par Noé Vidalou."
+  },
+  {
+   "rang": 4,
+   "id": "complement",
+   "ok": true,
+   "gestes": 1,
+   "duree_s": 20,
+   "detail": "6 source(s)",
+   "tape": null
+  }
+ ],
+ "restants": [
+  {
+   "export": {
+    "ext": "pdf",
+    "pages_min": 3,
+    "sources": true,
+    "mots": [
+     "Belcastrel"
+    ]
+   }
+  }
+ ],
+ "detours": {
+  "annonces": [],
+  "joues": []
+ },
+ "duree_s": 3697,
+ "duree_sans_blocage_s": 262,
+ "signaux": [
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 10
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 27
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 31
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 32
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 33
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 34
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 35
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 36
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 37
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 41
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 42
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 43
+  },
+  {
+   "detecteur": "livrable_manquant",
+   "gravite": "bloquant",
+   "detail": "{\"export\":{\"ext\":\"pdf\",\"pages_min\":3,\"sources\":true,\"mots\":[\"Belcastrel\"]}}",
+   "pas": 50
+  }
+ ]
+}

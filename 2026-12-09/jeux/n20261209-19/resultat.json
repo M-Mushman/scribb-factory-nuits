@@ -1,0 +1,59 @@
+{
+ "id": "n20261209-19",
+ "intention": "loisirs-vignette-video",
+ "persona": "methodique",
+ "meneur": "azoth",
+ "modele": "MAESTRO_A",
+ "abouti": false,
+ "fin": "temps",
+ "gestes": 15,
+ "invalides": 0,
+ "credits_depenses": 0,
+ "jalons_atteints": 2,
+ "jalons_total": 3,
+ "restants": [
+  {
+   "export": {
+    "ext": "png"
+   }
+  }
+ ],
+ "detours": {
+  "annonces": [],
+  "joues": []
+ },
+ "duree_s": 949,
+ "duree_sans_blocage_s": 949,
+ "signaux": [
+  {
+   "detecteur": "attente_sans_fin",
+   "gravite": "majeur",
+   "detail": "occupé plus de 180 s",
+   "pas": 13
+  },
+  {
+   "detecteur": "attente_sans_fin",
+   "gravite": "majeur",
+   "detail": "occupé plus de 180 s",
+   "pas": 14
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 15
+  },
+  {
+   "detecteur": "attente_sans_fin",
+   "gravite": "majeur",
+   "detail": "occupé plus de 180 s",
+   "pas": 15
+  },
+  {
+   "detecteur": "livrable_manquant",
+   "gravite": "bloquant",
+   "detail": "{\"export\":{\"ext\":\"png\"}}",
+   "pas": 15
+  }
+ ]
+}

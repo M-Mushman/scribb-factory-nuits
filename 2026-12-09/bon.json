@@ -1,0 +1,12 @@
+{
+ "date": "2026-12-09",
+ "graine": 20261209,
+ "scenarios": 20,
+ "parcours": 4,
+ "credits": 150,
+ "jusqua": "07:00",
+ "paquet": "SCRIBB_0.1.36_amd64.deb",
+ "sha256_paquet": "c99f05d58621b05e343f017a704058aabb7b2266d584da7dfd1d284d8742370e",
+ "sha256_programme": "a0a4f46f16d67a0ff930c1e9212b95e3d8d4c02f182c2a2340ada2151ea0d3bf",
+ "commit": "f91b064a"
+}

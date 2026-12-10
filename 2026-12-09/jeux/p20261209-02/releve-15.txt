@@ -1,0 +1,89 @@
+ONGLET : Documenter
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « /rapport, dans les outils, en fait un document /rapport, dans les outils, en fait un document »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « n° 1 »
+  [7] bouton « n° 2 » (ouvert)
+  [8] bouton « Écouter »
+  [9] bouton « Voix »
+  [10] bouton « Aa à empattements » (ouvert)
+  [11] bouton « Aa sans empattements »
+  [12] bouton « Objectif »
+  [13] champ « Objectif » (« Recherche web sourcée des conseils de sé… »)
+  [14] bouton « Contraintes »
+  [15] champ « Contraintes » (« Deux conseils distincts, chacun appuyé s… »)
+  [16] bouton « Hypothèses »
+  [17] champ « Hypothèses » (« Aucun lieu, aucune période ni aucun form… »)
+  [18] bouton « Période : Toute période · Sites : tout le web »
+  [19] bouton « Exporter les données » (plus bas, faire défiler)
+  [20] bouton « Copier » (plus bas, faire défiler)
+  [21] bouton « CSV » (plus bas, faire défiler)
+  [22] bouton « Vérifier » (plus bas, faire défiler)
+  [23] bouton « Vérifier » (plus bas, faire défiler)
+  [24] bouton « Vérifier » (plus bas, faire défiler)
+  [25] bouton « Vérifier » (plus bas, faire défiler)
+  [26] bouton « Approfondir » (plus bas, faire défiler)
+FIL (fin) : « le périmètre au-delà des extraits courants et . Conseil 1 — Vérifier la météo, le balisage et la cotation avant de partir, et anticiper un changement rapide. 10 »
+  [27] bouton « Éditer » (plus haut, faire défiler)
+  [28] bouton « Annoter » (plus haut, faire défiler)
+  [29] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [30] bouton « Écouter » (plus haut, faire défiler)
+  [31] bouton « Éditer » (plus haut, faire défiler)
+  [32] bouton « Annoter » (plus haut, faire défiler)
+  [33] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [34] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [35] bouton « Écouter » (plus haut, faire défiler)
+  [36] bouton « 1 source » (plus haut, faire défiler)
+  [37] bouton « Éditer » (plus haut, faire défiler)
+  [38] bouton « Annoter » (plus haut, faire défiler)
+  [39] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [40] bouton « Écouter » (plus haut, faire défiler)
+  [41] bouton « 1 source » (plus haut, faire défiler)
+  [42] bouton « Faire de cette réponse un plan »
+  [43] bouton « Copier la réponse (Markdown) »
+  [44] bouton « Écouter »
+  [45] bouton « 18 sources »
+  [46] bouton « 10 sources »
+  [47] bouton « Éditer »
+  [48] bouton « Annoter »
+  [49] bouton « Faire de cette réponse un plan »
+  [50] bouton « Copier la réponse (Markdown) »
+  [51] bouton « Écouter »
+ONGLETS
+  [52] onglet « Paramètres »
+  [53] onglet « Ma bibliothèque »
+  [54] onglet « La Une »
+  [55] onglet « Contexte projet »
+  [56] onglet « Notes »
+  [57] onglet « Plan »
+  [58] onglet « Carte »
+  [59] onglet « Documenter » (ouvert)
+  [60] onglet « Sommaire »
+  [61] onglet « Produire »
+  [62] onglet « Illustrer »
+BANDEAU
+  [63] bouton « Crédits : 2 299 / 5 500 »
+  [64] bouton « GUIDE DE RANDONNÉE POUR DÉBUTANTS »
+  [65] case « Mode clair ou sombre »
+  [66] bouton « Menu utilisateur — compte connecté »
+  [67] bouton « Aide du mode Documenter »
+  [68] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 325 699 jetons Jetons de cette conversation : entrée, sortie — »
+  [69] bouton « Azoth · MAESTRO_A »
+  [70] bouton « Inconnu »
+  [71] bouton « Web »
+  [72] bouton « 325 699 jetons »
+  [73] case « Modèle local ou API » (ouvert)
+  [74] case « Pseudonymisation »
+AUTRE
+  [75] bouton « Afficher le menu »
+  [76] bouton « Fils et projets »
+  [77] bouton « Outils »

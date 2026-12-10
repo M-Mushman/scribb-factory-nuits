@@ -1,0 +1,92 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Choisis MAGIC MODE ou EXPERT MODE pour continuer Choisis MAGIC MODE ou EXPERT MODE pour continuer »
+ERREUR : aucune
+FICHE « Précisions »
+  question « Choisir le parcours »
+  [1] choix « Éditer le plan »
+  [2] choix « MAGIC MODE (recommandé) » (choisi)
+  [3] choix « EXPERT MODE »
+  question « Générer les images ? »
+  [4] choix « Avec images (recommandé) » (choisi)
+  [5] choix « Sans images »
+  [6] bouton « Annuler »
+  [7] bouton « Passer »
+  [8] bouton « Envoyer » (recommandé)
+SAISIE
+  [9] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [10] bouton « Plus d'actions »
+  [11] bouton « Écouter »
+  [12] bouton « Dicter »
+PAGE
+  [13] bouton « Maximiser : mode concentration »
+  [14] bouton « Texte » (ouvert)
+  [15] bouton « Map »
+  [16] bouton « Nodes »
+  [17] bouton « Ajouter »
+  [18] bouton « Écouter »
+  [19] bouton « Voix »
+  [20] bouton « Aa à empattements » (ouvert)
+  [21] bouton « Aa sans empattements »
+  [22] champ « Titre du plan » (« Démarrer son compost : les 5 étapes esse… »)
+  [23] champ « Titre de la partie 1 » (« 🌱 Étape 1 : Choisir le bon emplacement »)
+  [24] bouton « Avancer la partie » (désactivé)
+  [25] bouton « Reculer la partie »
+  [26] bouton « Retirer la partie »
+  [27] champ « Résumé de la partie 1 » (« Placez votre composteur dans un endroit … »)
+  [28] champ « Titre de la partie 2 » (« 🚫 Étape 2 : Exclure les déchets inadapt… »)
+  [29] bouton « Avancer la partie »
+  [30] bouton « Reculer la partie »
+  [31] bouton « Retirer la partie »
+  [32] champ « Résumé de la partie 2 » (« Ne compostez pas les déchets carnés, les… »)
+  [33] champ « Titre de la partie 3 » (« 🛒 Étape 3 : Sélectionner le type de com… ») (plus bas, faire défiler)
+  [34] bouton « Avancer la partie » (plus bas, faire défiler)
+  [35] bouton « Reculer la partie » (plus bas, faire défiler)
+  [36] bouton « Retirer la partie » (plus bas, faire défiler)
+  [37] champ « Résumé de la partie 3 » (« Optez pour un composteur en plastique, e… ») (plus bas, faire défiler)
+  [38] champ « Titre de la partie 4 » (« 📦 Étape 4 : Organiser les matériaux de … ») (plus bas, faire défiler)
+  [39] bouton « Avancer la partie » (plus bas, faire défiler)
+  [40] bouton « Reculer la partie » (plus bas, faire défiler)
+  [41] bouton « Retirer la partie » (plus bas, faire défiler)
+  [42] champ « Résumé de la partie 4 » (« Commencez par une base de déchets bruns … ») (plus bas, faire défiler)
+  [43] champ « Titre de la partie 5 » (« ⚙️ Étape 5 : Entretenir et surveiller le… ») (plus bas, faire défiler)
+  [44] bouton « Avancer la partie » (plus bas, faire défiler)
+  [45] bouton « Reculer la partie » (désactivé) (plus bas, faire défiler)
+  [46] bouton « Retirer la partie » (plus bas, faire défiler)
+  [47] champ « Résumé de la partie 5 » (« Vérifiez régulièrement l’humidité (le co… ») (plus bas, faire défiler)
+FIL (fin) : « arcours Éditer le plan MAGIC MODE (recommandé) EXPERT MODE Générer les images ? Générer les images ? Avec images (recommandé) Sans images Annuler Passer Envoyer »
+  [48] bouton « Lire la réponse »
+  [49] bouton « Éditer »
+  [50] bouton « Annoter »
+  [51] bouton « Copier la réponse (Markdown) »
+  [52] bouton « Écouter »
+ONGLETS
+  [53] onglet « Paramètres »
+  [54] onglet « Ma bibliothèque »
+  [55] onglet « La Une »
+  [56] onglet « Contexte projet »
+  [57] onglet « Notes »
+  [58] onglet « Plan » (ouvert)
+  [59] onglet « Carte »
+  [60] onglet « Documenter »
+  [61] onglet « Sommaire »
+  [62] onglet « Produire »
+  [63] onglet « Illustrer »
+BANDEAU
+  [64] bouton « Crédits : 2 355 / 5 500 »
+  [65] bouton « Cinq étapes pour débuter son compost »
+  [66] case « Mode clair ou sombre » (ouvert)
+  [67] bouton « Menu utilisateur — compte connecté »
+  [68] bouton « Aide du mode Plan »
+PIED : « SAFO Choisir le modèle — Hébergé en Suisse | CH | Crédits 2 355 −1 Solde de crédits du compte, relu après chaque réponse Pack suisse : modèles hébergés en Suiss »
+  [69] bouton « SAFO »
+  [70] bouton « CH »
+  [71] bouton « Crédits 2 355 −1 »
+  [72] bouton « 13 792 jetons »
+  [73] case « Modèle local ou API » (ouvert)
+  [74] case « Pseudonymisation »
+AUTRE
+  [75] bouton « Afficher le menu »
+  [76] bouton « Fils et projets »
+  [77] bouton « Outils »

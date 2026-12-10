@@ -1,0 +1,57 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Continue, ou édite la réponse Continue, ou édite la réponse »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter » (désactivé)
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « bouquet · dimanche juin · salle du Verger »
+  [6] bouton « Garder la Une »
+  [7] bouton « Écouter » (désactivé)
+  [8] bouton « Mots » (ouvert)
+  [9] bouton « bouquet »
+  [10] bouton « dimanche juin »
+  [11] bouton « salle du Verger »
+  [12] bouton « Marthe »
+  [13] bouton « midi »
+  [14] bouton « invitation »
+  [15] bouton « bonjour »
+  [16] bouton « salle »
+  [17] bouton « Verger »
+FIL (fin) : « , n'est pas un lieu vérifié ; je peux le compléter si vous me le précisez. Souhaitez-vous que je passe dans l'onglet Illustrer pour générer l'image du bouquet ? »
+  [18] bouton « Éditer »
+  [19] bouton « Annoter »
+  [20] bouton « Copier la réponse (Markdown) »
+ONGLETS
+  [21] onglet « Paramètres »
+  [22] onglet « Ma bibliothèque »
+  [23] onglet « La Une » (ouvert)
+  [24] onglet « Contexte projet »
+  [25] onglet « Notes » (désactivé)
+  [26] onglet « Plan » (désactivé)
+  [27] onglet « Carte »
+  [28] onglet « Documenter »
+  [29] onglet « Sommaire »
+  [30] onglet « Produire » (désactivé)
+  [31] onglet « Illustrer » (désactivé)
+BANDEAU
+  [32] bouton « UPGRADE SCRIBB »
+  [33] bouton « Bonjour ! Pour célébrer les 80 ans de Ma… »
+  [34] case « Mode clair ou sombre » (ouvert)
+  [35] bouton « Menu utilisateur »
+  [36] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 5 892 jetons Jetons de cette conversation : entrée, sortie — C »
+  [37] bouton « Azoth · MAESTRO_A »
+  [38] bouton « Inconnu »
+  [39] bouton « Web » (ouvert)
+  [40] bouton « 5 892 jetons »
+  [41] case « Modèle local ou API » (ouvert)
+  [42] case « Pseudonymisation »
+AUTRE
+  [43] bouton « Afficher le menu »
+  [44] bouton « Fils et projets »
+  [45] bouton « Outils »

@@ -1,0 +1,102 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta réponse est prête Continue, ou édite la réponse »
+ERREUR : aucune
+FICHE « Précisions »
+  question « J'ai un texte. Je le mets dans tes Notes ? »
+  [1] choix « Go (recommandé) » (choisi)
+  [2] choix « On continue à discuter »
+  [3] bouton « Envoyer » (recommandé)
+SAISIE
+  [4] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [5] bouton « Plus d'actions »
+  [6] bouton « Écouter »
+  [7] bouton « Dicter »
+PAGE
+  [8] bouton « Résumé français d'article en anglais »
+  [9] bouton « Garder la Une »
+  [10] bouton « Écouter »
+  [11] bouton « Voix »
+  [12] bouton « Positions » (ouvert)
+  [13] bouton « Mots » (ouvert)
+  [14] bouton « Texte complet collé »
+  [15] bouton « Fichier nommé »
+  [16] bouton « Article très long »
+  [17] bouton « Article court »
+  [18] bouton « article »
+  [19] bouton « français »
+  [20] bouton « lignes »
+  [21] bouton « anglais »
+  [22] bouton « gardé »
+  [23] bouton « eniac »
+  [24] bouton « machine »
+  [25] bouton « Sujets annexes » (ouvert)
+  [26] bouton « transistor »
+  [27] bouton « completed »
+  [28] bouton « computers »
+  [29] bouton « Résumé court »
+  [30] bouton « first »
+  [31] bouton « calcul »
+  [32] bouton « Charles Babbage »
+  [33] bouton « minicomputers »
+  [34] bouton « Synthèse bilingue »
+  [35] bouton « Article technique »
+  [36] bouton « Note de résumé »
+  [37] bouton « Article en anglais »
+  [38] bouton « Citations » (ouvert)
+  [39] bouton « Questions ouvertes » (ouvert)
+  [40] bouton « « Quel article dois-je résumer ? » Utilisateur »
+  [41] bouton « Que fait le document à résumer ? »
+  [42] bouton « Quelle est sa longueur approximative ? »
+  [43] bouton « Faut-il un ton simple ou précis ? » (plus bas, faire défiler)
+  [44] bouton « « Aucun article ne m'est parvenu dans cette conversation » » (plus bas, faire défiler)
+FIL (fin) : «  Lire la réponse Précisions J'ai un texte. Je le mets dans tes Notes ? J'ai un texte. Je le mets dans tes Notes ? Go (recommandé) On continue à discuter Envoyer »
+  [45] bouton « Précisions · répondues » (plus haut, faire défiler)
+  [46] bouton « Éditer » (plus haut, faire défiler)
+  [47] bouton « Annoter » (plus haut, faire défiler)
+  [48] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [49] bouton « Écouter » (plus haut, faire défiler)
+  [50] bouton « Précisions · répondues » (plus haut, faire défiler)
+  [51] bouton « Éditer » (plus haut, faire défiler)
+  [52] bouton « Annoter » (plus haut, faire défiler)
+  [53] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [54] bouton « Écouter » (plus haut, faire défiler)
+  [55] bouton « Éditer » (plus haut, faire défiler)
+  [56] bouton « Annoter » (plus haut, faire défiler)
+  [57] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [58] bouton « Écouter » (plus haut, faire défiler)
+  [59] bouton « Lire la réponse »
+  [60] bouton « Éditer »
+  [61] bouton « Annoter »
+  [62] bouton « Copier la réponse (Markdown) »
+  [63] bouton « Écouter »
+ONGLETS
+  [64] onglet « Paramètres »
+  [65] onglet « Ma bibliothèque »
+  [66] onglet « La Une » (ouvert)
+  [67] onglet « Contexte projet »
+  [68] onglet « Notes »
+  [69] onglet « Plan »
+  [70] onglet « Carte »
+  [71] onglet « Documenter »
+  [72] onglet « Sommaire »
+  [73] onglet « Produire »
+  [74] onglet « Illustrer »
+BANDEAU
+  [75] bouton « Crédits : 2 299 / 5 500 »
+  [76] bouton « Résumé français d'article en anglais »
+  [77] case « Mode clair ou sombre » (ouvert)
+  [78] bouton « Menu utilisateur — compte connecté »
+  [79] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 99 887 jetons Jetons de cette conversation : entrée, sortie —  »
+  [80] bouton « Azoth · MAESTRO_A »
+  [81] bouton « Inconnu »
+  [82] bouton « Web »
+  [83] bouton « 99 887 jetons »
+  [84] case « Modèle local ou API » (ouvert)
+  [85] case « Pseudonymisation »
+AUTRE
+  [86] bouton « Afficher le menu »
+  [87] bouton « Fils et projets »
+  [88] bouton « Outils »

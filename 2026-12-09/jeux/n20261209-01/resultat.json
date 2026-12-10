@@ -1,0 +1,55 @@
+{
+ "id": "n20261209-01",
+ "intention": "reseaux-carrousel-instagram",
+ "persona": "novice",
+ "meneur": "azoth",
+ "modele": "SAFO",
+ "abouti": false,
+ "fin": "credits",
+ "gestes": 7,
+ "invalides": 0,
+ "credits_depenses": 59,
+ "jalons_atteints": 1,
+ "jalons_total": 3,
+ "restants": [
+  {
+   "production": {
+    "formats": [
+     "format:instagram-carousel",
+     "format:carousel-square"
+    ]
+   }
+  },
+  {
+   "export": {
+    "ext": "png"
+   }
+  }
+ ],
+ "detours": {
+  "annonces": [],
+  "joues": []
+ },
+ "duree_s": 114,
+ "duree_sans_blocage_s": 114,
+ "signaux": [
+  {
+   "detecteur": "erreur_cachee",
+   "gravite": "majeur",
+   "detail": "ipc-refus web_image unreadable",
+   "pas": 1
+  },
+  {
+   "detecteur": "livrable_manquant",
+   "gravite": "bloquant",
+   "detail": "{\"production\":{\"formats\":[\"format:instagram-carousel\",\"format:carousel-square\"]}}",
+   "pas": 7
+  },
+  {
+   "detecteur": "livrable_manquant",
+   "gravite": "bloquant",
+   "detail": "{\"export\":{\"ext\":\"png\"}}",
+   "pas": 7
+  }
+ ]
+}

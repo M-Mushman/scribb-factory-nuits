@@ -1,0 +1,48 @@
+{
+ "id": "n20261209-14",
+ "graine": 229573539,
+ "intention": "famille-carte-anniversaire",
+ "texte": "Je veux une carte d'anniversaire pour les dix ans de Noé, avec un dessin de dinosaure et un message de deux lignes.",
+ "persona": "novice",
+ "matiere": "input:aucune",
+ "profil": "neuf",
+ "reglages": [
+  "setting:theme=light",
+  "setting:pseudo=on",
+  "setting:web=on"
+ ],
+ "detours": [],
+ "detour_pas": [],
+ "couverture": [
+  "tool:ratio",
+  "tool:report"
+ ],
+ "jalons": [
+  {
+   "image": {
+    "min": 1
+   }
+  },
+  {
+   "production": {
+    "formats": [
+     "format:postcard",
+     "format:folded-card"
+    ]
+   }
+  },
+  {
+   "export": {
+    "ext": "pdf",
+    "pages_min": 1,
+    "images_min": 1
+   }
+  }
+ ],
+ "publics": [],
+ "budgets": {
+  "gestes": 80,
+  "minutes": 15,
+  "credits": 40
+ }
+}

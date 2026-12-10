@@ -1,0 +1,167 @@
+{
+ "id": "p20261209-04",
+ "graine": 554440615,
+ "parcours": "etudes-memoire-eau",
+ "intention": "etudes-memoire-eau",
+ "texte": "Je rédige un court mémoire de licence sur la place de l'eau dans la ville, avec une bibliographie, à rendre en PDF.",
+ "persona": "methodique",
+ "matiere": "input:aucune",
+ "profil": "neuf",
+ "reglages": [
+  "setting:theme=dark",
+  "setting:pseudo=off",
+  "setting:web=on"
+ ],
+ "detours": [],
+ "detour_pas": [],
+ "couverture": [],
+ "temoin": {
+  "phrase": "La fontaine de Belcastrel alimentait 34 foyers en 1888, selon le registre tenu par Noé Vidalou.",
+  "cle": "Belcastrel"
+ },
+ "etapes": [
+  {
+   "id": "question",
+   "onglet": "chat",
+   "dire": "Demande à SAFO quelles questions on peut se poser sur la place de l'eau dans la ville.",
+   "jalon": {
+    "reponse": {
+     "mots_min": 120
+    }
+   }
+  },
+  {
+   "id": "documenter",
+   "onglet": "search",
+   "dire": "Demande-lui de chercher des travaux sur les fontaines publiques et garde trois sources.",
+   "jalon": {
+    "sources": {
+     "min": 3
+    }
+   },
+   "outil_attendu": [
+    "tool:search",
+    "tool:keep",
+    "tool:web_search"
+   ]
+  },
+  {
+   "id": "note-main",
+   "onglet": "notes",
+   "dire": "Écris toi-même une note avec un exemple que tu as trouvé aux archives.",
+   "ecrire": "temoin",
+   "jalon": {
+    "note": {
+     "contient": "temoin"
+    }
+   }
+  },
+  {
+   "id": "complement",
+   "onglet": "search",
+   "dire": "Demande une recherche complémentaire sur l'arrivée de l'eau courante dans les maisons, puis garde une source de plus.",
+   "jalon": {
+    "sources": {
+     "min": 4
+    }
+   },
+   "outil_attendu": [
+    "tool:broaden",
+    "tool:deepen",
+    "tool:web_search"
+   ]
+  },
+  {
+   "id": "detailler",
+   "onglet": "notes",
+   "dire": "Demande à SAFO d'enrichir ta note avec ce que disent les nouvelles sources.",
+   "jalon": {
+    "note": {
+     "mots_min": 180,
+     "contient": "temoin"
+    }
+   }
+  },
+  {
+   "id": "plan",
+   "onglet": "document",
+   "dire": "Demande un plan du mémoire en cinq parties, où ton exemple d'archives a sa place.",
+   "jalon": {
+    "plan": {
+     "parties_min": 5,
+     "contient": "temoin"
+    }
+   }
+  },
+  {
+   "id": "retour-une",
+   "onglet": "chat",
+   "dire": "Reviens à la discussion et demande à SAFO de te résumer où en est ton mémoire.",
+   "jalon": {
+    "reponse": {
+     "contient": "temoin"
+    }
+   },
+   "verifier": {
+    "une": {
+     "contient": "temoin"
+    }
+   }
+  },
+  {
+   "id": "ordre",
+   "onglet": "document",
+   "dire": "Change l'ordre : la partie sur les fontaines passe en premier.",
+   "jalon": {
+    "plan": {
+     "ordre_change": true
+    }
+   }
+  },
+  {
+   "id": "rediger",
+   "onglet": "document",
+   "dire": "Demande à SAFO de rédiger le mémoire en citant ses sources.",
+   "jalon": {
+    "redaction": {
+     "parties_min": 4
+    }
+   }
+  },
+  {
+   "id": "exporter",
+   "onglet": "layout",
+   "dire": "Demande le mémoire en PDF, avec la bibliographie à la fin.",
+   "jalon": {
+    "export": {
+     "ext": "pdf",
+     "pages_min": 3,
+     "sources": true,
+     "mots": [
+      "Belcastrel"
+     ]
+    }
+   }
+  }
+ ],
+ "jalons": [
+  {
+   "export": {
+    "ext": "pdf",
+    "pages_min": 3,
+    "sources": true,
+    "mots": [
+     "Belcastrel"
+    ]
+   }
+  }
+ ],
+ "publics": [
+  "etudiant"
+ ],
+ "budgets": {
+  "gestes": 250,
+  "minutes": 60,
+  "credits": 120
+ }
+}

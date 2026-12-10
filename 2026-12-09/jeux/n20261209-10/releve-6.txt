@@ -1,0 +1,63 @@
+ONGLET : Documenter
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta réponse est prête Affine ta recherche, ou passe-la à un autre mode »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Écouter »
+  [7] bouton « Voix »
+  [8] bouton « Aa à empattements » (ouvert)
+  [9] bouton « Aa sans empattements »
+  [10] bouton « Objectif »
+  [11] champ « Objectif » (« Cherche-moi au moins quatre sources fiab… »)
+  [12] bouton « Contraintes »
+  [13] champ « Contraintes » (vide)
+  [14] bouton « Hypothèses »
+  [15] champ « Hypothèses » (vide)
+  [16] bouton « Période : Toute période · Sites : tout le web »
+FIL (fin) : « ue source. La recherche web est actuellement indisponible (panne passagère du service), je ne peux donc pas te rendre quatre sources vérifiées avec leurs liens. »
+  [17] bouton « Éditer »
+  [18] bouton « Annoter »
+  [19] bouton « Faire de cette réponse un plan »
+  [20] bouton « Copier la réponse (Markdown) »
+  [21] bouton « Écouter »
+  [22] bouton « Éditer » (plus bas, faire défiler)
+  [23] bouton « Annoter » (plus bas, faire défiler)
+  [24] bouton « Copier la réponse (Markdown) » (plus bas, faire défiler)
+  [25] bouton « Écouter » (plus bas, faire défiler)
+ONGLETS
+  [26] onglet « Paramètres »
+  [27] onglet « Ma bibliothèque »
+  [28] onglet « La Une »
+  [29] onglet « Contexte projet »
+  [30] onglet « Notes »
+  [31] onglet « Plan »
+  [32] onglet « Carte »
+  [33] onglet « Documenter » (ouvert)
+  [34] onglet « Sommaire »
+  [35] onglet « Produire »
+  [36] onglet « Illustrer »
+BANDEAU
+  [37] bouton « Crédits : 2 299 / 5 500 »
+  [38] bouton « TOITS VÉGÉTALISÉS EN VILLE »
+  [39] case « Mode clair ou sombre »
+  [40] bouton « Menu utilisateur — compte connecté »
+  [41] bouton « Aide du mode Documenter »
+  [42] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 85 064 jetons Jetons de cette conversation : entrée, sortie —  »
+  [43] bouton « Azoth · MAESTRO_A »
+  [44] bouton « Inconnu »
+  [45] bouton « Web »
+  [46] bouton « 85 064 jetons »
+  [47] case « Modèle local ou API » (ouvert)
+  [48] case « Pseudonymisation »
+AUTRE
+  [49] bouton « Afficher le menu »
+  [50] bouton « Fils et projets »
+  [51] bouton « Outils »

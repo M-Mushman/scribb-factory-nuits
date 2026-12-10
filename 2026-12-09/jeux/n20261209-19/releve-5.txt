@@ -1,0 +1,73 @@
+ONGLET : Produire
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Choisis un format : post, carrousel, rapport… Choisis un format : post, carrousel, rapport… »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (« Créer la vignette YouTube « Mon premier … »)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+  [5] bouton « Envoyer »
+PAGE
+  [6] bouton « Maximiser : mode concentration »
+  [7] bouton « Rapport A4 »
+  [8] bouton « Article »
+  [9] bouton « Lettre »
+  [10] bouton « Fiche »
+  [11] bouton « Flyer A5 »
+  [12] bouton « Faire-part »
+  [13] bouton « Affiche A3 »
+  [14] bouton « Imprimé carré »
+  [15] bouton « Rapport Lettre US »
+  [16] bouton « Carte pliée » (plus bas, faire défiler)
+  [17] bouton « Carte postale » (plus bas, faire défiler)
+  [18] bouton « Diapositives 16:9 » (plus bas, faire défiler)
+  [19] bouton « Diapositives 4:3 » (plus bas, faire défiler)
+  [20] bouton « Diapositives A4 » (plus bas, faire défiler)
+  [21] bouton « Diapositives Lettre US » (plus bas, faire défiler)
+  [22] bouton « Bannière X ou Bluesky » (plus bas, faire défiler)
+  [23] bouton « Bannière LinkedIn » (plus bas, faire défiler)
+  [24] bouton « Vignette YouTube » (plus bas, faire défiler)
+  [25] bouton « Carrousel carré » (plus bas, faire défiler)
+  [26] bouton « Post carré » (plus bas, faire défiler)
+  [27] bouton « Carrousel LinkedIn » (plus bas, faire défiler)
+  [28] bouton « Carrousel Instagram » (plus bas, faire défiler)
+  [29] bouton « Post portrait 4:5 » (plus bas, faire défiler)
+  [30] bouton « Story » (plus bas, faire défiler)
+  [31] bouton « Page web » (plus bas, faire défiler)
+  [32] bouton « Lettre d'information » (plus bas, faire défiler)
+FIL (fin) : « age et le titre bien lisible. J'ai préparé le passage vers Illustrer : dis « On y va » et la vignette se met au travail, image et titre lisible. Génère l'image. »
+  [33] bouton « Éditer »
+  [34] bouton « Annoter »
+  [35] bouton « Copier la réponse (Markdown) »
+  [36] bouton « Écouter »
+  [37] bouton « Copier l'image » (plus bas, faire défiler)
+ONGLETS
+  [38] onglet « Paramètres »
+  [39] onglet « Ma bibliothèque »
+  [40] onglet « La Une »
+  [41] onglet « Contexte projet »
+  [42] onglet « Notes »
+  [43] onglet « Plan »
+  [44] onglet « Carte »
+  [45] onglet « Documenter »
+  [46] onglet « Format »
+  [47] onglet « Produire » (ouvert)
+  [48] onglet « Illustrer »
+BANDEAU
+  [49] bouton « Crédits : 2 299 / 5 500 »
+  [50] bouton « Vignette YouTube potage en carrés »
+  [51] case « Mode clair ou sombre »
+  [52] bouton « Menu utilisateur — compte connecté »
+  [53] bouton « Aide du mode Produire »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 38 161 jetons Jetons de cette conversation : entrée, sortie — Conver »
+  [54] bouton « Azoth · MAESTRO_A »
+  [55] bouton « Inconnu »
+  [56] bouton « 38 161 jetons »
+  [57] case « Modèle local ou API » (ouvert)
+  [58] case « Pseudonymisation »
+AUTRE
+  [59] bouton « Afficher le menu »
+  [60] bouton « Fils et projets »
+  [61] bouton « Outils »

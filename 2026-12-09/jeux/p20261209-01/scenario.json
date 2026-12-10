@@ -1,0 +1,206 @@
+{
+ "id": "p20261209-01",
+ "graine": 971385912,
+ "parcours": "patrimoine-moulin",
+ "intention": "patrimoine-moulin",
+ "texte": "Je prépare pour l'association du village un petit dossier illustré sur l'histoire de notre moulin à eau, à imprimer en A4.",
+ "persona": "methodique",
+ "matiere": "input:aucune",
+ "profil": "neuf",
+ "reglages": [
+  "setting:theme=dark",
+  "setting:pseudo=off",
+  "setting:web=on"
+ ],
+ "detours": [],
+ "detour_pas": [],
+ "couverture": [],
+ "temoin": {
+  "phrase": "Le moulin de Belcastrel a été construit en 1841, d'après les papiers de famille de Noé Ferrand.",
+  "cle": "Belcastrel"
+ },
+ "etapes": [
+  {
+   "id": "question",
+   "onglet": "chat",
+   "dire": "Demande à SAFO ce qu'on sait en général de l'histoire des moulins à eau dans les villages.",
+   "jalon": {
+    "reponse": {
+     "mots_min": 120
+    }
+   }
+  },
+  {
+   "id": "documenter",
+   "onglet": "search",
+   "dire": "Demande-lui de chercher des sources sérieuses sur les moulins à eau, et garde les deux meilleures.",
+   "jalon": {
+    "sources": {
+     "min": 2
+    }
+   },
+   "outil_attendu": [
+    "tool:search",
+    "tool:keep",
+    "tool:web_search"
+   ]
+  },
+  {
+   "id": "note-main",
+   "onglet": "notes",
+   "dire": "Écris toi-même une note avec ce que tu sais du moulin de ton village.",
+   "ecrire": "temoin",
+   "jalon": {
+    "note": {
+     "contient": "temoin"
+    }
+   }
+  },
+  {
+   "id": "detailler",
+   "onglet": "notes",
+   "dire": "Demande à SAFO de compléter ta note avec ce que disent les sources sur le travail du meunier.",
+   "jalon": {
+    "note": {
+     "mots_min": 150,
+     "contient": "temoin"
+    }
+   },
+   "outil_attendu": [
+    "tool:complete",
+    "tool:deepen",
+    "tool:websearch"
+   ]
+  },
+  {
+   "id": "plan",
+   "onglet": "document",
+   "dire": "Demande un plan du dossier en quatre parties, où ce que tu as noté sur ton moulin a sa place.",
+   "jalon": {
+    "plan": {
+     "parties_min": 4,
+     "contient": "temoin"
+    }
+   },
+   "outil_attendu": [
+    "tool:plan",
+    "tool:noteplan"
+   ]
+  },
+  {
+   "id": "retour-une",
+   "onglet": "chat",
+   "dire": "Reviens à la discussion et demande à SAFO ce que contient ton dossier pour l'instant.",
+   "jalon": {
+    "reponse": {
+     "contient": "temoin"
+    }
+   },
+   "verifier": {
+    "une": {
+     "contient": "temoin"
+    }
+   }
+  },
+  {
+   "id": "image-contexte",
+   "onglet": "image",
+   "dire": "Demande une image du moulin pour le dossier, sans redonner les détails de ta note.",
+   "jalon": {
+    "image": {
+     "min": 1
+    }
+   },
+   "verifier": {
+    "image": {
+     "invite_contient": "temoin"
+    }
+   },
+   "outil_attendu": [
+    "tool:image",
+    "tool:illustrate"
+   ]
+  },
+  {
+   "id": "plan-main",
+   "onglet": "document",
+   "dire": "Reviens au plan et écris toi-même une partie de plus sur la vie des meuniers : un titre et deux phrases.",
+   "ecrire": "libre",
+   "jalon": {
+    "plan": {
+     "parties_min": 5,
+     "contient": "ecrit"
+    }
+   }
+  },
+  {
+   "id": "ordre",
+   "onglet": "document",
+   "dire": "Change l'ordre des parties : la partie sur les meuniers doit venir en deuxième.",
+   "jalon": {
+    "plan": {
+     "ordre_change": true
+    }
+   }
+  },
+  {
+   "id": "rediger",
+   "onglet": "document",
+   "dire": "Demande à SAFO de rédiger le dossier à partir du plan.",
+   "jalon": {
+    "redaction": {
+     "parties_min": 4
+    }
+   }
+  },
+  {
+   "id": "figure",
+   "onglet": "layout",
+   "dire": "Demande que l'image du moulin soit placée dans la partie qui parle du moulin.",
+   "jalon": {
+    "figure": {
+     "min": 1
+    }
+   },
+   "outil_attendu": [
+    "tool:figure",
+    "tool:insert"
+   ]
+  },
+  {
+   "id": "exporter",
+   "onglet": "layout",
+   "dire": "Demande le dossier en PDF pour l'imprimer en A4.",
+   "jalon": {
+    "export": {
+     "ext": "pdf",
+     "pages_min": 2,
+     "images_min": 1,
+     "mots": [
+      "Belcastrel"
+     ]
+    }
+   }
+  }
+ ],
+ "jalons": [
+  {
+   "export": {
+    "ext": "pdf",
+    "pages_min": 2,
+    "images_min": 1,
+    "mots": [
+     "Belcastrel"
+    ]
+   }
+  }
+ ],
+ "publics": [
+  "association"
+ ],
+ "budgets": {
+  "gestes": 250,
+  "minutes": 60,
+  "credits": 120
+ }
+}

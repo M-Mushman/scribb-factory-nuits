@@ -1,0 +1,194 @@
+{
+ "id": "p20261209-01",
+ "intention": "patrimoine-moulin",
+ "persona": "methodique",
+ "meneur": "azoth",
+ "modele": "MAESTRO_A",
+ "abouti": false,
+ "fin": "temps",
+ "gestes": 50,
+ "invalides": 0,
+ "credits_depenses": 0,
+ "jalons_atteints": 3,
+ "jalons_total": 12,
+ "parcours": "patrimoine-moulin",
+ "temoin": {
+  "phrase": "Le moulin de Belcastrel a été construit en 1841, d'après les papiers de famille de Noé Ferrand.",
+  "cle": "Belcastrel"
+ },
+ "etapes": [
+  {
+   "rang": 1,
+   "id": "question",
+   "ok": true,
+   "gestes": 10,
+   "duree_s": 306,
+   "detail": "690 mots",
+   "tape": "Dis-moi ce qu'on sait en général de l'histoire des moulins à eau dans les villages, pour un petit dossier illustré sur notre moulin."
+  },
+  {
+   "rang": 2,
+   "id": "documenter",
+   "ok": true,
+   "gestes": 3,
+   "duree_s": 251,
+   "detail": "5 source(s)",
+   "tape": "Cherche-moi des sources sérieuses sur l'histoire des moulins à eau villageois en France."
+  },
+  {
+   "rang": 3,
+   "id": "note-main",
+   "ok": true,
+   "gestes": 3,
+   "duree_s": 65,
+   "detail": "17 mots de note, témoin présent",
+   "tape": "Le moulin de Belcastrel a été construit en 1841, d'après les papiers de famille de Noé Ferrand."
+  }
+ ],
+ "restants": [
+  {
+   "export": {
+    "ext": "pdf",
+    "pages_min": 2,
+    "images_min": 1,
+    "mots": [
+     "Belcastrel"
+    ]
+   }
+  }
+ ],
+ "detours": {
+  "annonces": [],
+  "joues": []
+ },
+ "duree_s": 3725,
+ "duree_sans_blocage_s": 177,
+ "signaux": [
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 6
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 7
+  },
+  {
+   "detecteur": "attente_sans_fin",
+   "gravite": "majeur",
+   "detail": "occupé plus de 180 s",
+   "pas": 18
+  },
+  {
+   "detecteur": "attente_sans_fin",
+   "gravite": "majeur",
+   "detail": "occupé plus de 180 s",
+   "pas": 22
+  },
+  {
+   "detecteur": "clic_sans_effet",
+   "gravite": "bloquant",
+   "detail": "«  » (page)",
+   "pas": 25
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 25
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 31
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 32
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 33
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 34
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 35
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 36
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 37
+  },
+  {
+   "detecteur": "safo_sans_proposition",
+   "gravite": "majeur",
+   "detail": "étape « detailler » : rien de proposé après la demande",
+   "pas": 38
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 38
+  },
+  {
+   "detecteur": "attente_sans_fin",
+   "gravite": "majeur",
+   "detail": "occupé plus de 180 s",
+   "pas": 39
+  },
+  {
+   "detecteur": "safo_sans_proposition",
+   "gravite": "bloquant",
+   "detail": "étape « detailler » : rien de proposé après la demande",
+   "pas": 42
+  },
+  {
+   "detecteur": "attente_sans_fin",
+   "gravite": "majeur",
+   "detail": "occupé plus de 180 s",
+   "pas": 42
+  },
+  {
+   "detecteur": "safo_sans_proposition",
+   "gravite": "bloquant",
+   "detail": "étape « detailler » : rien de proposé après la demande",
+   "pas": 47
+  },
+  {
+   "detecteur": "safo_sans_proposition",
+   "gravite": "bloquant",
+   "detail": "étape « detailler » : rien de proposé après la demande",
+   "pas": 50
+  },
+  {
+   "detecteur": "livrable_manquant",
+   "gravite": "bloquant",
+   "detail": "{\"export\":{\"ext\":\"pdf\",\"pages_min\":2,\"images_min\":1,\"mots\":[\"Belcastrel\"]}}",
+   "pas": 50
+  }
+ ]
+}

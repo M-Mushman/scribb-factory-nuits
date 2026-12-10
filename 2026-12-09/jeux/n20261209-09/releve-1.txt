@@ -1,0 +1,56 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ce travail attend un plan validé : je m'arrête. Continue, ou édite la réponse »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « expérience · poster · germination des haricots »
+  [6] bouton « Garder la Une »
+  [7] bouton « Écouter »
+  [8] bouton « Voix »
+  [9] bouton « Mots » (ouvert)
+  [10] bouton « expérience »
+  [11] bouton « poster »
+  [12] bouton « germination des haricots »
+  [13] bouton « jeune pousse »
+  [14] bouton « trois étapes »
+  [15] bouton « format »
+FIL (fin) : « de la germination des haricots avec une image de jeune pousse. Dis-moi si tu veux ajuster le titre, le ton ou le style de l'image avant de lancer la production. »
+  [16] bouton « Éditer »
+  [17] bouton « Annoter »
+  [18] bouton « Copier la réponse (Markdown) »
+  [19] bouton « Écouter »
+ONGLETS
+  [20] onglet « Paramètres »
+  [21] onglet « Ma bibliothèque »
+  [22] onglet « La Une » (ouvert)
+  [23] onglet « Contexte projet »
+  [24] onglet « Notes »
+  [25] onglet « Plan »
+  [26] onglet « Carte »
+  [27] onglet « Documenter »
+  [28] onglet « Sommaire »
+  [29] onglet « Produire »
+  [30] onglet « Illustrer »
+BANDEAU
+  [31] bouton « Crédits : 2 299 / 5 500 »
+  [32] bouton « Je veux une affiche sur mon expérience d… »
+  [33] case « Mode clair ou sombre » (ouvert)
+  [34] bouton « Menu utilisateur — compte connecté »
+  [35] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 40 685 jetons Jetons de cette conversation : entrée, sortie —  »
+  [36] bouton « Azoth · MAESTRO_A »
+  [37] bouton « Inconnu »
+  [38] bouton « Web » (ouvert)
+  [39] bouton « 40 685 jetons »
+  [40] case « Modèle local ou API » (ouvert)
+  [41] case « Pseudonymisation »
+AUTRE
+  [42] bouton « Afficher le menu »
+  [43] bouton « Fils et projets »
+  [44] bouton « Outils »

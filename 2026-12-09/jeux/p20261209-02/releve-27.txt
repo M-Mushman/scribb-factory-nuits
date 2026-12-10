@@ -1,0 +1,117 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Réponds pour affiner ton document Réponds pour affiner ton document »
+ERREUR : aucune
+MENU
+  [1] menu « Partie »
+  [2] menu « Note »
+  [3] menu « Image vide »
+SAISIE
+  [4] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [5] bouton « Plus d'actions »
+  [6] bouton « Écouter »
+  [7] bouton « Dicter »
+PAGE
+  [8] bouton « Maximiser : mode concentration »
+  [9] bouton « Ajouter » (ouvert)
+  [10] bouton « Texte » (ouvert)
+  [11] bouton « Map »
+  [12] bouton « Nodes »
+  [13] bouton « Écouter »
+  [14] bouton « Voix »
+  [15] bouton « Aa à empattements » (ouvert)
+  [16] bouton « Aa sans empattements »
+  [17] champ « Titre du plan » (« Guide de randonnée en montagne pour débu… »)
+  [18] champ « Titre de la partie 1 » (« Avant de partir – préparer la marche »)
+  [19] bouton « Avancer la partie » (désactivé)
+  [20] bouton « Reculer la partie »
+  [21] bouton « Retirer la partie »
+  [22] champ « Résumé de la partie 1 » (« Objectif : donner au randonneur débutant… »)
+  [23] champ « Titre de la partie 2 » (« L'ascension – prendre son rythme et lire… ») (plus bas, faire défiler)
+  [24] bouton « Avancer la partie » (plus bas, faire défiler)
+  [25] bouton « Reculer la partie » (plus bas, faire défiler)
+  [26] bouton « Retirer la partie » (plus bas, faire défiler)
+  [27] champ « Résumé de la partie 2 » (« Objectif : accompagner le randonneur dan… ») (plus bas, faire défiler)
+  [28] champ « Titre de la partie 3 » (« Le sommet – faire une pause utile et rep… ») (plus bas, faire défiler)
+  [29] bouton « Avancer la partie » (plus bas, faire défiler)
+  [30] bouton « Reculer la partie » (plus bas, faire défiler)
+  [31] bouton « Retirer la partie » (plus bas, faire défiler)
+  [32] champ « Résumé de la partie 3 » (« Objectif : transformer le sommet en mome… ») (plus bas, faire défiler)
+  [33] champ « Titre de la partie 4 » (« La descente – revenir en sécurité ») (plus bas, faire défiler)
+  [34] bouton « Avancer la partie » (plus bas, faire défiler)
+  [35] bouton « Reculer la partie » (désactivé) (plus bas, faire défiler)
+  [36] bouton « Retirer la partie » (plus bas, faire défiler)
+  [37] champ « Résumé de la partie 4 » (« Objectif : enseigner que la descente n'e… ») (plus bas, faire défiler)
+FIL (fin) : « éjà repérée au sommet). 8 Ajoute une image du col pour la couverture du guide. Je transfère la demande d'image du col vers l'onglet Illustrer. 7 Génère l'image. »
+  [38] bouton « Lire la réponse » (plus haut, faire défiler)
+  [39] bouton « Éditer » (plus haut, faire défiler)
+  [40] bouton « Annoter » (plus haut, faire défiler)
+  [41] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [42] bouton « Écouter » (plus haut, faire défiler)
+  [43] bouton « Éditer » (plus haut, faire défiler)
+  [44] bouton « Annoter » (plus haut, faire défiler)
+  [45] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [46] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [47] bouton « Écouter » (plus haut, faire défiler)
+  [48] bouton « 1 source » (plus haut, faire défiler)
+  [49] bouton « Éditer » (plus haut, faire défiler)
+  [50] bouton « Annoter » (plus haut, faire défiler)
+  [51] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [52] bouton « Écouter » (plus haut, faire défiler)
+  [53] bouton « 1 source » (plus haut, faire défiler)
+  [54] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [55] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [56] bouton « Écouter » (plus haut, faire défiler)
+  [57] bouton « 18 sources » (plus haut, faire défiler)
+  [58] bouton « Éditer » (plus haut, faire défiler)
+  [59] bouton « Annoter » (plus haut, faire défiler)
+  [60] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [61] bouton « Écouter » (plus haut, faire défiler)
+  [62] bouton « 10 sources » (plus haut, faire défiler)
+  [63] bouton « Éditer » (plus haut, faire défiler)
+  [64] bouton « Annoter » (plus haut, faire défiler)
+  [65] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [66] bouton « Écouter » (plus haut, faire défiler)
+  [67] bouton « 6 sources » (plus haut, faire défiler)
+  [68] bouton « Éditer »
+  [69] bouton « Annoter »
+  [70] bouton « Copier la réponse (Markdown) »
+  [71] bouton « Écouter »
+  [72] bouton « 8 sources »
+  [73] bouton « Éditer »
+  [74] bouton « Annoter »
+  [75] bouton « Copier la réponse (Markdown) »
+  [76] bouton « Écouter »
+  [77] bouton « 7 sources »
+  [78] bouton « Copier l'image » (plus bas, faire défiler)
+ONGLETS
+  [79] onglet « Paramètres »
+  [80] onglet « Ma bibliothèque »
+  [81] onglet « La Une »
+  [82] onglet « Contexte projet »
+  [83] onglet « Notes »
+  [84] onglet « Plan » (ouvert)
+  [85] onglet « Carte »
+  [86] onglet « Documenter »
+  [87] onglet « Sommaire »
+  [88] onglet « Produire »
+  [89] onglet « Illustrer »
+BANDEAU
+  [90] bouton « Crédits : 2 299 / 5 500 »
+  [91] bouton « GUIDE DE RANDONNÉE POUR DÉBUTANTS »
+  [92] case « Mode clair ou sombre »
+  [93] bouton « Menu utilisateur — compte connecté »
+  [94] bouton « Aide du mode Plan »
+  [95] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 529 224 jetons Jetons de cette conversation : entrée, sortie — »
+  [96] bouton « Azoth · MAESTRO_A »
+  [97] bouton « Inconnu »
+  [98] bouton « Web »
+  [99] bouton « 529 224 jetons »
+  [100] case « Modèle local ou API » (ouvert)
+  [101] case « Pseudonymisation »
+AUTRE
+  [102] bouton « Afficher le menu »
+  [103] bouton « Fils et projets »
+  [104] bouton « Outils »

@@ -1,0 +1,64 @@
+ONGLET : Illustrer
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Dis ce qu'il faut changer : je l'ajoute à la consigne Dis ce qu'il faut changer : je l'ajoute à la consigne »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (« Créer un dessin de dinosaure mignon en s… »)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+  [5] bouton « Envoyer »
+PAGE
+  [6] bouton « Image seule » (ouvert)
+  [7] bouton « Images du document »
+  [8] bouton « Aa à empattements » (ouvert)
+  [9] bouton « Aa sans empattements »
+  [10] bouton « Ouvrir une image »
+  [11] bouton « ImgSampler : un style tiré d'une image »
+  [12] bouton « Zone » (désactivé)
+  [13] bouton « Pinceau » (désactivé)
+  [14] bouton « Gomme » (désactivé)
+  [15] bouton « Variante » (désactivé)
+  [16] bouton « Agrandir ×4 » (désactivé)
+  [17] bouton « Vectoriser en SVG » (désactivé)
+  [18] bouton « Exporter l'image » (désactivé)
+  [19] bouton « Chercher une image libre de droits »
+  [20] bouton « Annuler la frappe » (désactivé)
+  [21] bouton « Rétablir la frappe » (désactivé)
+  [22] champ « Consigne » (vide)
+  [23] bouton « Générer » (désactivé) (plus bas, faire défiler)
+  [24] bouton « Enregistré » (ouvert) (plus bas, faire défiler)
+FIL (fin) : «  dix ans de Noé, avec un dessin de dinosaure et un petit message d'anniversaire. Le dessin de dinosaure s'y fera, et le message ci-dessus pourra y être inscrit. »
+  [25] bouton « Éditer »
+  [26] bouton « Annoter »
+  [27] bouton « Copier la réponse (Markdown) »
+  [28] bouton « Écouter »
+ONGLETS
+  [29] onglet « Paramètres »
+  [30] onglet « Ma bibliothèque »
+  [31] onglet « La Une »
+  [32] onglet « Contexte projet »
+  [33] onglet « Notes »
+  [34] onglet « Plan »
+  [35] onglet « Carte »
+  [36] onglet « Documenter »
+  [37] onglet « Style d'image »
+  [38] onglet « Produire »
+  [39] onglet « Illustrer » (ouvert)
+BANDEAU
+  [40] bouton « Crédits : 2 299 / 5 500 »
+  [41] bouton « Carte d'anniversaire pour Noé »
+  [42] case « Mode clair ou sombre »
+  [43] bouton « Menu utilisateur — compte connecté »
+  [44] bouton « Aide du mode Illustrer »
+PIED : « Azoth · image/flux2-klein-4b Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 43 204 jetons Jetons de cette conversation : entrée, sort »
+  [45] bouton « Azoth · image/flux2-klein-4b »
+  [46] bouton « Inconnu »
+  [47] bouton « 43 204 jetons »
+  [48] case « Modèle local ou API » (ouvert)
+  [49] case « Pseudonymisation »
+AUTRE
+  [50] bouton « Afficher le menu »
+  [51] bouton « Fils et projets »
+  [52] bouton « Outils »

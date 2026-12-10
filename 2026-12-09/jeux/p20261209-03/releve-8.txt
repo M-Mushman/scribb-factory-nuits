@@ -1,0 +1,89 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Continue, ou édite la réponse Continue, ou édite la réponse »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (« Erreurs du carnet de jardin »)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+  [5] bouton « Envoyer »
+PAGE
+  [6] bouton « Erreurs du carnet de jardin »
+  [7] bouton « Garder la Une »
+  [8] bouton « Écouter »
+  [9] bouton « Voix »
+  [10] bouton « Questions ouvertes » (ouvert)
+  [11] bouton « Référence » (ouvert)
+  [12] bouton « Quelles erreurs de jardinage avez-vous notées cette année ? »
+  [13] bouton « W fr.wikipedia.org Les Carnets de l'Apothicaire Les Carnets de l'Apothicaire (薬屋 »
+  [14] bouton « Que retenez-vous de ces erreurs ? »
+  [15] bouton « Comment avez-vous corrigé chaque erreur ? »
+  [16] bouton « Mots » (ouvert)
+  [17] bouton « erreurs »
+  [18] bouton « carnet de jardin »
+  [19] bouton « année »
+  [20] bouton « projet »
+  [21] bouton « commises »
+  [22] bouton « compris »
+  [23] bouton « réagi »
+  [24] bouton « regarde »
+  [25] bouton « réponse »
+  [26] bouton « tour »
+  [27] bouton « Aucune source »
+  [28] bouton « anthropologique »
+  [29] bouton « carnet »
+  [30] bouton « Au contexte »
+  [31] bouton « Approfondir en Documenter »
+  [32] bouton « citée »
+  [33] bouton « Positions » (ouvert) (plus bas, faire défiler)
+  [34] bouton « Images du sujet » (ouvert) (plus bas, faire défiler)
+  [35] bouton « Carnet de jardin » (plus bas, faire défiler)
+  [36] bouton « Dossiers techniques » (plus bas, faire défiler)
+  [37] bouton « Sujets annexes » (ouvert) (plus bas, faire défiler)
+  [38] bouton « Images de plans Gantt » (plus bas, faire défiler)
+  [39] bouton « Leçons de jardinage » (plus bas, faire défiler)
+  [40] bouton « Réactions correctives » (plus bas, faire défiler)
+  [41] bouton « Dépôt du carnet » (plus bas, faire défiler)
+FIL (fin) : « us avez notées, ce que vous en avez tiré, et la façon dont vous vous y êtes repris. Sources Aucune source n'est citée dans cette réponse. Précisions · répondues »
+  [42] lien « azoth.tailaae476.ts.net:8443 » (plus haut, faire défiler)
+  [43] bouton « Précisions · répondues » (plus haut, faire défiler)
+  [44] bouton « Éditer » (plus haut, faire défiler)
+  [45] bouton « Annoter » (plus haut, faire défiler)
+  [46] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [47] bouton « Écouter » (plus haut, faire défiler)
+  [48] bouton « Précisions · répondues »
+  [49] bouton « Éditer »
+  [50] bouton « Annoter »
+  [51] bouton « Copier la réponse (Markdown) »
+  [52] bouton « Écouter »
+ONGLETS
+  [53] onglet « Paramètres »
+  [54] onglet « Ma bibliothèque »
+  [55] onglet « La Une » (ouvert)
+  [56] onglet « Contexte projet »
+  [57] onglet « Notes »
+  [58] onglet « Plan »
+  [59] onglet « Carte »
+  [60] onglet « Documenter »
+  [61] onglet « Sommaire »
+  [62] onglet « Produire »
+  [63] onglet « Illustrer »
+BANDEAU
+  [64] bouton « Crédits : 2 299 / 5 500 »
+  [65] bouton « Erreurs du carnet de jardin »
+  [66] case « Mode clair ou sombre » (ouvert)
+  [67] bouton « Menu utilisateur — compte connecté »
+  [68] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 191 916 jetons Jetons de cette conversation : entrée, sortie — »
+  [69] bouton « Azoth · MAESTRO_A »
+  [70] bouton « Inconnu »
+  [71] bouton « Web » (ouvert)
+  [72] bouton « 191 916 jetons »
+  [73] case « Modèle local ou API » (ouvert)
+  [74] case « Pseudonymisation »
+AUTRE
+  [75] bouton « Afficher le menu »
+  [76] bouton « Fils et projets »
+  [77] bouton « Outils »

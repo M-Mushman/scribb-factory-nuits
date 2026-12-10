@@ -1,0 +1,52 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « /rapport, dans les outils, en fait un document /rapport, dans les outils, en fait un document »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Revenir à la Une »
+  [7] bouton « Aa à empattements » (ouvert)
+  [8] bouton « Aa sans empattements »
+FIL (fin) : « uis fais-en une synthèse rédigée en quatre parties. Un texte : La recherche web est en panne actuellement : je n'ai donc pas pu vérifier en li… Revenir à la Une »
+  [9] bouton « Revenir à la Une » (ouvert)
+  [10] bouton « Éditer »
+  [11] bouton « Annoter »
+  [12] bouton « Faire de cette réponse un plan »
+  [13] bouton « Copier la réponse (Markdown) »
+  [14] bouton « Écouter »
+ONGLETS
+  [15] onglet « Paramètres »
+  [16] onglet « Ma bibliothèque »
+  [17] onglet « La Une » (ouvert)
+  [18] onglet « Contexte projet »
+  [19] onglet « Notes »
+  [20] onglet « Plan »
+  [21] onglet « Carte »
+  [22] onglet « Documenter »
+  [23] onglet « Sommaire »
+  [24] onglet « Produire »
+  [25] onglet « Illustrer »
+BANDEAU
+  [26] bouton « Crédits : 2 299 / 5 500 »
+  [27] bouton « TOITS VÉGÉTALISÉS EN VILLE »
+  [28] case « Mode clair ou sombre »
+  [29] bouton « Menu utilisateur — compte connecté »
+  [30] bouton « Aide du mode La Une »
+  [31] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 42 101 jetons Jetons de cette conversation : entrée, sortie —  »
+  [32] bouton « Azoth · MAESTRO_A »
+  [33] bouton « Inconnu »
+  [34] bouton « Web » (ouvert)
+  [35] bouton « 42 101 jetons »
+  [36] case « Modèle local ou API » (ouvert)
+  [37] case « Pseudonymisation »
+AUTRE
+  [38] bouton « Afficher le menu »
+  [39] bouton « Fils et projets »
+  [40] bouton « Outils »

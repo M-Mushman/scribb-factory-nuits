@@ -1,0 +1,14 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Attends la fin, ou ARRÊTER pour couper Attends la fin, ou ARRÊTER pour couper »
+ERREUR : aucune
+PAGE
+  [1] bouton « Certaines matières organiques ne doivent pas être compostées pour éviter désagré » (plus bas, faire défiler)
+  [2] bouton « Voici quelques conseils pour choisir le type de composteur adapté à votre enviro » (plus bas, faire défiler)
+  [3] bouton « Commencer la décomposition Placez les éléments dans l'ordre pour enclencher le p » (plus bas, faire défiler)
+  [4] bouton « ⚙️ Étape 5 : Entretenir et surveiller le compost Gardez votre attention sur l’éq » (plus bas, faire défiler)
+PIED : « SAFO Choisir le modèle — Hébergé en Suisse | CH | 761 mots | Crédits 2 350 Solde de crédits du compte, relu après chaque réponse Pack suisse : modèles hébergés  »
+AUTRE
+  [5] bouton « Arrêter »
+  [6] bouton « Reprendre la main »

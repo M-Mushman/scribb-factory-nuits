@@ -1,0 +1,78 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « La poignée du haut : les outils de cet onglet Continue, ou édite la réponse »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (« Questions sur l'eau urbaine »)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+  [5] bouton « Envoyer »
+PAGE
+  [6] bouton « Questions sur l'eau urbaine »
+  [7] bouton « Garder la Une »
+  [8] bouton « Écouter »
+  [9] bouton « Voix »
+  [10] bouton « Questions ouvertes » (ouvert)
+  [11] bouton « Référence » (ouvert)
+  [12] bouton « Comment la ville gère-t-elle l'approvisionnement en eau ? »
+  [13] bouton « W fr.wikipedia.org Liste des villes les plus peuplées des États-Unis Cet article »
+  [14] bouton « Quels sont les impacts des crues sur les habitants ? »
+  [15] bouton « Comment la ville s'adapte-t-elle à la sécheresse ? »
+  [16] bouton « Quels droits les habitants ont-ils en matière d'accès à l'eau ? »
+  [17] bouton « Citations » (ouvert)
+  [18] bouton « « Quelles questions peut-on se poser sur la place de l'eau dans la ville ? » »
+  [19] bouton « « Veux-tu que je la développe en plan de recherche ? » »
+  [20] bouton « Au contexte »
+  [21] bouton « Approfondir en Documenter »
+  [22] bouton « Images du sujet » (ouvert)
+  [23] bouton « Mots » (ouvert)
+  [24] bouton « ville »
+  [25] bouton « place »
+  [26] bouton « questions »
+  [27] bouton « Positions » (ouvert) (plus bas, faire défiler)
+  [28] bouton « Approvisionnement » (plus bas, faire défiler)
+  [29] bouton « Distribution » (plus bas, faire défiler)
+  [30] bouton « Usages » (plus bas, faire défiler)
+  [31] bouton « Purification » (plus bas, faire défiler)
+  [32] bouton « Sujets annexes » (ouvert) (plus bas, faire défiler)
+  [33] bouton « Hydrique urbaine » (plus bas, faire défiler)
+  [34] bouton « Crises climatiques » (plus bas, faire défiler)
+  [35] bouton « Urbanisme » (plus bas, faire défiler)
+  [36] bouton « Infrastructures » (plus bas, faire défiler)
+  [37] bouton « Gouvernance » (plus bas, faire défiler)
+FIL (fin) : « heresse, toits, sols, rivières, infrastructures. Elle est aussi technique, sociale, culturelle et écologique. Veux-tu que je la développe en plan de recherche ? »
+  [38] bouton « Éditer »
+  [39] bouton « Annoter »
+  [40] bouton « Copier la réponse (Markdown) »
+  [41] bouton « Écouter »
+ONGLETS
+  [42] onglet « Paramètres »
+  [43] onglet « Ma bibliothèque »
+  [44] onglet « La Une » (ouvert)
+  [45] onglet « Contexte projet »
+  [46] onglet « Notes »
+  [47] onglet « Plan »
+  [48] onglet « Carte »
+  [49] onglet « Documenter »
+  [50] onglet « Sommaire »
+  [51] onglet « Produire »
+  [52] onglet « Illustrer »
+BANDEAU
+  [53] bouton « Crédits : 2 299 / 5 500 »
+  [54] bouton « Questions sur l'eau urbaine »
+  [55] case « Mode clair ou sombre » (ouvert)
+  [56] bouton « Menu utilisateur — compte connecté »
+  [57] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 18 621 jetons Jetons de cette conversation : entrée, sortie —  »
+  [58] bouton « Azoth · MAESTRO_A »
+  [59] bouton « Inconnu »
+  [60] bouton « Web » (ouvert)
+  [61] bouton « 18 621 jetons »
+  [62] case « Modèle local ou API » (ouvert)
+  [63] case « Pseudonymisation »
+AUTRE
+  [64] bouton « Afficher le menu »
+  [65] bouton « Fils et projets »
+  [66] bouton « Outils »

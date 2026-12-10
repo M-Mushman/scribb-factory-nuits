@@ -1,0 +1,76 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « /rapport, dans les outils, en fait un document /rapport, dans les outils, en fait un document »
+ERREUR : aucune
+FICHE « Précisions »
+  question « C'est un plan. On va le voir dans l'atelier de Plan ? »
+  [1] choix « Go (recommandé) » (choisi)
+  [2] choix « On continue à discuter »
+  [3] bouton « Envoyer » (recommandé)
+SAISIE
+  [4] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [5] bouton « Plus d'actions »
+  [6] bouton « Écouter »
+  [7] bouton « Dicter »
+PAGE
+  [8] bouton « étape · compost · composteur »
+  [9] bouton « Garder la Une »
+  [10] bouton « Écouter »
+  [11] bouton « Voix »
+  [12] bouton « Mots » (ouvert)
+  [13] bouton « Référence » (ouvert)
+  [14] bouton « W fr.wikipedia.org Compostage (biologie) Le compostage est un processus biologiq »
+  [15] bouton « étape »
+  [16] bouton « compost »
+  [17] bouton « composteur »
+  [18] bouton « déchets »
+  [19] bouton « carrousel »
+  [20] bouton « plan »
+  [21] bouton « abord »
+  [22] bouton « cinq »
+  [23] bouton « Instagram »
+  [24] bouton « parties »
+  [25] bouton « couches »
+  [26] bouton « écosystème »
+  [27] bouton « emplacements »
+  [28] bouton « équilibre »
+  [29] bouton « Au contexte »
+  [30] bouton « Approfondir en Documenter »
+FIL (fin) : « sions C'est un plan. On va le voir dans l'atelier de Plan ? C'est un plan. On va le voir dans l'atelier de Plan ? Go (recommandé) On continue à discuter Envoyer »
+  [31] bouton « Lire la réponse »
+  [32] bouton « Éditer »
+  [33] bouton « Annoter »
+  [34] bouton « Faire de cette réponse un plan »
+  [35] bouton « Copier la réponse (Markdown) »
+  [36] bouton « Écouter »
+ONGLETS
+  [37] onglet « Paramètres »
+  [38] onglet « Ma bibliothèque »
+  [39] onglet « La Une » (ouvert)
+  [40] onglet « Contexte projet »
+  [41] onglet « Notes »
+  [42] onglet « Plan »
+  [43] onglet « Carte »
+  [44] onglet « Documenter »
+  [45] onglet « Sommaire »
+  [46] onglet « Produire »
+  [47] onglet « Illustrer »
+BANDEAU
+  [48] bouton « Crédits : 2 356 / 5 500 »
+  [49] bouton « Je veux un carrousel Instagram de cinq i… »
+  [50] case « Mode clair ou sombre » (ouvert)
+  [51] bouton « Menu utilisateur — compte connecté »
+  [52] bouton « Aide du mode La Une »
+PIED : « SAFO Choisir le modèle — Hébergé en Suisse | CH | Crédits 2 356 −2 Solde de crédits du compte, relu après chaque réponse Pack suisse : modèles hébergés en Suiss »
+  [53] bouton « SAFO »
+  [54] bouton « CH »
+  [55] bouton « Crédits 2 356 −2 »
+  [56] bouton « Web » (ouvert)
+  [57] bouton « 13 792 jetons »
+  [58] case « Modèle local ou API » (ouvert)
+  [59] case « Pseudonymisation »
+AUTRE
+  [60] bouton « Afficher le menu »
+  [61] bouton « Fils et projets »
+  [62] bouton « Outils »

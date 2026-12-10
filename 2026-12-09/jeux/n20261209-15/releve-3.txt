@@ -1,0 +1,92 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta demande va mieux dans un autre onglet Ta demande va mieux dans un autre onglet »
+ERREUR : aucune
+FICHE « Précisions »
+  question « On passe dans Illustrer. On y va ? »
+  [1] choix « Go (recommandé) » (choisi)
+  [2] choix « Rester dans La Une »
+  [3] bouton « Envoyer » (recommandé)
+SAISIE
+  [4] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [5] bouton « Plus d'actions »
+  [6] bouton « Écouter » (désactivé)
+  [7] bouton « Dicter »
+PAGE
+  [8] bouton « Invitation pour les quatre-vingts ans de Marthe »
+  [9] bouton « Garder la Une »
+  [10] bouton « Écouter » (désactivé)
+  [11] bouton « Questions ouvertes » (ouvert)
+  [12] bouton « Référence » (ouvert)
+  [13] bouton « Voulez-vous un texte plus chaleureux ou plus formel ? »
+  [14] bouton « W fr.wikipedia.org Dimanche Le dimanche est le jour de la semaine privilégié pou »
+  [15] bouton « Puis-je générer l'image de bouquet directement ? »
+  [16] bouton « Faut-il ajouter une mention de gift ou de participation ? »
+  [17] bouton « Mots » (ouvert)
+  [18] bouton « dimanche juin »
+  [19] bouton « salle du Verger »
+  [20] bouton « Marthe »
+  [21] bouton « midi »
+  [22] bouton « bouquet »
+  [23] bouton « bonjour »
+  [24] bouton « amis »
+  [25] bouton « affection »
+  [26] bouton « famille »
+  [27] bouton « moment de joie »
+  [28] bouton « venez »
+  [29] bouton « Au contexte »
+  [30] bouton « Approfondir en Documenter »
+  [31] bouton « invitation »
+  [32] bouton « salle »
+  [33] bouton « Verger »
+  [34] bouton « Images du sujet » (ouvert) (plus bas, faire défiler)
+  [35] bouton « Sujets annexes » (ouvert) (plus bas, faire défiler)
+  [36] bouton « modèle d'invitation » (plus bas, faire défiler)
+  [37] bouton « bouquet de fleurs » (plus bas, faire défiler)
+  [38] bouton « salle du Verger » (plus bas, faire défiler)
+  [39] bouton « célébration anniversaire » (plus bas, faire défiler)
+  [40] bouton « Positions » (ouvert) (plus bas, faire défiler)
+  [41] bouton « Texte simple » (plus bas, faire défiler)
+  [42] bouton « Texte chaleureux » (plus bas, faire défiler)
+  [43] bouton « Avec illustration » (plus bas, faire défiler)
+  [44] bouton « À imprimer » (plus bas, faire défiler)
+FIL (fin) : « rer pour générer l'image du bouquet. Précisions On passe dans Illustrer. On y va ? On passe dans Illustrer. On y va ? Go (recommandé) Rester dans La Une Envoyer »
+  [45] bouton « Éditer » (plus haut, faire défiler)
+  [46] bouton « Annoter » (plus haut, faire défiler)
+  [47] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [48] bouton « Éditer » (plus haut, faire défiler)
+  [49] bouton « Annoter » (plus haut, faire défiler)
+  [50] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [51] bouton « Éditer »
+  [52] bouton « Annoter »
+  [53] bouton « Copier la réponse (Markdown) »
+ONGLETS
+  [54] onglet « Paramètres »
+  [55] onglet « Ma bibliothèque »
+  [56] onglet « La Une » (ouvert)
+  [57] onglet « Contexte projet »
+  [58] onglet « Notes » (désactivé)
+  [59] onglet « Plan » (désactivé)
+  [60] onglet « Carte »
+  [61] onglet « Documenter »
+  [62] onglet « Sommaire »
+  [63] onglet « Produire » (désactivé)
+  [64] onglet « Illustrer » (désactivé)
+BANDEAU
+  [65] bouton « Une conversation qui cherche, cite ses sources et garde le fil de votre projet. »
+  [66] bouton « Invitation pour les quatre-vingts ans de Marthe »
+  [67] case « Mode clair ou sombre » (ouvert)
+  [68] bouton « Menu utilisateur »
+  [69] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 49 407 jetons Jetons de cette conversation : entrée, sortie —  »
+  [70] bouton « Azoth · MAESTRO_A »
+  [71] bouton « Inconnu »
+  [72] bouton « Web » (ouvert)
+  [73] bouton « 49 407 jetons »
+  [74] case « Modèle local ou API » (ouvert)
+  [75] case « Pseudonymisation »
+AUTRE
+  [76] bouton « Afficher le menu »
+  [77] bouton « Fils et projets »
+  [78] bouton « Outils »

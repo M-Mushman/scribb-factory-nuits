@@ -1,0 +1,57 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta réponse est prête Continue, ou édite la réponse »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « erreurs · carnet de jardin · année »
+  [6] bouton « Garder la Une »
+  [7] bouton « Écouter »
+  [8] bouton « Voix »
+  [9] bouton « Mots » (ouvert)
+  [10] bouton « erreurs »
+  [11] bouton « carnet de jardin »
+  [12] bouton « année »
+  [13] bouton « regarde »
+  [14] bouton « source »
+FIL (fin) : « 476.ts.net:8443 Une fois déposées, dites-le-moi et je ferai le tour de vos erreurs. Sources Aucune source n'est citée dans cette réponse. Précisions · répondues »
+  [15] lien « azoth.tailaae476.ts.net:8443 »
+  [16] bouton « Précisions · répondues »
+  [17] bouton « Éditer »
+  [18] bouton « Annoter »
+  [19] bouton « Copier la réponse (Markdown) »
+  [20] bouton « Écouter »
+ONGLETS
+  [21] onglet « Paramètres »
+  [22] onglet « Ma bibliothèque »
+  [23] onglet « La Une » (ouvert)
+  [24] onglet « Contexte projet »
+  [25] onglet « Notes »
+  [26] onglet « Plan »
+  [27] onglet « Carte »
+  [28] onglet « Documenter »
+  [29] onglet « Sommaire »
+  [30] onglet « Produire »
+  [31] onglet « Illustrer »
+BANDEAU
+  [32] bouton « Crédits : 2 299 / 5 500 »
+  [33] bouton « Regarde mes notes du carnet de jardin et… »
+  [34] case « Mode clair ou sombre » (ouvert)
+  [35] bouton « Menu utilisateur — compte connecté »
+  [36] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 115 656 jetons Jetons de cette conversation : entrée, sortie — »
+  [37] bouton « Azoth · MAESTRO_A »
+  [38] bouton « Inconnu »
+  [39] bouton « Web » (ouvert)
+  [40] bouton « 115 656 jetons »
+  [41] case « Modèle local ou API » (ouvert)
+  [42] case « Pseudonymisation »
+AUTRE
+  [43] bouton « Afficher le menu »
+  [44] bouton « Fils et projets »
+  [45] bouton « Outils »

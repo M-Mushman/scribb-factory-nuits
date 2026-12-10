@@ -1,0 +1,1323 @@
+état 1 : accueil (avant ENTRER)
+état 2 : Paramètres, fil neuf
+état 3 : La Une, fil neuf
+état 11 : Notes, note écrite
+état 16 : fenêtre Ma bibliothèque ouverte
+état 17 : fenêtre Contexte projet ouverte
+état 25 : outils ouverts dans Notes
+état 26 : outils ouverts dans Plan
+état 27 : outils ouverts dans Documenter
+état 28 : outils ouverts dans Produire
+état 29 : outils ouverts dans Illustrer
+état 31 : outils ouverts : Notes, note écrite
+robot : 8 états, 8 clics, 0 signaux
+projet « Potager 2027 »
+projet « Voyage à Lisbonne »
+projet « Club de lecture »
+projet « Rénovation de la cuisine »
+projet « Association du quartier »
+projet « Cours de photographie »
+projet « Mariage de Jean Dupont »
+projet « Recettes de famille »
+projet « Course à pied »
+projet « Déménagement »
+profil habite archivé
+projet « Potager 2027 »
+projet « Voyage à Lisbonne »
+projet « Club de lecture »
+projet « Rénovation de la cuisine »
+projet « Association du quartier »
+projet « Cours de photographie »
+projet « Mariage de Jean Dupont »
+projet « Recettes de famille »
+projet « Course à pied »
+projet « Déménagement »
+file:///home/lea/factory-scripts/scripts/recette-reelle/wd.mjs:33
+      const err = new Error(`WebDriver ${method} ${path} : ${json.value?.error ?? res.status} ${json.value?.message ?? ""}`.trim());
+                  ^
+
+Error: WebDriver POST /element/node-F7813027-1095-4C09-B9B4-5F35F55F4B25/click : element not interactable
+    at Driver.call (file:///home/lea/factory-scripts/scripts/recette-reelle/wd.mjs:33:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async Driver.clickWhere (file:///home/lea/factory-scripts/scripts/recette-reelle/wd.mjs:134:7)
+    at async importerCarnet (file:///home/lea/factory-scripts/factory/user-test/lib/profils.mjs:65:3)
+    at async file:///home/lea/factory-scripts/factory/user-test/lib/profils.mjs:90:7 {
+  code: 'element not interactable'
+}
+
+Node.js v20.20.2
+profil coffre inachevé : non archivé
+20 scénarios dans /home/lea/factory-scripts/factory/user-test/../nuits/2026-12-09/scenarios
+4 parcours dans /home/lea/factory-scripts/factory/user-test/../nuits/2026-12-09/scenarios
+pas 1 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → erreur_cachee(majeur)
+pas 2 cliquer « Go (recommandé) » → —
+pas 3 cliquer « Envoyer » → —
+pas 4 attendre → —
+pas 5 attendre → —
+pas 6 attendre → —
+pas 7 attendre → —
+NON ABOUTI n20261209-01 (credits) — 7 gestes, 1/3 jalons, 114 s sans blocage
+pas 1 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 2 cliquer « Plus d'actions » → —
+pas 3 attendre → —
+pas 4 cliquer « Histoire générale des moulins à eau villageois » → —
+pas 5 attendre → —
+pas 6 attendre → impasse(bloquant)
+pas 7 attendre → impasse(bloquant)
+pas 8 cliquer « Où et à quelle époque se trouve notre moulin ? » → —
+pas 9 cliquer « Je précise mon moulin » → —
+pas 10 cliquer « Envoyer » → —
+pas 11 cliquer « Annoter » → —
+pas 12 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 13 cliquer « Envoyer » → —
+pas 14 cliquer « Passer » → —
+pas 15 cliquer « Notes » → —
+pas 16 ecrire «  » → —
+pas 17 cliquer « Non merci » → —
+pas 18 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → attente_sans_fin(majeur)
+pas 19 attendre → —
+pas 20 cliquer « Rester dans Notes » → —
+pas 21 cliquer «  » → —
+pas 22 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → attente_sans_fin(majeur)
+pas 23 attendre → —
+pas 24 cliquer «  » → —
+pas 25 cliquer «  » → clic_sans_effet(bloquant), impasse(bloquant)
+pas 26 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 27 cliquer « Envoyer » → —
+pas 28 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 29 cliquer « Envoyer » → —
+pas 30 attendre → —
+pas 31 attendre → impasse(bloquant)
+pas 32 attendre → impasse(bloquant)
+pas 33 attendre → impasse(bloquant)
+pas 34 cliquer «  » → impasse(bloquant)
+pas 35 attendre → impasse(bloquant)
+pas 36 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → impasse(bloquant)
+pas 37 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → impasse(bloquant)
+pas 38 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → impasse(bloquant)
+pas 39 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → attente_sans_fin(majeur)
+pas 40 attendre → —
+pas 41 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 42 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → attente_sans_fin(majeur)
+pas 43 attendre → —
+pas 44 cliquer « Faire de cette réponse un plan » → —
+pas 45 attendre → —
+pas 46 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 47 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 48 attendre → —
+pas 49 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 50 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+NON ABOUTI p20261209-01 (temps) — 50 gestes, 3/12 jalons, 177 s sans blocage
+pas 1 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 2 cliquer « Envoyer » → —
+pas 3 cliquer « Non merci » → —
+pas 4 ecrire «  » → —
+pas 5 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 6 cliquer « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 7 attendre → —
+pas 8 cliquer « 1 source » → —
+pas 9 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 10 cliquer « Envoyer » → —
+pas 11 attendre → —
+pas 12 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 13 cliquer « « consignes de sécurité randonnée haute montagne » — pour élargir le périmètre a » → —
+pas 14 cliquer « Envoyer » → —
+pas 15 cliquer « Passer » → —
+pas 16 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 17 cliquer « Envoyer » → —
+pas 18 cliquer « Copier la réponse (Markdown) » → —
+pas 19 cliquer « Faire de cette réponse un plan » → —
+pas 20 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 21 abandonner → impasse(bloquant)
+pas 22 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → impasse(bloquant)
+pas 23 cliquer « Illustrer » → —
+pas 24 ecrire « Consigne » → —
+pas 25 cliquer « Générer » → —
+pas 26 cliquer « Plan » → —
+pas 27 cliquer « Ajouter » → —
+pas 28 cliquer « Texte » → —
+pas 29 cliquer « Titre de la partie 2 » → —
+pas 30 ecrire « Titre de la partie 2 » → —
+pas 31 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 32 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → impasse(bloquant)
+pas 33 cliquer « Lire la réponse » → —
+pas 34 cliquer « Éditer » → —
+pas 35 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 36 cliquer « On continue à discuter » → —
+pas 37 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 38 cliquer « Envoyer » → —
+pas 39 cliquer « Rester dans Documenter » → —
+pas 40 cliquer « Éditer » → —
+pas 41 ecrire « Éditer » → impasse(bloquant)
+pas 42 cliquer « Éditer » → clic_sans_effet(bloquant), impasse(bloquant)
+pas 43 cliquer « Éditer » → clic_sans_effet(bloquant), impasse(bloquant)
+pas 44 ecrire « Éditer » → impasse(bloquant)
+pas 45 ecrire « Éditer » → impasse(bloquant)
+pas 46 cliquer « Éditer » → clic_sans_effet(bloquant), impasse(bloquant)
+pas 47 cliquer « Éditer » → impasse(bloquant)
+pas 48 cliquer « Éditer » → clic_sans_effet(bloquant), impasse(bloquant)
+pas 49 ecrire « Éditer » → impasse(bloquant)
+pas 50 attendre → impasse(bloquant)
+pas 51 attendre → impasse(bloquant)
+pas 52 abandonner → impasse(bloquant)
+pas 53 cliquer « Faire de cette réponse un plan » → —
+pas 54 cliquer « Texte » → —
+pas 55 ecrire « Titre de la partie 1 » → —
+pas 56 cliquer « Plan » → —
+pas 57 attendre → impasse(bloquant)
+pas 58 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 59 attendre → —
+pas 60 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → impasse(bloquant)
+pas 61 cliquer « Faire de cette réponse un plan » → —
+pas 62 attendre → —
+pas 63 cliquer « Contexte projet » → —
+pas 64 cliquer « Fermer » → —
+pas 65 cliquer « Aa à empattements » → —
+pas 66 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → impasse(bloquant)
+pas 67 cliquer « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → impasse(bloquant)
+pas 68 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → impasse(bloquant)
+pas 69 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → impasse(bloquant)
+pas 70 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 71 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 72 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 73 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+NON ABOUTI p20261209-02 (temps) — 73 gestes, 5/11 jalons, 1071 s sans blocage
+pas 1 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 2 cliquer « Travailler sans eux » → —
+pas 3 cliquer « Envoyer » → —
+pas 4 cliquer « azoth.tailaae476.ts.net:8443 » → —
+pas 5 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 6 cliquer « Travailler sans eux » → —
+pas 7 cliquer « Envoyer » → —
+pas 8 cliquer « Erreurs du carnet de jardin » → —
+pas 9 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 10 cliquer « Envoyer » → —
+pas 11 cliquer « Outils » → —
+pas 12 cliquer « rapport » → outil_direct(majeur)
+pas 13 cliquer « Envoyer » → —
+pas 14 attendre → —
+pas 15 attendre → impasse(bloquant)
+pas 16 attendre → impasse(bloquant)
+pas 17 attendre → impasse(bloquant)
+pas 18 cliquer « Reprendre la main » → —
+pas 19 ecrire « Demander au modèle » → —
+pas 20 cliquer « Envoyer » → —
+pas 21 attendre → —
+pas 22 attendre → impasse(bloquant)
+pas 23 attendre → impasse(bloquant)
+pas 24 attendre → —
+pas 25 cliquer « L’élan, planter trop vite » → —
+pas 26 ecrire « Demander au modèle » → —
+pas 27 cliquer « Envoyer » → —
+pas 28 attendre → —
+pas 29 attendre → impasse(bloquant)
+pas 30 attendre → —
+pas 31 attendre → —
+pas 32 cliquer « L’élan, planter trop vite » → impasse(bloquant)
+pas 33 ecrire « Demander au modèle » → —
+pas 34 cliquer « Erreurs du carnet de jardin » → —
+pas 35 attendre → —
+pas 36 cliquer « Demander au modèle » → —
+pas 37 attendre → —
+pas 38 cliquer « Envoyer » → —
+pas 39 attendre → —
+pas 40 attendre → impasse(bloquant)
+pas 41 cliquer « Notes » → —
+pas 42 ecrire «  » → —
+pas 43 ecrire «  » → —
+pas 44 ecrire «  » → —
+pas 45 ecrire «  » → —
+pas 46 ecrire «  » → —
+pas 47 ecrire «  » → —
+pas 48 cliquer «  » → —
+pas 49 ecrire «  » → —
+pas 50 cliquer «  » → —
+pas 51 cliquer «  » → clic_sans_effet(bloquant), impasse(bloquant)
+pas 52 cliquer «  » → clic_sans_effet(bloquant), impasse(bloquant)
+pas 53 attendre → impasse(bloquant)
+pas 54 cliquer «  » → clic_sans_effet(bloquant), impasse(bloquant)
+pas 55 ecrire «  » → —
+pas 56 cliquer «  » → —
+pas 57 cliquer «  » → clic_sans_effet(bloquant)
+pas 58 ecrire «  » → —
+pas 59 ecrire «  » → —
+pas 60 ecrire «  » → —
+pas 61 cliquer «  » → —
+pas 62 cliquer «  » → clic_sans_effet(bloquant)
+pas 63 ecrire «  » → —
+pas 64 ecrire «  » → —
+pas 65 ecrire «  » → —
+pas 66 cliquer «  » → clic_sans_effet(bloquant), chevauchement(mineur)
+pas 67 cliquer «  » → clic_sans_effet(bloquant), impasse(bloquant), chevauchement(mineur)
+pas 68 ecrire «  » → chevauchement(mineur)
+pas 69 ecrire «  » → —
+pas 70 ecrire «  » → —
+pas 71 cliquer «  » → clic_sans_effet(bloquant)
+pas 72 cliquer «  » → clic_sans_effet(bloquant), impasse(bloquant)
+pas 73 ecrire «  » → —
+pas 74 ecrire «  » → —
+pas 75 cliquer «  » → chevauchement(mineur)
+pas 76 ecrire «  » → chevauchement(mineur)
+pas 77 ecrire «  » → impasse(bloquant), chevauchement(mineur)
+pas 78 cliquer «  » → clic_sans_effet(bloquant), impasse(bloquant), chevauchement(mineur)
+pas 79 cliquer «  » → clic_sans_effet(bloquant), impasse(bloquant), chevauchement(mineur)
+pas 80 cliquer «  » → clic_sans_effet(bloquant), impasse(bloquant), chevauchement(mineur)
+pas 81 ecrire « Demander au modèle » → chevauchement(mineur)
+pas 82 cliquer « Envoyer » → chevauchement(mineur)
+pas 83 attendre → chevauchement(mineur)
+pas 84 attendre → impasse(bloquant), chevauchement(mineur)
+pas 85 attendre → impasse(bloquant), chevauchement(mineur)
+pas 86 attendre → chevauchement(mineur)
+pas 87 cliquer « Appliquer au bloc « Partie 3 » » → chevauchement(mineur)
+pas 88 cliquer « Notes » → —
+pas 89 attendre → —
+pas 90 ecrire « Demander au modèle » → —
+pas 91 cliquer « Envoyer » → —
+pas 92 attendre → —
+pas 93 attendre → impasse(bloquant)
+pas 94 attendre → impasse(bloquant)
+pas 95 attendre → impasse(bloquant)
+pas 96 attendre → —
+pas 97 cliquer «  » → —
+pas 98 cliquer « Tableau » → chevauchement(mineur), chevauchement(mineur), chevauchement(mineur)
+pas 99 ecrire « Demander au modèle » → —
+pas 100 cliquer « Envoyer » → —
+pas 101 attendre → —
+pas 102 attendre → impasse(bloquant)
+pas 103 attendre → —
+pas 104 cliquer «  » → chevauchement(mineur)
+pas 105 cliquer « La Une » → —
+pas 106 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 107 cliquer « Go (recommandé) » → —
+pas 108 cliquer « Envoyer » → —
+pas 109 cliquer « Plan » → —
+pas 110 ecrire « Demander au modèle » → —
+pas 111 cliquer «  » → —
+pas 112 cliquer « Demander au modèle » → —
+pas 113 ecrire « Demander au modèle » → —
+pas 114 cliquer « Envoyer » → —
+pas 115 attendre → —
+pas 116 attendre → impasse(bloquant)
+pas 117 attendre → —
+pas 118 cliquer « Appliquer au bloc « Partie 4 » » → —
+pas 119 cliquer « Appliquer au bloc « Plan d’article de blog — Quatre parties » » → —
+pas 120 cliquer «  » → chevauchement(mineur)
+pas 121 cliquer « Maximiser : mode concentration » → —
+pas 122 attendre → —
+pas 123 cliquer « Réponse appliquée au bloc. La version d'avant se restaure ici. » → —
+pas 124 cliquer «  » → —
+pas 125 cliquer «  » → —
+pas 126 ecrire «  » → —
+pas 127 ecrire «  » → —
+pas 128 ecrire «  » → —
+pas 129 ecrire «  » → —
+pas 130 cliquer «  » → —
+pas 131 cliquer «  » → —
+pas 132 ecrire «  » → —
+pas 133 ecrire «  » → —
+pas 134 cliquer «  » → —
+pas 135 cliquer «  » → —
+NON ABOUTI p20261209-03 (temps) — 135 gestes, 1/10 jalons, 822 s sans blocage
+pas 1 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 2 attendre → —
+pas 3 cliquer « Questions sur l'eau urbaine » → —
+pas 4 cliquer « « Veux-tu que je la développe en plan de recherche ? » » → —
+pas 5 cliquer « Questions sur l'eau urbaine » → —
+pas 6 cliquer « Questions sur l'eau urbaine » → —
+pas 7 cliquer « « Veux-tu que je la développe en plan de recherche ? » » → —
+pas 8 cliquer « Approfondir en Documenter » → —
+pas 9 attendre → —
+pas 10 attendre → impasse(bloquant)
+pas 11 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 12 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 13 cliquer « Passer » → —
+pas 14 cliquer « Notes » → —
+pas 15 ecrire «  » → —
+pas 16 cliquer « Sur cet ordinateur » → —
+pas 17 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 18 cliquer « Envoyer » → —
+pas 19 cliquer « Éditer » → —
+pas 20 cliquer « Enregistrer » → —
+pas 21 cliquer « 7 sources » → —
+pas 22 cliquer « Aa sans empattements » → —
+pas 23 cliquer « Éditer » → —
+pas 24 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 25 cliquer « Envoyer » → —
+pas 26 cliquer « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 27 attendre → impasse(bloquant)
+pas 28 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 29 cliquer « Rester dans Notes » → —
+pas 30 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 31 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → impasse(bloquant)
+pas 32 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → impasse(bloquant)
+pas 33 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → impasse(bloquant)
+pas 34 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → impasse(bloquant)
+pas 35 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → impasse(bloquant)
+pas 36 attendre → impasse(bloquant)
+pas 37 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → impasse(bloquant)
+pas 38 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 39 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 40 cliquer « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 41 cliquer « Éditer » → impasse(bloquant)
+pas 42 ecrire « Éditer » → impasse(bloquant)
+pas 43 ecrire « Éditer » → impasse(bloquant)
+pas 44 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 45 cliquer « Annoter » → —
+pas 46 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 47 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 48 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 49 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 50 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+NON ABOUTI p20261209-04 (temps) — 50 gestes, 4/10 jalons, 262 s sans blocage
+pas 1 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 2 cliquer « Envoyer » → —
+pas 3 cliquer « Envoyer » → —
+pas 4 cliquer « Envoyer » → —
+pas 5 cliquer « Envoyer » → —
+pas 6 abandonner → impasse(bloquant)
+NON ABOUTI n20261209-02 (abandon) — 6 gestes, 1/3 jalons, 124 s sans blocage
+pas 1 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 2 cliquer « Go (recommandé) » → —
+pas 3 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 4 cliquer « Go (recommandé) » → —
+pas 5 cliquer « PRODUIRE » → —
+pas 6 cliquer « Arrêter » → —
+pas 7 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → attente_sans_fin(majeur)
+pas 8 attendre → —
+pas 9 cliquer « Rester dans Produire » → —
+pas 10 cliquer « Outils » → —
+pas 11 cliquer « export » → —
+pas 12 cliquer « Word » → —
+Traceback (most recent call last):
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 246, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 198, in main
+    pdf = to_pdf(path, work)
+          ^^^^^^^^^^^^^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 47, in to_pdf
+    run(["soffice", "--headless", "--convert-to", "pdf", "--outdir", str(work), str(path)])
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 42, in run
+    return subprocess.run(cmd, capture_output=True, text=True, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/usr/lib/python3.12/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: 'soffice'
+pas 13 cliquer « Outils » → —
+Traceback (most recent call last):
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 246, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 198, in main
+    pdf = to_pdf(path, work)
+          ^^^^^^^^^^^^^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 47, in to_pdf
+    run(["soffice", "--headless", "--convert-to", "pdf", "--outdir", str(work), str(path)])
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 42, in run
+    return subprocess.run(cmd, capture_output=True, text=True, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/usr/lib/python3.12/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: 'soffice'
+pas 14 abandonner → impasse(bloquant)
+Traceback (most recent call last):
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 246, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 198, in main
+    pdf = to_pdf(path, work)
+          ^^^^^^^^^^^^^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 47, in to_pdf
+    run(["soffice", "--headless", "--convert-to", "pdf", "--outdir", str(work), str(path)])
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 42, in run
+    return subprocess.run(cmd, capture_output=True, text=True, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/usr/lib/python3.12/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: 'soffice'
+NON ABOUTI n20261209-03 (abandon) — 14 gestes, 1/2 jalons, 618 s sans blocage
+pas 1 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 2 cliquer « Go (recommandé) » → —
+pas 3 cliquer « Envoyer » → —
+pas 4 cliquer « Envoyer » → —
+pas 5 attendre → —
+pas 6 attendre → —
+pas 7 attendre → impasse(bloquant)
+pas 8 attendre → impasse(bloquant)
+pas 9 attendre → impasse(bloquant)
+pas 10 attendre → impasse(bloquant)
+pas 11 attendre → impasse(bloquant)
+pas 12 attendre → impasse(bloquant)
+pas 13 attendre → impasse(bloquant)
+pas 14 attendre → impasse(bloquant)
+pas 15 attendre → —
+pas 16 attendre → —
+pas 17 attendre → —
+pas 18 attendre → —
+pas 19 attendre → —
+pas 20 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 21 cliquer « Exporter le document (recommandé) » → —
+pas 22 cliquer « Envoyer » → —
+pas 23 cliquer « Outils » → —
+pas 24 cliquer « export » → —
+pas 25 cliquer « Passer » → —
+pas 26 cliquer « Outils » → —
+pas 27 attendre → —
+pas 28 attendre → impasse(bloquant)
+pas 29 cliquer « export » → —
+pas 30 cliquer « Envoyer » → —
+pas 31 cliquer « Outils » → —
+pas 32 attendre → —
+pas 33 attendre → impasse(bloquant)
+pas 34 attendre → impasse(bloquant)
+pas 35 attendre → impasse(bloquant)
+pas 36 cliquer « Qui nous sommes » → —
+pas 37 cliquer « Qui nous sommes » → —
+pas 38 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 39 cliquer « Envoyer » → —
+pas 40 cliquer « Envoyer » → —
+pas 41 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 42 cliquer « Envoyer » → —
+pas 43 cliquer « PDF (recommandé) » → —
+pas 44 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 45 cliquer « Envoyer » → —
+pas 46 cliquer « Faire de cette réponse un plan » → —
+pas 47 cliquer « Passer » → —
+pas 48 ecrire «  » → chevauchement(mineur)
+pas 49 cliquer « Produire » → —
+pas 50 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+NON ABOUTI n20261209-04 (temps) — 50 gestes, 1/2 jalons, 155 s sans blocage
+pas 1 cliquer « Plan » → —
+pas 2 cliquer « Ajouter » → —
+pas 3 ecrire « Titre du plan » → —
+pas 4 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 5 cliquer « La Une » → —
+pas 6 cliquer « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 7 cliquer « Rédiger 3 parties → Plan » → —
+pas 8 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 9 cliquer « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → impasse(bloquant)
+pas 10 attendre → impasse(bloquant)
+pas 11 cliquer « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → clic_sans_effet(bloquant), impasse(bloquant)
+pas 12 attendre → impasse(bloquant)
+pas 13 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 14 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 15 cliquer « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 16 attendre → impasse(bloquant)
+pas 17 cliquer « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → clic_sans_effet(bloquant), impasse(bloquant)
+pas 18 abandonner → impasse(bloquant)
+NON ABOUTI n20261209-05 (abandon) — 18 gestes, 1/3 jalons, 295 s sans blocage
+pas 1 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 2 cliquer « Go (recommandé) » → —
+pas 3 cliquer « Envoyer » → —
+pas 4 cliquer « Je veux explorer ensemble des directions » → —
+pas 5 cliquer « Envoyer » → —
+pas 6 cliquer « Envoyer » → —
+pas 7 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 8 cliquer « Je les colle en réponse (recommandé) Tu me donnes le texte de tes idées, et j'éc » → clic_sans_effet(mineur)
+pas 9 cliquer « Envoyer » → —
+pas 10 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → attente_sans_fin(majeur)
+pas 11 attendre → —
+pas 12 cliquer « Outils » → —
+pas 13 attendre → —
+pas 14 attendre → impasse(bloquant)
+pas 15 cliquer « Faire de cette réponse un plan » → —
+pas 16 cliquer « Plan » → —
+pas 17 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 18 cliquer « Envoyer » → —
+pas 19 cliquer « La Une » → —
+pas 20 cliquer « Plan » → —
+pas 21 attendre → —
+pas 22 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+NON ABOUTI n20261209-06 (temps) — 22 gestes, 1/3 jalons, 699 s sans blocage
+pas 1 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 2 cliquer « Go (recommandé) » → —
+pas 3 cliquer « Envoyer » → —
+pas 4 cliquer « Passer » → —
+pas 5 cliquer « Envoyer » → —
+pas 6 attendre → —
+pas 7 attendre → —
+pas 8 attendre → impasse(bloquant)
+pas 9 attendre → impasse(bloquant)
+pas 10 attendre → impasse(bloquant)
+pas 11 attendre → impasse(bloquant)
+pas 12 cliquer « Arrêter » → —
+pas 13 cliquer « 3 Rédaction » → —
+pas 14 cliquer « Demander au modèle » → —
+pas 15 ecrire « Demander au modèle » → —
+pas 16 attendre → —
+pas 17 attendre → impasse(bloquant)
+pas 18 attendre → impasse(bloquant)
+pas 19 attendre → impasse(bloquant)
+pas 20 cliquer « 3 Rédaction » → —
+pas 21 ecrire « Demander au modèle » → —
+pas 22 attendre → —
+pas 23 cliquer « Produire » → —
+pas 24 attendre → —
+pas 25 cliquer « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → impasse(bloquant)
+pas 26 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → impasse(bloquant)
+pas 27 abandonner → impasse(bloquant)
+NON ABOUTI n20261209-07 (abandon) — 27 gestes, 1/2 jalons, 160 s sans blocage
+pas 1 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 2 cliquer « Go (recommandé) » → —
+pas 3 cliquer « « "jardins partagés" "santé mentale" "études" "urbanisme" "revue" » : vérifier s » → —
+pas 4 cliquer « « "jardin partagé" "santé" "méta-analyse" "urban adult" » : chercher une méta-an » → —
+pas 5 cliquer « « "cohésion sociale" "jardins partagés" "territoire" "méthodologie" "2014" » : c » → —
+pas 6 cliquer « « "jardins partagés" "coûts" "bénéfices" "urbanisme" "analyse coût-bénéfice" » : » → —
+pas 7 cliquer « Envoyer » → attente_sans_fin(majeur)
+pas 8 attendre → —
+pas 9 cliquer « Relancer la recherche sur les coûts/bénéfices : « "jardins partagés" coûts bénéf » → —
+pas 10 cliquer « Envoyer » → —
+pas 11 cliquer « « "jardins partagés" "bénéfices sociaux" "monétisation" "externalités" » : vérif » → —
+pas 12 cliquer « Envoyer » → —
+pas 13 cliquer « « "jardin partagé" "valeur" "cohésion sociale" "chiffré" "coût social" » : cherc » → —
+pas 14 cliquer « Envoyer » → —
+NON ABOUTI n20261209-08 (temps) — 14 gestes, 2/3 jalons, 908 s sans blocage
+pas 1 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 2 cliquer « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 3 cliquer « « J'ai programmé la mise en page du poster : trois étapes de la germination des  » → —
+pas 4 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 5 cliquer « Go (recommandé) » → —
+pas 6 cliquer « Envoyer » → —
+pas 7 attendre → —
+pas 8 attendre → impasse(bloquant)
+pas 9 attendre → impasse(bloquant)
+pas 10 attendre → impasse(bloquant)
+pas 11 attendre → impasse(bloquant)
+pas 12 attendre → impasse(bloquant)
+pas 13 cliquer « Arrêter » → —
+pas 14 cliquer « Affiche expérience germination haricots » → —
+pas 15 ecrire « Demander au modèle » → —
+pas 16 attendre → —
+pas 17 cliquer « Envoyer » → —
+pas 18 attendre → —
+pas 19 attendre → impasse(bloquant)
+pas 20 attendre → impasse(bloquant)
+pas 21 attendre → impasse(bloquant)
+pas 22 attendre → —
+pas 23 cliquer « Étape 1 – La plante » → —
+pas 24 cliquer « Produire » → —
+pas 25 cliquer « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 26 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → impasse(bloquant)
+pas 27 attendre → impasse(bloquant)
+pas 28 cliquer « Affiche expérience germination haricots » → —
+pas 29 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 30 cliquer « Outils » → —
+pas 31 cliquer « export » → —
+pas 32 cliquer « PDF (recommandé) » → —
+pas 33 attendre → —
+Traceback (most recent call last):
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 246, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 192, in main
+    text = pdf_text(path)
+           ^^^^^^^^^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 53, in pdf_text
+    return run(["pdftotext", "-layout", str(pdf), "-"]).stdout
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 42, in run
+    return subprocess.run(cmd, capture_output=True, text=True, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/usr/lib/python3.12/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: 'pdftotext'
+pas 34 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → impasse(bloquant)
+Traceback (most recent call last):
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 246, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 192, in main
+    text = pdf_text(path)
+           ^^^^^^^^^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 53, in pdf_text
+    return run(["pdftotext", "-layout", str(pdf), "-"]).stdout
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 42, in run
+    return subprocess.run(cmd, capture_output=True, text=True, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/usr/lib/python3.12/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: 'pdftotext'
+pas 35 cliquer « Outils » → —
+Traceback (most recent call last):
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 246, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 192, in main
+    text = pdf_text(path)
+           ^^^^^^^^^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 53, in pdf_text
+    return run(["pdftotext", "-layout", str(pdf), "-"]).stdout
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 42, in run
+    return subprocess.run(cmd, capture_output=True, text=True, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/usr/lib/python3.12/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: 'pdftotext'
+pas 36 cliquer « export » → —
+Traceback (most recent call last):
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 246, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 192, in main
+    text = pdf_text(path)
+           ^^^^^^^^^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 53, in pdf_text
+    return run(["pdftotext", "-layout", str(pdf), "-"]).stdout
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 42, in run
+    return subprocess.run(cmd, capture_output=True, text=True, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/usr/lib/python3.12/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: 'pdftotext'
+pas 37 cliquer « PDF (recommandé) » → —
+Traceback (most recent call last):
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 246, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 192, in main
+    text = pdf_text(path)
+           ^^^^^^^^^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 53, in pdf_text
+    return run(["pdftotext", "-layout", str(pdf), "-"]).stdout
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 42, in run
+    return subprocess.run(cmd, capture_output=True, text=True, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/usr/lib/python3.12/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: 'pdftotext'
+pas 38 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+Traceback (most recent call last):
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 246, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 192, in main
+    text = pdf_text(path)
+           ^^^^^^^^^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 53, in pdf_text
+    return run(["pdftotext", "-layout", str(pdf), "-"]).stdout
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 42, in run
+    return subprocess.run(cmd, capture_output=True, text=True, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/usr/lib/python3.12/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: 'pdftotext'
+Traceback (most recent call last):
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 246, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 192, in main
+    text = pdf_text(path)
+           ^^^^^^^^^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 53, in pdf_text
+    return run(["pdftotext", "-layout", str(pdf), "-"]).stdout
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 42, in run
+    return subprocess.run(cmd, capture_output=True, text=True, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/usr/lib/python3.12/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: 'pdftotext'
+pas 39 cliquer « Envoyer » → —
+Traceback (most recent call last):
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 246, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 192, in main
+    text = pdf_text(path)
+           ^^^^^^^^^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 53, in pdf_text
+    return run(["pdftotext", "-layout", str(pdf), "-"]).stdout
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 42, in run
+    return subprocess.run(cmd, capture_output=True, text=True, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/usr/lib/python3.12/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: 'pdftotext'
+Traceback (most recent call last):
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 246, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 192, in main
+    text = pdf_text(path)
+           ^^^^^^^^^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 53, in pdf_text
+    return run(["pdftotext", "-layout", str(pdf), "-"]).stdout
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 42, in run
+    return subprocess.run(cmd, capture_output=True, text=True, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/usr/lib/python3.12/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: 'pdftotext'
+pas 40 cliquer « Illustrer » → —
+Traceback (most recent call last):
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 246, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 192, in main
+    text = pdf_text(path)
+           ^^^^^^^^^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 53, in pdf_text
+    return run(["pdftotext", "-layout", str(pdf), "-"]).stdout
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 42, in run
+    return subprocess.run(cmd, capture_output=True, text=True, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/usr/lib/python3.12/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: 'pdftotext'
+Traceback (most recent call last):
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 246, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 192, in main
+    text = pdf_text(path)
+           ^^^^^^^^^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 53, in pdf_text
+    return run(["pdftotext", "-layout", str(pdf), "-"]).stdout
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 42, in run
+    return subprocess.run(cmd, capture_output=True, text=True, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/usr/lib/python3.12/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: 'pdftotext'
+pas 41 cliquer « Produire » → —
+Traceback (most recent call last):
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 246, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 192, in main
+    text = pdf_text(path)
+           ^^^^^^^^^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 53, in pdf_text
+    return run(["pdftotext", "-layout", str(pdf), "-"]).stdout
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 42, in run
+    return subprocess.run(cmd, capture_output=True, text=True, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/usr/lib/python3.12/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: 'pdftotext'
+Traceback (most recent call last):
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 246, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 192, in main
+    text = pdf_text(path)
+           ^^^^^^^^^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 53, in pdf_text
+    return run(["pdftotext", "-layout", str(pdf), "-"]).stdout
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 42, in run
+    return subprocess.run(cmd, capture_output=True, text=True, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/usr/lib/python3.12/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: 'pdftotext'
+pas 42 cliquer « Étape 1 – La plante » → —
+Traceback (most recent call last):
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 246, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 192, in main
+    text = pdf_text(path)
+           ^^^^^^^^^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 53, in pdf_text
+    return run(["pdftotext", "-layout", str(pdf), "-"]).stdout
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 42, in run
+    return subprocess.run(cmd, capture_output=True, text=True, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/usr/lib/python3.12/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: 'pdftotext'
+Traceback (most recent call last):
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 246, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 192, in main
+    text = pdf_text(path)
+           ^^^^^^^^^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 53, in pdf_text
+    return run(["pdftotext", "-layout", str(pdf), "-"]).stdout
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 42, in run
+    return subprocess.run(cmd, capture_output=True, text=True, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/usr/lib/python3.12/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: 'pdftotext'
+pas 43 cliquer « Format » → —
+Traceback (most recent call last):
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 246, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 192, in main
+    text = pdf_text(path)
+           ^^^^^^^^^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 53, in pdf_text
+    return run(["pdftotext", "-layout", str(pdf), "-"]).stdout
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 42, in run
+    return subprocess.run(cmd, capture_output=True, text=True, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/usr/lib/python3.12/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: 'pdftotext'
+Traceback (most recent call last):
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 246, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 192, in main
+    text = pdf_text(path)
+           ^^^^^^^^^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 53, in pdf_text
+    return run(["pdftotext", "-layout", str(pdf), "-"]).stdout
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 42, in run
+    return subprocess.run(cmd, capture_output=True, text=True, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/usr/lib/python3.12/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: 'pdftotext'
+pas 44 cliquer « Diapositives » → —
+Traceback (most recent call last):
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 246, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 192, in main
+    text = pdf_text(path)
+           ^^^^^^^^^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 53, in pdf_text
+    return run(["pdftotext", "-layout", str(pdf), "-"]).stdout
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 42, in run
+    return subprocess.run(cmd, capture_output=True, text=True, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/usr/lib/python3.12/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: 'pdftotext'
+Traceback (most recent call last):
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 246, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 192, in main
+    text = pdf_text(path)
+           ^^^^^^^^^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 53, in pdf_text
+    return run(["pdftotext", "-layout", str(pdf), "-"]).stdout
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 42, in run
+    return subprocess.run(cmd, capture_output=True, text=True, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/usr/lib/python3.12/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: 'pdftotext'
+NON ABOUTI n20261209-09 (temps) — 44 gestes, 0/3 jalons, 200 s sans blocage
+pas 1 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 2 cliquer « Envoyer » → chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur)
+pas 3 cliquer « Non merci » → chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur)
+pas 4 cliquer « Lire la réponse » → —
+pas 5 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 6 cliquer « Envoyer » → —
+pas 7 cliquer « La Une » → —
+pas 8 attendre → —
+pas 9 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 10 cliquer « Envoyer » → chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur)
+pas 11 cliquer « Envoyer » → —
+pas 12 cliquer « Passer » → —
+pas 13 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 14 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 15 cliquer « Copier la réponse (Markdown) » → —
+pas 16 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 17 cliquer « Passer » → —
+pas 18 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 19 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → impasse(bloquant)
+pas 20 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → impasse(bloquant)
+NON ABOUTI n20261209-10 (temps) — 20 gestes, 1/3 jalons, 830 s sans blocage
+pas 1 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 2 cliquer « Envoyer » → —
+pas 3 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 4 cliquer « Envoyer » → —
+pas 5 cliquer « Quel article dois-je résumer ? » → —
+pas 6 cliquer « Texte complet collé » → —
+pas 7 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 8 cliquer « Envoyer » → —
+ABOUTI n20261209-11 (abouti) — 8 gestes, 2/2 jalons, 350 s sans blocage
+pas 1 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 2 cliquer « Envoyer » → —
+pas 3 abandonner → impasse(bloquant)
+NON ABOUTI n20261209-12 (abandon) — 3 gestes, 1/2 jalons, 65 s sans blocage
+pas 1 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 2 cliquer « Envoyer » → —
+pas 3 abandonner → impasse(bloquant)
+NON ABOUTI n20261209-13 (abandon) — 3 gestes, 0/2 jalons, 85 s sans blocage
+pas 1 cliquer « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 2 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 3 cliquer « Go (recommandé) » → —
+pas 4 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 5 cliquer « Je la génère » → —
+pas 6 cliquer « Enregistré » → —
+pas 7 attendre → —
+pas 8 attendre → —
+pas 9 cliquer « Produire » → —
+pas 10 cliquer « PRODUIRE » → —
+pas 11 cliquer « Arrêter » → —
+pas 12 cliquer « Rester dans Produire » → —
+pas 13 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 14 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → impasse(bloquant)
+pas 15 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → impasse(bloquant)
+pas 16 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → impasse(bloquant)
+pas 17 cliquer « Outils » → —
+pas 18 cliquer « export » → —
+pas 19 cliquer « Envoyer » → —
+pas 20 cliquer « Image » → —
+Traceback (most recent call last):
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 246, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 192, in main
+    text = pdf_text(path)
+           ^^^^^^^^^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 53, in pdf_text
+    return run(["pdftotext", "-layout", str(pdf), "-"]).stdout
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 42, in run
+    return subprocess.run(cmd, capture_output=True, text=True, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/usr/lib/python3.12/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: 'pdftotext'
+pas 21 cliquer « Carte » → —
+Traceback (most recent call last):
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 246, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 192, in main
+    text = pdf_text(path)
+           ^^^^^^^^^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 53, in pdf_text
+    return run(["pdftotext", "-layout", str(pdf), "-"]).stdout
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 42, in run
+    return subprocess.run(cmd, capture_output=True, text=True, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/usr/lib/python3.12/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: 'pdftotext'
+pas 22 cliquer « Choisir » → —
+Traceback (most recent call last):
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 246, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 192, in main
+    text = pdf_text(path)
+           ^^^^^^^^^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 53, in pdf_text
+    return run(["pdftotext", "-layout", str(pdf), "-"]).stdout
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 42, in run
+    return subprocess.run(cmd, capture_output=True, text=True, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/usr/lib/python3.12/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: 'pdftotext'
+pas 23 cliquer « Générer » → —
+Traceback (most recent call last):
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 246, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 192, in main
+    text = pdf_text(path)
+           ^^^^^^^^^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 53, in pdf_text
+    return run(["pdftotext", "-layout", str(pdf), "-"]).stdout
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 42, in run
+    return subprocess.run(cmd, capture_output=True, text=True, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/usr/lib/python3.12/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: 'pdftotext'
+pas 24 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → attente_sans_fin(majeur)
+Traceback (most recent call last):
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 246, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 192, in main
+    text = pdf_text(path)
+           ^^^^^^^^^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 53, in pdf_text
+    return run(["pdftotext", "-layout", str(pdf), "-"]).stdout
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 42, in run
+    return subprocess.run(cmd, capture_output=True, text=True, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/usr/lib/python3.12/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: 'pdftotext'
+NON ABOUTI n20261209-14 (temps) — 24 gestes, 2/3 jalons, 431 s sans blocage
+pas 1 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 2 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → erreur_cachee(majeur), erreur_cachee(majeur), erreur_cachee(majeur)
+pas 3 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 4 cliquer « Go (recommandé) » → —
+pas 5 cliquer « modèle d'invitation » → —
+pas 6 attendre → —
+pas 7 attendre → —
+pas 8 cliquer « Puis-je générer l'image de bouquet directement ? » → impasse(bloquant)
+pas 9 cliquer « À imprimer » → —
+pas 10 attendre → —
+pas 11 attendre → —
+pas 12 attendre → impasse(bloquant)
+pas 13 cliquer « Se connecter pour créer des images » → —
+pas 14 attendre → —
+pas 15 cliquer « Référence » → impasse(bloquant)
+pas 16 cliquer « Éditer » → —
+pas 17 cliquer « Texte simple » → —
+pas 18 cliquer « Garder la Une » → —
+pas 19 arrêt du meneur (action invalide)
+NON ABOUTI n20261209-15 (meneur_invalide) — 18 gestes, 0/3 jalons, 119 s sans blocage
+pas 1 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 2 cliquer « Go (recommandé) » → —
+ABOUTI n20261209-16 (abouti) — 2 gestes, 2/2 jalons, 104 s sans blocage
+pas 1 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 2 cliquer « Envoyer » → —
+pas 3 cliquer « Consigne » → —
+pas 4 ecrire « Consigne » → —
+pas 5 cliquer « Générer » → —
+pas 6 attendre → —
+pas 7 attendre → impasse(bloquant)
+pas 8 cliquer « Générer » → impasse(bloquant)
+pas 9 attendre → impasse(bloquant)
+pas 10 attendre → impasse(bloquant)
+pas 11 cliquer « Copier l'image » → impasse(bloquant)
+pas 12 abandonner → impasse(bloquant)
+NON ABOUTI n20261209-17 (abandon) — 12 gestes, 0/3 jalons, 134 s sans blocage
+pas 1 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 2 cliquer « Envoyer » → —
+pas 3 cliquer « Carrousel LinkedIn » → —
+pas 4 attendre → —
+pas 5 attendre → —
+pas 6 attendre → —
+pas 7 attendre → impasse(bloquant)
+pas 8 cliquer « Arrêter » → —
+pas 9 attendre → —
+pas 10 cliquer « Rédiger 5 parties → Plan (recommandé) » → —
+pas 11 cliquer « Demander au modèle » → —
+pas 12 ecrire « Demander au modèle » → —
+pas 13 ecrire « Demander au modèle » → —
+pas 14 cliquer « Envoyer » → —
+pas 15 attendre → —
+pas 16 attendre → impasse(bloquant)
+pas 17 attendre → impasse(bloquant)
+pas 18 attendre → impasse(bloquant)
+pas 19 attendre → impasse(bloquant)
+pas 20 attendre → —
+pas 21 attendre → —
+pas 22 attendre → impasse(bloquant)
+pas 23 cliquer « Appliquer au bloc « Composter sans odeur ni insectes » » → —
+pas 24 attendre → —
+pas 25 attendre → impasse(bloquant)
+pas 26 ecrire « Demander au modèle » → —
+pas 27 cliquer « Envoyer » → —
+pas 28 attendre → —
+pas 29 attendre → impasse(bloquant)
+pas 30 attendre → impasse(bloquant)
+pas 31 attendre → —
+pas 32 ecrire « Demander au modèle » → —
+pas 33 cliquer « Appliquer au bloc « Cinq conseils pour bien composter en appartement » » → —
+pas 34 cliquer « Envoyer » → —
+pas 35 attendre → —
+pas 36 attendre → impasse(bloquant)
+pas 37 attendre → impasse(bloquant)
+pas 38 attendre → impasse(bloquant)
+pas 39 attendre → impasse(bloquant)
+pas 40 attendre → —
+pas 41 ecrire « Demander au modèle » → —
+pas 42 attendre → —
+pas 43 abandonner → impasse(bloquant)
+NON ABOUTI n20261209-18 (abandon) — 43 gestes, 2/3 jalons, 186 s sans blocage
+pas 1 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 2 cliquer « Go (recommandé) » → —
+pas 3 ecrire « Consigne » → —
+pas 4 cliquer « Générer » → —
+pas 5 cliquer « Produire » → —
+pas 6 cliquer « Vignette YouTube » → —
+pas 7 cliquer « PRODUIRE » → —
+pas 8 cliquer « Reprendre la main » → —
+pas 9 cliquer « Produire » → —
+pas 10 cliquer « Outils » → —
+pas 11 cliquer « export » → —
+pas 12 cliquer « Passer » → —
+pas 13 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → attente_sans_fin(majeur)
+pas 14 attendre → attente_sans_fin(majeur)
+pas 15 attendre → impasse(bloquant), attente_sans_fin(majeur)
+NON ABOUTI n20261209-19 (temps) — 15 gestes, 2/3 jalons, 949 s sans blocage
+pas 1 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 2 cliquer « Envoyer » → —
+pas 3 cliquer « Recherche : « comparative pollination effectiveness wild bees honey bees crop yi » → —
+pas 4 cliquer « Recherche : « wild bees honey bees pollination quality reliability agricultural  » → —
+pas 5 cliquer « Recherche : « diversity of pollinators crop yield resilience study » » → —
+pas 6 cliquer « Recherche : « solitary wild bees honeybees pollination effectiveness tomato stra » → —
+pas 7 cliquer « Envoyer » → —
+pas 8 cliquer « Recherche : « diversity of pollinators crop yield resilience study » » → —
+pas 9 cliquer « Envoyer » → —
+pas 10 cliquer « Recherche : « effect of pollinator diversity on crop yield variability meta-anal » → —
+pas 11 cliquer « Envoyer » → —
+pas 12 cliquer « Recherche : « pollinator species richness yield variability meta-analysis crop p » → —
+pas 13 cliquer « Recherche : « pollinator diversity agricultural resilience meta-analysis 2020 20 » → —
+pas 14 cliquer « Recherche : « pollinator diversity agricultural resilience meta-analysis 2020 20 » → —
+pas 15 cliquer « Recherche : « pollinator diversity agricultural resilience meta-analysis 2020 20 » → —
+pas 16 cliquer « Recherche : « effect of wild bee diversity on apple crop yield variability study » → —
+pas 17 cliquer « Envoyer » → —
+pas 18 cliquer « Recherche : « meta-analysis pollinator diversity crop yield variability 2023 202 » → —
+pas 19 cliquer « Envoyer » → —
+pas 20 cliquer « Recherche : « meta-analysis pollinator diversity crop yield variability 2023 202 » → —
+pas 21 cliquer « Recherche : « wild bee diversity apple yield variability field experiment 2024 » » → —
+pas 22 cliquer « Envoyer » → —
+pas 23 cliquer « Recherche : « meta-analysis pollinator species richness crop yield variability c » → —
+pas 24 cliquer « Envoyer » → —
+NON ABOUTI n20261209-20 (temps) — 24 gestes, 0/2 jalons, 919 s sans blocage
+rapport : /home/lea/factory-scripts/factory/nuits/2026-12-09/rapport.md

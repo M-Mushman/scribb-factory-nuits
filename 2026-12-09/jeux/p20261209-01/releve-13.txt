@@ -1,0 +1,83 @@
+ONGLET : Documenter
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta réponse est prête Écris /discute pour discuter de ta recherche »
+ERREUR : aucune
+FICHE « Précisions »
+  question « Quelle piste approfondir ? — plusieurs choix »
+  [1] case « "moulins à eau France inventaire national patrimoine hydraulique" — pour identif »
+  [2] case « "FFAM moulins de France publications liste ouvrages" — pour accéder à la liste c »
+  [3] case « "site inrap.fr moulins hydrauliques site [nom de la commune]" — pour consulter l »
+  [4] case « "revue archéologique centre France moulins hydrauliques époque moderne" — pour a »
+  [5] case « "plateau Millevaches moulins à eau livre Champeaux édition" — pour trouver l'édi »
+  [6] bouton « Passer »
+  [7] bouton « Envoyer » (désactivé) (recommandé)
+SAISIE
+  [8] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [9] bouton « Plus d'actions »
+  [10] bouton « Écouter »
+  [11] bouton « Dicter »
+PAGE
+  [12] bouton « Maximiser : mode concentration »
+  [13] bouton « Écouter »
+  [14] bouton « Voix »
+  [15] bouton « Aa à empattements » (ouvert)
+  [16] bouton « Aa sans empattements »
+  [17] bouton « Objectif »
+  [18] champ « Objectif » (« sources sérieuses histoire moulins à eau… »)
+  [19] bouton « Contraintes »
+  [20] champ « Contraintes » (« — »)
+  [21] bouton « Hypothèses »
+  [22] champ « Hypothèses » (« Le fil porte sur la rédaction d'un petit… »)
+  [23] bouton « Période : Toute période · Sites : tout le web » (plus bas, faire défiler)
+  [24] bouton « Vérifier » (plus bas, faire défiler)
+  [25] bouton « Vérifier » (plus bas, faire défiler)
+  [26] bouton « Vérifier » (plus bas, faire défiler)
+  [27] bouton « Vérifier » (plus bas, faire défiler)
+  [28] bouton « Approfondir » (plus bas, faire défiler)
+FIL (fin) : « r la Haute Vilaine. "plateau Millevaches moulins à eau livre Champeaux édition" — pour trouver l'édition exacte du livre de Jean-Louis Champeaux. Passer Envoyer »
+  [29] bouton « Éditer » (plus haut, faire défiler)
+  [30] bouton « Annoter » (plus haut, faire défiler)
+  [31] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [32] bouton « Écouter » (plus haut, faire défiler)
+  [33] bouton « Précisions · répondues » (plus haut, faire défiler)
+  [34] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [35] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [36] bouton « Écouter » (plus haut, faire défiler)
+  [37] bouton « Éditer » (plus haut, faire défiler)
+  [38] bouton « Annoter » (plus haut, faire défiler)
+  [39] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [40] bouton « Écouter » (plus haut, faire défiler)
+  [41] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [42] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [43] bouton « Écouter » (plus haut, faire défiler)
+  [44] bouton « 18 sources » (plus haut, faire défiler)
+ONGLETS
+  [45] onglet « Paramètres »
+  [46] onglet « Ma bibliothèque »
+  [47] onglet « La Une »
+  [48] onglet « Contexte projet »
+  [49] onglet « Notes »
+  [50] onglet « Plan »
+  [51] onglet « Carte »
+  [52] onglet « Documenter » (ouvert)
+  [53] onglet « Sommaire »
+  [54] onglet « Produire »
+  [55] onglet « Illustrer »
+BANDEAU
+  [56] bouton « Crédits : 2 299 / 5 500 »
+  [57] bouton « Histoire générale des moulins à eau villageois »
+  [58] case « Mode clair ou sombre » (ouvert)
+  [59] bouton « Menu utilisateur — compte connecté »
+  [60] bouton « Aide du mode Documenter »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 204 740 jetons Jetons de cette conversation : entrée, sortie — »
+  [61] bouton « Azoth · MAESTRO_A »
+  [62] bouton « Inconnu »
+  [63] bouton « Web »
+  [64] bouton « 204 740 jetons »
+  [65] case « Modèle local ou API » (ouvert)
+  [66] case « Pseudonymisation »
+AUTRE
+  [67] bouton « Afficher le menu »
+  [68] bouton « Fils et projets »
+  [69] bouton « Outils »

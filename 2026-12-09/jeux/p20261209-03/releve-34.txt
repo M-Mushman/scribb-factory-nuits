@@ -1,0 +1,59 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Clique un passage pour l'éditer Clique un passage pour l'éditer »
+ERREUR : aucune
+MENU
+  [1] menu « Nouveau projet avec ce fil »
+PAGE
+  [2] lien « L’élan, planter trop vite » (plus haut, faire défiler)
+  [3] bouton « 3 Rédaction » (ouvert)
+  [4] bouton « Maximiser : mode concentration »
+ONGLETS
+  [5] onglet « Paramètres »
+  [6] onglet « Ma bibliothèque »
+  [7] onglet « La Une »
+  [8] onglet « Contexte projet »
+  [9] onglet « Notes »
+  [10] onglet « Plan » (ouvert)
+  [11] onglet « Carte »
+  [12] onglet « Documenter »
+  [13] onglet « Sommaire »
+  [14] onglet « Produire »
+  [15] onglet « Illustrer »
+BANDEAU
+  [16] bouton « Crédits : 2 299 / 5 500 »
+  [17] bouton « Erreurs du carnet de jardin » (ouvert)
+  [18] case « Mode clair ou sombre » (ouvert)
+  [19] bouton « Menu utilisateur — compte connecté »
+  [20] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 289 mots | 390 866 jetons Jetons de cette conversation : entrée, sor »
+  [21] bouton « Azoth · MAESTRO_A »
+  [22] bouton « Inconnu »
+  [23] bouton « 289 mots »
+  [24] bouton « 390 866 jetons »
+  [25] case « Modèle local ou API » (ouvert)
+  [26] case « Pseudonymisation »
+AUTRE
+  [27] lien « azoth.tailaae476.ts.net:8443 » (plus haut, faire défiler)
+  [28] bouton « Appliquer au bloc « L'élan, planter trop vite » » (plus haut, faire défiler)
+  [29] bouton « Appliquer au bloc « Partie 2 » » (plus haut, faire défiler)
+  [30] bouton « Appliquer au bloc « Partie 3 » » (plus haut, faire défiler)
+  [31] bouton « Appliquer au bloc « Partie 4 » » (plus haut, faire défiler)
+  [32] bouton « Appliquer au bloc « Partie 5 » » (plus haut, faire défiler)
+  [33] bouton « Effacer » (plus haut, faire défiler)
+  [34] bouton « Afficher le menu »
+  [35] bouton « Fils et projets »
+  [36] bouton « Outils »
+  [37] bouton « Fermer »
+  [38] lien « azoth.tailaae476.ts.net:8443 »
+  [39] bouton « Appliquer au bloc « L'élan, planter trop vite » »
+  [40] bouton « Appliquer au bloc « Partie 2 » »
+  [41] bouton « Appliquer au bloc « Partie 3 » »
+  [42] bouton « Appliquer au bloc « Partie 4 » »
+  [43] bouton « Appliquer au bloc « Partie 5 » »
+  [44] bouton « Effacer »
+  [45] champ « Demander au modèle » (« Qu'est-ce que mes notes du carnet de jar… »)
+  [46] bouton « Plus d'actions »
+  [47] bouton « Écouter »
+  [48] bouton « Envoyer »

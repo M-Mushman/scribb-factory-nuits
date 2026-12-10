@@ -1,0 +1,46 @@
+{
+ "id": "n20261209-20",
+ "intention": "recherche-verifier-affirmation",
+ "persona": "novice",
+ "meneur": "azoth",
+ "modele": "MAESTRO_A",
+ "abouti": false,
+ "fin": "temps",
+ "gestes": 24,
+ "invalides": 0,
+ "credits_depenses": 0,
+ "jalons_atteints": 0,
+ "jalons_total": 2,
+ "restants": [
+  {
+   "sources": {
+    "min": 3
+   }
+  },
+  {
+   "note": {
+    "mots_min": 80
+   }
+  }
+ ],
+ "detours": {
+  "annonces": [],
+  "joues": []
+ },
+ "duree_s": 919,
+ "duree_sans_blocage_s": 919,
+ "signaux": [
+  {
+   "detecteur": "livrable_manquant",
+   "gravite": "bloquant",
+   "detail": "{\"sources\":{\"min\":3}}",
+   "pas": 24
+  },
+  {
+   "detecteur": "livrable_manquant",
+   "gravite": "bloquant",
+   "detail": "{\"note\":{\"mots_min\":80}}",
+   "pas": 24
+  }
+ ]
+}

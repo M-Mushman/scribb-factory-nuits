@@ -1,0 +1,76 @@
+ONGLET : Produire
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Choisis un style à droite, puis exporte depuis Outils Choisis un style à droite, puis exporte depuis Outils »
+ERREUR : aucune
+FICHE « Précisions »
+  question « Choisir le format »
+  [1] choix « PDF (recommandé) » (choisi)
+  [2] choix « PDF imprimeur »
+  [3] choix « Word »
+  [4] choix « OpenDocument »
+  [5] choix « Markdown »
+  [6] choix « PNG »
+  [7] choix « JPEG »
+  [8] bouton « Annuler »
+  [9] bouton « Passer »
+  [10] bouton « Envoyer » (recommandé)
+SAISIE
+  [11] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [12] bouton « Plus d'actions »
+  [13] bouton « Écouter »
+  [14] bouton « Dicter »
+PAGE
+  [15] bouton « Maximiser : mode concentration »
+  [16] bouton « Texte »
+  [17] bouton « Image »
+  [18] bouton « Monter le bloc »
+  [19] bouton « Descendre le bloc »
+  [20] bouton « Monter le paragraphe »
+  [21] bouton « Descendre le paragraphe »
+  [22] lien « Étape 1 – La plante »
+  [23] lien « Étape 2 – L’attente »
+FIL (fin) : « e aux couleurs vives. 1 Précisions Choisir le format Choisir le format PDF (recommandé) PDF imprimeur Word OpenDocument Markdown PNG JPEG Annuler Passer Envoyer »
+  [24] bouton « Éditer » (plus haut, faire défiler)
+  [25] bouton « Annoter » (plus haut, faire défiler)
+  [26] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [27] bouton « Écouter » (plus haut, faire défiler)
+  [28] bouton « Éditer » (plus haut, faire défiler)
+  [29] bouton « Annoter » (plus haut, faire défiler)
+  [30] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [31] bouton « Écouter » (plus haut, faire défiler)
+  [32] bouton « 1 source » (plus haut, faire défiler)
+  [33] bouton « Éditer »
+  [34] bouton « Annoter »
+  [35] bouton « Copier la réponse (Markdown) »
+  [36] bouton « Écouter »
+  [37] bouton « 1 source »
+ONGLETS
+  [38] onglet « Paramètres »
+  [39] onglet « Ma bibliothèque »
+  [40] onglet « La Une »
+  [41] onglet « Contexte projet »
+  [42] onglet « Notes »
+  [43] onglet « Plan »
+  [44] onglet « Carte »
+  [45] onglet « Documenter »
+  [46] onglet « Sommaire »
+  [47] onglet « Produire » (ouvert)
+  [48] onglet « Format »
+  [49] onglet « Illustrer »
+BANDEAU
+  [50] bouton « Crédits : 2 299 / 5 500 »
+  [51] bouton « Affiche expérience germination haricots »
+  [52] case « Mode clair ou sombre » (ouvert)
+  [53] bouton « Menu utilisateur — compte connecté »
+  [54] bouton « Aide du mode Produire »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 435 699 jetons Jetons de cette conversation : entrée, sortie — Conve »
+  [55] bouton « Azoth · MAESTRO_A »
+  [56] bouton « Inconnu »
+  [57] bouton « 435 699 jetons »
+  [58] case « Modèle local ou API » (ouvert)
+  [59] case « Pseudonymisation »
+AUTRE
+  [60] bouton « Afficher le menu »
+  [61] bouton « Fils et projets »
+  [62] bouton « Outils »

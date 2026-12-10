@@ -1,0 +1,63 @@
+ONGLET : Produire
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Décline ce contenu dans un autre format : DÉCLINER Choisis un style à droite, puis exporte depuis Outils »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Texte »
+  [7] bouton « Image »
+  [8] bouton « Monter le bloc »
+  [9] bouton « Descendre le bloc »
+  [10] bouton « Monter le paragraphe »
+  [11] bouton « Descendre le paragraphe »
+FIL (fin) : «  La fiche de poste est rédigée et prête. Dans cet onglet Produire, utilisez le bouton d'export (Produire → Export, format Word / .docx) pour générer le fichier. »
+  [12] bouton « Lire la réponse » (plus haut, faire défiler)
+  [13] bouton « Éditer » (plus haut, faire défiler)
+  [14] bouton « Annoter » (plus haut, faire défiler)
+  [15] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [16] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [17] bouton « Écouter » (plus haut, faire défiler)
+  [18] bouton « Éditer »
+  [19] bouton « Annoter »
+  [20] bouton « Copier la réponse (Markdown) »
+  [21] bouton « Écouter »
+  [22] bouton « 1 source »
+  [23] bouton « Éditer »
+  [24] bouton « Annoter »
+  [25] bouton « Copier la réponse (Markdown) »
+  [26] bouton « Écouter »
+ONGLETS
+  [27] onglet « Paramètres »
+  [28] onglet « Ma bibliothèque »
+  [29] onglet « La Une »
+  [30] onglet « Contexte projet »
+  [31] onglet « Notes »
+  [32] onglet « Plan »
+  [33] onglet « Carte »
+  [34] onglet « Documenter »
+  [35] onglet « Format »
+  [36] onglet « Produire » (ouvert)
+  [37] onglet « Illustrer »
+BANDEAU
+  [38] bouton « Crédits : 2 299 / 5 500 »
+  [39] bouton « FICHE DE POSTE JARDINIER-ANIMATEUR »
+  [40] case « Mode clair ou sombre »
+  [41] bouton « Menu utilisateur — compte connecté »
+  [42] bouton « Aide du mode Produire »
+  [43] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 131 503 jetons Jetons de cette conversation : entrée, sortie — Conve »
+  [44] bouton « Azoth · MAESTRO_A »
+  [45] bouton « Inconnu »
+  [46] bouton « 131 503 jetons »
+  [47] case « Modèle local ou API » (ouvert)
+  [48] case « Pseudonymisation »
+AUTRE
+  [49] bouton « Afficher le menu »
+  [50] bouton « Fils et projets »
+  [51] bouton « Outils »

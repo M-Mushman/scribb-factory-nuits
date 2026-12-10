@@ -1,0 +1,56 @@
+ONGLET : Produire
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ton document est rédigé Illustre une figure, ou exporte depuis Outils »
+ERREUR : aucune
+FICHE « Précisions »
+  question « Et ensuite ? »
+  [1] choix « Rédiger 5 parties → Plan (recommandé) » (choisi)
+  [2] choix « Rester dans Produire »
+  [3] bouton « Envoyer » (recommandé)
+SAISIE
+  [4] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [5] bouton « Plus d'actions »
+  [6] bouton « Écouter »
+  [7] bouton « Dicter »
+PAGE
+  [8] bouton « Maximiser : mode concentration »
+  [9] bouton « Texte »
+  [10] bouton « Image »
+  [11] bouton « Monter le bloc »
+  [12] bouton « Descendre le bloc »
+  [13] bouton « Monter le paragraphe »
+  [14] bouton « Descendre le paragraphe »
+  [15] bouton « Grille des faces »
+  [16] champ « Retoucher la face 1 : une phrase » (vide)
+  [17] bouton « Retoucher » (désactivé)
+FIL (fin) : « sel LinkedIn de six pages sur « cinq conseils pour bien… Précisions Et ensuite ? Et ensuite ? Rédiger 5 parties → Plan (recommandé) Rester dans Produire Envoyer »
+ONGLETS
+  [18] onglet « Paramètres »
+  [19] onglet « Ma bibliothèque »
+  [20] onglet « La Une »
+  [21] onglet « Contexte projet »
+  [22] onglet « Notes »
+  [23] onglet « Plan »
+  [24] onglet « Carte »
+  [25] onglet « Documenter »
+  [26] onglet « Sommaire »
+  [27] onglet « Produire » (ouvert)
+  [28] onglet « Format »
+  [29] onglet « Illustrer »
+BANDEAU
+  [30] bouton « Crédits : 2 299 / 5 500 »
+  [31] bouton « Carrousel LinkedIn de six pages sur « ci… »
+  [32] case « Mode clair ou sombre »
+  [33] bouton « Menu utilisateur — compte connecté »
+  [34] bouton « Aide du mode Produire »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 40 922 jetons Jetons de cette conversation : entrée, sortie — Conver »
+  [35] bouton « Azoth · MAESTRO_A »
+  [36] bouton « Inconnu »
+  [37] bouton « 40 922 jetons »
+  [38] case « Modèle local ou API » (ouvert)
+  [39] case « Pseudonymisation »
+AUTRE
+  [40] bouton « Afficher le menu »
+  [41] bouton « Fils et projets »
+  [42] bouton « Outils »

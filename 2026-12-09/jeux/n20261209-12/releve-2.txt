@@ -1,0 +1,68 @@
+ONGLET : Notes
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Réponds pour affiner ton document Réponds pour affiner ton document »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Titre 2 »
+  [7] bouton « Gras »
+  [8] bouton « Italique »
+  [9] bouton « Souligné »
+  [10] bouton « Aligner à gauche » (ouvert)
+  [11] bouton « Centrer »
+  [12] bouton « Aligner à droite »
+  [13] bouton « Justifier »
+  [14] bouton « Citation »
+  [15] bouton « Lien » (désactivé)
+  [16] bouton « Annuler la frappe » (désactivé)
+  [17] bouton « Rétablir la frappe » (désactivé)
+  [18] bouton « Ajouter une photo »
+  [19] bouton « Source Markdown »
+  [20] bouton « Aa à empattements » (ouvert)
+  [21] bouton « Aa sans empattements »
+  [22] champ « Titre de la note » (« Quiz sur les oiseaux du jardin »)
+  [23] bouton « Enregistrer »
+  [24] bouton « Écouter »
+  [25] bouton « Voix »
+  [26] champ « sans nom » (« Quiz sur les oiseaux du jardin Dix quest… »)
+FIL (fin) : «  quiz de dix questions sur les oiseaux du jardin, avec les réponses à la fin, sur une page à imprimer. Un texte : Quiz sur les oiseaux du jardin Lire la réponse »
+  [27] bouton « Lire la réponse »
+  [28] bouton « Éditer »
+  [29] bouton « Annoter »
+  [30] bouton « Copier la réponse (Markdown) »
+  [31] bouton « Écouter »
+ONGLETS
+  [32] onglet « Paramètres »
+  [33] onglet « Ma bibliothèque »
+  [34] onglet « La Une »
+  [35] onglet « Contexte projet »
+  [36] onglet « Notes » (ouvert)
+  [37] onglet « Plan »
+  [38] onglet « Carte »
+  [39] onglet « Documenter »
+  [40] onglet « Produire »
+  [41] onglet « Illustrer »
+BANDEAU
+  [42] bouton « Crédits : 2 299 / 5 500 »
+  [43] bouton « JE VEUX UN QUIZ DE DIX QUESTIONS SUR LES… »
+  [44] case « Mode clair ou sombre »
+  [45] bouton « Menu utilisateur — compte connecté »
+  [46] bouton « Aide du mode Notes »
+  [47] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 213 mots | 16 575 jetons Jetons de cette conversation : entrée, sort »
+  [48] bouton « Azoth · MAESTRO_A »
+  [49] bouton « Inconnu »
+  [50] bouton « 213 mots »
+  [51] bouton « 16 575 jetons »
+  [52] case « Modèle local ou API » (ouvert)
+  [53] case « Pseudonymisation »
+AUTRE
+  [54] bouton « Afficher le menu »
+  [55] bouton « Fils et projets »
+  [56] bouton « Outils »

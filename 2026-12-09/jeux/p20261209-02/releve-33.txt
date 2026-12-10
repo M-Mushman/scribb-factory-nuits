@@ -1,0 +1,94 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Continue, ou édite la réponse Continue, ou édite la réponse »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Revenir à la Une »
+  [7] bouton « Aa à empattements » (ouvert)
+  [8] bouton « Aa sans empattements »
+FIL (fin) : « ndonnée. Souhaitez que j'intègre les deux passages tels quels, ou que je les reformule au ton du guide (impératif, direct) pour qu'ils coulent dans le texte ? 7 »
+  [9] bouton « Revenir à la Une » (ouvert)
+  [10] bouton « Éditer »
+  [11] bouton « Annoter »
+  [12] bouton « Copier la réponse (Markdown) »
+  [13] bouton « Écouter »
+  [14] bouton « Éditer » (plus bas, faire défiler)
+  [15] bouton « Annoter » (plus bas, faire défiler)
+  [16] bouton « Faire de cette réponse un plan » (plus bas, faire défiler)
+  [17] bouton « Copier la réponse (Markdown) » (plus bas, faire défiler)
+  [18] bouton « Écouter » (plus bas, faire défiler)
+  [19] bouton « 1 source » (plus bas, faire défiler)
+  [20] bouton « Éditer » (plus bas, faire défiler)
+  [21] bouton « Annoter » (plus bas, faire défiler)
+  [22] bouton « Copier la réponse (Markdown) » (plus bas, faire défiler)
+  [23] bouton « Écouter » (plus bas, faire défiler)
+  [24] bouton « 1 source » (plus bas, faire défiler)
+  [25] bouton « Faire de cette réponse un plan » (plus bas, faire défiler)
+  [26] bouton « Copier la réponse (Markdown) » (plus bas, faire défiler)
+  [27] bouton « Écouter » (plus bas, faire défiler)
+  [28] bouton « 18 sources » (plus bas, faire défiler)
+  [29] bouton « Éditer » (plus bas, faire défiler)
+  [30] bouton « Annoter » (plus bas, faire défiler)
+  [31] bouton « Copier la réponse (Markdown) » (plus bas, faire défiler)
+  [32] bouton « Écouter » (plus bas, faire défiler)
+  [33] bouton « 10 sources » (plus bas, faire défiler)
+  [34] bouton « Éditer » (plus bas, faire défiler)
+  [35] bouton « Annoter » (plus bas, faire défiler)
+  [36] bouton « Copier la réponse (Markdown) » (plus bas, faire défiler)
+  [37] bouton « Écouter » (plus bas, faire défiler)
+  [38] bouton « 6 sources » (plus bas, faire défiler)
+  [39] bouton « Copier la réponse (Markdown) » (plus bas, faire défiler)
+  [40] bouton « Écouter » (plus bas, faire défiler)
+  [41] bouton « 8 sources » (plus bas, faire défiler)
+  [42] bouton « Éditer » (plus bas, faire défiler)
+  [43] bouton « Annoter » (plus bas, faire défiler)
+  [44] bouton « Copier la réponse (Markdown) » (plus bas, faire défiler)
+  [45] bouton « Écouter » (plus bas, faire défiler)
+  [46] bouton « 7 sources » (plus bas, faire défiler)
+  [47] bouton « Copier l'image » (plus bas, faire défiler)
+  [48] bouton « Éditer » (plus bas, faire défiler)
+  [49] bouton « Annoter » (plus bas, faire défiler)
+  [50] bouton « Copier la réponse (Markdown) » (plus bas, faire défiler)
+  [51] bouton « Écouter » (plus bas, faire défiler)
+  [52] bouton « 7 sources » (plus bas, faire défiler)
+  [53] bouton « Éditer » (plus bas, faire défiler)
+  [54] bouton « Annoter » (plus bas, faire défiler)
+  [55] bouton « Copier la réponse (Markdown) » (plus bas, faire défiler)
+  [56] bouton « Écouter » (plus bas, faire défiler)
+  [57] bouton « 7 sources » (plus bas, faire défiler)
+ONGLETS
+  [58] onglet « Paramètres »
+  [59] onglet « Ma bibliothèque »
+  [60] onglet « La Une » (ouvert)
+  [61] onglet « Contexte projet »
+  [62] onglet « Notes »
+  [63] onglet « Plan »
+  [64] onglet « Carte »
+  [65] onglet « Documenter »
+  [66] onglet « Produire »
+  [67] onglet « Illustrer »
+BANDEAU
+  [68] bouton « Crédits : 2 299 / 5 500 »
+  [69] bouton « GUIDE DE RANDONNÉE POUR DÉBUTANTS »
+  [70] case « Mode clair ou sombre »
+  [71] bouton « Menu utilisateur — compte connecté »
+  [72] bouton « Aide du mode La Une »
+  [73] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 633 252 jetons Jetons de cette conversation : entrée, sortie — »
+  [74] bouton « Azoth · MAESTRO_A »
+  [75] bouton « Inconnu »
+  [76] bouton « Web » (ouvert)
+  [77] bouton « 633 252 jetons »
+  [78] case « Modèle local ou API » (ouvert)
+  [79] case « Pseudonymisation »
+AUTRE
+  [80] bouton « Afficher le menu »
+  [81] bouton « Fils et projets »
+  [82] bouton « Outils »

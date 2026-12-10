@@ -1,0 +1,90 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ton plan est prêt Réponds pour affiner ton document »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Texte » (ouvert)
+  [7] bouton « Map »
+  [8] bouton « Nodes »
+  [9] bouton « Ajouter »
+  [10] bouton « Écouter »
+  [11] bouton « Voix »
+  [12] bouton « Aa à empattements » (ouvert)
+  [13] bouton « Aa sans empattements »
+  [14] champ « Titre du plan » (« État des toits végétalisés en ville »)
+  [15] champ « Titre de la partie 1 » (« Une pratique qui s'installe »)
+  [16] bouton « Avancer la partie » (désactivé)
+  [17] bouton « Reculer la partie »
+  [18] bouton « Retirer la partie »
+  [19] champ « Résumé de la partie 1 » (« - **Objectif** : Poser ce qu'est un toit… »)
+  [20] champ « Titre de la partie 2 » (« Des bénéfices pour l'urbanisme ») (plus bas, faire défiler)
+  [21] bouton « Avancer la partie » (plus bas, faire défiler)
+  [22] bouton « Reculer la partie » (plus bas, faire défiler)
+  [23] bouton « Retirer la partie » (plus bas, faire défiler)
+  [24] champ « Résumé de la partie 2 » (« - **Objectif** : Présenter de manière hi… ») (plus bas, faire défiler)
+  [25] champ « Titre de la partie 3 » (« Des limites et conditions ») (plus bas, faire défiler)
+  [26] bouton « Avancer la partie » (plus bas, faire défiler)
+  [27] bouton « Reculer la partie » (plus bas, faire défiler)
+  [28] bouton « Retirer la partie » (plus bas, faire défiler)
+  [29] champ « Résumé de la partie 3 » (« - **Objectif** : Exposer honnêtement les… ») (plus bas, faire défiler)
+  [30] champ « Titre de la partie 4 » (« Où on en est ») (plus bas, faire défiler)
+  [31] bouton « Avancer la partie » (plus bas, faire défiler)
+  [32] bouton « Reculer la partie » (désactivé) (plus bas, faire défiler)
+  [33] bouton « Retirer la partie » (plus bas, faire défiler)
+  [34] champ « Résumé de la partie 4 » (« - **Objectif** : Situer la trajectoire a… ») (plus bas, faire défiler)
+FIL (fin) : « ncernées varie fortement d'une ville à l'autre, de quelques pourcents à des niveaux plus élevés selon la réglementation en vigueur et la densité de l'urbanisme. »
+  [35] bouton « Lire la réponse » (plus haut, faire défiler)
+  [36] bouton « Éditer » (plus haut, faire défiler)
+  [37] bouton « Annoter » (plus haut, faire défiler)
+  [38] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [39] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [40] bouton « Écouter » (plus haut, faire défiler)
+  [41] bouton « Éditer » (plus haut, faire défiler)
+  [42] bouton « Annoter » (plus haut, faire défiler)
+  [43] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [44] bouton « Écouter » (plus haut, faire défiler)
+  [45] bouton « Éditer » (plus haut, faire défiler)
+  [46] bouton « Annoter » (plus haut, faire défiler)
+  [47] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [48] bouton « Écouter » (plus haut, faire défiler)
+  [49] bouton « 1 source » (plus haut, faire défiler)
+  [50] bouton « Éditer »
+  [51] bouton « Annoter »
+  [52] bouton « Copier la réponse (Markdown) »
+  [53] bouton « Écouter »
+ONGLETS
+  [54] onglet « Paramètres »
+  [55] onglet « Ma bibliothèque »
+  [56] onglet « La Une »
+  [57] onglet « Contexte projet »
+  [58] onglet « Notes »
+  [59] onglet « Plan » (ouvert)
+  [60] onglet « Carte »
+  [61] onglet « Documenter »
+  [62] onglet « Sommaire »
+  [63] onglet « Produire »
+  [64] onglet « Illustrer »
+BANDEAU
+  [65] bouton « Crédits : 2 299 / 5 500 »
+  [66] bouton « TOITS VÉGÉTALISÉS EN VILLE »
+  [67] case « Mode clair ou sombre »
+  [68] bouton « Menu utilisateur — compte connecté »
+  [69] bouton « Aide du mode Plan »
+  [70] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 145 300 jetons Jetons de cette conversation : entrée, sortie — Conve »
+  [71] bouton « Azoth · MAESTRO_A »
+  [72] bouton « Inconnu »
+  [73] bouton « 145 300 jetons »
+  [74] case « Modèle local ou API » (ouvert)
+  [75] case « Pseudonymisation »
+AUTRE
+  [76] bouton « Afficher le menu »
+  [77] bouton « Fils et projets »
+  [78] bouton « Outils »

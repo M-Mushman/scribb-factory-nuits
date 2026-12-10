@@ -1,0 +1,44 @@
+{
+ "id": "n20261209-07",
+ "graine": 134868509,
+ "intention": "asso-page-web",
+ "texte": "Je veux la page de présentation de mon association de jardiniers pour notre site : qui nous sommes, nos activités, comment adhérer.",
+ "persona": "novice",
+ "matiere": "input:md",
+ "profil": "neuf",
+ "reglages": [
+  "setting:theme=dark",
+  "setting:pseudo=off",
+  "setting:web=on"
+ ],
+ "detours": [
+  "revenir-onglet"
+ ],
+ "detour_pas": [
+  30
+ ],
+ "couverture": [
+  "tool:bibliography",
+  "tool:figure"
+ ],
+ "jalons": [
+  {
+   "plan": {
+    "parties_min": 3
+   }
+  },
+  {
+   "production": {
+    "formats": [
+     "format:web-page"
+    ]
+   }
+  }
+ ],
+ "publics": [],
+ "budgets": {
+  "gestes": 80,
+  "minutes": 15,
+  "credits": 40
+ }
+}

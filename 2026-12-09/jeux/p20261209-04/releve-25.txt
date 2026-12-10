@@ -1,0 +1,88 @@
+ONGLET : Notes
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Réponds pour affiner ton document Réponds pour affiner ton document »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Titre 2 »
+  [7] bouton « Gras »
+  [8] bouton « Italique »
+  [9] bouton « Souligné »
+  [10] bouton « Aligner à gauche » (ouvert)
+  [11] bouton « Centrer »
+  [12] bouton « Aligner à droite »
+  [13] bouton « Justifier »
+  [14] bouton « Citation »
+  [15] bouton « Lien » (désactivé)
+  [16] bouton « Annuler la frappe » (désactivé)
+  [17] bouton « Rétablir la frappe » (désactivé)
+  [18] bouton « Ajouter une photo »
+  [19] bouton « Source Markdown »
+  [20] bouton « Aa à empattements »
+  [21] bouton « Aa sans empattements » (ouvert)
+  [22] champ « Titre de la note » (« Questions sur l'eau urbaine »)
+  [23] bouton « Enregistrer »
+  [24] bouton « Écouter »
+  [25] bouton « Voix »
+  [26] champ « sans nom » (« La fontaine de Belcastrel alimentait 34 … »)
+FIL (fin) : « e spatiale et cartographie des fontaines dans la ville ancienne, et l'extension des fontaines buvantes et le réemploi de l'eau dans les villes contemporaines. 7 »
+  [27] champ « Éditer » (« On peut interroger la ville par l'eau : … ») (plus haut, faire défiler)
+  [28] bouton « Annuler » (plus haut, faire défiler)
+  [29] bouton « Enregistrer » (plus haut, faire défiler)
+  [30] bouton « Éditer » (plus haut, faire défiler)
+  [31] bouton « Annoter » (plus haut, faire défiler)
+  [32] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [33] bouton « Écouter » (plus haut, faire défiler)
+  [34] bouton « Éditer » (plus haut, faire défiler)
+  [35] bouton « Annoter » (plus haut, faire défiler)
+  [36] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [37] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [38] bouton « Écouter » (plus haut, faire défiler)
+  [39] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [40] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [41] bouton « Écouter » (plus haut, faire défiler)
+  [42] bouton « 6 sources » (plus haut, faire défiler)
+  [43] bouton « Copier la réponse (Markdown) »
+  [44] bouton « Écouter »
+  [45] bouton « 7 sources »
+  [46] bouton « Éditer »
+  [47] bouton « Annoter »
+  [48] bouton « Copier la réponse (Markdown) »
+  [49] bouton « Écouter »
+  [50] bouton « 7 sources »
+ONGLETS
+  [51] onglet « Paramètres »
+  [52] onglet « Ma bibliothèque »
+  [53] onglet « La Une »
+  [54] onglet « Contexte projet »
+  [55] onglet « Notes » (ouvert)
+  [56] onglet « Plan »
+  [57] onglet « Carte »
+  [58] onglet « Documenter »
+  [59] onglet « Produire »
+  [60] onglet « Illustrer »
+BANDEAU
+  [61] bouton « Crédits : 2 299 / 5 500 »
+  [62] bouton « QUESTIONS SUR L'EAU URBAINE »
+  [63] case « Mode clair ou sombre » (ouvert)
+  [64] bouton « Menu utilisateur — compte connecté »
+  [65] bouton « Aide du mode Notes »
+  [66] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 16 mots | Web | 509 185 jetons Jetons de cette conversation : entrée »
+  [67] bouton « Azoth · MAESTRO_A »
+  [68] bouton « Inconnu »
+  [69] bouton « 16 mots »
+  [70] bouton « Web »
+  [71] bouton « 509 185 jetons »
+  [72] case « Modèle local ou API » (ouvert)
+  [73] case « Pseudonymisation »
+AUTRE
+  [74] bouton « Afficher le menu »
+  [75] bouton « Fils et projets »
+  [76] bouton « Outils »

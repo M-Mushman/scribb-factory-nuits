@@ -1,0 +1,58 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta réponse est prête Continue, ou édite la réponse »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « garder · statuts · lignes »
+  [6] bouton « Garder la Une »
+  [7] bouton « Écouter »
+  [8] bouton « Voix »
+  [9] bouton « Mots » (ouvert)
+  [10] bouton « garder »
+  [11] bouton « statuts »
+  [12] bouton « lignes »
+  [13] bouton « association »
+  [14] bouton « fournis »
+  [15] bouton « nouvel »
+  [16] bouton « adhérent »
+FIL (fin) : « x pas rédiger une note fidèle sans ces informations. Dès que tu les collerás, je te renverrai directement la note de dix lignes à garder. Précisions · répondues »
+  [17] bouton « Précisions · répondues »
+  [18] bouton « Éditer »
+  [19] bouton « Annoter »
+  [20] bouton « Copier la réponse (Markdown) »
+  [21] bouton « Écouter »
+ONGLETS
+  [22] onglet « Paramètres »
+  [23] onglet « Ma bibliothèque »
+  [24] onglet « La Une » (ouvert)
+  [25] onglet « Contexte projet »
+  [26] onglet « Notes »
+  [27] onglet « Plan »
+  [28] onglet « Carte »
+  [29] onglet « Documenter »
+  [30] onglet « Sommaire »
+  [31] onglet « Produire »
+  [32] onglet « Illustrer »
+BANDEAU
+  [33] bouton « Crédits : 2 299 / 5 500 »
+  [34] bouton « Voici les statuts de mon association (je… »
+  [35] case « Mode clair ou sombre »
+  [36] bouton « Menu utilisateur — compte connecté »
+  [37] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 31 419 jetons Jetons de cette conversation : entrée, sortie —  »
+  [38] bouton « Azoth · MAESTRO_A »
+  [39] bouton « Inconnu »
+  [40] bouton « Web » (ouvert)
+  [41] bouton « 31 419 jetons »
+  [42] case « Modèle local ou API » (ouvert)
+  [43] case « Pseudonymisation »
+AUTRE
+  [44] bouton « Afficher le menu »
+  [45] bouton « Fils et projets »
+  [46] bouton « Outils »

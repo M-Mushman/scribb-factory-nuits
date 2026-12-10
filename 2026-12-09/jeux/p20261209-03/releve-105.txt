@@ -1,0 +1,113 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « /rapport, dans les outils, en fait un document /rapport, dans les outils, en fait un document »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Erreurs du carnet de jardin »
+  [6] bouton « Garder la Une »
+  [7] bouton « Écouter »
+  [8] bouton « Voix »
+  [9] bouton « Questions ouvertes » (ouvert)
+  [10] bouton « Référence » (ouvert)
+  [11] bouton « Comment décrire le moment exact où l'attention s'est détournée ? »
+  [12] bouton « W fr.wikipedia.org Les Carnets de l'Apothicaire Les Carnets de l'Apothicaire (薬屋 »
+  [13] bouton « Que dire des réactions brutales en les relier à l'angoisse ? »
+  [14] bouton « Comment fermer le texte sans le transformer en moral ? »
+  [15] bouton « Mots » (ouvert)
+  [16] bouton « erreurs »
+  [17] bouton « carnet de jardin »
+  [18] bouton « année »
+  [19] bouton « carnet »
+  [20] bouton « compris »
+  [21] bouton « jardin »
+  [22] bouton « plante »
+  [23] bouton « projet »
+  [24] bouton « réaction »
+  [25] bouton « saison »
+  [26] bouton « commises »
+  [27] bouton « réagi »
+  [28] bouton « coupe »
+  [29] bouton « Au contexte »
+  [30] bouton « Approfondir en Documenter »
+  [31] bouton « leçons »
+  [32] bouton « Où en est-on ? » (ouvert) (plus bas, faire défiler)
+  [33] bouton « Complétude » (plus bas, faire défiler)
+  [34] bouton « Prochaine étape » (plus bas, faire défiler)
+  [35] bouton « Plan · 3/5 parties » (plus bas, faire défiler)
+  [36] bouton « Rédiger 2 parties → Plan » (plus bas, faire défiler)
+  [37] bouton « La Une » (plus bas, faire défiler)
+  [38] bouton « Documenter » (plus bas, faire défiler)
+  [39] bouton « Notes » (plus bas, faire défiler)
+  [40] bouton « Plan » (plus bas, faire défiler)
+  [41] bouton « Illustrer » (plus bas, faire défiler)
+  [42] bouton « Figures · 1/1 » (plus bas, faire défiler)
+  [43] bouton « Produire » (plus bas, faire défiler)
+  [44] bouton « Format · Rapport A4 » (plus bas, faire défiler)
+  [45] bouton « Positions » (ouvert) (plus bas, faire défiler)
+  [46] bouton « Citations » (ouvert) (plus bas, faire défiler)
+  [47] bouton « Carnet de jardin » (plus bas, faire défiler)
+  [48] bouton « « Le jardin n'était pas malade, il était ignoré » assistant » (plus bas, faire défiler)
+  [49] bouton « Dossiers techniques » (plus bas, faire défiler)
+  [50] bouton « Plans Gantt » (plus bas, faire défiler)
+  [51] bouton « Images du sujet » (ouvert) (plus bas, faire défiler)
+  [52] bouton « Sujets annexes » (ouvert) (plus bas, faire défiler)
+  [53] bouton « Rythme du jardin » (plus bas, faire défiler)
+  [54] bouton « Mémoire du sol » (plus bas, faire défiler)
+  [55] bouton « Écriture du soin » (plus bas, faire défiler)
+FIL (fin) : « ns la cour. Longueur visée : 400 à 500 mots. Liens avec les autres parties : conclut le récit sans le résumer ; laisse la dernière phrase ouverte, non tranchée. »
+  [56] lien « azoth.tailaae476.ts.net:8443 » (plus haut, faire défiler)
+  [57] bouton « Précisions · répondues » (plus haut, faire défiler)
+  [58] bouton « Éditer » (plus haut, faire défiler)
+  [59] bouton « Annoter » (plus haut, faire défiler)
+  [60] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [61] bouton « Écouter » (plus haut, faire défiler)
+  [62] bouton « Précisions · répondues » (plus haut, faire défiler)
+  [63] bouton « Éditer » (plus haut, faire défiler)
+  [64] bouton « Annoter » (plus haut, faire défiler)
+  [65] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [66] bouton « Écouter » (plus haut, faire défiler)
+  [67] bouton « Précisions · répondues » (plus haut, faire défiler)
+  [68] bouton « Éditer » (plus haut, faire défiler)
+  [69] bouton « Annoter » (plus haut, faire défiler)
+  [70] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [71] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [72] bouton « Écouter » (plus haut, faire défiler)
+  [73] bouton « Éditer »
+  [74] bouton « Annoter »
+  [75] bouton « Copier la réponse (Markdown) »
+  [76] bouton « Écouter »
+ONGLETS
+  [77] onglet « Paramètres »
+  [78] onglet « Ma bibliothèque »
+  [79] onglet « La Une » (ouvert)
+  [80] onglet « Contexte projet »
+  [81] onglet « Notes »
+  [82] onglet « Plan »
+  [83] onglet « Carte »
+  [84] onglet « Documenter »
+  [85] onglet « Sommaire »
+  [86] onglet « Produire »
+  [87] onglet « Illustrer »
+BANDEAU
+  [88] bouton « Crédits : 2 299 / 5 500 »
+  [89] bouton « Erreurs du carnet de jardin »
+  [90] case « Mode clair ou sombre » (ouvert)
+  [91] bouton « Menu utilisateur — compte connecté »
+  [92] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 729 397 jetons Jetons de cette conversation : entrée, sortie — »
+  [93] bouton « Azoth · MAESTRO_A »
+  [94] bouton « Inconnu »
+  [95] bouton « Web » (ouvert)
+  [96] bouton « 729 397 jetons »
+  [97] case « Modèle local ou API » (ouvert)
+  [98] case « Pseudonymisation »
+AUTRE
+  [99] bouton « Afficher le menu »
+  [100] bouton « Fils et projets »
+  [101] bouton « Outils »

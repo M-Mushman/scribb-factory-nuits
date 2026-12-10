@@ -1,0 +1,41 @@
+{
+ "id": "n20261209-12",
+ "graine": 502039205,
+ "intention": "loisirs-quiz",
+ "texte": "Je veux un quiz de dix questions sur les oiseaux du jardin, avec les réponses à la fin, sur une page à imprimer.",
+ "persona": "suit-safo",
+ "matiere": "input:aucune",
+ "profil": "neuf",
+ "reglages": [
+  "setting:theme=light",
+  "setting:pseudo=off",
+  "setting:web=off"
+ ],
+ "detours": [],
+ "detour_pas": [],
+ "couverture": [
+  "pass:chat>layout",
+  "tool:face"
+ ],
+ "jalons": [
+  {
+   "reponse": {
+    "mots_min": 120
+   }
+  },
+  {
+   "export": {
+    "ext": "pdf",
+    "pages_min": 1
+   }
+  }
+ ],
+ "publics": [
+  "formateur"
+ ],
+ "budgets": {
+  "gestes": 80,
+  "minutes": 15,
+  "credits": 40
+ }
+}

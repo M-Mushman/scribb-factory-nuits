@@ -1,0 +1,38 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Continue, ou édite la réponse Continue, ou édite la réponse »
+ERREUR : aucune
+PAGE
+  [1] bouton « dimanche juin » (plus bas, faire défiler)
+  [2] bouton « salle du Verger » (plus bas, faire défiler)
+  [3] bouton « Marthe » (plus bas, faire défiler)
+  [4] bouton « midi » (plus bas, faire défiler)
+  [5] bouton « bouquet » (plus bas, faire défiler)
+  [6] bouton « bonjour » (plus bas, faire défiler)
+  [7] bouton « amis » (plus bas, faire défiler)
+  [8] bouton « affection » (plus bas, faire défiler)
+  [9] bouton « famille » (plus bas, faire défiler)
+  [10] bouton « moment de joie » (plus bas, faire défiler)
+  [11] bouton « venez » (plus bas, faire défiler)
+  [12] bouton « invitation » (plus bas, faire défiler)
+  [13] bouton « salle » (plus bas, faire défiler)
+  [14] bouton « Verger » (plus bas, faire défiler)
+  [15] bouton « Sujets annexes » (ouvert) (plus bas, faire défiler)
+  [16] bouton « modèle d'invitation » (plus bas, faire défiler)
+  [17] bouton « bouquet de fleurs » (plus bas, faire défiler)
+  [18] bouton « salle du Verger » (plus bas, faire défiler)
+  [19] bouton « célébration anniversaire » (plus bas, faire défiler)
+  [20] bouton « Positions » (ouvert) (plus bas, faire défiler)
+  [21] bouton « Texte simple » (plus bas, faire défiler)
+  [22] bouton « Texte chaleureux » (plus bas, faire défiler)
+  [23] bouton « Avec illustration » (plus bas, faire défiler)
+  [24] bouton « À imprimer » (plus bas, faire défiler)
+FIL (fin) : « te l'affection de la famille et des amis. Venez partager un moment de joie. » Je vous propose de passer dans l'onglet Illustrer pour générer l'image du bouquet. »
+  [25] bouton « Éditer » (plus haut, faire défiler)
+  [26] bouton « Annoter » (plus haut, faire défiler)
+  [27] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 49 407 jetons Jetons de cette conversation : entrée, sortie —  »
+AUTRE
+  [28] bouton « Continuer dans votre navigateur… » (désactivé)
+  [29] bouton « Annuler »

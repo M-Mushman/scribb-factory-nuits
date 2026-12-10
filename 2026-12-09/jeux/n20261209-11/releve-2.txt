@@ -1,0 +1,56 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta réponse est prête Continue, ou édite la réponse »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « article · français · gardé »
+  [6] bouton « Garder la Une »
+  [7] bouton « Écouter »
+  [8] bouton « Voix »
+  [9] bouton « Mots » (ouvert)
+  [10] bouton « article »
+  [11] bouton « français »
+  [12] bouton « gardé »
+  [13] bouton « lignes »
+  [14] bouton « anglais »
+FIL (fin) : « : colle-le dans ta prochaine réponse, et je te rends immédiatement son résumé en français, en dix lignes, prêt à être gardé dans la note. Précisions · répondues »
+  [15] bouton « Précisions · répondues »
+  [16] bouton « Éditer »
+  [17] bouton « Annoter »
+  [18] bouton « Copier la réponse (Markdown) »
+  [19] bouton « Écouter »
+ONGLETS
+  [20] onglet « Paramètres »
+  [21] onglet « Ma bibliothèque »
+  [22] onglet « La Une » (ouvert)
+  [23] onglet « Contexte projet »
+  [24] onglet « Notes »
+  [25] onglet « Plan »
+  [26] onglet « Carte »
+  [27] onglet « Documenter »
+  [28] onglet « Sommaire »
+  [29] onglet « Produire »
+  [30] onglet « Illustrer »
+BANDEAU
+  [31] bouton « Crédits : 2 299 / 5 500 »
+  [32] bouton « Voici un article en anglais. Je veux son… »
+  [33] case « Mode clair ou sombre » (ouvert)
+  [34] bouton « Menu utilisateur — compte connecté »
+  [35] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 28 944 jetons Jetons de cette conversation : entrée, sortie —  »
+  [36] bouton « Azoth · MAESTRO_A »
+  [37] bouton « Inconnu »
+  [38] bouton « Web »
+  [39] bouton « 28 944 jetons »
+  [40] case « Modèle local ou API » (ouvert)
+  [41] case « Pseudonymisation »
+AUTRE
+  [42] bouton « Afficher le menu »
+  [43] bouton « Fils et projets »
+  [44] bouton « Outils »

@@ -1,0 +1,51 @@
+{
+ "id": "n20261209-08",
+ "graine": 480557071,
+ "intention": "recherche-comparer-sources",
+ "texte": "Je veux comparer ce que disent trois sources différentes sur les bienfaits des jardins partagés en ville, dans un tableau, puis l'exporter.",
+ "persona": "methodique",
+ "matiere": "input:aucune",
+ "profil": "neuf",
+ "reglages": [
+  "setting:theme=light",
+  "setting:pseudo=on",
+  "setting:web=on"
+ ],
+ "detours": [
+  "nouveau-fil",
+  "renommer"
+ ],
+ "detour_pas": [
+  37,
+  31
+ ],
+ "couverture": [
+  "tool:rewrite",
+  "tool:refine"
+ ],
+ "jalons": [
+  {
+   "sources": {
+    "min": 3
+   }
+  },
+  {
+   "reponse": {
+    "mots_min": 120
+   }
+  },
+  {
+   "export": {
+    "ext": "pdf",
+    "pages_min": 1,
+    "sources": true
+   }
+  }
+ ],
+ "publics": [],
+ "budgets": {
+  "gestes": 80,
+  "minutes": 15,
+  "credits": 40
+ }
+}

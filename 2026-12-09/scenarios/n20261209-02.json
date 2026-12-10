@@ -1,0 +1,49 @@
+{
+ "id": "n20261209-02",
+ "graine": 495871341,
+ "intention": "ecrire-article-blog",
+ "texte": "Je veux écrire un article de blog sur le retour du vélo en ville : un plan en quatre parties, l'article rédigé, et une image d'en-tête.",
+ "persona": "suit-safo",
+ "matiere": "input:aucune",
+ "profil": "neuf",
+ "reglages": [
+  "setting:theme=dark",
+  "setting:pseudo=off",
+  "setting:web=on"
+ ],
+ "detours": [
+  "fenetre-droite",
+  "changer-format"
+ ],
+ "detour_pas": [
+  45,
+  54
+ ],
+ "couverture": [
+  "pass:layout>chat",
+  "tool:decline"
+ ],
+ "jalons": [
+  {
+   "plan": {
+    "parties_min": 4
+   }
+  },
+  {
+   "redaction": {
+    "parties_min": 4
+   }
+  },
+  {
+   "image": {
+    "min": 1
+   }
+  }
+ ],
+ "publics": [],
+ "budgets": {
+  "gestes": 80,
+  "minutes": 15,
+  "credits": 40
+ }
+}

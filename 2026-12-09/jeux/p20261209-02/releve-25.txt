@@ -1,0 +1,103 @@
+ONGLET : Illustrer
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ton image est prête Écris /produis pour mettre ton image en page »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Image seule » (ouvert) (plus haut, faire défiler)
+  [6] bouton « Images du document » (plus haut, faire défiler)
+  [7] bouton « Aa à empattements » (ouvert) (plus haut, faire défiler)
+  [8] bouton « Aa sans empattements » (plus haut, faire défiler)
+  [9] bouton « Maximiser : mode concentration »
+  [10] bouton « Ouvrir une image »
+  [11] bouton « ImgSampler : un style tiré d'une image »
+  [12] bouton « Zone »
+  [13] bouton « Pinceau »
+  [14] bouton « Gomme » (désactivé)
+  [15] bouton « Variante »
+  [16] bouton « Agrandir ×4 »
+  [17] bouton « Vectoriser en SVG »
+  [18] bouton « Exporter l'image »
+  [19] bouton « Chercher une image libre de droits »
+  [20] bouton « Annuler la frappe » (désactivé)
+  [21] bouton « Rétablir la frappe » (désactivé)
+  [22] champ « Consigne » (« Une image du col pour la couverture du g… ») (plus bas, faire défiler)
+  [23] bouton « Générer » (plus bas, faire défiler)
+  [24] bouton « Enregistré » (ouvert) (plus bas, faire défiler)
+FIL (fin) : « uide de randonnée. Rendu photographique hyperréaliste, matières physiquement crédibles, microtextures fidèles de chaque surface, reflets précis, netteté extrême »
+  [25] bouton « Lire la réponse » (plus haut, faire défiler)
+  [26] bouton « Éditer » (plus haut, faire défiler)
+  [27] bouton « Annoter » (plus haut, faire défiler)
+  [28] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [29] bouton « Écouter » (plus haut, faire défiler)
+  [30] bouton « Éditer » (plus haut, faire défiler)
+  [31] bouton « Annoter » (plus haut, faire défiler)
+  [32] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [33] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [34] bouton « Écouter » (plus haut, faire défiler)
+  [35] bouton « 1 source » (plus haut, faire défiler)
+  [36] bouton « Éditer » (plus haut, faire défiler)
+  [37] bouton « Annoter » (plus haut, faire défiler)
+  [38] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [39] bouton « Écouter » (plus haut, faire défiler)
+  [40] bouton « 1 source » (plus haut, faire défiler)
+  [41] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [42] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [43] bouton « Écouter » (plus haut, faire défiler)
+  [44] bouton « 18 sources » (plus haut, faire défiler)
+  [45] bouton « Éditer » (plus haut, faire défiler)
+  [46] bouton « Annoter » (plus haut, faire défiler)
+  [47] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [48] bouton « Écouter » (plus haut, faire défiler)
+  [49] bouton « 10 sources » (plus haut, faire défiler)
+  [50] bouton « Éditer » (plus haut, faire défiler)
+  [51] bouton « Annoter » (plus haut, faire défiler)
+  [52] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [53] bouton « Écouter » (plus haut, faire défiler)
+  [54] bouton « 6 sources » (plus haut, faire défiler)
+  [55] bouton « Éditer »
+  [56] bouton « Annoter »
+  [57] bouton « Copier la réponse (Markdown) »
+  [58] bouton « Écouter »
+  [59] bouton « 8 sources »
+  [60] bouton « Éditer »
+  [61] bouton « Annoter »
+  [62] bouton « Copier la réponse (Markdown) »
+  [63] bouton « Écouter »
+  [64] bouton « 7 sources »
+  [65] bouton « Copier l'image »
+ONGLETS
+  [66] onglet « Paramètres »
+  [67] onglet « Ma bibliothèque »
+  [68] onglet « La Une »
+  [69] onglet « Contexte projet »
+  [70] onglet « Notes »
+  [71] onglet « Plan »
+  [72] onglet « Carte »
+  [73] onglet « Documenter »
+  [74] onglet « Style d'image »
+  [75] onglet « Produire »
+  [76] onglet « Illustrer » (ouvert)
+BANDEAU
+  [77] bouton « Crédits : 2 299 / 5 500 »
+  [78] bouton « GUIDE DE RANDONNÉE POUR DÉBUTANTS »
+  [79] case « Mode clair ou sombre »
+  [80] bouton « Menu utilisateur — compte connecté »
+  [81] bouton « Aide du mode Illustrer »
+  [82] bouton « Ce fil »
+PIED : « Azoth · image/flux2-klein-4b Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 529 224 jetons Jetons de cette conversation : entré »
+  [83] bouton « Azoth · image/flux2-klein-4b »
+  [84] bouton « Inconnu »
+  [85] bouton « Web »
+  [86] bouton « 529 224 jetons »
+  [87] case « Modèle local ou API » (ouvert)
+  [88] case « Pseudonymisation »
+AUTRE
+  [89] bouton « Afficher le menu »
+  [90] bouton « Fils et projets »
+  [91] bouton « Outils »

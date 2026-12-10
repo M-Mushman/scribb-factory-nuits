@@ -1,0 +1,50 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ajoute une partie par +, ou fais d'une réponse un plan Ajoute une partie par +, ou fais d'une réponse un plan »
+ERREUR : aucune
+MENU
+  [1] menu « Partie »
+  [2] menu « Note »
+  [3] menu « Image vide » (désactivé)
+SAISIE
+  [4] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [5] bouton « Plus d'actions »
+  [6] bouton « Dicter »
+PAGE
+  [7] bouton « Maximiser : mode concentration »
+  [8] bouton « Ajouter » (ouvert)
+  [9] bouton « Texte » (ouvert)
+  [10] bouton « Map »
+  [11] bouton « Nodes »
+  [12] bouton « Écouter »
+  [13] bouton « Voix »
+  [14] bouton « Aa à empattements » (ouvert)
+  [15] bouton « Aa sans empattements »
+  [16] champ « Titre du plan » (« Nouvelle conversation »)
+FIL (fin) : « Tu travailles tard, Léa. Je suis là. »
+ONGLETS
+  [17] onglet « Paramètres »
+  [18] onglet « Ma bibliothèque »
+  [19] onglet « La Une »
+  [20] onglet « Contexte projet »
+  [21] onglet « Notes »
+  [22] onglet « Plan » (ouvert)
+  [23] onglet « Carte »
+  [24] onglet « Documenter »
+  [25] onglet « Produire »
+  [26] onglet « Illustrer »
+BANDEAU
+  [27] bouton « Crédits : 2 299 / 5 500 »
+  [28] case « Mode clair ou sombre » (ouvert)
+  [29] bouton « Menu utilisateur — compte connecté »
+  [30] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu Local API Privé Public »
+  [31] bouton « Azoth · MAESTRO_A »
+  [32] bouton « Inconnu »
+  [33] case « Modèle local ou API » (ouvert)
+  [34] case « Pseudonymisation »
+AUTRE
+  [35] bouton « Afficher le menu »
+  [36] bouton « Fils et projets »
+  [37] bouton « Outils »

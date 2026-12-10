@@ -1,0 +1,87 @@
+ONGLET : Documenter
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta réponse est prête Écris /discute pour discuter de ta recherche »
+ERREUR : aucune
+FICHE « Précisions »
+  question « Et ensuite ? »
+  [1] choix « Rédiger 2 parties → Plan (recommandé) » (choisi)
+  [2] choix « Rester dans Documenter »
+  [3] bouton « Envoyer » (recommandé)
+SAISIE
+  [4] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [5] bouton « Plus d'actions »
+  [6] bouton « Écouter »
+  [7] bouton « Dicter »
+PAGE
+  [8] bouton « Maximiser : mode concentration »
+  [9] bouton « Écouter »
+  [10] bouton « Voix »
+  [11] bouton « Aa à empattements » (ouvert)
+  [12] bouton « Aa sans empattements »
+  [13] bouton « Objectif »
+  [14] champ « Objectif » (« conseiller des associations de légumes à… »)
+  [15] bouton « Contraintes »
+  [16] champ « Contraintes » (« aucune (l'utilisateur n'a pas imposé de … »)
+  [17] bouton « Hypothèses »
+  [18] champ « Hypothèses » (« il s'agit d'un potager maison, pas d'un … »)
+  [19] bouton « Période : Toute période · Sites : tout le web »
+  [20] bouton « Vérifier » (plus bas, faire défiler)
+  [21] bouton « Vérifier » (plus bas, faire défiler)
+  [22] bouton « Vérifier » (plus bas, faire défiler)
+  [23] bouton « Vérifier » (plus bas, faire défiler)
+  [24] bouton « Approfondir » (plus bas, faire défiler)
+FIL (fin) : « aux côtés de l'oignon (ou du poireau, ou du persil). 9 Précisions Et ensuite ? Et ensuite ? Rédiger 2 parties → Plan (recommandé) Rester dans Documenter Envoyer »
+  [25] bouton « Précisions · répondues » (plus haut, faire défiler)
+  [26] bouton « Éditer » (plus haut, faire défiler)
+  [27] bouton « Annoter » (plus haut, faire défiler)
+  [28] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [29] bouton « Écouter » (plus haut, faire défiler)
+  [30] bouton « Précisions · répondues » (plus haut, faire défiler)
+  [31] bouton « Éditer » (plus haut, faire défiler)
+  [32] bouton « Annoter » (plus haut, faire défiler)
+  [33] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [34] bouton « Écouter » (plus haut, faire défiler)
+  [35] bouton « Précisions · répondues » (plus haut, faire défiler)
+  [36] bouton « Éditer » (plus haut, faire défiler)
+  [37] bouton « Annoter » (plus haut, faire défiler)
+  [38] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [39] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [40] bouton « Écouter » (plus haut, faire défiler)
+  [41] bouton « Éditer » (plus haut, faire défiler)
+  [42] bouton « Annoter » (plus haut, faire défiler)
+  [43] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [44] bouton « Écouter » (plus haut, faire défiler)
+  [45] bouton « Faire de cette réponse un plan »
+  [46] bouton « Copier la réponse (Markdown) »
+  [47] bouton « Écouter »
+  [48] bouton « 9 sources »
+ONGLETS
+  [49] onglet « Paramètres »
+  [50] onglet « Ma bibliothèque »
+  [51] onglet « La Une »
+  [52] onglet « Contexte projet »
+  [53] onglet « Notes »
+  [54] onglet « Plan »
+  [55] onglet « Carte »
+  [56] onglet « Documenter » (ouvert)
+  [57] onglet « Sommaire »
+  [58] onglet « Produire »
+  [59] onglet « Illustrer »
+BANDEAU
+  [60] bouton « Crédits : 2 299 / 5 500 »
+  [61] bouton « Erreurs du carnet de jardin »
+  [62] case « Mode clair ou sombre » (ouvert)
+  [63] bouton « Menu utilisateur — compte connecté »
+  [64] bouton « Aide du mode Documenter »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 966 964 jetons Jetons de cette conversation : entrée, sortie — »
+  [65] bouton « Azoth · MAESTRO_A »
+  [66] bouton « Inconnu »
+  [67] bouton « Web »
+  [68] bouton « 966 964 jetons »
+  [69] case « Modèle local ou API » (ouvert)
+  [70] case « Pseudonymisation »
+AUTRE
+  [71] bouton « Afficher le menu »
+  [72] bouton « Fils et projets »
+  [73] bouton « Outils »

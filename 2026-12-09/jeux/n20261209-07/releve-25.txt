@@ -1,0 +1,49 @@
+ONGLET : Produire
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Écris ici, puis Entrée pour envoyer Choisis un style à droite, puis exporte depuis Outils »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Texte »
+  [7] bouton « Image »
+  [8] bouton « Monter le bloc »
+  [9] bouton « Descendre le bloc »
+  [10] bouton « Monter le paragraphe »
+  [11] bouton « Descendre le paragraphe »
+  [12] lien « Ce que nous faisons ensemble »
+FIL (fin) : « Crée une page de présentation pour mon association de jardiniers : qui nous sommes, nos activités, et comment adhérer. »
+ONGLETS
+  [13] onglet « Paramètres »
+  [14] onglet « Ma bibliothèque »
+  [15] onglet « La Une »
+  [16] onglet « Contexte projet »
+  [17] onglet « Notes »
+  [18] onglet « Plan »
+  [19] onglet « Carte »
+  [20] onglet « Documenter »
+  [21] onglet « Sommaire »
+  [22] onglet « Produire » (ouvert)
+  [23] onglet « Format »
+  [24] onglet « Illustrer »
+BANDEAU
+  [25] bouton « Crédits : 2 299 / 5 500 »
+  [26] bouton « Page de présentation d'association de jardiniers »
+  [27] case « Mode clair ou sombre » (ouvert)
+  [28] bouton « Menu utilisateur — compte connecté »
+  [29] bouton « Aide du mode Produire »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 54 121 jetons Jetons de cette conversation : entrée, sortie — Conver »
+  [30] bouton « Azoth · MAESTRO_A »
+  [31] bouton « Inconnu »
+  [32] bouton « 54 121 jetons »
+  [33] case « Modèle local ou API » (ouvert)
+  [34] case « Pseudonymisation »
+AUTRE
+  [35] bouton « Afficher le menu »
+  [36] bouton « Fils et projets »
+  [37] bouton « Outils »

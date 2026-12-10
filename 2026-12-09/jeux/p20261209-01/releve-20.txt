@@ -1,0 +1,86 @@
+ONGLET : Notes
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « La poignée du haut : les outils de cet onglet Réponds pour affiner ton document »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Titre 2 »
+  [7] bouton « Gras »
+  [8] bouton « Italique »
+  [9] bouton « Souligné »
+  [10] bouton « Aligner à gauche » (ouvert)
+  [11] bouton « Centrer »
+  [12] bouton « Aligner à droite »
+  [13] bouton « Justifier »
+  [14] bouton « Citation »
+  [15] bouton « Lien » (désactivé)
+  [16] bouton « Annuler la frappe »
+  [17] bouton « Rétablir la frappe » (désactivé)
+  [18] bouton « Ajouter une photo »
+  [19] bouton « Source Markdown »
+  [20] bouton « Aa à empattements » (ouvert)
+  [21] bouton « Aa sans empattements »
+  [22] champ « Titre de la note » (« Histoire générale des moulins à eau vill… »)
+  [23] bouton « Enregistrer »
+  [24] bouton « Écouter »
+  [25] bouton « Voix »
+  [26] champ « sans nom » (« Le moulin de Belcastrel a été construit … »)
+FIL (fin) : « je ne peux pas chercher un inventaire local qui traiterait spécifiquement du moulin de Belcastrel. Sources [21] Moulins et manufactures de Lozère · berose.fr 13 »
+  [27] bouton « Éditer » (plus haut, faire défiler)
+  [28] bouton « Annoter » (plus haut, faire défiler)
+  [29] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [30] bouton « Écouter » (plus haut, faire défiler)
+  [31] bouton « Précisions · répondues » (plus haut, faire défiler)
+  [32] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [33] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [34] bouton « Écouter » (plus haut, faire défiler)
+  [35] bouton « Éditer » (plus haut, faire défiler)
+  [36] bouton « Annoter » (plus haut, faire défiler)
+  [37] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [38] bouton « Écouter » (plus haut, faire défiler)
+  [39] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [40] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [41] bouton « Écouter » (plus haut, faire défiler)
+  [42] bouton « 18 sources » (plus haut, faire défiler)
+  [43] lien « berose.fr »
+  [44] bouton « Éditer »
+  [45] bouton « Annoter »
+  [46] bouton « Copier la réponse (Markdown) »
+  [47] bouton « Écouter »
+  [48] bouton « 13 sources »
+ONGLETS
+  [49] onglet « Paramètres »
+  [50] onglet « Ma bibliothèque »
+  [51] onglet « La Une »
+  [52] onglet « Contexte projet »
+  [53] onglet « Notes » (ouvert)
+  [54] onglet « Plan »
+  [55] onglet « Carte »
+  [56] onglet « Documenter »
+  [57] onglet « Produire »
+  [58] onglet « Illustrer »
+BANDEAU
+  [59] bouton « Crédits : 2 299 / 5 500 »
+  [60] bouton « HISTOIRE GÉNÉRALE DES MOULINS À EAU VILLAGEOIS »
+  [61] case « Mode clair ou sombre » (ouvert)
+  [62] bouton « Menu utilisateur — compte connecté »
+  [63] bouton « Aide du mode Notes »
+  [64] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 17 mots | Web | 402 550 jetons Jetons de cette conversation : entrée »
+  [65] bouton « Azoth · MAESTRO_A »
+  [66] bouton « Inconnu »
+  [67] bouton « 17 mots »
+  [68] bouton « Web »
+  [69] bouton « 402 550 jetons »
+  [70] case « Modèle local ou API » (ouvert)
+  [71] case « Pseudonymisation »
+AUTRE
+  [72] bouton « Afficher le menu »
+  [73] bouton « Fils et projets »
+  [74] bouton « Outils »

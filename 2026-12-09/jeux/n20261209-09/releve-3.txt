@@ -1,0 +1,79 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Clique un mot du nuage : ses cartes s'allument Continue, ou édite la réponse »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (« « J'ai programmé la mise en page du post… »)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+  [5] bouton « Envoyer »
+PAGE
+  [6] bouton « Affiche expérience germination haricots » (plus haut, faire défiler)
+  [7] bouton « Garder la Une » (plus haut, faire défiler)
+  [8] bouton « Écouter » (plus haut, faire défiler)
+  [9] bouton « Voix » (plus haut, faire défiler)
+  [10] bouton « Questions ouvertes » (ouvert) (plus haut, faire défiler)
+  [11] bouton « Référence » (ouvert) (plus haut, faire défiler)
+  [12] bouton « Quel ton veux-tu donner à l'affiche » (plus haut, faire défiler)
+  [13] bouton « W fr.wikipedia.org Haricot mungo Le Haricot mungo est une espèce de plantes à fl » (plus haut, faire défiler)
+  [14] bouton « Quel titre pour le poster » (plus haut, faire défiler)
+  [15] bouton « Quel style d'image pour la pousse » (plus haut, faire défiler)
+  [16] bouton « Citations » (ouvert)
+  [17] bouton « « Je veux une affiche sur mon expérience de germination des haricots, avec les t »
+  [18] bouton « « J'ai programmé la mise en page du poster : trois étapes de la germination des  »
+  [19] bouton « Au contexte »
+  [20] bouton « Approfondir en Documenter »
+  [21] bouton « Positions » (ouvert)
+  [22] bouton « Mots » (ouvert)
+  [23] bouton « style scientifique »
+  [24] bouton « expérience »
+  [25] bouton « poster »
+  [26] bouton « style scolaire »
+  [27] bouton « germination des haricots »
+  [28] bouton « style créatif »
+  [29] bouton « jeune pousse »
+  [30] bouton « trois étapes »
+  [31] bouton « titre original »
+  [32] bouton « format »
+  [33] bouton « Sujets annexes » (ouvert) (plus bas, faire défiler)
+  [34] bouton « conditions de germination » (plus bas, faire défiler)
+  [35] bouton « cycle de vie haricot » (plus bas, faire défiler)
+  [36] bouton « expériences scolaires » (plus bas, faire défiler)
+  [37] bouton « illustration botanique » (plus bas, faire défiler)
+  [38] bouton « affiche didactique » (plus bas, faire défiler)
+FIL (fin) : « de la germination des haricots avec une image de jeune pousse. Dis-moi si tu veux ajuster le titre, le ton ou le style de l'image avant de lancer la production. »
+  [39] bouton « Éditer »
+  [40] bouton « Annoter »
+  [41] bouton « Copier la réponse (Markdown) »
+  [42] bouton « Écouter »
+ONGLETS
+  [43] onglet « Paramètres »
+  [44] onglet « Ma bibliothèque »
+  [45] onglet « La Une » (ouvert)
+  [46] onglet « Contexte projet »
+  [47] onglet « Notes »
+  [48] onglet « Plan »
+  [49] onglet « Carte »
+  [50] onglet « Documenter »
+  [51] onglet « Sommaire »
+  [52] onglet « Produire »
+  [53] onglet « Illustrer »
+BANDEAU
+  [54] bouton « Crédits : 2 299 / 5 500 »
+  [55] bouton « Affiche expérience germination haricots »
+  [56] case « Mode clair ou sombre » (ouvert)
+  [57] bouton « Menu utilisateur — compte connecté »
+  [58] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 40 685 jetons Jetons de cette conversation : entrée, sortie —  »
+  [59] bouton « Azoth · MAESTRO_A »
+  [60] bouton « Inconnu »
+  [61] bouton « Web » (ouvert)
+  [62] bouton « 40 685 jetons »
+  [63] case « Modèle local ou API » (ouvert)
+  [64] case « Pseudonymisation »
+AUTRE
+  [65] bouton « Afficher le menu »
+  [66] bouton « Fils et projets »
+  [67] bouton « Outils »

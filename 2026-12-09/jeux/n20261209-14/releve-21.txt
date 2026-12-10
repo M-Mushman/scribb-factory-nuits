@@ -1,0 +1,97 @@
+ONGLET : Produire
+FENÊTRE : Carte
+OCCUPÉ : non
+BULLE DE SAFO : « Choisis un style à droite, puis exporte depuis Outils Choisis un style à droite, puis exporte depuis Outils »
+ERREUR : aucune
+FENÊTRE
+  [1] bouton « Épingler »
+  [2] bouton « Fermer »
+  [3] bouton « Exporter la carte en image »
+  [4] bouton « Ajouter »
+  [5] champ « Titre du plan » (« Carte d'anniversaire de Noé »)
+  [6] bouton « Chercher pour « Couverture » »
+  [7] bouton « Agrandir la carte »
+  [8] bouton « Partie 1 : glisser pour la déplacer »
+  [9] champ « Titre de la partie 1 » (« Couverture »)
+  [10] bouton « Chercher pour « Message » »
+  [11] bouton « Agrandir la carte »
+  [12] bouton « Partie 2 : glisser pour la déplacer »
+  [13] champ « Titre de la partie 2 » (« Message »)
+  [14] bouton « Chercher pour « Signature » »
+  [15] bouton « Agrandir la carte »
+  [16] bouton « Partie 3 : glisser pour la déplacer »
+  [17] champ « Titre de la partie 3 » (« Signature »)
+SAISIE
+  [18] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [19] bouton « Plus d'actions »
+  [20] bouton « Écouter »
+  [21] bouton « Dicter »
+PAGE
+  [22] bouton « Maximiser : mode concentration »
+  [23] bouton « Texte »
+  [24] bouton « Image »
+  [25] bouton « Monter le bloc »
+  [26] bouton « Descendre le bloc »
+  [27] bouton « Monter le paragraphe »
+  [28] bouton « Descendre le paragraphe »
+  [29] bouton « Grille des faces »
+  [30] bouton « Carte d'anniversaire de Noé » (ouvert)
+  [31] bouton « Choisir »
+  [32] bouton « Générer »
+  [33] bouton « Retirer »
+  [34] champ « Légende » (« Carte d'anniversaire de Noé »)
+  [35] champ « Retoucher la face 1 : une phrase » (vide)
+  [36] bouton « Retoucher » (désactivé)
+FIL (fin) : «  « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » « Joyeux dix ans, Noé ! » Modèle d'image : Azoth · image/flux2-klein-4b Générer »
+  [37] bouton « Éditer » (plus haut, faire défiler)
+  [38] bouton « Annoter » (plus haut, faire défiler)
+  [39] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [40] bouton « Écouter » (plus haut, faire défiler)
+  [41] bouton « Éditer » (plus haut, faire défiler)
+  [42] bouton « Annoter » (plus haut, faire défiler)
+  [43] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [44] bouton « Écouter » (plus haut, faire défiler)
+  [45] bouton « Éditer » (plus haut, faire défiler)
+  [46] bouton « Annoter » (plus haut, faire défiler)
+  [47] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [48] bouton « Écouter » (plus haut, faire défiler)
+  [49] bouton « Éditer » (plus haut, faire défiler)
+  [50] bouton « Annoter » (plus haut, faire défiler)
+  [51] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [52] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [53] bouton « Écouter » (plus haut, faire défiler)
+  [54] bouton « Éditer »
+  [55] bouton « Annoter »
+  [56] bouton « Copier la réponse (Markdown) »
+  [57] bouton « Écouter »
+  [58] bouton « Modèle d'image : Azoth · image/flux2-klein-4b » (plus bas, faire défiler)
+  [59] champ « Décrire l'image » (« Illustration de « Carte d'anniversaire d… ») (plus bas, faire défiler)
+  [60] bouton « Générer » (plus bas, faire défiler)
+ONGLETS
+  [61] onglet « Paramètres »
+  [62] onglet « Ma bibliothèque »
+  [63] onglet « La Une »
+  [64] onglet « Contexte projet »
+  [65] onglet « Notes »
+  [66] onglet « Plan »
+  [67] onglet « Carte » (ouvert)
+  [68] onglet « Documenter »
+  [69] onglet « Format »
+  [70] onglet « Produire » (ouvert)
+  [71] onglet « Illustrer »
+BANDEAU
+  [72] bouton « Crédits : 2 299 / 5 500 »
+  [73] bouton « Carte d'anniversaire pour Noé »
+  [74] case « Mode clair ou sombre »
+  [75] bouton « Menu utilisateur — compte connecté »
+  [76] bouton « Aide du mode Produire »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 179 841 jetons Jetons de cette conversation : entrée, sortie — Conve »
+  [77] bouton « Azoth · MAESTRO_A »
+  [78] bouton « Inconnu »
+  [79] bouton « 179 841 jetons »
+  [80] case « Modèle local ou API » (ouvert)
+  [81] case « Pseudonymisation »
+AUTRE
+  [82] bouton « Afficher le menu »
+  [83] bouton « Fils et projets »
+  [84] bouton « Outils »

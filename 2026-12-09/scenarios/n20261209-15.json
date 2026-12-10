@@ -1,0 +1,52 @@
+{
+ "id": "n20261209-15",
+ "graine": 236648897,
+ "intention": "famille-invitation-fete",
+ "texte": "Nous fêtons les 80 ans de Marthe, dimanche 9 juin à midi, salle du Verger : je veux une invitation à distribuer, avec une image de bouquet.",
+ "persona": "distrait",
+ "matiere": "input:aucune",
+ "profil": "habite",
+ "reglages": [
+  "setting:theme=dark",
+  "setting:pseudo=on",
+  "setting:web=on"
+ ],
+ "detours": [
+  "renommer"
+ ],
+ "detour_pas": [
+  51
+ ],
+ "couverture": [
+  "tool:usethis",
+  "tool:plan"
+ ],
+ "jalons": [
+  {
+   "image": {
+    "min": 1
+   }
+  },
+  {
+   "production": {
+    "formats": [
+     "format:flyer",
+     "format:postcard"
+    ]
+   }
+  },
+  {
+   "export": {
+    "ext": "pdf",
+    "pages_min": 1,
+    "images_min": 1
+   }
+  }
+ ],
+ "publics": [],
+ "budgets": {
+  "gestes": 80,
+  "minutes": 15,
+  "credits": 40
+ }
+}

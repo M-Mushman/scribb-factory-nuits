@@ -1,0 +1,60 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Corrige le texte ; SAFO te proposera ProduireCorrige le texte ; SAFO te proposera Produire »
+ERREUR : aucune
+PAGE
+  [1] champ « sans nom » (« L'élan, planter trop vite La saison s'es… ») (plus haut, faire défiler)
+  [2] champ « sans nom » (« Au jaAu jardin partagé de Pierrefade, Lé… ») (plus haut, faire défiler)
+  [3] champ « sans nom » (« Je n’ai pas pu faire de recherche web da… ») (plus haut, faire défiler)
+  [4] bouton « Version précédente » (plus haut, faire défiler)
+  [5] champ « sans nom » (« Plan d’article de blog — Quatre parties … »)
+  [6] bouton « 3 Rédaction » (ouvert)
+  [7] bouton « Réduire : quitter le mode concentration (Échap) »
+  [8] bouton « Version précédente »
+  [9] bouton « Annuler la frappe »
+  [10] bouton « Rétablir la frappe »
+  [11] bouton « Tableau »
+  [12] bouton « Séparateur »
+  [13] bouton « Saut de page »
+  [14] bouton « Diagramme »
+  [15] bouton « Bloc »
+  [16] bouton « Figure »
+  [17] champ « sans nom » (« Demande un plan d'article en quatre part… »)
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 1 052 mots | Web | 1 019 609 jetons Jetons de cette conversation : e »
+  [18] bouton « Azoth · MAESTRO_A »
+  [19] bouton « Inconnu »
+  [20] bouton « 1 052 mots »
+  [21] bouton « Web »
+  [22] bouton « 1 019 609 jetons »
+  [23] case « Modèle local ou API » (ouvert)
+  [24] case « Pseudonymisation »
+AUTRE
+  [25] bouton « Gras »
+  [26] bouton « Italique »
+  [27] bouton « Souligné »
+  [28] bouton « Barré »
+  [29] bouton « Code »
+  [30] bouton « Exposant »
+  [31] bouton « Indice »
+  [32] bouton « Couleur du texte »
+  [33] bouton « Surlignage »
+  [34] bouton « Effacer la mise en forme » (désactivé)
+  [35] bouton « Lien » (désactivé)
+  [36] bouton « Paragraphe » (ouvert)
+  [37] bouton « Titre 1 »
+  [38] bouton « Titre 2 »
+  [39] bouton « Titre 3 »
+  [40] bouton « Titre 4 »
+  [41] bouton « Citation »
+  [42] bouton « Bloc de code »
+  [43] bouton « Liste à puces »
+  [44] bouton « Liste numérotée »
+  [45] bouton « Liste à cocher »
+  [46] bouton « Réduire le retrait »
+  [47] bouton « Augmenter le retrait »
+  [48] bouton « Interligne »
+  [49] bouton « Aligner à gauche » (ouvert)
+  [50] bouton « Centrer »
+  [51] bouton « Aligner à droite »
+  [52] bouton « Justifier »

@@ -1,0 +1,87 @@
+ONGLET : Notes
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Réponds pour affiner ton document Réponds pour affiner ton document »
+ERREUR : aucune
+FICHE « Précisions »
+  question « La complétion de vos phrases, en grisé pendant que vous écrivez, est éteinte sur ce poste. L'allumer »
+  [1] choix « Sur cet ordinateur »
+  [2] choix « En ligne (crédits) »
+  [3] choix « Non merci »
+  [4] bouton « Non »
+  [5] bouton « Confirmer » (désactivé) (recommandé)
+SAISIE
+  [6] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [7] bouton « Plus d'actions »
+  [8] bouton « Écouter »
+  [9] bouton « Dicter »
+PAGE
+  [10] bouton « Maximiser : mode concentration »
+  [11] bouton « Titre 2 »
+  [12] bouton « Gras »
+  [13] bouton « Italique »
+  [14] bouton « Souligné »
+  [15] bouton « Aligner à gauche » (ouvert)
+  [16] bouton « Centrer »
+  [17] bouton « Aligner à droite »
+  [18] bouton « Justifier »
+  [19] bouton « Citation »
+  [20] bouton « Lien » (désactivé)
+  [21] bouton « Annuler la frappe »
+  [22] bouton « Rétablir la frappe » (désactivé)
+  [23] bouton « Ajouter une photo »
+  [24] bouton « Source Markdown »
+  [25] bouton « Aa à empattements » (ouvert)
+  [26] bouton « Aa sans empattements »
+  [27] champ « Titre de la note » (« Histoire générale des moulins à eau vill… »)
+  [28] bouton « Enregistrer »
+  [29] bouton « Écouter »
+  [30] bouton « Voix »
+  [31] champ « sans nom » (« Le moulin de Belcastrel a été construit … »)
+FIL (fin) : « omplétion de vos phrases, en grisé pendant que vous écrivez, est éteinte sur ce poste. L'allumer ? Sur cet ordinateur En ligne (crédits) Non merci Non Confirmer »
+  [32] bouton « Éditer » (plus haut, faire défiler)
+  [33] bouton « Annoter » (plus haut, faire défiler)
+  [34] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [35] bouton « Écouter » (plus haut, faire défiler)
+  [36] bouton « Précisions · répondues » (plus haut, faire défiler)
+  [37] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [38] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [39] bouton « Écouter » (plus haut, faire défiler)
+  [40] bouton « Éditer » (plus haut, faire défiler)
+  [41] bouton « Annoter » (plus haut, faire défiler)
+  [42] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [43] bouton « Écouter » (plus haut, faire défiler)
+  [44] bouton « Faire de cette réponse un plan »
+  [45] bouton « Copier la réponse (Markdown) »
+  [46] bouton « Écouter »
+  [47] bouton « 18 sources »
+ONGLETS
+  [48] onglet « Paramètres »
+  [49] onglet « Ma bibliothèque »
+  [50] onglet « La Une »
+  [51] onglet « Contexte projet »
+  [52] onglet « Notes » (ouvert)
+  [53] onglet « Plan »
+  [54] onglet « Carte »
+  [55] onglet « Documenter »
+  [56] onglet « Produire »
+  [57] onglet « Illustrer »
+BANDEAU
+  [58] bouton « Crédits : 2 299 / 5 500 »
+  [59] bouton « HISTOIRE GÉNÉRALE DES MOULINS À EAU VILLAGEOIS »
+  [60] case « Mode clair ou sombre » (ouvert)
+  [61] bouton « Menu utilisateur — compte connecté »
+  [62] bouton « Aide du mode Notes »
+  [63] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 17 mots | Web | 204 740 jetons Jetons de cette conversation : entrée »
+  [64] bouton « Azoth · MAESTRO_A »
+  [65] bouton « Inconnu »
+  [66] bouton « 17 mots »
+  [67] bouton « Web »
+  [68] bouton « 204 740 jetons »
+  [69] case « Modèle local ou API » (ouvert)
+  [70] case « Pseudonymisation »
+AUTRE
+  [71] bouton « Afficher le menu »
+  [72] bouton « Fils et projets »
+  [73] bouton « Outils »

@@ -1,0 +1,64 @@
+ONGLET : Documenter
+FENÊTRE : aucune
+OCCUPÉ : oui
+BULLE DE SAFO : « Attends la fin, ou ARRÊTER pour couper Attends la fin, ou ARRÊTER pour couper »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (désactivé)
+  [2] bouton « Plus d'actions » (désactivé)
+  [3] bouton « Arrêter »
+PAGE
+  [4] bouton « Maximiser : mode concentration »
+  [5] bouton « Écouter »
+  [6] bouton « Voix »
+  [7] bouton « Aa à empattements » (ouvert)
+  [8] bouton « Aa sans empattements »
+  [9] bouton « Objectif »
+  [10] champ « Objectif » (désactivé)
+  [11] bouton « Contraintes »
+  [12] champ « Contraintes » (désactivé)
+  [13] bouton « Hypothèses »
+  [14] champ « Hypothèses » (désactivé)
+  [15] bouton « Période : Toute période · Sites : tout le web »
+  [16] bouton « Exporter les données » (plus bas, faire défiler)
+  [17] bouton « Copier » (plus bas, faire défiler)
+  [18] bouton « CSV » (plus bas, faire défiler)
+  [19] bouton « Vérifier » (désactivé) (plus bas, faire défiler)
+  [20] bouton « Vérifier » (désactivé) (plus bas, faire défiler)
+  [21] bouton « Vérifier » (désactivé) (plus bas, faire défiler)
+  [22] bouton « Vérifier » (désactivé) (plus bas, faire défiler)
+  [23] bouton « Approfondir » (désactivé) (plus bas, faire défiler)
+FIL (fin) : « ique, qui est évoquée par la source HAL mais peu développée. Je prépare ma réponse… clarifier · fait intention · fait texte · en cours · 5/8 · Réflexion · moyen »
+  [24] bouton « Faire de cette réponse un plan » (désactivé) (plus haut, faire défiler)
+  [25] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [26] bouton « Écouter » (désactivé) (plus haut, faire défiler)
+  [27] bouton « 10 sources » (plus haut, faire défiler)
+ONGLETS
+  [28] onglet « Paramètres » (désactivé)
+  [29] onglet « Ma bibliothèque »
+  [30] onglet « La Une » (désactivé)
+  [31] onglet « Contexte projet »
+  [32] onglet « Notes » (désactivé)
+  [33] onglet « Plan » (désactivé)
+  [34] onglet « Carte »
+  [35] onglet « Documenter » (désactivé)
+  [36] onglet « Sommaire »
+  [37] onglet « Produire » (désactivé)
+  [38] onglet « Illustrer » (désactivé)
+BANDEAU
+  [39] bouton « Crédits : 2 299 / 5 500 »
+  [40] bouton « Comparaison bienfaits jardins partagés en ville »
+  [41] case « Mode clair ou sombre »
+  [42] bouton « Menu utilisateur — compte connecté »
+  [43] bouton « Aide du mode Documenter »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 114 871 jetons Jetons de cette conversation : entrée, sortie — »
+  [44] bouton « Azoth · MAESTRO_A »
+  [45] bouton « Inconnu »
+  [46] bouton « Web »
+  [47] bouton « 114 871 jetons »
+  [48] case « Modèle local ou API » (désactivé)
+  [49] case « Pseudonymisation »
+AUTRE
+  [50] bouton « Afficher le menu »
+  [51] bouton « Fils et projets »
+  [52] bouton « Outils » (désactivé)

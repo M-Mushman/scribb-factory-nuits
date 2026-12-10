@@ -1,0 +1,76 @@
+ONGLET : Notes
+FENÊTRE : Contexte projet
+OCCUPÉ : non
+BULLE DE SAFO : « Seuls Contexte projet et ce que tu coches vont au modèle Réponds pour affiner ton document »
+ERREUR : aucune
+FENÊTRE
+  [1] bouton « Épingler »
+  [2] bouton « Fermer »
+  [3] bouton « QUESTIONS SUR L'EAU URBAINE »
+  [4] bouton « Description »
+  [5] bouton « Joindre un document »
+  [6] bouton « Depuis ma bibliothèque »
+  [7] bouton « Contexte du fil · 6 » (ouvert)
+  [8] bouton « Web · 5 » (plus bas, faire défiler)
+  [9] bouton « But : Identifier trois travaux récents sur les fontaines publiques dans les vill »
+  [10] bouton « Documents · 1 » (plus bas, faire défiler)
+  [11] bouton « Sources · 7 » (ouvert)
+  [12] bouton « M mdpi.com [1] Historic Water Infrastructure as an Urban-Spatial System in the O »
+  [13] case « S+ » (ouvert)
+  [14] bouton « E environment.ec.europa.eu [2] Cities leading the way in water resilience - EU E »
+  [15] case « S+ » (ouvert)
+  [16] bouton « A ajaonline.org [5] A Spatial Network Analysis of Water Distribution from Public » (plus bas, faire défiler)
+  [17] case « S+ » (ouvert) (plus bas, faire défiler)
+  [18] bouton « W waterconnect.fr [3] Mât Source Outdoor Drinking Fountain for Public Spaces The » (plus bas, faire défiler)
+  [19] case « S+ » (ouvert) (plus bas, faire défiler)
+  [20] bouton « R researchgate.net [4] (PDF) Principles of Designing Water Elements in Urban Pub » (plus bas, faire défiler)
+  [21] case « S+ » (ouvert) (plus bas, faire défiler)
+  [22] bouton « [6] Texte de la page entier » (plus bas, faire défiler)
+  [23] bouton « [7] Dossier de recherche entier » (plus bas, faire défiler)
+  [24] bouton « Reprendre la main » (plus bas, faire défiler)
+  [25] bouton « Rendre la main » (plus bas, faire défiler)
+PAGE
+  [26] bouton « Maximiser : mode concentration »
+  [27] bouton « Retour au contexte du fil »
+  [28] bouton « Aa à empattements » (ouvert)
+  [29] bouton « Aa sans empattements »
+FIL (fin) : « ans la note. Je propose d'enrichir ta note en y intégrant les trois sources sur les fontaines publiques. Sources Aucune source n'est citée dans cette réponse. 7 »
+  [30] bouton « Éditer » (plus haut, faire défiler)
+  [31] bouton « Annoter » (plus haut, faire défiler)
+  [32] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [33] bouton « Écouter » (plus haut, faire défiler)
+  [34] bouton « Éditer » (plus haut, faire défiler)
+  [35] bouton « Annoter » (plus haut, faire défiler)
+  [36] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [37] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [38] bouton « Écouter » (plus haut, faire défiler)
+ONGLETS
+  [39] onglet « Paramètres »
+  [40] onglet « Ma bibliothèque »
+  [41] onglet « La Une »
+  [42] onglet « Contexte projet » (ouvert)
+  [43] onglet « Notes » (ouvert)
+  [44] onglet « Plan »
+  [45] onglet « Carte »
+  [46] onglet « Documenter »
+  [47] onglet « Produire »
+  [48] onglet « Illustrer »
+BANDEAU
+  [49] bouton « Crédits : 2 299 / 5 500 »
+  [50] bouton « QUESTIONS SUR L'EAU URBAINE »
+  [51] case « Mode clair ou sombre » (ouvert)
+  [52] bouton « Menu utilisateur — compte connecté »
+  [53] bouton « Aide du mode Notes »
+  [54] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 16 mots | Web | 424 146 jetons Jetons de cette conversation : entrée »
+  [55] bouton « Azoth · MAESTRO_A »
+  [56] bouton « Inconnu »
+  [57] bouton « 16 mots »
+  [58] bouton « Web »
+  [59] bouton « 424 146 jetons »
+  [60] case « Modèle local ou API » (ouvert)
+  [61] case « Pseudonymisation »
+AUTRE
+  [62] bouton « Afficher le menu »
+  [63] bouton « Fils et projets »
+  [64] bouton « Outils »

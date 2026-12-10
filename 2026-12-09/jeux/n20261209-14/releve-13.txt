@@ -1,0 +1,62 @@
+ONGLET : Produire
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ce travail attend un plan validé : je m'arrête. Choisis un style à droite, puis exporte depuis Outils »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Texte »
+  [7] bouton « Image »
+  [8] bouton « Monter le bloc »
+  [9] bouton « Descendre le bloc »
+  [10] bouton « Monter le paragraphe »
+  [11] bouton « Descendre le paragraphe »
+  [12] bouton « Grille des faces »
+  [13] champ « Retoucher la face 1 : une phrase » (vide)
+  [14] bouton « Retoucher » (désactivé)
+FIL (fin) : « e dinosaure joyeux sur fond blanc et insère le message « Joyeux dix ans, Noé ! / Tu es le plus grand, le plus fort, le plus adorable. » dans le pli de la carte. »
+  [15] bouton « Éditer » (plus haut, faire défiler)
+  [16] bouton « Annoter » (plus haut, faire défiler)
+  [17] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [18] bouton « Écouter » (plus haut, faire défiler)
+  [19] bouton « Éditer »
+  [20] bouton « Annoter »
+  [21] bouton « Copier la réponse (Markdown) »
+  [22] bouton « Écouter »
+  [23] bouton « Éditer »
+  [24] bouton « Annoter »
+  [25] bouton « Copier la réponse (Markdown) »
+  [26] bouton « Écouter »
+ONGLETS
+  [27] onglet « Paramètres »
+  [28] onglet « Ma bibliothèque »
+  [29] onglet « La Une »
+  [30] onglet « Contexte projet »
+  [31] onglet « Notes »
+  [32] onglet « Plan »
+  [33] onglet « Carte »
+  [34] onglet « Documenter »
+  [35] onglet « Format »
+  [36] onglet « Produire » (ouvert)
+  [37] onglet « Illustrer »
+BANDEAU
+  [38] bouton « Crédits : 2 299 / 5 500 »
+  [39] bouton « Carte d'anniversaire pour Noé »
+  [40] case « Mode clair ou sombre »
+  [41] bouton « Menu utilisateur — compte connecté »
+  [42] bouton « Aide du mode Produire »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 96 979 jetons Jetons de cette conversation : entrée, sortie — Conver »
+  [43] bouton « Azoth · MAESTRO_A »
+  [44] bouton « Inconnu »
+  [45] bouton « 96 979 jetons »
+  [46] case « Modèle local ou API » (ouvert)
+  [47] case « Pseudonymisation »
+AUTRE
+  [48] bouton « Afficher le menu »
+  [49] bouton « Fils et projets »
+  [50] bouton « Outils »

@@ -1,0 +1,100 @@
+ONGLET : Documenter
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta réponse est prête Ta demande va mieux dans un autre onglet »
+ERREUR : aucune
+FICHE « Précisions »
+  question « On passe dans Plan. On y va ? »
+  [1] choix « Go (recommandé) » (choisi)
+  [2] choix « Rester dans Documenter »
+  [3] bouton « Envoyer » (recommandé)
+SAISIE
+  [4] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [5] bouton « Plus d'actions »
+  [6] bouton « Écouter »
+  [7] bouton « Dicter »
+PAGE
+  [8] bouton « Maximiser : mode concentration »
+  [9] bouton « n° 1 »
+  [10] bouton « n° 2 »
+  [11] bouton « n° 3 » (ouvert)
+  [12] bouton « Écouter »
+  [13] bouton « Voix »
+  [14] bouton « Aa à empattements » (ouvert)
+  [15] bouton « Aa sans empattements »
+  [16] bouton « Objectif »
+  [17] champ « Objectif » (« Recherche web sourcée des conseils de sé… »)
+  [18] bouton « Contraintes »
+  [19] champ « Contraintes » (« Deux conseils distincts, chacun appuyé s… »)
+  [20] bouton « Hypothèses »
+  [21] champ « Hypothèses » (« Aucun lieu, aucune période ni aucun form… »)
+  [22] bouton « Période : Toute période · Sites : tout le web »
+  [23] bouton « Exporter les données » (plus bas, faire défiler)
+  [24] bouton « Copier » (plus bas, faire défiler)
+  [25] bouton « CSV » (plus bas, faire défiler)
+  [26] bouton « Vérifier » (plus bas, faire défiler)
+  [27] bouton « Vérifier » (plus bas, faire défiler)
+  [28] bouton « Vérifier » (plus bas, faire défiler)
+  [29] bouton « Vérifier » (plus bas, faire défiler)
+  [30] bouton « Approfondir » (plus bas, faire défiler)
+FIL (fin) : « ez que je construites les quatre étapes. 6 Précisions On passe dans Plan. On y va ? On passe dans Plan. On y va ? Go (recommandé) Rester dans Documenter Envoyer »
+  [31] bouton « Éditer » (plus haut, faire défiler)
+  [32] bouton « Annoter » (plus haut, faire défiler)
+  [33] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [34] bouton « Écouter » (plus haut, faire défiler)
+  [35] bouton « Éditer » (plus haut, faire défiler)
+  [36] bouton « Annoter » (plus haut, faire défiler)
+  [37] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [38] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [39] bouton « Écouter » (plus haut, faire défiler)
+  [40] bouton « 1 source » (plus haut, faire défiler)
+  [41] bouton « Éditer » (plus haut, faire défiler)
+  [42] bouton « Annoter » (plus haut, faire défiler)
+  [43] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [44] bouton « Écouter » (plus haut, faire défiler)
+  [45] bouton « 1 source » (plus haut, faire défiler)
+  [46] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [47] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [48] bouton « Écouter » (plus haut, faire défiler)
+  [49] bouton « 18 sources » (plus haut, faire défiler)
+  [50] bouton « Éditer » (plus haut, faire défiler)
+  [51] bouton « Annoter » (plus haut, faire défiler)
+  [52] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [53] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [54] bouton « Écouter » (plus haut, faire défiler)
+  [55] bouton « 10 sources » (plus haut, faire défiler)
+  [56] bouton « Éditer »
+  [57] bouton « Annoter »
+  [58] bouton « Copier la réponse (Markdown) »
+  [59] bouton « Écouter »
+  [60] bouton « 6 sources »
+ONGLETS
+  [61] onglet « Paramètres »
+  [62] onglet « Ma bibliothèque »
+  [63] onglet « La Une »
+  [64] onglet « Contexte projet »
+  [65] onglet « Notes »
+  [66] onglet « Plan »
+  [67] onglet « Carte »
+  [68] onglet « Documenter » (ouvert)
+  [69] onglet « Sommaire »
+  [70] onglet « Produire »
+  [71] onglet « Illustrer »
+BANDEAU
+  [72] bouton « Crédits : 2 299 / 5 500 »
+  [73] bouton « GUIDE DE RANDONNÉE POUR DÉBUTANTS »
+  [74] case « Mode clair ou sombre »
+  [75] bouton « Menu utilisateur — compte connecté »
+  [76] bouton « Aide du mode Documenter »
+  [77] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 430 749 jetons Jetons de cette conversation : entrée, sortie — »
+  [78] bouton « Azoth · MAESTRO_A »
+  [79] bouton « Inconnu »
+  [80] bouton « Web »
+  [81] bouton « 430 749 jetons »
+  [82] case « Modèle local ou API » (ouvert)
+  [83] case « Pseudonymisation »
+AUTRE
+  [84] bouton « Afficher le menu »
+  [85] bouton « Fils et projets »
+  [86] bouton « Outils »

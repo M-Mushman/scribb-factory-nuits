@@ -1,0 +1,65 @@
+ONGLET : Produire
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Dis le sujet et le ton, puis PRODUIRE Dis le sujet et le ton, puis PRODUIRE »
+ERREUR : aucune
+FICHE « Production »
+  question « Sujet »
+  [1] champ « Sujet » (« Vignette YouTube potage en carrés — Le s… »)
+  question « Source »
+  [2] choix « Ce fil (recommandé) » (choisi)
+  [3] choix « La Bibliothèque »
+  [4] choix « Une consigne seulement »
+  question « Ton »
+  [5] choix « Professionnel (recommandé) » (choisi)
+  [6] choix « Pédagogique »
+  [7] choix « Enthousiaste »
+  [8] choix « Sobre »
+  question « Images »
+  [9] choix « Générer les images · coût lu après la première image (recommandé) » (choisi) (plus bas, faire défiler)
+  [10] choix « Sans images » (plus bas, faire défiler)
+  [11] bouton « Annuler » (plus bas, faire défiler)
+  [12] bouton « Passer » (plus bas, faire défiler)
+  [13] bouton « PRODUIRE » (recommandé) (plus bas, faire défiler)
+SAISIE
+  [14] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (« Créer la vignette YouTube « Mon premier … »)
+  [15] bouton « Plus d'actions »
+  [16] bouton « Écouter »
+  [17] bouton « Dicter »
+  [18] bouton « Envoyer »
+PAGE
+  [19] bouton « Maximiser : mode concentration »
+FIL (fin) : «  (recommandé) Pédagogique Enthousiaste Sobre Images Images Générer les images · coût lu après la première image (recommandé) Sans images Annuler Passer PRODUIRE »
+  [20] bouton « Éditer » (plus haut, faire défiler)
+  [21] bouton « Annoter » (plus haut, faire défiler)
+  [22] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [23] bouton « Écouter » (plus haut, faire défiler)
+  [24] bouton « Copier l'image » (plus haut, faire défiler)
+ONGLETS
+  [25] onglet « Paramètres »
+  [26] onglet « Ma bibliothèque »
+  [27] onglet « La Une »
+  [28] onglet « Contexte projet »
+  [29] onglet « Notes »
+  [30] onglet « Plan »
+  [31] onglet « Carte »
+  [32] onglet « Documenter »
+  [33] onglet « Format »
+  [34] onglet « Produire » (ouvert)
+  [35] onglet « Illustrer »
+BANDEAU
+  [36] bouton « Crédits : 2 299 / 5 500 »
+  [37] bouton « Vignette YouTube potage en carrés »
+  [38] case « Mode clair ou sombre »
+  [39] bouton « Menu utilisateur — compte connecté »
+  [40] bouton « Aide du mode Produire »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 38 161 jetons Jetons de cette conversation : entrée, sortie — Conver »
+  [41] bouton « Azoth · MAESTRO_A »
+  [42] bouton « Inconnu »
+  [43] bouton « 38 161 jetons »
+  [44] case « Modèle local ou API » (ouvert)
+  [45] case « Pseudonymisation »
+AUTRE
+  [46] bouton « Afficher le menu »
+  [47] bouton « Fils et projets »
+  [48] bouton « Outils »

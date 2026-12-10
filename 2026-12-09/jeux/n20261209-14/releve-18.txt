@@ -1,0 +1,84 @@
+ONGLET : Produire
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Choisis un style à droite, puis exporte depuis Outils Choisis un style à droite, puis exporte depuis Outils »
+ERREUR : aucune
+FICHE « Précisions »
+  question « Choisir le format »
+  [1] choix « PDF (recommandé) » (choisi)
+  [2] choix « PDF imprimeur »
+  [3] choix « PNG »
+  [4] choix « JPEG »
+  [5] bouton « Annuler »
+  [6] bouton « Passer »
+  [7] bouton « Envoyer » (recommandé)
+SAISIE
+  [8] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [9] bouton « Plus d'actions »
+  [10] bouton « Écouter »
+  [11] bouton « Dicter »
+PAGE
+  [12] bouton « Maximiser : mode concentration »
+  [13] bouton « Texte »
+  [14] bouton « Image »
+  [15] bouton « Monter le bloc »
+  [16] bouton « Descendre le bloc »
+  [17] bouton « Monter le paragraphe »
+  [18] bouton « Descendre le paragraphe »
+  [19] bouton « Grille des faces »
+  [20] champ « Retoucher la face 1 : une phrase » (vide)
+  [21] bouton « Retoucher » (désactivé)
+FIL (fin) : « ée pour saut de ligne) » « Joyeux dix ans, Noé ! » Précisions Choisir le format Choisir le format PDF (recommandé) PDF imprimeur PNG JPEG Annuler Passer Envoyer »
+  [22] bouton « Éditer » (plus haut, faire défiler)
+  [23] bouton « Annoter » (plus haut, faire défiler)
+  [24] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [25] bouton « Écouter » (plus haut, faire défiler)
+  [26] bouton « Éditer » (plus haut, faire défiler)
+  [27] bouton « Annoter » (plus haut, faire défiler)
+  [28] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [29] bouton « Écouter » (plus haut, faire défiler)
+  [30] bouton « Éditer » (plus haut, faire défiler)
+  [31] bouton « Annoter » (plus haut, faire défiler)
+  [32] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [33] bouton « Écouter » (plus haut, faire défiler)
+  [34] bouton « Éditer » (plus haut, faire défiler)
+  [35] bouton « Annoter » (plus haut, faire défiler)
+  [36] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [37] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [38] bouton « Écouter » (plus haut, faire défiler)
+  [39] bouton « Éditer » (plus haut, faire défiler)
+  [40] bouton « Annoter » (plus haut, faire défiler)
+  [41] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [42] bouton « Écouter » (plus haut, faire défiler)
+  [43] bouton « Éditer »
+  [44] bouton « Annoter »
+  [45] bouton « Copier la réponse (Markdown) »
+  [46] bouton « Écouter »
+ONGLETS
+  [47] onglet « Paramètres »
+  [48] onglet « Ma bibliothèque »
+  [49] onglet « La Une »
+  [50] onglet « Contexte projet »
+  [51] onglet « Notes »
+  [52] onglet « Plan »
+  [53] onglet « Carte »
+  [54] onglet « Documenter »
+  [55] onglet « Format »
+  [56] onglet « Produire » (ouvert)
+  [57] onglet « Illustrer »
+BANDEAU
+  [58] bouton « Crédits : 2 299 / 5 500 »
+  [59] bouton « Carte d'anniversaire pour Noé »
+  [60] case « Mode clair ou sombre »
+  [61] bouton « Menu utilisateur — compte connecté »
+  [62] bouton « Aide du mode Produire »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 179 841 jetons Jetons de cette conversation : entrée, sortie — Conve »
+  [63] bouton « Azoth · MAESTRO_A »
+  [64] bouton « Inconnu »
+  [65] bouton « 179 841 jetons »
+  [66] case « Modèle local ou API » (ouvert)
+  [67] case « Pseudonymisation »
+AUTRE
+  [68] bouton « Afficher le menu »
+  [69] bouton « Fils et projets »
+  [70] bouton « Outils »

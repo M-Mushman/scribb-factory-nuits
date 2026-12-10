@@ -1,0 +1,74 @@
+ONGLET : Documenter
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Écris /discute pour discuter de ta recherche Écris /discute pour discuter de ta recherche »
+ERREUR : aucune
+FICHE « Précisions »
+  question « Quelle piste approfondir ? — plusieurs choix »
+  [1] case « « "jardins partagés" "santé mentale" "études" "urbanisme" "revue" » : vérifier s » (ouvert)
+  [2] case « « "jardins partagés" "biodiversité" "services écosystémiques" "ville" "étude" »  »
+  [3] case « « "cohésion sociale" "jardins partagés" "territoire" "méthodologie" "2014" » : c »
+  [4] case « « "jardin partagé" "santé" "méta-analyse" "urban adult" » : chercher une méta-an » (plus bas, faire défiler)
+  [5] case « « "jardins partagés" "coûts" "bénéfices" "urbanisme" "analyse coût-bénéfice" » : » (plus bas, faire défiler)
+  [6] bouton « Passer » (plus bas, faire défiler)
+  [7] bouton « Envoyer » (recommandé) (plus bas, faire défiler)
+SAISIE
+  [8] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [9] bouton « Plus d'actions »
+  [10] bouton « Écouter »
+  [11] bouton « Dicter »
+PAGE
+  [12] bouton « Maximiser : mode concentration »
+  [13] bouton « Écouter »
+  [14] bouton « Voix »
+  [15] bouton « Aa à empattements » (ouvert)
+  [16] bouton « Aa sans empattements »
+  [17] bouton « Objectif »
+  [18] champ « Objectif » (« comparer ce que disent trois sources dif… »)
+  [19] bouton « Contraintes »
+  [20] champ « Contraintes » (« exporter plus tard en PDF (le tableau do… »)
+  [21] bouton « Hypothèses »
+  [22] champ « Hypothèses » (« trois sources de type scientifique ou in… »)
+  [23] bouton « Période : Toute période · Sites : tout le web »
+  [24] bouton « Exporter les données » (plus bas, faire défiler)
+  [25] bouton « Copier » (plus bas, faire défiler)
+  [26] bouton « CSV » (plus bas, faire défiler)
+  [27] bouton « Vérifier » (plus bas, faire défiler)
+  [28] bouton « Vérifier » (plus bas, faire défiler)
+  [29] bouton « Vérifier » (plus bas, faire défiler)
+  [30] bouton « Vérifier » (plus bas, faire défiler)
+  [31] bouton « Approfondir » (plus bas, faire défiler)
+FIL (fin) : « ts" "bénéfices" "urbanisme" "analyse coût-bénéfice" » : compléter la dimension économique, qui est évoquée par la source HAL mais peu développée. Passer Envoyer »
+  [32] bouton « Faire de cette réponse un plan »
+  [33] bouton « Copier la réponse (Markdown) »
+  [34] bouton « Écouter »
+  [35] bouton « 10 sources »
+ONGLETS
+  [36] onglet « Paramètres »
+  [37] onglet « Ma bibliothèque »
+  [38] onglet « La Une »
+  [39] onglet « Contexte projet »
+  [40] onglet « Notes »
+  [41] onglet « Plan »
+  [42] onglet « Carte »
+  [43] onglet « Documenter » (ouvert)
+  [44] onglet « Sommaire »
+  [45] onglet « Produire »
+  [46] onglet « Illustrer »
+BANDEAU
+  [47] bouton « Crédits : 2 299 / 5 500 »
+  [48] bouton « Je veux comparer ce que disent trois sou… »
+  [49] case « Mode clair ou sombre »
+  [50] bouton « Menu utilisateur — compte connecté »
+  [51] bouton « Aide du mode Documenter »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 114 871 jetons Jetons de cette conversation : entrée, sortie — »
+  [52] bouton « Azoth · MAESTRO_A »
+  [53] bouton « Inconnu »
+  [54] bouton « Web »
+  [55] bouton « 114 871 jetons »
+  [56] case « Modèle local ou API » (ouvert)
+  [57] case « Pseudonymisation »
+AUTRE
+  [58] bouton « Afficher le menu »
+  [59] bouton « Fils et projets »
+  [60] bouton « Outils »

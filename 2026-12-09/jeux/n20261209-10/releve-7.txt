@@ -1,0 +1,56 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Continue, ou édite la réponse Continue, ou édite la réponse »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Revenir à la Une »
+  [7] bouton « Aa à empattements » (ouvert)
+  [8] bouton « Aa sans empattements »
+FIL (fin) : « ue source. La recherche web est actuellement indisponible (panne passagère du service), je ne peux donc pas te rendre quatre sources vérifiées avec leurs liens. »
+  [9] bouton « Revenir à la Une » (ouvert)
+  [10] bouton « Éditer »
+  [11] bouton « Annoter »
+  [12] bouton « Faire de cette réponse un plan »
+  [13] bouton « Copier la réponse (Markdown) »
+  [14] bouton « Écouter »
+  [15] bouton « Éditer » (plus bas, faire défiler)
+  [16] bouton « Annoter » (plus bas, faire défiler)
+  [17] bouton « Copier la réponse (Markdown) » (plus bas, faire défiler)
+  [18] bouton « Écouter » (plus bas, faire défiler)
+ONGLETS
+  [19] onglet « Paramètres »
+  [20] onglet « Ma bibliothèque »
+  [21] onglet « La Une » (ouvert)
+  [22] onglet « Contexte projet »
+  [23] onglet « Notes »
+  [24] onglet « Plan »
+  [25] onglet « Carte »
+  [26] onglet « Documenter »
+  [27] onglet « Sommaire »
+  [28] onglet « Produire »
+  [29] onglet « Illustrer »
+BANDEAU
+  [30] bouton « Crédits : 2 299 / 5 500 »
+  [31] bouton « TOITS VÉGÉTALISÉS EN VILLE »
+  [32] case « Mode clair ou sombre »
+  [33] bouton « Menu utilisateur — compte connecté »
+  [34] bouton « Aide du mode La Une »
+  [35] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 85 064 jetons Jetons de cette conversation : entrée, sortie —  »
+  [36] bouton « Azoth · MAESTRO_A »
+  [37] bouton « Inconnu »
+  [38] bouton « Web » (ouvert)
+  [39] bouton « 85 064 jetons »
+  [40] case « Modèle local ou API » (ouvert)
+  [41] case « Pseudonymisation »
+AUTRE
+  [42] bouton « Afficher le menu »
+  [43] bouton « Fils et projets »
+  [44] bouton « Outils »

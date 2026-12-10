@@ -1,0 +1,66 @@
+ONGLET : Illustrer
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Écris /produis pour mettre ton image en page Écris /produis pour mettre ton image en page »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (« Crée un carrousel Instagram de cinq imag… »)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+  [5] bouton « Envoyer »
+PAGE
+  [6] bouton « Image seule » (ouvert) (plus haut, faire défiler)
+  [7] bouton « Images du document » (plus haut, faire défiler)
+  [8] bouton « Aa à empattements » (ouvert) (plus haut, faire défiler)
+  [9] bouton « Aa sans empattements » (plus haut, faire défiler)
+  [10] bouton « Maximiser : mode concentration »
+  [11] bouton « Ouvrir une image »
+  [12] bouton « ImgSampler : un style tiré d'une image »
+  [13] bouton « Zone »
+  [14] bouton « Pinceau »
+  [15] bouton « Gomme » (désactivé)
+  [16] bouton « Variante »
+  [17] bouton « Agrandir ×4 »
+  [18] bouton « Vectoriser en SVG »
+  [19] bouton « Exporter l'image »
+  [20] bouton « Chercher une image libre de droits »
+  [21] bouton « Annuler la frappe » (désactivé)
+  [22] bouton « Rétablir la frappe » (désactivé)
+  [23] champ « Consigne » (« Crée un carrousel Instagram de cinq imag… ») (plus bas, faire défiler)
+  [24] bouton « Générer » (plus bas, faire défiler)
+  [25] bouton « Enregistré » (ouvert) (plus bas, faire défiler)
+FIL (fin) : « es : les étapes pour démarrer son compost, une étape par image. Rendu photographique hyperréaliste, matières physiquement crédibles, microtextures fidèles de ch »
+  [26] bouton « Éditer »
+  [27] bouton « Annoter »
+  [28] bouton « Copier la réponse (Markdown) »
+  [29] bouton « Écouter »
+  [30] bouton « Copier l'image »
+ONGLETS
+  [31] onglet « Paramètres »
+  [32] onglet « Ma bibliothèque »
+  [33] onglet « La Une »
+  [34] onglet « Contexte projet »
+  [35] onglet « Notes »
+  [36] onglet « Plan »
+  [37] onglet « Carte »
+  [38] onglet « Documenter »
+  [39] onglet « Style d'image »
+  [40] onglet « Produire »
+  [41] onglet « Illustrer » (ouvert)
+BANDEAU
+  [42] bouton « Crédits : 2 299 / 5 500 »
+  [43] bouton « Carrousel compost Instagram cinq images »
+  [44] case « Mode clair ou sombre » (ouvert)
+  [45] bouton « Menu utilisateur — compte connecté »
+  [46] bouton « Aide du mode Illustrer »
+PIED : « Azoth · image/flux2-klein-4b Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 41 145 jetons Jetons de cette conversation : entrée, sort »
+  [47] bouton « Azoth · image/flux2-klein-4b »
+  [48] bouton « Inconnu »
+  [49] bouton « 41 145 jetons »
+  [50] case « Modèle local ou API » (ouvert)
+  [51] case « Pseudonymisation »
+AUTRE
+  [52] bouton « Afficher le menu »
+  [53] bouton « Fils et projets »
+  [54] bouton « Outils »

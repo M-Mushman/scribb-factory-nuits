@@ -1,0 +1,25 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Continue, ou édite la réponse Continue, ou édite la réponse »
+ERREUR : aucune
+PAGE
+  [1] bouton « Images du sujet » (ouvert) (plus bas, faire défiler)
+  [2] bouton « Sujets annexes » (ouvert) (plus bas, faire défiler)
+  [3] bouton « modèle d'invitation » (plus bas, faire défiler)
+  [4] bouton « bouquet de fleurs » (plus bas, faire défiler)
+  [5] bouton « salle du Verger » (plus bas, faire défiler)
+  [6] bouton « célébration anniversaire » (plus bas, faire défiler)
+  [7] bouton « Positions » (ouvert) (plus bas, faire défiler)
+  [8] bouton « Texte simple » (plus bas, faire défiler)
+  [9] bouton « Texte chaleureux » (plus bas, faire défiler)
+  [10] bouton « Avec illustration » (plus bas, faire défiler)
+  [11] bouton « À imprimer » (plus bas, faire défiler)
+FIL (fin) : « te l'affection de la famille et des amis. Venez partager un moment de joie. » Je vous propose de passer dans l'onglet Illustrer pour générer l'image du bouquet. »
+  [12] bouton « Éditer » (plus haut, faire défiler)
+  [13] bouton « Annoter » (plus haut, faire défiler)
+  [14] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 49 407 jetons Jetons de cette conversation : entrée, sortie —  »
+AUTRE
+  [15] bouton « Se connecter pour créer des images »
+  [16] bouton « Annuler »

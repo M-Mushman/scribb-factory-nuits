@@ -1,0 +1,15 @@
+ONGLET : Produire
+FENÊTRE : aucune
+OCCUPÉ : oui
+BULLE DE SAFO : « Python : télécharge-le pour calculer, ou plus tard Python : télécharge-le pour calculer, ou plus tard »
+ERREUR : aucune
+FIL (fin) : « out/vignette-potage-en-carrés.png", bbox_inches="tight", facecolor="none", pad_inches=0) print("Vignette enregistrée : /work/out/vignette-potage-en-carrés.png") »
+  [1] bouton « Éditer » (plus haut, faire défiler)
+  [2] bouton « Annoter » (plus haut, faire défiler)
+  [3] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [4] bouton « Écouter » (plus haut, faire défiler)
+  [5] bouton « Copier l'image » (plus haut, faire défiler)
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 118 573 jetons Jetons de cette conversation : entrée, sortie — Conve »
+AUTRE
+  [6] bouton « Plus tard »
+  [7] bouton « Python · 66 Mo »

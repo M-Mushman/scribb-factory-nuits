@@ -1,0 +1,28 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « La poignée du haut : les outils de cet onglet Continue, ou édite la réponse »
+ERREUR : aucune
+PAGE
+  [1] bouton « Invitation pour les quatre-vingts ans de Marthe » (plus haut, faire défiler)
+  [2] bouton « Garder la Une » (plus haut, faire défiler)
+  [3] bouton « Écouter » (désactivé) (plus haut, faire défiler)
+  [4] bouton « Questions ouvertes » (ouvert) (plus haut, faire défiler)
+  [5] bouton « Référence » (ouvert) (plus haut, faire défiler)
+  [6] bouton « Voulez-vous un texte plus chaleureux ou plus formel ? » (plus haut, faire défiler)
+  [7] bouton « W fr.wikipedia.org Dimanche Le dimanche est le jour de la semaine privilégié pou » (plus haut, faire défiler)
+  [8] bouton « Puis-je générer l'image de bouquet directement ? » (plus haut, faire défiler)
+  [9] bouton « Faut-il ajouter une mention de gift ou de participation ? » (plus haut, faire défiler)
+  [10] bouton « Citations » (ouvert) (plus haut, faire défiler)
+  [11] bouton « « Venez célébrer les 80 ans de Marthe ! » assistant » (plus haut, faire défiler)
+  [12] bouton « « Venez partager un moment de joie. » utilisateur » (plus haut, faire défiler)
+  [13] bouton « Au contexte » (plus haut, faire défiler)
+  [14] bouton « Approfondir en Documenter » (plus haut, faire défiler)
+FIL (fin) : « te l'affection de la famille et des amis. Venez partager un moment de joie. » Je vous propose de passer dans l'onglet Illustrer pour générer l'image du bouquet. »
+  [15] bouton « Éditer » (plus haut, faire défiler)
+  [16] bouton « Annoter » (plus haut, faire défiler)
+  [17] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 49 407 jetons Jetons de cette conversation : entrée, sortie —  »
+AUTRE
+  [18] bouton « Continuer dans votre navigateur… » (désactivé)
+  [19] bouton « Annuler »

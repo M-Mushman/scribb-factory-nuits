@@ -1,0 +1,310 @@
+{
+ "id": "n20261209-10",
+ "intention": "recherche-etat-des-lieux",
+ "persona": "methodique",
+ "meneur": "azoth",
+ "modele": "MAESTRO_A",
+ "abouti": false,
+ "fin": "temps",
+ "gestes": 20,
+ "invalides": 1,
+ "credits_depenses": 0,
+ "jalons_atteints": 1,
+ "jalons_total": 3,
+ "restants": [
+  {
+   "sources": {
+    "min": 4
+   }
+  },
+  {
+   "redaction": {
+    "parties_min": 4
+   }
+  }
+ ],
+ "detours": {
+  "annonces": [],
+  "joues": []
+ },
+ "duree_s": 930,
+ "duree_sans_blocage_s": 830,
+ "signaux": [
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "«  » et « Titre 2 »",
+   "pas": 2
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "«  » et « Gras »",
+   "pas": 2
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "«  » et « Italique »",
+   "pas": 2
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "«  » et « Souligné »",
+   "pas": 2
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "«  » et « Aligner à gauche »",
+   "pas": 2
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "«  » et « Centrer »",
+   "pas": 2
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "«  » et « Aligner à droite »",
+   "pas": 2
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "«  » et « Justifier »",
+   "pas": 2
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "«  » et « Citation »",
+   "pas": 2
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "«  » et « Lien »",
+   "pas": 2
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "«  » et « Annuler la frappe »",
+   "pas": 2
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "«  » et « Rétablir la frappe »",
+   "pas": 2
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "«  » et « Ajouter une photo »",
+   "pas": 2
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "«  » et « Source Markdown »",
+   "pas": 2
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "«  » et « Titre 2 »",
+   "pas": 3
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "«  » et « Gras »",
+   "pas": 3
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "«  » et « Italique »",
+   "pas": 3
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "«  » et « Souligné »",
+   "pas": 3
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "«  » et « Aligner à gauche »",
+   "pas": 3
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "«  » et « Centrer »",
+   "pas": 3
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "«  » et « Aligner à droite »",
+   "pas": 3
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "«  » et « Justifier »",
+   "pas": 3
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "«  » et « Citation »",
+   "pas": 3
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "«  » et « Lien »",
+   "pas": 3
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "«  » et « Annuler la frappe »",
+   "pas": 3
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "«  » et « Rétablir la frappe »",
+   "pas": 3
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "«  » et « Ajouter une photo »",
+   "pas": 3
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "«  » et « Source Markdown »",
+   "pas": 3
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "«  » et « Titre 2 »",
+   "pas": 10
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "«  » et « Gras »",
+   "pas": 10
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "«  » et « Italique »",
+   "pas": 10
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "«  » et « Souligné »",
+   "pas": 10
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "«  » et « Aligner à gauche »",
+   "pas": 10
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "«  » et « Centrer »",
+   "pas": 10
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "«  » et « Aligner à droite »",
+   "pas": 10
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "«  » et « Justifier »",
+   "pas": 10
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "«  » et « Citation »",
+   "pas": 10
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "«  » et « Lien »",
+   "pas": 10
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "«  » et « Annuler la frappe »",
+   "pas": 10
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "«  » et « Rétablir la frappe »",
+   "pas": 10
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "«  » et « Ajouter une photo »",
+   "pas": 10
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "«  » et « Source Markdown »",
+   "pas": 10
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 19
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 20
+  },
+  {
+   "detecteur": "livrable_manquant",
+   "gravite": "bloquant",
+   "detail": "{\"sources\":{\"min\":4}}",
+   "pas": 20
+  },
+  {
+   "detecteur": "livrable_manquant",
+   "gravite": "bloquant",
+   "detail": "{\"redaction\":{\"parties_min\":4}}",
+   "pas": 20
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Corrige le texte ; SAFO te proposera Produire Corrige le texte ; SAFO te proposera Produire »
+ERREUR : aucune
+FICHE « Précisions »
+  question « Choisir le format »
+  [1] choix « PDF (recommandé) » (choisi)
+  [2] choix « PDF imprimeur »
+  [3] choix « Word »
+  [4] choix « OpenDocument »
+  [5] choix « Markdown »
+  [6] choix « PNG »
+  [7] choix « JPEG »
+  [8] bouton « Annuler »
+  [9] bouton « Passer »
+  [10] bouton « Envoyer » (recommandé)
+PAGE
+  [11] bouton « 3 Rédaction » (ouvert)
+  [12] bouton « Maximiser : mode concentration »
+  [13] champ « sans nom » (« Page de présentation de l'association de… »)
+  [14] champ « sans nom » (« Qui nous sommes Les Jardins du Tilleul e… »)
+  [15] champ « sans nom » (« Nos activités Notre atelier de semis et … ») (plus bas, faire défiler)
+  [16] champ « sans nom » (« Comment adhérer L'adhésion est ouverte à… ») (plus bas, faire défiler)
+ONGLETS
+  [17] onglet « Paramètres »
+  [18] onglet « Ma bibliothèque »
+  [19] onglet « La Une »
+  [20] onglet « Contexte projet »
+  [21] onglet « Notes »
+  [22] onglet « Plan » (ouvert)
+  [23] onglet « Carte »
+  [24] onglet « Documenter »
+  [25] onglet « Sommaire »
+  [26] onglet « Produire »
+  [27] onglet « Illustrer »
+BANDEAU
+  [28] bouton « Crédits : 2 299 / 5 500 »
+  [29] bouton « Page de présentation association jardiniers »
+  [30] case « Mode clair ou sombre » (ouvert)
+  [31] bouton « Menu utilisateur — compte connecté »
+  [32] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 340 mots | 129 795 jetons Jetons de cette conversation : entrée, sor »
+  [33] bouton « Azoth · MAESTRO_A »
+  [34] bouton « Inconnu »
+  [35] bouton « 340 mots »
+  [36] bouton « 129 795 jetons »
+  [37] case « Modèle local ou API » (ouvert)
+  [38] case « Pseudonymisation »
+AUTRE
+  [39] bouton « Afficher le menu »
+  [40] bouton « Fils et projets »
+  [41] bouton « Outils »
+  [42] bouton « Fermer »
+  [43] champ « Demander au modèle » (vide)
+  [44] bouton « Plus d'actions »
+  [45] bouton « Écouter »
+  [46] bouton « Envoyer » (désactivé)

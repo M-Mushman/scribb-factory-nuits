@@ -1,0 +1,77 @@
+ONGLET : Notes
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Réponds pour affiner ton document Réponds pour affiner ton document »
+ERREUR : aucune
+FICHE « Précisions »
+  question « La complétion de vos phrases, en grisé pendant que vous écrivez, est éteinte sur ce poste. L'allumer »
+  [1] choix « Sur cet ordinateur »
+  [2] choix « En ligne (crédits) »
+  [3] choix « Non merci »
+  [4] bouton « Non »
+  [5] bouton « Confirmer » (désactivé) (recommandé)
+SAISIE
+  [6] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [7] bouton « Plus d'actions »
+  [8] bouton « Écouter »
+  [9] bouton « Dicter »
+PAGE
+  [10] bouton « Aa à empattements » (ouvert) (plus haut, faire défiler)
+  [11] bouton « Aa sans empattements » (plus haut, faire défiler)
+  [12] champ « Titre de la note » (« Je veux savoir où en sont les toits végé… ») (plus haut, faire défiler)
+  [13] bouton « Enregistrer » (plus haut, faire défiler)
+  [14] bouton « Écouter » (plus haut, faire défiler)
+  [15] bouton « Voix » (plus haut, faire défiler)
+  [16] champ « sans nom » (« La recherche web est en panne actuelleme… »)
+  [17] bouton « Maximiser : mode concentration »
+  [18] bouton « Titre 2 »
+  [19] bouton « Gras »
+  [20] bouton « Italique »
+  [21] bouton « Souligné »
+  [22] bouton « Aligner à gauche » (ouvert)
+  [23] bouton « Centrer »
+  [24] bouton « Aligner à droite »
+  [25] bouton « Justifier »
+  [26] bouton « Citation »
+  [27] bouton « Lien » (désactivé)
+  [28] bouton « Annuler la frappe » (désactivé)
+  [29] bouton « Rétablir la frappe » (désactivé)
+  [30] bouton « Ajouter une photo »
+  [31] bouton « Source Markdown »
+FIL (fin) : « omplétion de vos phrases, en grisé pendant que vous écrivez, est éteinte sur ce poste. L'allumer ? Sur cet ordinateur En ligne (crédits) Non merci Non Confirmer »
+  [32] bouton « Lire la réponse »
+  [33] bouton « Éditer »
+  [34] bouton « Annoter »
+  [35] bouton « Faire de cette réponse un plan »
+  [36] bouton « Copier la réponse (Markdown) »
+  [37] bouton « Écouter »
+ONGLETS
+  [38] onglet « Paramètres »
+  [39] onglet « Ma bibliothèque »
+  [40] onglet « La Une »
+  [41] onglet « Contexte projet »
+  [42] onglet « Notes » (ouvert)
+  [43] onglet « Plan »
+  [44] onglet « Carte »
+  [45] onglet « Documenter »
+  [46] onglet « Sommaire »
+  [47] onglet « Produire »
+  [48] onglet « Illustrer »
+BANDEAU
+  [49] bouton « Crédits : 2 299 / 5 500 »
+  [50] bouton « TOITS VÉGÉTALISÉS EN VILLE »
+  [51] case « Mode clair ou sombre »
+  [52] bouton « Menu utilisateur — compte connecté »
+  [53] bouton « Aide du mode Notes »
+  [54] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 330 mots | 42 101 jetons Jetons de cette conversation : entrée, sort »
+  [55] bouton « Azoth · MAESTRO_A »
+  [56] bouton « Inconnu »
+  [57] bouton « 330 mots »
+  [58] bouton « 42 101 jetons »
+  [59] case « Modèle local ou API » (ouvert)
+  [60] case « Pseudonymisation »
+AUTRE
+  [61] bouton « Afficher le menu »
+  [62] bouton « Fils et projets »
+  [63] bouton « Outils »

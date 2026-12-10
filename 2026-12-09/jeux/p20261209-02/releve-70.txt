@@ -1,0 +1,133 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ton plan est prêt Réponds pour affiner ton document »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Retour au contexte du fil »
+  [7] bouton « Aa à empattements » (ouvert)
+  … (1 autres éléments dans la page)
+FIL (fin) : « nt de sortir. Pas dix fois. Une fois. Bien. Quand vous lavez votre sac la veille du départ, vous savez déjà ce que ce guide vous dit. C'est lui qui l'a rangé. 7 »
+  [8] champ « Éditer » (« Un bon guide de randonnée pour débutants… ») (plus haut, faire défiler)
+  [9] bouton « Annuler » (plus haut, faire défiler)
+  [10] bouton « Enregistrer » (plus haut, faire défiler)
+  [11] bouton « Éditer » (plus haut, faire défiler)
+  [12] bouton « Annoter » (plus haut, faire défiler)
+  [13] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [14] bouton « Écouter » (plus haut, faire défiler)
+  [15] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [16] bouton « Écouter » (plus haut, faire défiler)
+  [17] bouton « 1 source » (plus haut, faire défiler)
+  [18] bouton « Éditer » (plus haut, faire défiler)
+  [19] bouton « Annoter » (plus haut, faire défiler)
+  [20] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [21] bouton « Écouter » (plus haut, faire défiler)
+  [22] bouton « 1 source » (plus haut, faire défiler)
+  [23] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [24] bouton « Écouter » (plus haut, faire défiler)
+  [25] bouton « 18 sources » (plus haut, faire défiler)
+  [26] bouton « Éditer » (plus haut, faire défiler)
+  [27] bouton « Annoter » (plus haut, faire défiler)
+  [28] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [29] bouton « Écouter » (plus haut, faire défiler)
+  [30] bouton « 10 sources » (plus haut, faire défiler)
+  [31] bouton « Éditer » (plus haut, faire défiler)
+  [32] bouton « Annoter » (plus haut, faire défiler)
+  [33] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [34] bouton « Écouter » (plus haut, faire défiler)
+  [35] bouton « 6 sources » (plus haut, faire défiler)
+  [36] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [37] bouton « Écouter » (plus haut, faire défiler)
+  [38] bouton « 8 sources » (plus haut, faire défiler)
+  [39] bouton « Éditer » (plus haut, faire défiler)
+  [40] bouton « Annoter » (plus haut, faire défiler)
+  [41] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [42] bouton « Écouter » (plus haut, faire défiler)
+  [43] bouton « 7 sources » (plus haut, faire défiler)
+  [44] bouton « Copier l'image » (plus haut, faire défiler)
+  [45] bouton « Éditer » (plus haut, faire défiler)
+  [46] bouton « Annoter » (plus haut, faire défiler)
+  [47] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [48] bouton « Écouter » (plus haut, faire défiler)
+  [49] bouton « 7 sources » (plus haut, faire défiler)
+  [50] bouton « Éditer » (plus haut, faire défiler)
+  [51] bouton « Annoter » (plus haut, faire défiler)
+  [52] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [53] bouton « Écouter » (plus haut, faire défiler)
+  [54] bouton « 7 sources » (plus haut, faire défiler)
+  [55] bouton « Éditer » (plus haut, faire défiler)
+  [56] bouton « Annoter » (plus haut, faire défiler)
+  [57] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [58] bouton « Écouter » (plus haut, faire défiler)
+  [59] bouton « 6 sources » (plus haut, faire défiler)
+  [60] bouton « Éditer » (plus haut, faire défiler)
+  [61] bouton « Annoter » (plus haut, faire défiler)
+  [62] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [63] bouton « Écouter » (plus haut, faire défiler)
+  [64] bouton « 6 sources » (plus haut, faire défiler)
+  [65] bouton « Éditer » (plus haut, faire défiler)
+  [66] bouton « Annoter » (plus haut, faire défiler)
+  [67] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [68] bouton « Écouter » (plus haut, faire défiler)
+  [69] bouton « 7 sources » (plus haut, faire défiler)
+  [70] bouton « Éditer » (plus haut, faire défiler)
+  [71] bouton « Annoter » (plus haut, faire défiler)
+  [72] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [73] bouton « Écouter » (plus haut, faire défiler)
+  [74] bouton « 7 sources » (plus haut, faire défiler)
+  [75] bouton « Éditer » (plus haut, faire défiler)
+  [76] bouton « Annoter » (plus haut, faire défiler)
+  [77] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [78] bouton « Écouter » (plus haut, faire défiler)
+  [79] bouton « 7 sources » (plus haut, faire défiler)
+  [80] bouton « Éditer » (plus haut, faire défiler)
+  [81] bouton « Annoter » (plus haut, faire défiler)
+  [82] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [83] bouton « Écouter » (plus haut, faire défiler)
+  [84] bouton « 7 sources » (plus haut, faire défiler)
+  [85] bouton « Éditer » (plus haut, faire défiler)
+  [86] bouton « Annoter » (plus haut, faire défiler)
+  [87] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [88] bouton « Écouter » (plus haut, faire défiler)
+  [89] bouton « 7 sources » (plus haut, faire défiler)
+  [90] bouton « Éditer »
+  [91] bouton « Annoter »
+  [92] bouton « Copier la réponse (Markdown) »
+  [93] bouton « Écouter »
+  [94] bouton « 7 sources »
+ONGLETS
+  [95] onglet « Paramètres »
+  [96] onglet « Ma bibliothèque »
+  [97] onglet « La Une »
+  [98] onglet « Contexte projet »
+  [99] onglet « Notes »
+  [100] onglet « Plan » (ouvert)
+  [101] onglet « Carte »
+  [102] onglet « Documenter »
+  [103] onglet « Sommaire »
+  [104] onglet « Produire »
+  [105] onglet « Illustrer »
+BANDEAU
+  [106] bouton « Crédits : 2 299 / 5 500 »
+  [107] bouton « GUIDE DE RANDONNÉE POUR DÉBUTANTS »
+  [108] case « Mode clair ou sombre »
+  [109] bouton « Menu utilisateur — compte connecté »
+  [110] bouton « Aide du mode Plan »
+  [111] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 1 084 703 jetons Jetons de cette conversation : entrée, sortie »
+  [112] bouton « Azoth · MAESTRO_A »
+  [113] bouton « Inconnu »
+  [114] bouton « Web »
+  [115] bouton « 1 084 703 jetons »
+  [116] case « Modèle local ou API » (ouvert)
+  [117] case « Pseudonymisation »
+AUTRE
+  [118] bouton « Afficher le menu »
+  [119] bouton « Fils et projets »
+  [120] bouton « Outils »

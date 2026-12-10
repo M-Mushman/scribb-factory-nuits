@@ -1,0 +1,83 @@
+ONGLET : Documenter
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta réponse est prête Écris /discute pour discuter de ta recherche »
+ERREUR : aucune
+FICHE « Précisions »
+  question « Quelle piste approfondir ? — plusieurs choix »
+  [1] case « « urban public drinking fountains access resilience » : chercher des travaux sur »
+  [2] case « « street fountains urban spatial distribution historical » : identifier des cart »
+  [3] case « « water fountains public space social equity » : approfondir la dimension social »
+  [4] case « « interactive public fountains urban design art » : ouvrir sur la fontaine comme »
+  [5] bouton « Passer »
+  [6] bouton « Envoyer » (désactivé) (recommandé)
+SAISIE
+  [7] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [8] bouton « Plus d'actions »
+  [9] bouton « Écouter »
+  [10] bouton « Dicter »
+PAGE
+  [11] bouton « Maximiser : mode concentration »
+  [12] bouton « Écouter »
+  [13] bouton « Voix »
+  [14] bouton « Aa à empattements » (ouvert)
+  [15] bouton « Aa sans empattements »
+  [16] bouton « Objectif »
+  [17] champ « Objectif » (« identifier trois travaux récents sur les… »)
+  [18] bouton « Contraintes »
+  [19] champ « Contraintes » (« travaux récents, sources documentées, ce… »)
+  [20] bouton « Hypothèses »
+  [21] champ « Hypothèses » (« la demande porte sur des recherches acad… »)
+  [22] bouton « Période : Toute période · Sites : tout le web »
+  [23] bouton « Exporter les données » (plus bas, faire défiler)
+  [24] bouton « Copier » (plus bas, faire défiler)
+  [25] bouton « CSV » (plus bas, faire défiler)
+  [26] bouton « Vérifier » (plus bas, faire défiler)
+  [27] bouton « Vérifier » (plus bas, faire défiler)
+  [28] bouton « Vérifier » (plus bas, faire défiler)
+  [29] bouton « Vérifier » (plus bas, faire défiler)
+  [30] bouton « Vérifier » (plus bas, faire défiler)
+  [31] bouton « Approfondir » (plus bas, faire défiler)
+FIL (fin) : « e . « interactive public fountains urban design art » : ouvrir sur la fontaine comme installation artistique ou interactive dans l'espace public. Passer Envoyer »
+  [32] bouton « Éditer » (plus haut, faire défiler)
+  [33] bouton « Annoter » (plus haut, faire défiler)
+  [34] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [35] bouton « Écouter » (plus haut, faire défiler)
+  [36] bouton « Éditer » (plus haut, faire défiler)
+  [37] bouton « Annoter » (plus haut, faire défiler)
+  [38] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [39] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [40] bouton « Écouter » (plus haut, faire défiler)
+  [41] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [42] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [43] bouton « Écouter » (plus haut, faire défiler)
+  [44] bouton « 6 sources » (plus haut, faire défiler)
+ONGLETS
+  [45] onglet « Paramètres »
+  [46] onglet « Ma bibliothèque »
+  [47] onglet « La Une »
+  [48] onglet « Contexte projet »
+  [49] onglet « Notes »
+  [50] onglet « Plan »
+  [51] onglet « Carte »
+  [52] onglet « Documenter » (ouvert)
+  [53] onglet « Sommaire »
+  [54] onglet « Produire »
+  [55] onglet « Illustrer »
+BANDEAU
+  [56] bouton « Crédits : 2 299 / 5 500 »
+  [57] bouton « Questions sur l'eau urbaine »
+  [58] case « Mode clair ou sombre » (ouvert)
+  [59] bouton « Menu utilisateur — compte connecté »
+  [60] bouton « Aide du mode Documenter »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 134 897 jetons Jetons de cette conversation : entrée, sortie — »
+  [61] bouton « Azoth · MAESTRO_A »
+  [62] bouton « Inconnu »
+  [63] bouton « Web »
+  [64] bouton « 134 897 jetons »
+  [65] case « Modèle local ou API » (ouvert)
+  [66] case « Pseudonymisation »
+AUTRE
+  [67] bouton « Afficher le menu »
+  [68] bouton « Fils et projets »
+  [69] bouton « Outils »

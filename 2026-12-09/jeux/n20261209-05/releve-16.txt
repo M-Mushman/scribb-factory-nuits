@@ -1,0 +1,86 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Réponds pour affiner ton document Réponds pour affiner ton document »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Texte » (ouvert)
+  [7] bouton « Map »
+  [8] bouton « Nodes »
+  [9] bouton « Ajouter »
+  [10] bouton « Écouter »
+  [11] bouton « Voix »
+  [12] bouton « Aa à empattements » (ouvert)
+  [13] bouton « Aa sans empattements »
+  [14] champ « Titre du plan » (« Le télétravail dans les petites entrepri… »)
+  [15] champ « Titre de la partie 1 » (« Introduction »)
+  [16] bouton « Avancer la partie » (désactivé)
+  [17] bouton « Reculer la partie »
+  [18] bouton « Retirer la partie »
+  [19] champ « Résumé de la partie 1 » (« Le télétravail s'inscrit dans une transf… »)
+  [20] champ « Titre de la partie 2 » (« Introduction ») (plus bas, faire défiler)
+  [21] bouton « Avancer la partie » (plus bas, faire défiler)
+  [22] bouton « Reculer la partie » (plus bas, faire défiler)
+  [23] bouton « Retirer la partie » (plus bas, faire défiler)
+  [24] champ « Résumé de la partie 2 » (« Le télétravail désigne l'exécution des m… ») (plus bas, faire défiler)
+  [25] champ « Titre de la partie 3 » (« Les défis pratiques du télétravail ») (plus bas, faire défiler)
+  [26] bouton « Avancer la partie » (plus bas, faire défiler)
+  [27] bouton « Reculer la partie » (plus bas, faire défiler)
+  [28] bouton « Retirer la partie » (plus bas, faire défiler)
+  [29] champ « Résumé de la partie 3 » (« Le télétravail introduit dans une petite… ») (plus bas, faire défiler)
+  [30] champ « Titre de la partie 4 » (« Manager à distance, solutions et habitud… ») (plus bas, faire défiler)
+  [31] bouton « Avancer la partie » (plus bas, faire défiler)
+  [32] bouton « Reculer la partie » (désactivé) (plus bas, faire défiler)
+  [33] bouton « Retirer la partie » (plus bas, faire défiler)
+  [34] champ « Résumé de la partie 4 » (« Face aux défis identifiés, le manager de… ») (plus bas, faire défiler)
+FIL (fin) : « un problème à résoudre une fois pour toutes. C'est une organisation qu'on réajuste, qu'on teste, qu'on améliore, au fil des saisons, des projets et des équipes. »
+  [35] bouton « Éditer » (plus haut, faire défiler)
+  [36] bouton « Annoter » (plus haut, faire défiler)
+  [37] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [38] bouton « Écouter » (plus haut, faire défiler)
+  [39] bouton « Éditer » (plus haut, faire défiler)
+  [40] bouton « Annoter » (plus haut, faire défiler)
+  [41] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [42] bouton « Écouter » (plus haut, faire défiler)
+  [43] bouton « Éditer » (plus haut, faire défiler)
+  [44] bouton « Annoter » (plus haut, faire défiler)
+  [45] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [46] bouton « Écouter » (plus haut, faire défiler)
+  [47] bouton « Éditer »
+  [48] bouton « Annoter »
+  [49] bouton « Copier la réponse (Markdown) »
+  [50] bouton « Écouter »
+ONGLETS
+  [51] onglet « Paramètres »
+  [52] onglet « Ma bibliothèque »
+  [53] onglet « La Une »
+  [54] onglet « Contexte projet »
+  [55] onglet « Notes »
+  [56] onglet « Plan » (ouvert)
+  [57] onglet « Carte »
+  [58] onglet « Documenter »
+  [59] onglet « Sommaire »
+  [60] onglet « Produire »
+  [61] onglet « Illustrer »
+BANDEAU
+  [62] bouton « Crédits : 2 299 / 5 500 »
+  [63] bouton « Plan de synthèse télétravail »
+  [64] case « Mode clair ou sombre » (ouvert)
+  [65] bouton « Menu utilisateur — compte connecté »
+  [66] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 123 628 jetons Jetons de cette conversation : entrée, sortie — Conve »
+  [67] bouton « Azoth · MAESTRO_A »
+  [68] bouton « Inconnu »
+  [69] bouton « 123 628 jetons »
+  [70] case « Modèle local ou API » (ouvert)
+  [71] case « Pseudonymisation »
+AUTRE
+  [72] bouton « Afficher le menu »
+  [73] bouton « Fils et projets »
+  [74] bouton « Outils »

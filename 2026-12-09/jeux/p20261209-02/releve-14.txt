@@ -1,0 +1,97 @@
+ONGLET : Documenter
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta réponse est prête /rapport, dans les outils, en fait un document »
+ERREUR : aucune
+FICHE « Précisions »
+  question « Quelle piste approfondir ? — plusieurs choix »
+  [1] case « « dix commandements Decathlon rando sécurité liste » — pour extraire la liste it »
+  [2] case « « trousse de secours randonneur liste complète » — pour obtenir la liste itemisé »
+  [3] case « « numéro d'urgence secours en montagne France 15 SMC » — pour sourcer les coordo »
+  [4] case « « chiens de protection alpage conduite à tenir accident rando » — pour sourcer l »
+  [5] bouton « Passer »
+  [6] bouton « Envoyer » (désactivé) (recommandé)
+SAISIE
+  [7] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [8] bouton « Plus d'actions »
+  [9] bouton « Écouter »
+  [10] bouton « Dicter »
+PAGE
+  [11] bouton « Maximiser : mode concentration »
+  [12] bouton « n° 1 »
+  [13] bouton « n° 2 » (ouvert)
+  [14] bouton « Écouter »
+  [15] bouton « Voix »
+  [16] bouton « Aa à empattements » (ouvert)
+  [17] bouton « Aa sans empattements »
+  [18] bouton « Objectif »
+  [19] champ « Objectif » (« Recherche web sourcée des conseils de sé… »)
+  [20] bouton « Contraintes »
+  [21] champ « Contraintes » (« Deux conseils distincts, chacun appuyé s… »)
+  [22] bouton « Hypothèses »
+  [23] champ « Hypothèses » (« Aucun lieu, aucune période ni aucun form… »)
+  [24] bouton « Période : Toute période · Sites : tout le web »
+  [25] bouton « Exporter les données » (plus bas, faire défiler)
+  [26] bouton « Copier » (plus bas, faire défiler)
+  [27] bouton « CSV » (plus bas, faire défiler)
+  [28] bouton « Vérifier » (plus bas, faire défiler)
+  [29] bouton « Vérifier » (plus bas, faire défiler)
+  [30] bouton « Vérifier » (plus bas, faire défiler)
+  [31] bouton « Vérifier » (plus bas, faire défiler)
+  [32] bouton « Approfondir » (plus bas, faire défiler)
+FIL (fin) : « ls. « chiens de protection alpage conduite à tenir accident rando » — pour sourcer les consignes d'urgence alpage et la mise en garde , non lues. Passer Envoyer »
+  [33] bouton « Éditer » (plus haut, faire défiler)
+  [34] bouton « Annoter » (plus haut, faire défiler)
+  [35] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [36] bouton « Écouter » (plus haut, faire défiler)
+  [37] bouton « Éditer » (plus haut, faire défiler)
+  [38] bouton « Annoter » (plus haut, faire défiler)
+  [39] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [40] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [41] bouton « Écouter » (plus haut, faire défiler)
+  [42] bouton « 1 source » (plus haut, faire défiler)
+  [43] bouton « Éditer » (plus haut, faire défiler)
+  [44] bouton « Annoter » (plus haut, faire défiler)
+  [45] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [46] bouton « Écouter » (plus haut, faire défiler)
+  [47] bouton « 1 source » (plus haut, faire défiler)
+  [48] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [49] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [50] bouton « Écouter » (plus haut, faire défiler)
+  [51] bouton « 18 sources » (plus haut, faire défiler)
+  [52] bouton « Éditer » (plus haut, faire défiler)
+  [53] bouton « Annoter » (plus haut, faire défiler)
+  [54] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [55] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [56] bouton « Écouter » (plus haut, faire défiler)
+  [57] bouton « 10 sources » (plus haut, faire défiler)
+ONGLETS
+  [58] onglet « Paramètres »
+  [59] onglet « Ma bibliothèque »
+  [60] onglet « La Une »
+  [61] onglet « Contexte projet »
+  [62] onglet « Notes »
+  [63] onglet « Plan »
+  [64] onglet « Carte »
+  [65] onglet « Documenter » (ouvert)
+  [66] onglet « Sommaire »
+  [67] onglet « Produire »
+  [68] onglet « Illustrer »
+BANDEAU
+  [69] bouton « Crédits : 2 299 / 5 500 »
+  [70] bouton « GUIDE DE RANDONNÉE POUR DÉBUTANTS »
+  [71] case « Mode clair ou sombre »
+  [72] bouton « Menu utilisateur — compte connecté »
+  [73] bouton « Aide du mode Documenter »
+  [74] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 325 699 jetons Jetons de cette conversation : entrée, sortie — »
+  [75] bouton « Azoth · MAESTRO_A »
+  [76] bouton « Inconnu »
+  [77] bouton « Web »
+  [78] bouton « 325 699 jetons »
+  [79] case « Modèle local ou API » (ouvert)
+  [80] case « Pseudonymisation »
+AUTRE
+  [81] bouton « Afficher le menu »
+  [82] bouton « Fils et projets »
+  [83] bouton « Outils »

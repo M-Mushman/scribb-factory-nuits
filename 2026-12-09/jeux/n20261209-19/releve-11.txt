@@ -1,0 +1,64 @@
+ONGLET : Produire
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Illustre une figure, ou exporte depuis Outils Illustre une figure, ou exporte depuis Outils »
+ERREUR : aucune
+FICHE « Précisions »
+  question « Choisir le format »
+  [1] choix « PNG YouTube (recommandé) » (choisi)
+  [2] choix « JPEG »
+  [3] choix « PDF »
+  [4] bouton « Annuler »
+  [5] bouton « Passer »
+  [6] bouton « PNG YouTube » (recommandé)
+SAISIE
+  [7] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (« Créer la vignette YouTube « Mon premier … »)
+  [8] bouton « Plus d'actions »
+  [9] bouton « Écouter »
+  [10] bouton « Dicter »
+  [11] bouton « Envoyer »
+PAGE
+  [12] bouton « Maximiser : mode concentration »
+  [13] bouton « Texte »
+  [14] bouton « Image »
+  [15] bouton « Monter le bloc »
+  [16] bouton « Descendre le bloc »
+  [17] bouton « Monter le paragraphe »
+  [18] bouton « Descendre le paragraphe »
+  [19] bouton « Grille des faces »
+  [20] champ « Retoucher la face 1 : une phrase » (vide)
+  [21] bouton « Retoucher » (désactivé)
+FIL (fin) : « en carrés — Le sujet est la création d'une vignette… Précisions Choisir le format Choisir le format PNG YouTube (recommandé) JPEG PDF Annuler Passer PNG YouTube »
+  [22] bouton « Éditer » (plus haut, faire défiler)
+  [23] bouton « Annoter » (plus haut, faire défiler)
+  [24] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [25] bouton « Écouter » (plus haut, faire défiler)
+  [26] bouton « Copier l'image »
+ONGLETS
+  [27] onglet « Paramètres »
+  [28] onglet « Ma bibliothèque »
+  [29] onglet « La Une »
+  [30] onglet « Contexte projet »
+  [31] onglet « Notes »
+  [32] onglet « Plan »
+  [33] onglet « Carte »
+  [34] onglet « Documenter »
+  [35] onglet « Format »
+  [36] onglet « Produire » (ouvert)
+  [37] onglet « Illustrer »
+BANDEAU
+  [38] bouton « Crédits : 2 299 / 5 500 »
+  [39] bouton « Vignette YouTube potage en carrés »
+  [40] case « Mode clair ou sombre »
+  [41] bouton « Menu utilisateur — compte connecté »
+  [42] bouton « Aide du mode Produire »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 64 690 jetons Jetons de cette conversation : entrée, sortie — Conver »
+  [43] bouton « Azoth · MAESTRO_A »
+  [44] bouton « Inconnu »
+  [45] bouton « 64 690 jetons »
+  [46] case « Modèle local ou API » (ouvert)
+  [47] case « Pseudonymisation »
+AUTRE
+  [48] bouton « Afficher le menu »
+  [49] bouton « Fils et projets »
+  [50] bouton « Outils »

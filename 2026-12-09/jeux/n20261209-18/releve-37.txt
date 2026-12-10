@@ -1,0 +1,66 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Attends la fin, ou ARRÊTER pour couper Attends la fin, ou ARRÊTER pour couper »
+ERREUR : aucune
+PAGE
+  [1] bouton « 3 Rédaction » (ouvert)
+  [2] bouton « Maximiser : mode concentration »
+  [3] bouton « Annuler la frappe »
+  [4] bouton « Rétablir la frappe »
+  [5] bouton « Tableau »
+  [6] bouton « Séparateur »
+  [7] bouton « Saut de page »
+  [8] bouton « Diagramme »
+  [9] bouton « Bloc »
+  [10] bouton « Figure »
+  [11] champ « sans nom » (« Cinq conseils pour bien composter en app… ») (plus bas, faire défiler)
+  [12] bouton « Réponse appliquée au bloc. La version d'avant se restaure ici. » (plus bas, faire défiler)
+  [13] bouton « Version précédente » (désactivé) (plus bas, faire défiler)
+  [14] champ « sans nom » (vide) (plus bas, faire défiler)
+  [15] champ « sans nom » (vide) (plus bas, faire défiler)
+  [16] champ « sans nom » (vide) (plus bas, faire défiler)
+  [17] champ « sans nom » (vide) (plus bas, faire défiler)
+  [18] champ « sans nom » (vide) (plus bas, faire défiler)
+ONGLETS
+  [19] onglet « Paramètres » (désactivé)
+  [20] onglet « Ma bibliothèque »
+  [21] onglet « La Une » (désactivé)
+  [22] onglet « Contexte projet »
+  [23] onglet « Notes » (désactivé)
+  [24] onglet « Plan » (désactivé)
+  [25] onglet « Carte »
+  [26] onglet « Documenter » (désactivé)
+  [27] onglet « Sommaire »
+  [28] onglet « Produire » (désactivé)
+  [29] onglet « Illustrer » (désactivé)
+BANDEAU
+  [30] bouton « Crédits : 2 299 / 5 500 »
+  [31] bouton « Carrousel LinkedIn de six pages sur « ci… »
+  [32] case « Mode clair ou sombre »
+  [33] bouton « Menu utilisateur — compte connecté »
+  [34] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 222 mots | 145 259 jetons Jetons de cette conversation : entrée, sor »
+  [35] bouton « Azoth · MAESTRO_A »
+  [36] bouton « Inconnu »
+  [37] bouton « 222 mots »
+  [38] bouton « 145 259 jetons »
+  [39] case « Modèle local ou API » (désactivé)
+  [40] case « Pseudonymisation »
+AUTRE
+  [41] bouton « Afficher le menu »
+  [42] bouton « Fils et projets »
+  [43] bouton « Outils » (désactivé)
+  [44] bouton « Fermer »
+  [45] bouton « Appliquer au bloc « Cinq conseils pour bien composter en appartement » » (désactivé)
+  [46] bouton « Appliquer au bloc « Partie 2 » » (désactivé)
+  [47] bouton « Appliquer au bloc « Partie 3 » » (désactivé)
+  [48] bouton « Appliquer au bloc « Partie 4 » » (désactivé)
+  [49] bouton « Appliquer au bloc « Partie 5 » » (désactivé)
+  [50] bouton « Appliquer au bloc « Partie 6 » » (désactivé)
+  [51] bouton « Rétablir la version d'avant » (désactivé)
+  [52] bouton « Effacer »
+  [53] champ « Demander au modèle » (désactivé)
+  [54] bouton « Plus d'actions » (désactivé)
+  [55] bouton « Écouter »
+  [56] bouton « Envoyer » (désactivé)

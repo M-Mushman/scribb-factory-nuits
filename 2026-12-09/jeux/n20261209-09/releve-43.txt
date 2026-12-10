@@ -1,0 +1,96 @@
+ONGLET : Produire
+FENÊTRE : Format
+OCCUPÉ : non
+BULLE DE SAFO : « Illustre une figure, ou exporte depuis Outils Illustre une figure, ou exporte depuis Outils »
+ERREUR : aucune
+FENÊTRE
+  [1] bouton « Épingler »
+  [2] bouton « Fermer »
+  [3] bouton « Imprimé » (ouvert)
+  [4] bouton « Diapositives »
+  [5] bouton « Web »
+  [6] bouton « A4 » (ouvert)
+  [7] bouton « A5 »
+  [8] bouton « A3 »
+  [9] bouton « Carré 21 cm »
+  [10] bouton « Lettre US »
+  [11] bouton « A6 »
+  [12] bouton « A6 paysage »
+  [13] bouton « Modèle Word »
+  [14] choix « Rapport A4 · Rapport »
+  [15] choix « Rapport A4 · Éditorial » (ouvert)
+  [16] choix « Rapport A4 · Modulaire »
+  [17] bouton « Format » (ouvert)
+  [18] bouton « Rapport A4 · 210 × 297 mm » (ouvert)
+  [19] bouton « Décliner »
+  [20] bouton « Style Éditorial »
+  [21] bouton « Mise en page » (ouvert)
+  [22] champ « Titre » (« Germination des haricots : mon expérienc… »)
+  [23] bouton « Orientation : Portrait » (plus bas, faire défiler)
+  [24] champ « Marges (mm) » (« 20 ») (plus bas, faire défiler)
+  [25] bouton « Bordure des blocs : Aucune » (plus bas, faire défiler)
+  [26] case « Page de garde » (plus bas, faire défiler)
+  [27] bouton « Informations » (ouvert) (plus bas, faire défiler)
+  [28] champ « Surtitre » (vide) (plus bas, faire défiler)
+  [29] champ « Auteur » (vide) (plus bas, faire défiler)
+  [30] champ « Date » (vide) (plus bas, faire défiler)
+  [31] bouton « Style d'image du document : Sans style » (plus bas, faire défiler)
+PAGE
+  [32] lien « Étape 1 – La plante » (plus haut, faire défiler)
+  [33] lien « Étape 2 – L’attente » (plus haut, faire défiler)
+  [34] bouton « Maximiser : mode concentration »
+  [35] bouton « Texte »
+  [36] bouton « Image »
+  [37] bouton « Monter le bloc »
+  [38] bouton « Descendre le bloc »
+  [39] bouton « Monter le paragraphe »
+  [40] bouton « Descendre le paragraphe »
+FIL (fin) : «  que tu trouveras /style-de-celle-ci pour ajuster le style d'une image. Tu peux cliquer sur ces boutons à ton rythme ; je ne lance rien sans que tu le fasses. 1 »
+  [41] bouton « Éditer » (plus haut, faire défiler)
+  [42] bouton « Annoter » (plus haut, faire défiler)
+  [43] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [44] bouton « Écouter » (plus haut, faire défiler)
+  [45] bouton « Éditer » (plus haut, faire défiler)
+  [46] bouton « Annoter » (plus haut, faire défiler)
+  [47] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [48] bouton « Écouter » (plus haut, faire défiler)
+  [49] bouton « 1 source » (plus haut, faire défiler)
+  [50] bouton « Éditer » (plus haut, faire défiler)
+  [51] bouton « Annoter » (plus haut, faire défiler)
+  [52] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [53] bouton « Écouter » (plus haut, faire défiler)
+  [54] bouton « 1 source » (plus haut, faire défiler)
+  [55] bouton « Éditer » (plus haut, faire défiler)
+  [56] bouton « Annoter » (plus haut, faire défiler)
+  [57] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [58] bouton « Écouter » (plus haut, faire défiler)
+  [59] bouton « 1 source » (plus haut, faire défiler)
+ONGLETS
+  [60] onglet « Paramètres »
+  [61] onglet « Ma bibliothèque »
+  [62] onglet « La Une »
+  [63] onglet « Contexte projet »
+  [64] onglet « Notes »
+  [65] onglet « Plan »
+  [66] onglet « Carte »
+  [67] onglet « Documenter »
+  [68] onglet « Sommaire »
+  [69] onglet « Produire » (ouvert)
+  [70] onglet « Format » (ouvert)
+  [71] onglet « Illustrer »
+BANDEAU
+  [72] bouton « Crédits : 2 299 / 5 500 »
+  [73] bouton « Affiche expérience germination haricots »
+  [74] case « Mode clair ou sombre » (ouvert)
+  [75] bouton « Menu utilisateur — compte connecté »
+  [76] bouton « Aide du mode Produire »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 500 075 jetons Jetons de cette conversation : entrée, sortie — Conve »
+  [77] bouton « Azoth · MAESTRO_A »
+  [78] bouton « Inconnu »
+  [79] bouton « 500 075 jetons »
+  [80] case « Modèle local ou API » (ouvert)
+  [81] case « Pseudonymisation »
+AUTRE
+  [82] bouton « Afficher le menu »
+  [83] bouton « Fils et projets »
+  [84] bouton « Outils »

@@ -1,0 +1,74 @@
+ONGLET : Notes
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Réponds pour affiner ton document Réponds pour affiner ton document »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Titre 2 »
+  [7] bouton « Gras »
+  [8] bouton « Italique »
+  [9] bouton « Souligné »
+  [10] bouton « Aligner à gauche » (ouvert)
+  [11] bouton « Centrer »
+  [12] bouton « Aligner à droite »
+  [13] bouton « Justifier »
+  [14] bouton « Citation »
+  [15] bouton « Lien » (désactivé)
+  [16] bouton « Annuler la frappe »
+  [17] bouton « Rétablir la frappe » (désactivé)
+  [18] bouton « Ajouter une photo »
+  [19] bouton « Source Markdown »
+  [20] bouton « Aa à empattements » (ouvert)
+  [21] bouton « Aa sans empattements »
+  [22] champ « Titre de la note » (« Guide de randonnée pour débutants »)
+  [23] bouton « Enregistrer »
+  [24] bouton « Écouter »
+  [25] bouton « Voix »
+  [26] champ « sans nom » (« Un bon guide de randonnée pour débutants… »)
+FIL (fin) : « ses (articles, documents, dates de publication), je peux vous transférer vers l'onglet Documenter, où une recherche web sourcée est possible. Souhaitez-vous ? 1 »
+  [27] bouton « Lire la réponse » (plus haut, faire défiler)
+  [28] bouton « Éditer » (plus haut, faire défiler)
+  [29] bouton « Annoter » (plus haut, faire défiler)
+  [30] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [31] bouton « Écouter » (plus haut, faire défiler)
+  [32] bouton « Éditer »
+  [33] bouton « Annoter »
+  [34] bouton « Faire de cette réponse un plan »
+  [35] bouton « Copier la réponse (Markdown) »
+  [36] bouton « Écouter »
+  [37] bouton « 1 source »
+ONGLETS
+  [38] onglet « Paramètres »
+  [39] onglet « Ma bibliothèque »
+  [40] onglet « La Une »
+  [41] onglet « Contexte projet »
+  [42] onglet « Notes » (ouvert)
+  [43] onglet « Plan »
+  [44] onglet « Carte »
+  [45] onglet « Documenter »
+  [46] onglet « Produire »
+  [47] onglet « Illustrer »
+BANDEAU
+  [48] bouton « Crédits : 2 299 / 5 500 »
+  [49] bouton « GUIDE DE RANDONNÉE POUR DÉBUTANTS »
+  [50] case « Mode clair ou sombre »
+  [51] bouton « Menu utilisateur — compte connecté »
+  [52] bouton « Aide du mode Notes »
+  [53] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 121 mots | 33 359 jetons Jetons de cette conversation : entrée, sort »
+  [54] bouton « Azoth · MAESTRO_A »
+  [55] bouton « Inconnu »
+  [56] bouton « 121 mots »
+  [57] bouton « 33 359 jetons »
+  [58] case « Modèle local ou API » (ouvert)
+  [59] case « Pseudonymisation »
+AUTRE
+  [60] bouton « Afficher le menu »
+  [61] bouton « Fils et projets »
+  [62] bouton « Outils »

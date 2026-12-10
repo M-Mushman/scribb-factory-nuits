@@ -1,0 +1,70 @@
+ONGLET : Notes
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Réponds pour affiner ton document Réponds pour affiner ton document »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Titre 2 »
+  [7] bouton « Gras »
+  [8] bouton « Italique »
+  [9] bouton « Souligné »
+  [10] bouton « Aligner à gauche » (ouvert)
+  [11] bouton « Centrer »
+  [12] bouton « Aligner à droite »
+  [13] bouton « Justifier »
+  [14] bouton « Citation »
+  [15] bouton « Lien » (désactivé)
+  [16] bouton « Annuler la frappe » (désactivé)
+  [17] bouton « Rétablir la frappe » (désactivé)
+  [18] bouton « Ajouter une photo »
+  [19] bouton « Source Markdown »
+  [20] bouton « Aa à empattements » (ouvert)
+  [21] bouton « Aa sans empattements »
+  [22] champ « Titre de la note » (« Fiche de poste — Jardinier-animateur d'u… »)
+  [23] bouton « Enregistrer »
+  [24] bouton « Écouter »
+  [25] bouton « Voix »
+  [26] champ « sans nom » (« Fiche de poste — Jardinier-animateur d'u… ») (plus bas, faire défiler)
+FIL (fin) : «  requises et les conditions de travail. Je veux un document prêt à l'emploi. Un texte : Fiche de poste — Jardinier-animateur d'un jardin partagé Lire la réponse »
+  [27] bouton « Lire la réponse »
+  [28] bouton « Éditer »
+  [29] bouton « Annoter »
+  [30] bouton « Faire de cette réponse un plan »
+  [31] bouton « Copier la réponse (Markdown) »
+  [32] bouton « Écouter »
+ONGLETS
+  [33] onglet « Paramètres »
+  [34] onglet « Ma bibliothèque »
+  [35] onglet « La Une »
+  [36] onglet « Contexte projet »
+  [37] onglet « Notes » (ouvert)
+  [38] onglet « Plan »
+  [39] onglet « Carte »
+  [40] onglet « Documenter »
+  [41] onglet « Sommaire »
+  [42] onglet « Produire »
+  [43] onglet « Illustrer »
+BANDEAU
+  [44] bouton « Crédits : 2 299 / 5 500 »
+  [45] bouton « FICHE DE POSTE JARDINIER-ANIMATEUR »
+  [46] case « Mode clair ou sombre »
+  [47] bouton « Menu utilisateur — compte connecté »
+  [48] bouton « Aide du mode Notes »
+  [49] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 644 mots | 17 531 jetons Jetons de cette conversation : entrée, sort »
+  [50] bouton « Azoth · MAESTRO_A »
+  [51] bouton « Inconnu »
+  [52] bouton « 644 mots »
+  [53] bouton « 17 531 jetons »
+  [54] case « Modèle local ou API » (ouvert)
+  [55] case « Pseudonymisation »
+AUTRE
+  [56] bouton « Afficher le menu »
+  [57] bouton « Fils et projets »
+  [58] bouton « Outils »

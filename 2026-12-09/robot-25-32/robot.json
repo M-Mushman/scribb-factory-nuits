@@ -1,0 +1,185 @@
+{
+ "etats": [
+  {
+   "n": 25,
+   "nom": "outils ouverts dans Notes",
+   "atteint": true,
+   "elements": 7,
+   "cliques": 0,
+   "exclus": 0,
+   "non_revenu": 0
+  },
+  {
+   "n": 26,
+   "nom": "outils ouverts dans Plan",
+   "atteint": true,
+   "elements": 5,
+   "cliques": 1,
+   "exclus": 0,
+   "non_revenu": 0
+  },
+  {
+   "n": 27,
+   "nom": "outils ouverts dans Documenter",
+   "atteint": true,
+   "elements": 10,
+   "cliques": 1,
+   "exclus": 0,
+   "non_revenu": 1,
+   "ecart": [
+    "+ menu/menu/cadrer/",
+    "+ menu/menu/vérifie/désactivé",
+    "+ menu/menu/extrais/désactivé"
+   ]
+  },
+  {
+   "n": 28,
+   "nom": "outils ouverts dans Produire",
+   "atteint": true,
+   "elements": 25,
+   "cliques": 0,
+   "exclus": 0,
+   "non_revenu": 0
+  },
+  {
+   "n": 29,
+   "nom": "outils ouverts dans Illustrer",
+   "atteint": true,
+   "elements": 4,
+   "cliques": 1,
+   "exclus": 0,
+   "non_revenu": 0
+  },
+  {
+   "n": 30,
+   "nom": "outils ouverts : La Une, réponse courte",
+   "saute": "demande le modèle"
+  },
+  {
+   "n": 31,
+   "nom": "outils ouverts : Notes, note écrite",
+   "atteint": true,
+   "elements": 9,
+   "cliques": 5,
+   "exclus": 0,
+   "non_revenu": 0
+  },
+  {
+   "n": 32,
+   "nom": "outils ouverts : Plan, plan de quatre parties",
+   "saute": "demande le modèle"
+  }
+ ],
+ "clics": [
+  {
+   "etat": 26,
+   "etat_nom": "outils ouverts dans Plan",
+   "label": "feuille",
+   "role": "menu",
+   "zone": "menu",
+   "testid": "tool-radial-document-backtosheet",
+   "onglet_apres": "notes",
+   "change": true,
+   "ipc": 2,
+   "notes": [],
+   "signaux": []
+  },
+  {
+   "etat": 27,
+   "etat_nom": "outils ouverts dans Documenter",
+   "label": "+3",
+   "role": "menu",
+   "zone": "menu",
+   "testid": "tool-radial-more-1",
+   "onglet_apres": "documenter",
+   "change": true,
+   "ipc": 0,
+   "notes": [],
+   "signaux": [],
+   "non_revenu": [
+    "+ menu/menu/cadrer/",
+    "+ menu/menu/vérifie/désactivé",
+    "+ menu/menu/extrais/désactivé"
+   ]
+  },
+  {
+   "etat": 29,
+   "etat_nom": "outils ouverts dans Illustrer",
+   "label": "proportion",
+   "role": "menu",
+   "zone": "menu",
+   "testid": "tool-radial-document-ratio",
+   "onglet_apres": "illustrer",
+   "change": true,
+   "ipc": 0,
+   "notes": [],
+   "signaux": []
+  },
+  {
+   "etat": 31,
+   "etat_nom": "outils ouverts : Notes, note écrite",
+   "label": "plan",
+   "role": "menu",
+   "zone": "menu",
+   "testid": "tool-radial-document-plan",
+   "onglet_apres": "plan",
+   "change": true,
+   "ipc": 22,
+   "notes": [],
+   "signaux": []
+  },
+  {
+   "etat": 31,
+   "etat_nom": "outils ouverts : Notes, note écrite",
+   "label": "résume",
+   "role": "menu",
+   "zone": "menu",
+   "testid": "tool-radial-document-summarize",
+   "onglet_apres": "notes",
+   "change": true,
+   "ipc": 12,
+   "notes": [],
+   "signaux": []
+  },
+  {
+   "etat": 31,
+   "etat_nom": "outils ouverts : Notes, note écrite",
+   "label": "complète",
+   "role": "menu",
+   "zone": "menu",
+   "testid": "tool-radial-document-complete",
+   "onglet_apres": "notes",
+   "change": true,
+   "ipc": 2,
+   "notes": [],
+   "signaux": []
+  },
+  {
+   "etat": 31,
+   "etat_nom": "outils ouverts : Notes, note écrite",
+   "label": "traduis",
+   "role": "menu",
+   "zone": "menu",
+   "testid": "tool-radial-document-translate",
+   "onglet_apres": "notes",
+   "change": true,
+   "ipc": 12,
+   "notes": [],
+   "signaux": []
+  },
+  {
+   "etat": 31,
+   "etat_nom": "outils ouverts : Notes, note écrite",
+   "label": "export",
+   "role": "menu",
+   "zone": "menu",
+   "testid": "tool-radial-document-export",
+   "onglet_apres": "notes",
+   "change": true,
+   "ipc": 0,
+   "notes": [],
+   "signaux": []
+  }
+ ],
+ "signaux": []
+}

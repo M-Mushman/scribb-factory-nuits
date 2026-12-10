@@ -1,0 +1,75 @@
+ONGLET : Documenter
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « /rapport, dans les outils, en fait un document /rapport, dans les outils, en fait un document »
+ERREUR : aucune
+FICHE « Précisions »
+  question « Quelle piste approfondir ? — plusieurs choix »
+  [1] case « Recherche : « comparative pollination effectiveness wild bees honey bees crop yi »
+  [2] case « Recherche : « wild bees honey bees pollination quality reliability agricultural  »
+  [3] case « Recherche : « diversity of pollinators crop yield resilience study » » (ouvert)
+  [4] case « Recherche : « solitary wild bees honeybees pollination effectiveness tomato stra »
+  [5] bouton « Passer »
+  [6] bouton « Envoyer » (recommandé)
+SAISIE
+  [7] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [8] bouton « Plus d'actions »
+  [9] bouton « Écouter »
+  [10] bouton « Dicter »
+PAGE
+  [11] bouton « Maximiser : mode concentration »
+  [12] bouton « Écouter »
+  [13] bouton « Voix »
+  [14] bouton « Aa à empattements » (ouvert)
+  [15] bouton « Aa sans empattements »
+  [16] bouton « Objectif »
+  [17] champ « Objectif » (« approfondir quatre pistes (comparaison s… »)
+  [18] bouton « Contraintes »
+  [19] champ « Contraintes » (« sources fiables, numérotées, dans une no… »)
+  [20] bouton « Hypothèses »
+  [21] champ « Hypothèses » (« la demande cherche une réponse nuancée à… »)
+  [22] bouton « Période : Toute période · Sites : tout le web » (plus bas, faire défiler)
+  [23] bouton « Vérifier » (plus bas, faire défiler)
+  [24] bouton « Vérifier » (plus bas, faire défiler)
+  [25] bouton « Vérifier » (plus bas, faire défiler)
+  [26] bouton « Vérifier » (plus bas, faire défiler)
+  [27] bouton « Approfondir » (plus bas, faire défiler)
+FIL (fin) : « « diversity of pollinators crop yield resilience study » Recherche : « solitary wild bees honeybees pollination effectiveness tomato strawberry » Passer Envoyer »
+  [28] bouton « Éditer » (plus haut, faire défiler)
+  [29] bouton « Annoter » (plus haut, faire défiler)
+  [30] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [31] bouton « Écouter » (plus haut, faire défiler)
+  [32] bouton « Éditer »
+  [33] bouton « Annoter »
+  [34] bouton « Faire de cette réponse un plan »
+  [35] bouton « Copier la réponse (Markdown) »
+  [36] bouton « Écouter »
+ONGLETS
+  [37] onglet « Paramètres »
+  [38] onglet « Ma bibliothèque »
+  [39] onglet « La Une »
+  [40] onglet « Contexte projet »
+  [41] onglet « Notes »
+  [42] onglet « Plan »
+  [43] onglet « Carte »
+  [44] onglet « Documenter » (ouvert)
+  [45] onglet « Sommaire »
+  [46] onglet « Produire »
+  [47] onglet « Illustrer »
+BANDEAU
+  [48] bouton « Crédits : 2 299 / 5 500 »
+  [49] bouton « Abeilles sauvages contre domestiques en pollination »
+  [50] case « Mode clair ou sombre » (ouvert)
+  [51] bouton « Menu utilisateur — compte connecté »
+  [52] bouton « Aide du mode Documenter »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 92 099 jetons Jetons de cette conversation : entrée, sortie —  »
+  [53] bouton « Azoth · MAESTRO_A »
+  [54] bouton « Inconnu »
+  [55] bouton « Web »
+  [56] bouton « 92 099 jetons »
+  [57] case « Modèle local ou API » (ouvert)
+  [58] case « Pseudonymisation »
+AUTRE
+  [59] bouton « Afficher le menu »
+  [60] bouton « Fils et projets »
+  [61] bouton « Outils »

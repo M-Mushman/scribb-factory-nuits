@@ -1,0 +1,73 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Continue, ou édite la réponse Continue, ou édite la réponse »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Erreurs du carnet de jardin »
+  [6] bouton « Garder la Une »
+  [7] bouton « Écouter »
+  [8] bouton « Voix »
+  [9] bouton « Questions ouvertes » (ouvert)
+  [10] bouton « Référence » (ouvert)
+  [11] bouton « Quelles erreurs de jardinage avez-vous relevées cette année ? »
+  [12] bouton « W fr.wikipedia.org Les Carnets de l'Apothicaire Les Carnets de l'Apothicaire (薬屋 »
+  [13] bouton « Citations » (ouvert)
+  [14] bouton « « Regarde mes notes du carnet de jardin et dis-moi ce qu'elles racontent de mes  »
+  [15] bouton « Au contexte »
+  [16] bouton « Approfondir en Documenter »
+  [17] bouton « Positions » (ouvert)
+  [18] bouton « Mots » (ouvert)
+  [19] bouton « Notes de jardin »
+  [20] bouton « erreurs »
+  [21] bouton « carnet de jardin »
+  [22] bouton « Dossier technique »
+  [23] bouton « année »
+  [24] bouton « regarde »
+  [25] bouton « source »
+  [26] bouton « Sujets annexes » (ouvert) (plus bas, faire défiler)
+  [27] bouton « Carnet de jardin » (plus bas, faire défiler)
+  [28] bouton « Erreurs de jardinage » (plus bas, faire défiler)
+  [29] bouton « Plan de dépôt » (plus bas, faire défiler)
+  [30] bouton « Images du sujet » (ouvert) (plus bas, faire défiler)
+FIL (fin) : « 476.ts.net:8443 Une fois déposées, dites-le-moi et je ferai le tour de vos erreurs. Sources Aucune source n'est citée dans cette réponse. Précisions · répondues »
+  [31] lien « azoth.tailaae476.ts.net:8443 »
+  [32] bouton « Précisions · répondues »
+  [33] bouton « Éditer »
+  [34] bouton « Annoter »
+  [35] bouton « Copier la réponse (Markdown) »
+  [36] bouton « Écouter »
+ONGLETS
+  [37] onglet « Paramètres »
+  [38] onglet « Ma bibliothèque »
+  [39] onglet « La Une » (ouvert)
+  [40] onglet « Contexte projet »
+  [41] onglet « Notes »
+  [42] onglet « Plan »
+  [43] onglet « Carte »
+  [44] onglet « Documenter »
+  [45] onglet « Sommaire »
+  [46] onglet « Produire »
+  [47] onglet « Illustrer »
+BANDEAU
+  [48] bouton « Crédits : 2 299 / 5 500 »
+  [49] bouton « Erreurs du carnet de jardin »
+  [50] case « Mode clair ou sombre » (ouvert)
+  [51] bouton « Menu utilisateur — compte connecté »
+  [52] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 115 656 jetons Jetons de cette conversation : entrée, sortie — »
+  [53] bouton « Azoth · MAESTRO_A »
+  [54] bouton « Inconnu »
+  [55] bouton « Web » (ouvert)
+  [56] bouton « 115 656 jetons »
+  [57] case « Modèle local ou API » (ouvert)
+  [58] case « Pseudonymisation »
+AUTRE
+  [59] bouton « Afficher le menu »
+  [60] bouton « Fils et projets »
+  [61] bouton « Outils »

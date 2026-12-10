@@ -1,0 +1,70 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta réponse est prête Continue, ou édite la réponse »
+ERREUR : aucune
+FICHE « Précisions »
+  question « J'ai un texte. Je le mets dans tes Notes ? »
+  [1] choix « Go (recommandé) » (choisi)
+  [2] choix « On continue à discuter »
+  [3] bouton « Envoyer » (recommandé)
+SAISIE
+  [4] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [5] bouton « Plus d'actions »
+  [6] bouton « Écouter »
+  [7] bouton « Dicter »
+PAGE
+  [8] bouton « compte · association · trimestre »
+  [9] bouton « Garder la Une »
+  [10] bouton « Écouter »
+  [11] bouton « Voix »
+  [12] bouton « Mots » (ouvert)
+  [13] bouton « compte »
+  [14] bouton « association »
+  [15] bouton « trimestre »
+  [16] bouton « bureau »
+  [17] bouton « membres »
+  [18] bouton « trésorier »
+  [19] bouton « deuxième samedi »
+  [20] bouton « nouvel adhérent »
+  [21] bouton « mettre »
+  [22] bouton « statuts »
+  [23] bouton « lignes »
+  [24] bouton « votent »
+  [25] bouton « assemblée »
+  [26] bouton « réunion »
+FIL (fin) : «  Lire la réponse Précisions J'ai un texte. Je le mets dans tes Notes ? J'ai un texte. Je le mets dans tes Notes ? Go (recommandé) On continue à discuter Envoyer »
+  [27] bouton « Lire la réponse »
+  [28] bouton « Éditer »
+  [29] bouton « Annoter »
+  [30] bouton « Copier la réponse (Markdown) »
+  [31] bouton « Écouter »
+ONGLETS
+  [32] onglet « Paramètres »
+  [33] onglet « Ma bibliothèque »
+  [34] onglet « La Une » (ouvert)
+  [35] onglet « Contexte projet »
+  [36] onglet « Notes »
+  [37] onglet « Plan »
+  [38] onglet « Carte »
+  [39] onglet « Documenter »
+  [40] onglet « Sommaire »
+  [41] onglet « Produire »
+  [42] onglet « Illustrer »
+BANDEAU
+  [43] bouton « Crédits : 2 299 / 5 500 »
+  [44] bouton « Voici les statuts de mon association : l… »
+  [45] case « Mode clair ou sombre » (ouvert)
+  [46] bouton « Menu utilisateur — compte connecté »
+  [47] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 18 520 jetons Jetons de cette conversation : entrée, sortie —  »
+  [48] bouton « Azoth · MAESTRO_A »
+  [49] bouton « Inconnu »
+  [50] bouton « Web » (ouvert)
+  [51] bouton « 18 520 jetons »
+  [52] case « Modèle local ou API » (ouvert)
+  [53] case « Pseudonymisation »
+AUTRE
+  [54] bouton « Afficher le menu »
+  [55] bouton « Fils et projets »
+  [56] bouton « Outils »

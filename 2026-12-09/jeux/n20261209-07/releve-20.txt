@@ -1,0 +1,47 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Clique un passage pour l'éditer Clique un passage pour l'éditer »
+ERREUR : aucune
+MENU
+  [1] menu « 1 Plan »
+  [2] menu « 2 Séquence »
+  [3] menu « 3 Rédaction »
+  [4] menu « 4 Produire »
+PAGE
+  [5] bouton « 3 Rédaction » (ouvert)
+  [6] bouton « Maximiser : mode concentration »
+ONGLETS
+  [7] onglet « Paramètres »
+  [8] onglet « Ma bibliothèque »
+  [9] onglet « La Une »
+  [10] onglet « Contexte projet »
+  [11] onglet « Notes »
+  [12] onglet « Plan » (ouvert)
+  [13] onglet « Carte »
+  [14] onglet « Documenter »
+  [15] onglet « Sommaire »
+  [16] onglet « Produire »
+  [17] onglet « Illustrer »
+BANDEAU
+  [18] bouton « Crédits : 2 299 / 5 500 »
+  [19] bouton « Page de présentation d'association de jardiniers »
+  [20] case « Mode clair ou sombre » (ouvert)
+  [21] bouton « Menu utilisateur — compte connecté »
+  [22] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 84 mots | 54 121 jetons Jetons de cette conversation : entrée, sorti »
+  [23] bouton « Azoth · MAESTRO_A »
+  [24] bouton « Inconnu »
+  [25] bouton « 84 mots »
+  [26] bouton « 54 121 jetons »
+  [27] case « Modèle local ou API » (ouvert)
+  [28] case « Pseudonymisation »
+AUTRE
+  [29] bouton « Afficher le menu »
+  [30] bouton « Fils et projets »
+  [31] bouton « Outils »
+  [32] bouton « Fermer »
+  [33] champ « Demander au modèle » (« Fais-moi la page de présentation de l'as… »)
+  [34] bouton « Plus d'actions »
+  [35] bouton « Écouter »
+  [36] bouton « Envoyer »

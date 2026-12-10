@@ -1,0 +1,92 @@
+ONGLET : Produire
+FENÊTRE : Format
+OCCUPÉ : non
+BULLE DE SAFO : « Illustre une figure, ou exporte depuis Outils Illustre une figure, ou exporte depuis Outils »
+ERREUR : aucune
+FENÊTRE
+  [1] bouton « Épingler »
+  [2] bouton « Fermer »
+  [3] bouton « Diapositives » (ouvert)
+  [4] bouton « Imprimé »
+  [5] bouton « Web »
+  [6] bouton « 16:9 » (ouvert)
+  [7] bouton « 4:3 »
+  [8] bouton « A4 paysage »
+  [9] bouton « Lettre US paysage »
+  [10] choix « Diapositives 16:9 » (ouvert)
+  [11] choix « Éditorial sobre »
+  [12] choix « Couleur pleine »
+  [13] bouton « Format » (ouvert)
+  [14] bouton « Rapport A4 · 210 × 297 mm » (ouvert)
+  [15] bouton « Décliner »
+  [16] bouton « Style Éditorial »
+  [17] bouton « Mise en page » (ouvert)
+  [18] champ « Titre » (« Germination des haricots : mon expérienc… »)
+  [19] bouton « Orientation : Portrait »
+  [20] champ « Marges (mm) » (« 20 »)
+  [21] bouton « Bordure des blocs : Aucune »
+  [22] case « Page de garde »
+  [23] bouton « Informations » (ouvert)
+  [24] champ « Surtitre » (vide) (plus bas, faire défiler)
+  [25] champ « Auteur » (vide) (plus bas, faire défiler)
+  [26] champ « Date » (vide) (plus bas, faire défiler)
+  [27] bouton « Style d'image du document : Sans style » (plus bas, faire défiler)
+PAGE
+  [28] lien « Étape 1 – La plante » (plus haut, faire défiler)
+  [29] lien « Étape 2 – L’attente » (plus haut, faire défiler)
+  [30] bouton « Maximiser : mode concentration »
+  [31] bouton « Texte »
+  [32] bouton « Image »
+  [33] bouton « Monter le bloc »
+  [34] bouton « Descendre le bloc »
+  [35] bouton « Monter le paragraphe »
+  [36] bouton « Descendre le paragraphe »
+FIL (fin) : «  que tu trouveras /style-de-celle-ci pour ajuster le style d'une image. Tu peux cliquer sur ces boutons à ton rythme ; je ne lance rien sans que tu le fasses. 1 »
+  [37] bouton « Éditer » (plus haut, faire défiler)
+  [38] bouton « Annoter » (plus haut, faire défiler)
+  [39] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [40] bouton « Écouter » (plus haut, faire défiler)
+  [41] bouton « Éditer » (plus haut, faire défiler)
+  [42] bouton « Annoter » (plus haut, faire défiler)
+  [43] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [44] bouton « Écouter » (plus haut, faire défiler)
+  [45] bouton « 1 source » (plus haut, faire défiler)
+  [46] bouton « Éditer » (plus haut, faire défiler)
+  [47] bouton « Annoter » (plus haut, faire défiler)
+  [48] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [49] bouton « Écouter » (plus haut, faire défiler)
+  [50] bouton « 1 source » (plus haut, faire défiler)
+  [51] bouton « Éditer » (plus haut, faire défiler)
+  [52] bouton « Annoter » (plus haut, faire défiler)
+  [53] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [54] bouton « Écouter » (plus haut, faire défiler)
+  [55] bouton « 1 source » (plus haut, faire défiler)
+ONGLETS
+  [56] onglet « Paramètres »
+  [57] onglet « Ma bibliothèque »
+  [58] onglet « La Une »
+  [59] onglet « Contexte projet »
+  [60] onglet « Notes »
+  [61] onglet « Plan »
+  [62] onglet « Carte »
+  [63] onglet « Documenter »
+  [64] onglet « Sommaire »
+  [65] onglet « Produire » (ouvert)
+  [66] onglet « Format » (ouvert)
+  [67] onglet « Illustrer »
+BANDEAU
+  [68] bouton « Crédits : 2 299 / 5 500 »
+  [69] bouton « Affiche expérience germination haricots »
+  [70] case « Mode clair ou sombre » (ouvert)
+  [71] bouton « Menu utilisateur — compte connecté »
+  [72] bouton « Aide du mode Produire »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 500 075 jetons Jetons de cette conversation : entrée, sortie — Conve »
+  [73] bouton « Azoth · MAESTRO_A »
+  [74] bouton « Inconnu »
+  [75] bouton « 500 075 jetons »
+  [76] case « Modèle local ou API » (ouvert)
+  [77] case « Pseudonymisation »
+AUTRE
+  [78] bouton « Afficher le menu »
+  [79] bouton « Fils et projets »
+  [80] bouton « Outils »

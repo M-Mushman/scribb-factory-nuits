@@ -1,0 +1,62 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Je dois y voir plus clair. Attends la fin, ou ARRÊTER pour couper »
+ERREUR : aucune
+FICHE « Précisions »
+  [1] bouton « Réduire »
+  question « À qui s'adresse surtout cette page de présentation ? »
+  [2] choix « Passionnés et curieux du jardinage »
+  [3] choix « Habitants du quartier ou de la commune »
+  [4] choix « Grand public (familles, retraités, jeunes actifs) »
+  [5] choix « Partenaires et institutions (mairie, associations) »
+  [6] choix « Autre »
+  question « Quel ton voulez-vous pour la page ? »
+  [7] choix « Chaleureux et convivial (recommandé) » (choisi)
+  [8] choix « Soutenir et factuel »
+  [9] choix « Engagé et militant (écologie, biodiversité) »
+  [10] choix « Autre »
+  question « Quelle longueur visez-vous pour cette page ? »
+  [11] choix « Une page A4 (recto seul) » (plus bas, faire défiler)
+  [12] choix « Une page A4 (recto et verso) » (plus bas, faire défiler)
+  [13] choix « Deux pages (format brochure léger) » (plus bas, faire défiler)
+  [14] choix « Autre » (plus bas, faire défiler)
+  [15] bouton « Annuler » (plus bas, faire défiler)
+  [16] bouton « Passer » (plus bas, faire défiler)
+  [17] bouton « Envoyer » (désactivé) (recommandé) (plus bas, faire défiler)
+SAISIE
+  [18] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (désactivé)
+  [19] bouton « Plus d'actions » (désactivé)
+  [20] bouton « Arrêter »
+PAGE
+  [21] bouton « Maximiser : mode concentration »
+  [22] bouton « Aa à empattements » (ouvert)
+  [23] bouton « Aa sans empattements »
+FIL (fin) : « elle longueur visez-vous pour cette page ? Une page A4 (recto seul) Une page A4 (recto et verso) Deux pages (format brochure léger) Autre Annuler Passer Envoyer »
+  [24] bouton « Précisions · en attente » (plus haut, faire défiler)
+ONGLETS
+  [25] onglet « Paramètres » (désactivé)
+  [26] onglet « Ma bibliothèque »
+  [27] onglet « La Une » (désactivé)
+  [28] onglet « Contexte projet »
+  [29] onglet « Notes » (désactivé)
+  [30] onglet « Plan » (désactivé)
+  [31] onglet « Carte »
+  [32] onglet « Documenter » (désactivé)
+  [33] onglet « Produire » (désactivé)
+  [34] onglet « Illustrer » (désactivé)
+BANDEAU
+  [35] bouton « Crédits : 2 299 / 5 500 »
+  [36] bouton « Crée une page de présentation pour mon a… »
+  [37] case « Mode clair ou sombre » (ouvert)
+  [38] bouton « Menu utilisateur — compte connecté »
+  [39] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu Local API Privé Public »
+  [40] bouton « Azoth · MAESTRO_A »
+  [41] bouton « Inconnu »
+  [42] case « Modèle local ou API » (désactivé)
+  [43] case « Pseudonymisation »
+AUTRE
+  [44] bouton « Afficher le menu »
+  [45] bouton « Fils et projets »
+  [46] bouton « Outils » (désactivé)

@@ -1,0 +1,46 @@
+{
+ "id": "n20261209-11",
+ "graine": 42625396,
+ "intention": "etudes-article-anglais",
+ "texte": "Voici un article en anglais (je le fournis). Je veux son résumé en français, en dix lignes, gardé dans une note.",
+ "persona": "presse",
+ "matiere": "input:md",
+ "profil": "neuf",
+ "reglages": [
+  "setting:theme=dark",
+  "setting:pseudo=off",
+  "setting:web=off"
+ ],
+ "detours": [
+  "revenir-onglet",
+  "fermer-rouvrir"
+ ],
+ "detour_pas": [
+  53,
+  43
+ ],
+ "couverture": [
+  "tool:explain",
+  "tool:plan"
+ ],
+ "jalons": [
+  {
+   "reponse": {
+    "mots_min": 80
+   }
+  },
+  {
+   "note": {
+    "mots_min": 60
+   }
+  }
+ ],
+ "publics": [
+  "etudiant"
+ ],
+ "budgets": {
+  "gestes": 80,
+  "minutes": 15,
+  "credits": 40
+ }
+}

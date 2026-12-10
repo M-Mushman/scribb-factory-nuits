@@ -1,0 +1,68 @@
+ONGLET : Produire
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta réponse est prête Choisis un style à droite, puis exporte depuis Outils »
+ERREUR : aucune
+FICHE « Précisions »
+  question « On y revient ? »
+  [1] choix « Rédiger 8 parties → Plan (recommandé) » (choisi)
+  [2] choix « Rester dans Produire »
+  [3] bouton « Envoyer » (recommandé)
+SAISIE
+  [4] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [5] bouton « Plus d'actions »
+  [6] bouton « Écouter »
+  [7] bouton « Dicter »
+PAGE
+  [8] bouton « Maximiser : mode concentration »
+  [9] bouton « Texte »
+  [10] bouton « Image »
+  [11] bouton « Monter le bloc »
+  [12] bouton « Descendre le bloc »
+  [13] bouton « Monter le paragraphe »
+  [14] bouton « Descendre le paragraphe »
+FIL (fin) : « xport, format Word / .docx) pour générer le fichier. Précisions On y revient ? On y revient ? Rédiger 8 parties → Plan (recommandé) Rester dans Produire Envoyer »
+  [15] bouton « Lire la réponse » (plus haut, faire défiler)
+  [16] bouton « Éditer » (plus haut, faire défiler)
+  [17] bouton « Annoter » (plus haut, faire défiler)
+  [18] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [19] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [20] bouton « Écouter » (plus haut, faire défiler)
+  [21] bouton « Éditer » (plus haut, faire défiler)
+  [22] bouton « Annoter » (plus haut, faire défiler)
+  [23] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [24] bouton « Écouter » (plus haut, faire défiler)
+  [25] bouton « 1 source » (plus haut, faire défiler)
+  [26] bouton « Éditer »
+  [27] bouton « Annoter »
+  [28] bouton « Copier la réponse (Markdown) »
+  [29] bouton « Écouter »
+ONGLETS
+  [30] onglet « Paramètres »
+  [31] onglet « Ma bibliothèque »
+  [32] onglet « La Une »
+  [33] onglet « Contexte projet »
+  [34] onglet « Notes »
+  [35] onglet « Plan »
+  [36] onglet « Carte »
+  [37] onglet « Documenter »
+  [38] onglet « Format »
+  [39] onglet « Produire » (ouvert)
+  [40] onglet « Illustrer »
+BANDEAU
+  [41] bouton « Crédits : 2 299 / 5 500 »
+  [42] bouton « FICHE DE POSTE JARDINIER-ANIMATEUR »
+  [43] case « Mode clair ou sombre »
+  [44] bouton « Menu utilisateur — compte connecté »
+  [45] bouton « Aide du mode Produire »
+  [46] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 131 503 jetons Jetons de cette conversation : entrée, sortie — Conve »
+  [47] bouton « Azoth · MAESTRO_A »
+  [48] bouton « Inconnu »
+  [49] bouton « 131 503 jetons »
+  [50] case « Modèle local ou API » (ouvert)
+  [51] case « Pseudonymisation »
+AUTRE
+  [52] bouton « Afficher le menu »
+  [53] bouton « Fils et projets »
+  [54] bouton « Outils »

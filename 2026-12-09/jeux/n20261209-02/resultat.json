@@ -1,0 +1,52 @@
+{
+ "id": "n20261209-02",
+ "intention": "ecrire-article-blog",
+ "persona": "suit-safo",
+ "meneur": "suit-safo",
+ "modele": "MAESTRO_A",
+ "abouti": false,
+ "fin": "abandon",
+ "gestes": 6,
+ "invalides": 0,
+ "credits_depenses": 0,
+ "jalons_atteints": 1,
+ "jalons_total": 3,
+ "restants": [
+  {
+   "redaction": {
+    "parties_min": 4
+   }
+  },
+  {
+   "image": {
+    "min": 1
+   }
+  }
+ ],
+ "detours": {
+  "annonces": [],
+  "joues": []
+ },
+ "duree_s": 125,
+ "duree_sans_blocage_s": 124,
+ "signaux": [
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "plus rien n'est proposé par l'assistante",
+   "pas": 6
+  },
+  {
+   "detecteur": "livrable_manquant",
+   "gravite": "bloquant",
+   "detail": "{\"redaction\":{\"parties_min\":4}}",
+   "pas": 6
+  },
+  {
+   "detecteur": "livrable_manquant",
+   "gravite": "bloquant",
+   "detail": "{\"image\":{\"min\":1}}",
+   "pas": 6
+  }
+ ]
+}

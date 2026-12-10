@@ -1,0 +1,75 @@
+ONGLET : Notes
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Réponds pour affiner ton document Réponds pour affiner ton document »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Titre 2 »
+  [7] bouton « Gras »
+  [8] bouton « Italique »
+  [9] bouton « Souligné »
+  [10] bouton « Aligner à gauche » (ouvert)
+  [11] bouton « Centrer »
+  [12] bouton « Aligner à droite »
+  [13] bouton « Justifier »
+  [14] bouton « Citation »
+  [15] bouton « Lien » (désactivé)
+  [16] bouton « Annuler la frappe » (désactivé)
+  [17] bouton « Rétablir la frappe » (désactivé)
+  [18] bouton « Ajouter une photo »
+  [19] bouton « Source Markdown »
+  [20] bouton « Aa à empattements » (ouvert)
+  [21] bouton « Aa sans empattements »
+  [22] champ « Titre de la note » (« Questions sur l'eau urbaine »)
+  [23] bouton « Écouter »
+  [24] bouton « Voix »
+  [25] champ « sans nom » (vide)
+FIL (fin) : « ntaines publiques dans les villes et garde trois sources. Trois sources retenues couvrent trois angles complémentaires de la question des fontaines publiques. 6 »
+  [26] bouton « Éditer » (plus haut, faire défiler)
+  [27] bouton « Annoter » (plus haut, faire défiler)
+  [28] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [29] bouton « Écouter » (plus haut, faire défiler)
+  [30] bouton « Éditer »
+  [31] bouton « Annoter »
+  [32] bouton « Faire de cette réponse un plan »
+  [33] bouton « Copier la réponse (Markdown) »
+  [34] bouton « Écouter »
+  [35] bouton « Faire de cette réponse un plan » (plus bas, faire défiler)
+  [36] bouton « Copier la réponse (Markdown) » (plus bas, faire défiler)
+  [37] bouton « Écouter » (plus bas, faire défiler)
+  [38] bouton « 6 sources » (plus bas, faire défiler)
+ONGLETS
+  [39] onglet « Paramètres »
+  [40] onglet « Ma bibliothèque »
+  [41] onglet « La Une »
+  [42] onglet « Contexte projet »
+  [43] onglet « Notes » (ouvert)
+  [44] onglet « Plan »
+  [45] onglet « Carte »
+  [46] onglet « Documenter »
+  [47] onglet « Produire »
+  [48] onglet « Illustrer »
+BANDEAU
+  [49] bouton « Crédits : 2 299 / 5 500 »
+  [50] bouton « Questions sur l'eau urbaine »
+  [51] case « Mode clair ou sombre » (ouvert)
+  [52] bouton « Menu utilisateur — compte connecté »
+  [53] bouton « Aide du mode Notes »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 0 mot | Web | 134 897 jetons Jetons de cette conversation : entrée,  »
+  [54] bouton « Azoth · MAESTRO_A »
+  [55] bouton « Inconnu »
+  [56] bouton « 0 mot »
+  [57] bouton « Web »
+  [58] bouton « 134 897 jetons »
+  [59] case « Modèle local ou API » (ouvert)
+  [60] case « Pseudonymisation »
+AUTRE
+  [61] bouton « Afficher le menu »
+  [62] bouton « Fils et projets »
+  [63] bouton « Outils »

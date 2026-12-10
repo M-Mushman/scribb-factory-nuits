@@ -1,0 +1,66 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « C'est-à-dire...? Attends la fin, ou ARRÊTER pour couper »
+ERREUR : aucune
+FICHE « Précisions »
+  [1] bouton « Réduire »
+  question « À qui s'adresse cet article ? »
+  [2] choix « Cyclistes urbains déjà équipés »
+  [3] choix « Citoyens curieux qui n'ont jamais roulé (recommandé) » (choisi)
+  [4] choix « Acteurs de la politique des mobilités »
+  [5] choix « Autre »
+  question « Quelle longueur vises-tu pour l'article ? »
+  [6] choix « Court, 500 à 700 mots »
+  [7] choix « Moyen, 800 à 1 200 mots (recommandé) » (choisi)
+  [8] choix « Long, 1 500 mots et plus »
+  [9] choix « Autre »
+  question « Quel est l'objectif principal du texte ? »
+  [10] choix « Informer sur le phénomène et ses chiffres (recommandé) » (choisi)
+  [11] choix « Plaidoyer pour les infrastructures cyclables » (plus bas, faire défiler)
+  [12] choix « Reportage ou portrait de ville » (plus bas, faire défiler)
+  [13] choix « Autre » (plus bas, faire défiler)
+  question « Sur quel périmètre te concentre-tu ? »
+  [14] choix « Paris, et quelques chiffres de Paris » (plus bas, faire défiler)
+  [15] choix « Le monde, avec des exemples de villes (recommandé) » (choisi) (plus bas, faire défiler)
+  [16] choix « Une ville précise que je nomme » (plus bas, faire défiler)
+  [17] choix « Autre » (plus bas, faire défiler)
+  [18] bouton « Annuler » (plus bas, faire défiler)
+  [19] bouton « Passer » (plus bas, faire défiler)
+  [20] bouton « Envoyer » (recommandé) (plus bas, faire défiler)
+SAISIE
+  [21] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (désactivé)
+  [22] bouton « Plus d'actions » (désactivé)
+  [23] bouton « Arrêter »
+PAGE
+  [24] bouton « Maximiser : mode concentration »
+  [25] bouton « Aa à empattements » (ouvert)
+  [26] bouton « Aa sans empattements »
+FIL (fin) : « ncentre-tu ? Paris, et quelques chiffres de Paris Le monde, avec des exemples de villes (recommandé) Une ville précise que je nomme Autre Annuler Passer Envoyer »
+  [27] bouton « Précisions · en attente » (plus haut, faire défiler)
+ONGLETS
+  [28] onglet « Paramètres » (désactivé)
+  [29] onglet « Ma bibliothèque »
+  [30] onglet « La Une » (désactivé)
+  [31] onglet « Contexte projet »
+  [32] onglet « Notes » (désactivé)
+  [33] onglet « Plan » (désactivé)
+  [34] onglet « Carte »
+  [35] onglet « Documenter » (désactivé)
+  [36] onglet « Produire » (désactivé)
+  [37] onglet « Illustrer » (désactivé)
+BANDEAU
+  [38] bouton « Crédits : 2 299 / 5 500 »
+  [39] bouton « Je veux écrire un article de blog sur le… »
+  [40] case « Mode clair ou sombre » (ouvert)
+  [41] bouton « Menu utilisateur — compte connecté »
+  [42] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu Local API Privé Public »
+  [43] bouton « Azoth · MAESTRO_A »
+  [44] bouton « Inconnu »
+  [45] case « Modèle local ou API » (désactivé)
+  [46] case « Pseudonymisation »
+AUTRE
+  [47] bouton « Afficher le menu »
+  [48] bouton « Fils et projets »
+  [49] bouton « Outils » (désactivé)

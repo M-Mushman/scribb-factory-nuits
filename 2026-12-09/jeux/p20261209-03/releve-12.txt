@@ -1,0 +1,107 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ton plan est prêt Choisis MAGIC MODE ou EXPERT MODE pour continuer »
+ERREUR : aucune
+FICHE « Précisions »
+  question « Choisir le parcours »
+  [1] choix « Éditer le plan »
+  [2] choix « MAGIC MODE (recommandé) » (choisi)
+  [3] choix « EXPERT MODE »
+  question « Générer les images ? »
+  [4] choix « Avec images (recommandé) » (choisi)
+  [5] choix « Sans images »
+  [6] bouton « Annuler »
+  [7] bouton « Passer »
+  [8] bouton « Envoyer » (recommandé)
+SAISIE
+  [9] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [10] bouton « Plus d'actions »
+  [11] bouton « Écouter »
+  [12] bouton « Dicter »
+PAGE
+  [13] bouton « Maximiser : mode concentration »
+  [14] bouton « Texte » (ouvert)
+  [15] bouton « Map »
+  [16] bouton « Nodes »
+  [17] bouton « Ajouter »
+  [18] bouton « Écouter »
+  [19] bouton « Voix »
+  [20] bouton « Aa à empattements » (ouvert)
+  [21] bouton « Aa sans empattements »
+  [22] champ « Titre du plan » (« Le jardin et ses leçons : bilan d'une an… »)
+  [23] champ « Titre de la partie 1 » (« L'élan — planter trop vite »)
+  [24] bouton « Avancer la partie » (désactivé)
+  [25] bouton « Reculer la partie »
+  [26] bouton « Retirer la partie »
+  [27] champ « Résumé de la partie 1 » (« Objectif : raconter la première erreur, … »)
+  [28] champ « Titre de la partie 2 » (« La rupture — négliger ce qui marchait »)
+  [29] bouton « Avancer la partie »
+  [30] bouton « Reculer la partie »
+  [31] bouton « Retirer la partie »
+  [32] champ « Résumé de la partie 2 » (« Objectif : présenter la seconde erreur, … ») (plus bas, faire défiler)
+  [33] champ « Titre de la partie 3 » (« Le regard — ce que je n'ai pas voulu voi… ») (plus bas, faire défiler)
+  [34] bouton « Avancer la partie » (plus bas, faire défiler)
+  [35] bouton « Reculer la partie » (plus bas, faire défiler)
+  [36] bouton « Retirer la partie » (plus bas, faire défiler)
+  [37] champ « Résumé de la partie 3 » (« Objectif : exposer la troisième erreur, … ») (plus bas, faire défiler)
+  [38] champ « Titre de la partie 4 » (« Les leçons — la patience comme présence ») (plus bas, faire défiler)
+  [39] bouton « Avancer la partie » (plus bas, faire défiler)
+  [40] bouton « Reculer la partie » (plus bas, faire défiler)
+  [41] bouton « Retirer la partie » (plus bas, faire défiler)
+  [42] champ « Résumé de la partie 4 » (« Objectif : dégager ce que chaque erreur … ») (plus bas, faire défiler)
+  [43] champ « Titre de la partie 5 » (« Les réactions — de la compensation au pa… ») (plus bas, faire défiler)
+  [44] bouton « Avancer la partie » (plus bas, faire défiler)
+  [45] bouton « Reculer la partie » (désactivé) (plus bas, faire défiler)
+  [46] bouton « Retirer la partie » (plus bas, faire défiler)
+  [47] champ « Résumé de la partie 5 » (« Objectif : montrer comment on a réagi da… ») (plus bas, faire défiler)
+FIL (fin) : « arcours Éditer le plan MAGIC MODE (recommandé) EXPERT MODE Générer les images ? Générer les images ? Avec images (recommandé) Sans images Annuler Passer Envoyer »
+  [48] lien « azoth.tailaae476.ts.net:8443 » (plus haut, faire défiler)
+  [49] bouton « Précisions · répondues » (plus haut, faire défiler)
+  [50] bouton « Éditer » (plus haut, faire défiler)
+  [51] bouton « Annoter » (plus haut, faire défiler)
+  [52] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [53] bouton « Écouter » (plus haut, faire défiler)
+  [54] bouton « Précisions · répondues » (plus haut, faire défiler)
+  [55] bouton « Éditer » (plus haut, faire défiler)
+  [56] bouton « Annoter » (plus haut, faire défiler)
+  [57] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [58] bouton « Écouter » (plus haut, faire défiler)
+  [59] bouton « Précisions · répondues » (plus haut, faire défiler)
+  [60] bouton « Éditer » (plus haut, faire défiler)
+  [61] bouton « Annoter » (plus haut, faire défiler)
+  [62] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [63] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [64] bouton « Écouter » (plus haut, faire défiler)
+  [65] bouton « Éditer »
+  [66] bouton « Annoter »
+  [67] bouton « Copier la réponse (Markdown) »
+  [68] bouton « Écouter »
+ONGLETS
+  [69] onglet « Paramètres »
+  [70] onglet « Ma bibliothèque »
+  [71] onglet « La Une »
+  [72] onglet « Contexte projet »
+  [73] onglet « Notes »
+  [74] onglet « Plan » (ouvert)
+  [75] onglet « Carte »
+  [76] onglet « Documenter »
+  [77] onglet « Sommaire »
+  [78] onglet « Produire »
+  [79] onglet « Illustrer »
+BANDEAU
+  [80] bouton « Crédits : 2 299 / 5 500 »
+  [81] bouton « Erreurs du carnet de jardin »
+  [82] case « Mode clair ou sombre » (ouvert)
+  [83] bouton « Menu utilisateur — compte connecté »
+  [84] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 269 885 jetons Jetons de cette conversation : entrée, sortie — Conve »
+  [85] bouton « Azoth · MAESTRO_A »
+  [86] bouton « Inconnu »
+  [87] bouton « 269 885 jetons »
+  [88] case « Modèle local ou API » (ouvert)
+  [89] case « Pseudonymisation »
+AUTRE
+  [90] bouton « Afficher le menu »
+  [91] bouton « Fils et projets »
+  [92] bouton « Outils »

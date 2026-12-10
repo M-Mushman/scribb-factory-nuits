@@ -1,0 +1,91 @@
+ONGLET : La Une
+FENÊTRE : Contexte projet
+OCCUPÉ : non
+BULLE DE SAFO : « Pose ta question en bas Pose ta question en bas »
+ERREUR : aucune
+FENÊTRE
+  [1] bouton « Épingler »
+  [2] bouton « Fermer »
+SAISIE
+  [3] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [4] bouton « Plus d'actions »
+  [5] bouton « Dicter »
+PAGE
+  [6] bouton « Des images, dans 30 styles »
+  [7] bouton « sans nom »
+  [8] bouton « Aquarelle lumineuse »
+  [9] bouton « Bande dessinée ligne claire »
+  [10] bouton « Risographie »
+  [11] bouton « Art déco »
+  [12] bouton « Gravure sur bois »
+  [13] bouton « De quoi parle sa documentation »
+  [14] bouton « Sa documentation, dans la Bibliothèque »
+  [15] bouton « modèles »
+  [16] bouton « projets »
+  [17] bouton « images »
+  [18] bouton « notes »
+  [19] bouton « SAFO » (plus bas, faire défiler)
+  [20] bouton « export » (plus bas, faire défiler)
+  [21] bouton « plan » (plus bas, faire défiler)
+  [22] bouton « sources » (plus bas, faire défiler)
+  [23] bouton « Bibliothèque » (plus bas, faire défiler)
+  [24] bouton « local » (plus bas, faire défiler)
+  [25] bouton « web » (plus bas, faire défiler)
+  [26] bouton « formats » (plus bas, faire défiler)
+  [27] bouton « PDF » (plus bas, faire défiler)
+  [28] bouton « pseudonymisation » (plus bas, faire défiler)
+  [29] bouton « connecteurs » (plus bas, faire défiler)
+  [30] bouton « confidentialité » (plus bas, faire défiler)
+  [31] bouton « Word » (plus bas, faire défiler)
+  [32] bouton « précisions » (plus bas, faire défiler)
+  [33] bouton « voix » (plus bas, faire défiler)
+  [34] bouton « mise en page » (plus bas, faire défiler)
+  [35] bouton « Pseudonymisation : entités protégées » (plus bas, faire défiler)
+  [36] bouton « Au départ 48 % » (plus bas, faire défiler)
+  [37] bouton « Corpus de réglage · 155 entités 96 % » (plus bas, faire défiler)
+  [38] bouton « Jeu de contrôle indépendant · 115 entités 84 % » (plus bas, faire défiler)
+  [39] bouton « En chiffres » (plus bas, faire défiler)
+  [40] bouton « 26 formats mis en page » (plus bas, faire défiler)
+  [41] bouton « sans nom » (plus bas, faire défiler)
+  [42] bouton « sans nom » (plus bas, faire défiler)
+  [43] bouton « sans nom » (plus bas, faire défiler)
+  [44] bouton « sans nom » (plus bas, faire défiler)
+  [45] bouton « Fais-moi une synthèse sourcée sur l'histoire des canaux en France. » (plus bas, faire défiler)
+  [46] bouton « Écris la recette de la tarte Tatin pour six, à imprimer sur une page A4. » (plus bas, faire défiler)
+  [47] bouton « Prépare huit diapositives pour présenter mon projet. » (plus bas, faire défiler)
+  [48] bouton « Résume le document joint et garde ses décisions. » (plus bas, faire défiler)
+  [49] bouton « La Une » (plus bas, faire défiler)
+  [50] bouton « Notes » (plus bas, faire défiler)
+  [51] bouton « Plan » (plus bas, faire défiler)
+  [52] bouton « Documenter » (plus bas, faire défiler)
+  [53] bouton « Produire » (plus bas, faire défiler)
+  [54] bouton « Illustrer » (plus bas, faire défiler)
+FIL (fin) : « Bonsoir Léa. SAFO, à ton service. »
+ONGLETS
+  [55] onglet « Paramètres »
+  [56] onglet « Ma bibliothèque »
+  [57] onglet « La Une » (ouvert)
+  [58] onglet « Contexte projet » (ouvert)
+  [59] onglet « Notes »
+  [60] onglet « Plan »
+  [61] onglet « Carte »
+  [62] onglet « Documenter »
+  [63] onglet « Sommaire »
+  [64] onglet « Produire »
+  [65] onglet « Illustrer »
+BANDEAU
+  [66] bouton « Crédits : 2 364 / 5 500 »
+  [67] case « Mode clair ou sombre » (ouvert)
+  [68] bouton « Menu utilisateur — compte connecté »
+  [69] bouton « Aide du mode La Une »
+PIED : « SAFO Choisir le modèle — Hébergé en Suisse | CH | Crédits 2 364 Solde de crédits du compte, relu après chaque réponse Pack suisse : modèles hébergés en Suisse | »
+  [70] bouton « SAFO »
+  [71] bouton « CH »
+  [72] bouton « Crédits 2 364 »
+  [73] bouton « Web » (ouvert)
+  [74] case « Modèle local ou API » (ouvert)
+  [75] case « Pseudonymisation »
+AUTRE
+  [76] bouton « Afficher le menu »
+  [77] bouton « Fils et projets »
+  [78] bouton « Outils »

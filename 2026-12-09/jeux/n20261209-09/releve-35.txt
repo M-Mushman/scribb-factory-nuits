@@ -1,0 +1,25 @@
+ONGLET : Produire
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « La poignée du haut : les outils de cet onglet Choisis un style à droite, puis exporte depuis Outils »
+ERREUR : aucune
+MENU
+  [1] menu « images » (désactivé)
+  [2] menu « réécrire »
+  [3] menu « remplace »
+  [4] menu « face »
+  [5] menu « décline »
+  [6] menu « export »
+  [7] menu « bibliographie » (désactivé)
+  [8] menu « version »
+FIL (fin) : « rs vives. 1 Exporte l'affiche en PDF, une page, avec l'image du jeune pousse. Je propose d'exporter l'affiche en une page PDF avec l'image de la jeune pousse. 1 »
+  [9] bouton « Éditer » (plus haut, faire défiler)
+  [10] bouton « Annoter » (plus haut, faire défiler)
+  [11] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [12] bouton « Écouter » (plus haut, faire défiler)
+  [13] bouton « Éditer » (plus haut, faire défiler)
+  [14] bouton « Annoter » (plus haut, faire défiler)
+  [15] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [16] bouton « Écouter » (plus haut, faire défiler)
+  [17] bouton « 1 source » (plus haut, faire défiler)
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 487 325 jetons Jetons de cette conversation : entrée, sortie — Conve »

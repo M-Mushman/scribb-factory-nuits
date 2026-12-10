@@ -1,0 +1,54 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Corrige le texte ; SAFO te proposera ProduireCorrige le texte ; SAFO te proposera Produire »
+ERREUR : aucune
+PAGE
+  [1] champ « sans nom » (« L'élan, planter trop vite La saison s'es… ») (plus haut, faire défiler)
+  [2] champ « sans nom » (« Au jaAu jardin partagé de Pierrefade, Lé… ») (plus haut, faire défiler)
+  [3] champ « sans nom » (« Je n’ai pas pu faire de recherche web da… ») (plus haut, faire défiler)
+  [4] bouton « Version précédente » (plus haut, faire défiler)
+  [5] champ « sans nom » (« Plan d’article de blog — Quatre parties … »)
+  [6] bouton « 3 Rédaction » (ouvert)
+  [7] bouton « Réduire : quitter le mode concentration (Échap) »
+  [8] bouton « Version précédente »
+  [9] bouton « Annuler la frappe »
+  [10] bouton « Rétablir la frappe »
+  [11] champ « sans nom » (vide)
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 1 037 mots | Web | 1 019 609 jetons Jetons de cette conversation : e »
+  [12] bouton « Azoth · MAESTRO_A »
+  [13] bouton « Inconnu »
+  [14] bouton « 1 037 mots »
+  [15] bouton « Web »
+  [16] bouton « 1 019 609 jetons »
+  [17] case « Modèle local ou API » (ouvert)
+  [18] case « Pseudonymisation »
+AUTRE
+  [19] bouton « Gras »
+  [20] bouton « Italique »
+  [21] bouton « Souligné »
+  [22] bouton « Barré »
+  [23] bouton « Code »
+  [24] bouton « Exposant »
+  [25] bouton « Indice »
+  [26] bouton « Couleur du texte »
+  [27] bouton « Surlignage »
+  [28] bouton « Effacer la mise en forme » (désactivé)
+  [29] bouton « Lien » (désactivé)
+  [30] bouton « Paragraphe » (ouvert)
+  [31] bouton « Titre 1 »
+  [32] bouton « Titre 2 »
+  [33] bouton « Titre 3 »
+  [34] bouton « Titre 4 »
+  [35] bouton « Citation »
+  [36] bouton « Bloc de code »
+  [37] bouton « Liste à puces »
+  [38] bouton « Liste numérotée »
+  [39] bouton « Liste à cocher »
+  [40] bouton « Réduire le retrait »
+  [41] bouton « Augmenter le retrait »
+  [42] bouton « Interligne »
+  [43] bouton « Aligner à gauche » (ouvert)
+  [44] bouton « Centrer »
+  [45] bouton « Aligner à droite »
+  [46] bouton « Justifier »

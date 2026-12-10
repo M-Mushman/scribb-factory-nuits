@@ -1,0 +1,70 @@
+ONGLET : Produire
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Illustre une figure, ou exporte depuis Outils Illustre une figure, ou exporte depuis Outils »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Texte »
+  [7] bouton « Image »
+  [8] bouton « Monter le bloc »
+  [9] bouton « Descendre le bloc »
+  [10] bouton « Monter le paragraphe »
+  [11] bouton « Descendre le paragraphe »
+  [12] bouton « Qui nous sommes »
+  [13] lien « Qui nous sommes » (plus bas, faire défiler)
+  [14] lien « Nos activités » (plus bas, faire défiler)
+  [15] lien « Comment adhérer » (plus bas, faire défiler)
+  [16] bouton « Nos activités » (plus bas, faire défiler)
+  [17] bouton « Comment adhérer » (plus bas, faire défiler)
+FIL (fin) : « uvons chaque semaine pour planter, observer et échanger autour de la terre. Quel que soit votre niveau, vous êtes le bienvenu dans notre petite famille verte. 1 »
+  [18] bouton « Éditer » (plus haut, faire défiler)
+  [19] bouton « Annoter » (plus haut, faire défiler)
+  [20] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [21] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [22] bouton « Écouter » (plus haut, faire défiler)
+  [23] bouton « 1 source » (plus haut, faire défiler)
+  [24] bouton « Éditer »
+  [25] bouton « Annoter »
+  [26] bouton « Copier la réponse (Markdown) »
+  [27] bouton « Écouter »
+  [28] bouton « 1 source »
+  [29] bouton « Éditer »
+  [30] bouton « Annoter »
+  [31] bouton « Copier la réponse (Markdown) »
+  [32] bouton « Écouter »
+  [33] bouton « 1 source »
+ONGLETS
+  [34] onglet « Paramètres »
+  [35] onglet « Ma bibliothèque »
+  [36] onglet « La Une »
+  [37] onglet « Contexte projet »
+  [38] onglet « Notes »
+  [39] onglet « Plan »
+  [40] onglet « Carte »
+  [41] onglet « Documenter »
+  [42] onglet « Sommaire »
+  [43] onglet « Produire » (ouvert)
+  [44] onglet « Format »
+  [45] onglet « Illustrer »
+BANDEAU
+  [46] bouton « Crédits : 2 299 / 5 500 »
+  [47] bouton « Page de présentation association jardiniers »
+  [48] case « Mode clair ou sombre » (ouvert)
+  [49] bouton « Menu utilisateur — compte connecté »
+  [50] bouton « Aide du mode Produire »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 129 795 jetons Jetons de cette conversation : entrée, sortie — Conve »
+  [51] bouton « Azoth · MAESTRO_A »
+  [52] bouton « Inconnu »
+  [53] bouton « 129 795 jetons »
+  [54] case « Modèle local ou API » (ouvert)
+  [55] case « Pseudonymisation »
+AUTRE
+  [56] bouton « Afficher le menu »
+  [57] bouton « Fils et projets »
+  [58] bouton « Outils »

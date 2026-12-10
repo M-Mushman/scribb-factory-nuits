@@ -1,0 +1,83 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ajoute une partie par +, ou fais d'une réponse un plan Ajoute une partie par +, ou fais d'une réponse un plan »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (« Faire un plan du guide de randonnée en q… »)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+  [5] bouton « Envoyer »
+PAGE
+  [6] bouton « Maximiser : mode concentration »
+  [7] bouton « Texte » (ouvert)
+  [8] bouton « Map »
+  [9] bouton « Nodes »
+  [10] bouton « Ajouter »
+  [11] bouton « Écouter »
+  [12] bouton « Voix »
+  [13] bouton « Aa à empattements » (ouvert)
+  [14] bouton « Aa sans empattements »
+  [15] champ « Titre du plan » (« Guide de randonnée pour débutants »)
+FIL (fin) : « tapes de marche pour ma randonnée en montagne. Le passage vers l'onglet Plan est prêt : dites « On y va » si vous voulez que je construites les quatre étapes. 6 »
+  [16] bouton « Lire la réponse » (plus haut, faire défiler)
+  [17] bouton « Éditer » (plus haut, faire défiler)
+  [18] bouton « Annoter » (plus haut, faire défiler)
+  [19] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [20] bouton « Écouter » (plus haut, faire défiler)
+  [21] bouton « Éditer » (plus bas, faire défiler)
+  [22] bouton « Annoter » (plus bas, faire défiler)
+  [23] bouton « Faire de cette réponse un plan » (plus bas, faire défiler)
+  [24] bouton « Copier la réponse (Markdown) » (plus bas, faire défiler)
+  [25] bouton « Écouter » (plus bas, faire défiler)
+  [26] bouton « 1 source » (plus bas, faire défiler)
+  [27] bouton « Éditer » (plus bas, faire défiler)
+  [28] bouton « Annoter » (plus bas, faire défiler)
+  [29] bouton « Copier la réponse (Markdown) » (plus bas, faire défiler)
+  [30] bouton « Écouter » (plus bas, faire défiler)
+  [31] bouton « 1 source » (plus bas, faire défiler)
+  [32] bouton « Faire de cette réponse un plan » (plus bas, faire défiler)
+  [33] bouton « Copier la réponse (Markdown) » (plus bas, faire défiler)
+  [34] bouton « Écouter » (plus bas, faire défiler)
+  [35] bouton « 18 sources » (plus bas, faire défiler)
+  [36] bouton « Éditer » (plus bas, faire défiler)
+  [37] bouton « Annoter » (plus bas, faire défiler)
+  [38] bouton « Faire de cette réponse un plan » (plus bas, faire défiler)
+  [39] bouton « Copier la réponse (Markdown) » (plus bas, faire défiler)
+  [40] bouton « Écouter » (plus bas, faire défiler)
+  [41] bouton « 10 sources » (plus bas, faire défiler)
+  [42] bouton « Éditer » (plus bas, faire défiler)
+  [43] bouton « Annoter » (plus bas, faire défiler)
+  [44] bouton « Copier la réponse (Markdown) » (plus bas, faire défiler)
+  [45] bouton « Écouter » (plus bas, faire défiler)
+  [46] bouton « 6 sources » (plus bas, faire défiler)
+ONGLETS
+  [47] onglet « Paramètres »
+  [48] onglet « Ma bibliothèque »
+  [49] onglet « La Une »
+  [50] onglet « Contexte projet »
+  [51] onglet « Notes »
+  [52] onglet « Plan » (ouvert)
+  [53] onglet « Carte »
+  [54] onglet « Documenter »
+  [55] onglet « Produire »
+  [56] onglet « Illustrer »
+BANDEAU
+  [57] bouton « Crédits : 2 299 / 5 500 »
+  [58] bouton « GUIDE DE RANDONNÉE POUR DÉBUTANTS »
+  [59] case « Mode clair ou sombre »
+  [60] bouton « Menu utilisateur — compte connecté »
+  [61] bouton « Aide du mode Plan »
+  [62] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 430 749 jetons Jetons de cette conversation : entrée, sortie — »
+  [63] bouton « Azoth · MAESTRO_A »
+  [64] bouton « Inconnu »
+  [65] bouton « Web »
+  [66] bouton « 430 749 jetons »
+  [67] case « Modèle local ou API » (ouvert)
+  [68] case « Pseudonymisation »
+AUTRE
+  [69] bouton « Afficher le menu »
+  [70] bouton « Fils et projets »
+  [71] bouton « Outils »

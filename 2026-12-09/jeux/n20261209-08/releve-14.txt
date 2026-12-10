@@ -1,0 +1,104 @@
+ONGLET : Documenter
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta réponse est prête /rapport, dans les outils, en fait un document »
+ERREUR : aucune
+FICHE « Précisions »
+  question « Quelle piste approfondir ? — plusieurs choix »
+  [1] case « Relancer la lecture intégrale de quand la page sera accessible pour vérifier si  »
+  [2] case « « "jardin partagé" "analyse coûts-bénéfices" "cohésion sociale" "France" » : rée »
+  [3] case « « "community garden" "willingness to pay" "social cohesion" "value" "methodology »
+  [4] case « « "jardin partagé" "externalités" "monétisation" "France" » : chercher si une co »
+  [5] case « « "jardins partagés" "évaluation des externalités sociales" "méthodologie" » : c »
+  [6] bouton « Passer » (plus bas, faire défiler)
+  [7] bouton « Envoyer » (désactivé) (recommandé) (plus bas, faire défiler)
+SAISIE
+  [8] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [9] bouton « Plus d'actions »
+  [10] bouton « Écouter »
+  [11] bouton « Dicter »
+PAGE
+  [12] bouton « Maximiser : mode concentration »
+  [13] bouton « n° 1 »
+  [14] bouton « n° 2 »
+  [15] bouton « n° 3 »
+  [16] bouton « n° 4 »
+  [17] bouton « n° 5 » (ouvert)
+  [18] bouton « Écouter »
+  [19] bouton « Voix »
+  [20] bouton « Aa à empattements » (ouvert)
+  [21] bouton « Aa sans empattements »
+  [22] bouton « Objectif »
+  [23] champ « Objectif » (« trouver un travail en français ayant ten… »)
+  [24] bouton « Contraintes »
+  [25] champ « Contraintes » (« exporter plus tard en PDF ; ne rien inve… »)
+  [26] bouton « Hypothèses »
+  [27] champ « Hypothèses » (« la recherche web est l'outil approprié ;… »)
+  [28] bouton « Période : Toute période · Sites : tout le web »
+  [29] bouton « Exporter les données » (plus bas, faire défiler)
+  [30] bouton « Copier » (plus bas, faire défiler)
+  [31] bouton « CSV » (plus bas, faire défiler)
+  [32] bouton « Vérifier » (plus bas, faire défiler)
+  [33] bouton « Vérifier » (plus bas, faire défiler)
+  [34] bouton « Vérifier » (plus bas, faire défiler)
+  [35] bouton « Vérifier » (plus bas, faire défiler)
+  [36] bouton « Vérifier » (plus bas, faire défiler)
+  [37] bouton « Approfondir » (plus bas, faire défiler)
+FIL (fin) : « ernalités sociales" "méthodologie" » : chercher des travaux plus récents (2023-2025) en français sur la quantification des externalités sociales. Passer Envoyer »
+  [38] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [39] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [40] bouton « Écouter » (plus haut, faire défiler)
+  [41] bouton « 10 sources » (plus haut, faire défiler)
+  [42] bouton « Éditer » (plus haut, faire défiler)
+  [43] bouton « Annoter » (plus haut, faire défiler)
+  [44] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [45] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [46] bouton « Écouter » (plus haut, faire défiler)
+  [47] bouton « 9 sources » (plus haut, faire défiler)
+  [48] bouton « Éditer » (plus haut, faire défiler)
+  [49] bouton « Annoter » (plus haut, faire défiler)
+  [50] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [51] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [52] bouton « Écouter » (plus haut, faire défiler)
+  [53] bouton « 14 sources » (plus haut, faire défiler)
+  [54] bouton « Éditer » (plus haut, faire défiler)
+  [55] bouton « Annoter » (plus haut, faire défiler)
+  [56] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [57] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [58] bouton « Écouter » (plus haut, faire défiler)
+  [59] bouton « 18 sources » (plus haut, faire défiler)
+  [60] bouton « Éditer » (plus haut, faire défiler)
+  [61] bouton « Annoter » (plus haut, faire défiler)
+  [62] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [63] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [64] bouton « Écouter » (plus haut, faire défiler)
+  [65] bouton « 14 sources » (plus haut, faire défiler)
+ONGLETS
+  [66] onglet « Paramètres »
+  [67] onglet « Ma bibliothèque »
+  [68] onglet « La Une »
+  [69] onglet « Contexte projet »
+  [70] onglet « Notes »
+  [71] onglet « Plan »
+  [72] onglet « Carte »
+  [73] onglet « Documenter » (ouvert)
+  [74] onglet « Sommaire »
+  [75] onglet « Produire »
+  [76] onglet « Illustrer »
+BANDEAU
+  [77] bouton « Crédits : 2 299 / 5 500 »
+  [78] bouton « Comparaison bienfaits jardins partagés en ville »
+  [79] case « Mode clair ou sombre »
+  [80] bouton « Menu utilisateur — compte connecté »
+  [81] bouton « Aide du mode Documenter »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 1 301 501 jetons Jetons de cette conversation : entrée, sortie »
+  [82] bouton « Azoth · MAESTRO_A »
+  [83] bouton « Inconnu »
+  [84] bouton « Web »
+  [85] bouton « 1 301 501 jetons »
+  [86] case « Modèle local ou API » (ouvert)
+  [87] case « Pseudonymisation »
+AUTRE
+  [88] bouton « Afficher le menu »
+  [89] bouton « Fils et projets »
+  [90] bouton « Outils »

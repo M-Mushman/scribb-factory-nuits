@@ -1,0 +1,86 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta réponse est prête /rapport, dans les outils, en fait un document »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (« Histoire générale des moulins à eau vill… »)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+  [5] bouton « Envoyer »
+PAGE
+  [6] bouton « Histoire générale des moulins à eau villageois »
+  [7] bouton « Garder la Une »
+  [8] bouton « Écouter »
+  [9] bouton « Voix »
+  [10] bouton « Questions ouvertes » (ouvert)
+  [11] bouton « Référence » (ouvert)
+  [12] bouton « Où et à quelle époque se trouve notre moulin ? »
+  [13] bouton « W fr.wikipedia.org Moulins (Allier) Moulins, parfois dénommée Moulins-sur-Allier »
+  [14] bouton « Quelles photos ou illustrations peut-on utiliser ? »
+  [15] bouton « Quelle longueur de dossier est attendue ? »
+  [16] bouton « Citations » (ouvert)
+  [17] bouton « « Dis-moi ce qu'on sait en général de l'histoire des moulins à eau dans les vill »
+  [18] bouton « « La révolution industrielle, à partir du XIXe siècle, pousse la plupart d'entre »
+  [19] bouton « Au contexte » (plus bas, faire défiler)
+  [20] bouton « Approfondir en Documenter » (plus bas, faire défiler)
+  [21] bouton « Positions » (ouvert) (plus bas, faire défiler)
+  [22] bouton « Mots » (ouvert) (plus bas, faire défiler)
+  [23] bouton « moulin actif ou abandonné » (plus bas, faire défiler)
+  [24] bouton « moulin » (plus bas, faire défiler)
+  [25] bouton « village » (plus bas, faire défiler)
+  [26] bouton « lieu » (plus bas, faire défiler)
+  [27] bouton « roue » (plus bas, faire défiler)
+  [28] bouton « moulin médiéval ou plus récent » (plus bas, faire défiler)
+  [29] bouton « dossier » (plus bas, faire défiler)
+  [30] bouton « canal » (plus bas, faire défiler)
+  [31] bouton « siècle » (plus bas, faire défiler)
+  [32] bouton « histoire » (plus bas, faire défiler)
+  [33] bouton « bord » (plus bas, faire défiler)
+  [34] bouton « dossier court ou approfondi » (plus bas, faire défiler)
+  [35] bouton « cours » (plus bas, faire défiler)
+  [36] bouton « époque » (plus bas, faire défiler)
+  [37] bouton « grain » (plus bas, faire défiler)
+  [38] bouton « Moyen » (plus bas, faire défiler)
+  [39] bouton « meunier » (plus bas, faire défiler)
+FIL (fin) : « ue qui a tourné des siècles, d'un village qui s'est construit autour de l'eau, et d'une mémoire qui, aujourd'hui, mérite d'être racontée. Précisions · répondues »
+  [40] bouton « Éditer » (plus haut, faire défiler)
+  [41] bouton « Annoter » (plus haut, faire défiler)
+  [42] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [43] bouton « Écouter » (plus haut, faire défiler)
+  [44] bouton « Précisions · répondues »
+  [45] bouton « Éditer »
+  [46] bouton « Annoter »
+  [47] bouton « Faire de cette réponse un plan »
+  [48] bouton « Copier la réponse (Markdown) »
+  [49] bouton « Écouter »
+ONGLETS
+  [50] onglet « Paramètres »
+  [51] onglet « Ma bibliothèque »
+  [52] onglet « La Une » (ouvert)
+  [53] onglet « Contexte projet »
+  [54] onglet « Notes »
+  [55] onglet « Plan »
+  [56] onglet « Carte »
+  [57] onglet « Documenter »
+  [58] onglet « Sommaire »
+  [59] onglet « Produire »
+  [60] onglet « Illustrer »
+BANDEAU
+  [61] bouton « Crédits : 2 299 / 5 500 »
+  [62] bouton « Histoire générale des moulins à eau villageois »
+  [63] case « Mode clair ou sombre » (ouvert)
+  [64] bouton « Menu utilisateur — compte connecté »
+  [65] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 49 391 jetons Jetons de cette conversation : entrée, sortie —  »
+  [66] bouton « Azoth · MAESTRO_A »
+  [67] bouton « Inconnu »
+  [68] bouton « Web » (ouvert)
+  [69] bouton « 49 391 jetons »
+  [70] case « Modèle local ou API » (ouvert)
+  [71] case « Pseudonymisation »
+AUTRE
+  [72] bouton « Afficher le menu »
+  [73] bouton « Fils et projets »
+  [74] bouton « Outils »

@@ -1,0 +1,54 @@
+ONGLET : Produire
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Illustre une figure, ou exporte depuis Outils Illustre une figure, ou exporte depuis Outils »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Texte »
+  [7] bouton « Image »
+  [8] bouton « Monter le bloc »
+  [9] bouton « Descendre le bloc »
+  [10] bouton « Monter le paragraphe »
+  [11] bouton « Descendre le paragraphe »
+  [12] bouton « Qui nous sommes »
+  [13] lien « Qui nous sommes » (plus bas, faire défiler)
+  [14] lien « Nos activités » (plus bas, faire défiler)
+  [15] lien « Comment adhérer » (plus bas, faire défiler)
+  [16] bouton « Nos activités » (plus bas, faire défiler)
+  [17] bouton « Comment adhérer » (plus bas, faire défiler)
+FIL (fin) : « Fais-moi une page de présentation pour notre association de jardiniers : qui nous sommes, nos activités, et comment adhérer. »
+ONGLETS
+  [18] onglet « Paramètres »
+  [19] onglet « Ma bibliothèque »
+  [20] onglet « La Une »
+  [21] onglet « Contexte projet »
+  [22] onglet « Notes »
+  [23] onglet « Plan »
+  [24] onglet « Carte »
+  [25] onglet « Documenter »
+  [26] onglet « Sommaire »
+  [27] onglet « Produire » (ouvert)
+  [28] onglet « Format »
+  [29] onglet « Illustrer »
+BANDEAU
+  [30] bouton « Crédits : 2 299 / 5 500 »
+  [31] bouton « Page de présentation association jardiniers »
+  [32] case « Mode clair ou sombre » (ouvert)
+  [33] bouton « Menu utilisateur — compte connecté »
+  [34] bouton « Aide du mode Produire »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 78 174 jetons Jetons de cette conversation : entrée, sortie — Conver »
+  [35] bouton « Azoth · MAESTRO_A »
+  [36] bouton « Inconnu »
+  [37] bouton « 78 174 jetons »
+  [38] case « Modèle local ou API » (ouvert)
+  [39] case « Pseudonymisation »
+AUTRE
+  [40] bouton « Afficher le menu »
+  [41] bouton « Fils et projets »
+  [42] bouton « Outils »

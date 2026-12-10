@@ -1,0 +1,70 @@
+ONGLET : Notes
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Réponds pour affiner ton document Réponds pour affiner ton document »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Aa à empattements » (ouvert) (plus haut, faire défiler)
+  [6] bouton « Aa sans empattements » (plus haut, faire défiler)
+  [7] champ « Titre de la note » (« Je veux savoir où en sont les toits végé… ») (plus haut, faire défiler)
+  [8] bouton « Enregistrer » (plus haut, faire défiler)
+  [9] bouton « Écouter » (plus haut, faire défiler)
+  [10] bouton « Voix » (plus haut, faire défiler)
+  [11] champ « sans nom » (« La recherche web est en panne actuelleme… »)
+  [12] bouton « Maximiser : mode concentration »
+  [13] bouton « Titre 2 »
+  [14] bouton « Gras »
+  [15] bouton « Italique »
+  [16] bouton « Souligné »
+  [17] bouton « Aligner à gauche » (ouvert)
+  [18] bouton « Centrer »
+  [19] bouton « Aligner à droite »
+  [20] bouton « Justifier »
+  [21] bouton « Citation »
+  [22] bouton « Lien » (désactivé)
+  [23] bouton « Annuler la frappe » (désactivé)
+  [24] bouton « Rétablir la frappe » (désactivé)
+  [25] bouton « Ajouter une photo »
+  [26] bouton « Source Markdown »
+FIL (fin) : « puis fais-en une synthèse rédigée en quatre parties. Un texte : La recherche web est en panne actuellement : je n'ai donc pas pu vérifier en li… Lire la réponse »
+  [27] bouton « Lire la réponse »
+  [28] bouton « Éditer »
+  [29] bouton « Annoter »
+  [30] bouton « Faire de cette réponse un plan »
+  [31] bouton « Copier la réponse (Markdown) »
+  [32] bouton « Écouter »
+ONGLETS
+  [33] onglet « Paramètres »
+  [34] onglet « Ma bibliothèque »
+  [35] onglet « La Une »
+  [36] onglet « Contexte projet »
+  [37] onglet « Notes » (ouvert)
+  [38] onglet « Plan »
+  [39] onglet « Carte »
+  [40] onglet « Documenter »
+  [41] onglet « Sommaire »
+  [42] onglet « Produire »
+  [43] onglet « Illustrer »
+BANDEAU
+  [44] bouton « Crédits : 2 299 / 5 500 »
+  [45] bouton « TOITS VÉGÉTALISÉS EN VILLE »
+  [46] case « Mode clair ou sombre »
+  [47] bouton « Menu utilisateur — compte connecté »
+  [48] bouton « Aide du mode Notes »
+  [49] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 330 mots | 42 101 jetons Jetons de cette conversation : entrée, sort »
+  [50] bouton « Azoth · MAESTRO_A »
+  [51] bouton « Inconnu »
+  [52] bouton « 330 mots »
+  [53] bouton « 42 101 jetons »
+  [54] case « Modèle local ou API » (ouvert)
+  [55] case « Pseudonymisation »
+AUTRE
+  [56] bouton « Afficher le menu »
+  [57] bouton « Fils et projets »
+  [58] bouton « Outils »

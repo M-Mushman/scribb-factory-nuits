@@ -1,0 +1,81 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta réponse est prête Continue, ou édite la réponse »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Résumé français d'article en anglais »
+  [6] bouton « Garder la Une »
+  [7] bouton « Écouter »
+  [8] bouton « Voix »
+  [9] bouton « Positions » (ouvert)
+  [10] bouton « Citations » (ouvert)
+  [11] bouton « Texte complet collé »
+  [12] bouton « « Voici un article en anglais. Je veux son résumé en français, en dix lignes, ga »
+  [13] bouton « Article très long »
+  [14] bouton « Article court »
+  [15] bouton « Article technique »
+  [16] bouton « Mots » (ouvert)
+  [17] bouton « article »
+  [18] bouton « français »
+  [19] bouton « lignes »
+  [20] bouton « gardé »
+  [21] bouton « anglais »
+  [22] bouton « prêt »
+  [23] bouton « rends »
+  [24] bouton « réponse »
+  [25] bouton « Questions ouvertes » (ouvert)
+  [26] bouton « Sujets annexes » (ouvert)
+  [27] bouton « Quel article dois-je résumer ? »
+  [28] bouton « Note de résumé »
+  [29] bouton « Synthèse bilingue »
+  [30] bouton « Dans quelle langue est écrit l'article ? »
+  [31] bouton « Article en anglais »
+  [32] bouton « Note à conserver »
+  [33] bouton « Résumé court »
+  [34] bouton « Quelle est la longueur du document ? » (plus bas, faire défiler)
+FIL (fin) : «  Colle-le en réponse (il peut être long, je le lis) et je te rends immédiatement le résumé en français, en dix lignes, prêt pour la note. Précisions · répondues »
+  [35] bouton « Précisions · répondues »
+  [36] bouton « Éditer »
+  [37] bouton « Annoter »
+  [38] bouton « Copier la réponse (Markdown) »
+  [39] bouton « Écouter »
+  [40] bouton « Précisions · répondues »
+  [41] bouton « Éditer »
+  [42] bouton « Annoter »
+  [43] bouton « Copier la réponse (Markdown) »
+  [44] bouton « Écouter »
+ONGLETS
+  [45] onglet « Paramètres »
+  [46] onglet « Ma bibliothèque »
+  [47] onglet « La Une » (ouvert)
+  [48] onglet « Contexte projet »
+  [49] onglet « Notes »
+  [50] onglet « Plan »
+  [51] onglet « Carte »
+  [52] onglet « Documenter »
+  [53] onglet « Sommaire »
+  [54] onglet « Produire »
+  [55] onglet « Illustrer »
+BANDEAU
+  [56] bouton « Crédits : 2 299 / 5 500 »
+  [57] bouton « Résumé français d'article en anglais »
+  [58] case « Mode clair ou sombre » (ouvert)
+  [59] bouton « Menu utilisateur — compte connecté »
+  [60] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 59 682 jetons Jetons de cette conversation : entrée, sortie —  »
+  [61] bouton « Azoth · MAESTRO_A »
+  [62] bouton « Inconnu »
+  [63] bouton « Web »
+  [64] bouton « 59 682 jetons »
+  [65] case « Modèle local ou API » (ouvert)
+  [66] case « Pseudonymisation »
+AUTRE
+  [67] bouton « Afficher le menu »
+  [68] bouton « Fils et projets »
+  [69] bouton « Outils »

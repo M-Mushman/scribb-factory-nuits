@@ -1,0 +1,80 @@
+{
+ "id": "n20261209-15",
+ "intention": "famille-invitation-fete",
+ "persona": "distrait",
+ "meneur": "azoth",
+ "modele": "MAESTRO_A",
+ "abouti": false,
+ "fin": "meneur_invalide",
+ "gestes": 18,
+ "invalides": 3,
+ "credits_depenses": null,
+ "jalons_atteints": 0,
+ "jalons_total": 3,
+ "restants": [
+  {
+   "image": {
+    "min": 1
+   }
+  },
+  {
+   "production": {
+    "formats": [
+     "format:flyer",
+     "format:postcard"
+    ]
+   }
+  },
+  {
+   "export": {
+    "ext": "pdf",
+    "pages_min": 1,
+    "images_min": 1
+   }
+  }
+ ],
+ "detours": {
+  "annonces": [],
+  "joues": []
+ },
+ "duree_s": 204,
+ "duree_sans_blocage_s": 119,
+ "signaux": [
+  {
+   "detecteur": "erreur_cachee",
+   "gravite": "majeur",
+   "detail": "ipc-refus web_image unreadable",
+   "pas": 2
+  },
+  {
+   "detecteur": "erreur_cachee",
+   "gravite": "majeur",
+   "detail": "ipc-refus web_image unreadable",
+   "pas": 2
+  },
+  {
+   "detecteur": "erreur_cachee",
+   "gravite": "majeur",
+   "detail": "ipc-refus web_image unreadable",
+   "pas": 2
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 8
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 12
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 15
+  }
+ ]
+}

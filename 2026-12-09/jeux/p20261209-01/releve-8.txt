@@ -1,0 +1,88 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Attends, attends, je ne suis pas sûre... Attends la fin, ou ARRÊTER pour couper »
+ERREUR : aucune
+FICHE « Précisions »
+  [1] bouton « Réduire »
+  question « Quel est le lieu et la période approximative de votre moulin ? »
+  [2] choix « Je précise mon moulin »
+  [3] choix « Je cherche à partir du nom »
+  [4] choix « Autre »
+  [5] bouton « Annuler »
+  [6] bouton « Passer »
+  [7] bouton « Envoyer » (désactivé) (recommandé)
+SAISIE
+  [8] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (désactivé)
+  [9] bouton « Plus d'actions » (désactivé)
+  [10] bouton « Arrêter »
+PAGE
+  [11] bouton « Histoire générale des moulins à eau villageois »
+  [12] bouton « Garder la Une »
+  [13] bouton « Écouter »
+  [14] bouton « Voix »
+  [15] bouton « Questions ouvertes » (ouvert)
+  [16] bouton « Référence » (ouvert)
+  [17] bouton « Où et à quelle époque se trouve notre moulin ? »
+  [18] bouton « W fr.wikipedia.org Moulins (Allier) Moulins, parfois dénommée Moulins-sur-Allier »
+  [19] bouton « Quelles photos ou illustrations peut-on utiliser ? »
+  [20] bouton « Quelle longueur de dossier est attendue ? »
+  [21] bouton « Citations » (ouvert)
+  [22] bouton « « Dis-moi ce qu'on sait en général de l'histoire des moulins à eau dans les vill »
+  [23] bouton « « La révolution industrielle, à partir du XIXe siècle, pousse la plupart d'entre »
+  [24] bouton « Au contexte » (plus bas, faire défiler)
+  [25] bouton « Approfondir en Documenter » (plus bas, faire défiler)
+  [26] bouton « Images du sujet » (ouvert) (plus bas, faire défiler)
+  [27] bouton « Mots » (ouvert) (plus bas, faire défiler)
+  [28] bouton « moulin » (plus bas, faire défiler)
+  [29] bouton « dossier » (plus bas, faire défiler)
+  [30] bouton « histoire » (plus bas, faire défiler)
+  [31] bouton « villages » (plus bas, faire défiler)
+  [32] bouton « petit » (plus bas, faire défiler)
+  [33] bouton « général » (plus bas, faire défiler)
+  [34] bouton « lieu » (plus bas, faire défiler)
+  [35] bouton « Positions » (ouvert) (plus bas, faire défiler)
+  [36] bouton « moulin actif ou abandonné » (plus bas, faire défiler)
+  [37] bouton « moulin médiéval ou plus récent » (plus bas, faire défiler)
+  [38] bouton « dossier court ou approfondi » (plus bas, faire défiler)
+  [39] bouton « Sujets annexes » (ouvert) (plus bas, faire défiler)
+  [40] bouton « patrimoine hydraulique français » (plus bas, faire défiler)
+  [41] bouton « architecture des moulins » (plus bas, faire défiler)
+  [42] bouton « usage agricole historique » (plus bas, faire défiler)
+  [43] bouton « valorisation touristique des moulins » (plus bas, faire défiler)
+  [44] bouton « documents anciens villageois » (plus bas, faire défiler)
+FIL (fin) : « e de votre moulin ? Quel est le lieu et la période approximative de votre moulin ? Je précise mon moulin Je cherche à partir du nom Autre Annuler Passer Envoyer »
+  [45] bouton « Éditer » (désactivé) (plus haut, faire défiler)
+  [46] bouton « Annoter » (désactivé) (plus haut, faire défiler)
+  [47] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [48] bouton « Écouter » (désactivé) (plus haut, faire défiler)
+  [49] bouton « Précisions · en attente »
+ONGLETS
+  [50] onglet « Paramètres » (désactivé)
+  [51] onglet « Ma bibliothèque »
+  [52] onglet « La Une » (désactivé)
+  [53] onglet « Contexte projet »
+  [54] onglet « Notes » (désactivé)
+  [55] onglet « Plan » (désactivé)
+  [56] onglet « Carte »
+  [57] onglet « Documenter » (désactivé)
+  [58] onglet « Sommaire »
+  [59] onglet « Produire » (désactivé)
+  [60] onglet « Illustrer » (désactivé)
+BANDEAU
+  [61] bouton « Crédits : 2 299 / 5 500 »
+  [62] bouton « Histoire générale des moulins à eau villageois »
+  [63] case « Mode clair ou sombre » (ouvert)
+  [64] bouton « Menu utilisateur — compte connecté »
+  [65] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 17 376 jetons Jetons de cette conversation : entrée, sortie —  »
+  [66] bouton « Azoth · MAESTRO_A »
+  [67] bouton « Inconnu »
+  [68] bouton « Web » (ouvert)
+  [69] bouton « 17 376 jetons »
+  [70] case « Modèle local ou API » (désactivé)
+  [71] case « Pseudonymisation »
+AUTRE
+  [72] bouton « Afficher le menu »
+  [73] bouton « Fils et projets »
+  [74] bouton « Outils » (désactivé)

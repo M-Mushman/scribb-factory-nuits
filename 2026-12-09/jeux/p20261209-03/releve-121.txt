@@ -1,0 +1,61 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Corrige le texte ; SAFO te proposera ProduireCorrige le texte ; SAFO te proposera Produire »
+ERREUR : aucune
+PAGE
+  [1] champ « sans nom » (« L'élan, planter trop vite La saison s'es… ») (plus haut, faire défiler)
+  [2] champ « sans nom » (« Au jaAu jardin partagé de Pierrefade, Lé… ») (plus haut, faire défiler)
+  [3] champ « sans nom » (« Je n’ai pas pu faire de recherche web da… ») (plus haut, faire défiler)
+  [4] bouton « Version précédente » (plus haut, faire défiler)
+  [5] bouton « Annuler la frappe » (plus haut, faire défiler)
+  [6] bouton « Rétablir la frappe » (plus haut, faire défiler)
+  [7] bouton « Tableau » (plus haut, faire défiler)
+  [8] bouton « Séparateur » (plus haut, faire défiler)
+  [9] bouton « Saut de page » (plus haut, faire défiler)
+  [10] bouton « Diagramme » (plus haut, faire défiler)
+  [11] bouton « Bloc » (plus haut, faire défiler)
+  [12] bouton « Figure » (plus haut, faire défiler)
+  [13] champ « sans nom » (« Plan d’article de blog — Quatre parties … »)
+  [14] bouton « 3 Rédaction » (ouvert)
+  [15] bouton « Réduire : quitter le mode concentration (Échap) »
+  [16] bouton « Réponse appliquée au bloc. La version d'avant se restaure ici. »
+  [17] bouton « Version précédente »
+  [18] champ « sans nom » (vide)
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 1 037 mots | Web | 1 019 609 jetons Jetons de cette conversation : e »
+  [19] bouton « Azoth · MAESTRO_A »
+  [20] bouton « Inconnu »
+  [21] bouton « 1 037 mots »
+  [22] bouton « Web »
+  [23] bouton « 1 019 609 jetons »
+  [24] case « Modèle local ou API » (ouvert)
+  [25] case « Pseudonymisation »
+AUTRE
+  [26] bouton « Gras »
+  [27] bouton « Italique »
+  [28] bouton « Souligné »
+  [29] bouton « Barré »
+  [30] bouton « Code »
+  [31] bouton « Exposant »
+  [32] bouton « Indice »
+  [33] bouton « Couleur du texte »
+  [34] bouton « Surlignage »
+  [35] bouton « Effacer la mise en forme » (désactivé)
+  [36] bouton « Lien » (désactivé)
+  [37] bouton « Paragraphe » (ouvert)
+  [38] bouton « Titre 1 »
+  [39] bouton « Titre 2 »
+  [40] bouton « Titre 3 »
+  [41] bouton « Titre 4 »
+  [42] bouton « Citation »
+  [43] bouton « Bloc de code »
+  [44] bouton « Liste à puces »
+  [45] bouton « Liste numérotée »
+  [46] bouton « Liste à cocher »
+  [47] bouton « Réduire le retrait »
+  [48] bouton « Augmenter le retrait »
+  [49] bouton « Interligne »
+  [50] bouton « Aligner à gauche » (ouvert)
+  [51] bouton « Centrer »
+  [52] bouton « Aligner à droite »
+  [53] bouton « Justifier »

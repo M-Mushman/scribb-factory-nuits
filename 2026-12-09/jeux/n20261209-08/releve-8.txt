@@ -1,0 +1,81 @@
+ONGLET : Documenter
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta réponse est prête /rapport, dans les outils, en fait un document »
+ERREUR : aucune
+FICHE « Précisions »
+  question « Quelle piste approfondir ? — plusieurs choix »
+  [1] case « Relancer la recherche sur la méthodologie de l'étude de 2014 quand le service we »
+  [2] case « Relancer la recherche sur les coûts/bénéfices : « "jardins partagés" coûts bénéf »
+  [3] case « Relancer la recherche sur la méta-analyse santé, éventuellement en anglais : « c »
+  [4] case « Relancer la lecture intégrale de la page HAL INRAE pour confirmer s'il s'agit d' »
+  [5] bouton « Passer »
+  [6] bouton « Envoyer » (désactivé) (recommandé)
+SAISIE
+  [7] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [8] bouton « Plus d'actions »
+  [9] bouton « Écouter »
+  [10] bouton « Dicter »
+PAGE
+  [11] bouton « Maximiser : mode concentration »
+  [12] bouton « n° 1 »
+  [13] bouton « n° 2 » (ouvert)
+  [14] bouton « Écouter »
+  [15] bouton « Voix »
+  [16] bouton « Aa à empattements » (ouvert)
+  [17] bouton « Aa sans empattements »
+  [18] bouton « Objectif »
+  [19] champ « Objectif » (« approfondir quatre pistes d'approfondiss… »)
+  [20] bouton « Contraintes »
+  [21] champ « Contraintes » (« exporter plus tard en PDF ; ne pas inven… »)
+  [22] bouton « Hypothèses »
+  [23] champ « Hypothèses » (« les recherches web sont l'outil appropri… »)
+  [24] bouton « Période : Toute période · Sites : tout le web »
+  [25] bouton « Exporter les données » (plus bas, faire défiler)
+  [26] bouton « Copier » (plus bas, faire défiler)
+  [27] bouton « CSV » (plus bas, faire défiler)
+  [28] bouton « Vérifier » (plus bas, faire défiler)
+  [29] bouton « Vérifier » (plus bas, faire défiler)
+  [30] bouton « Vérifier » (plus bas, faire défiler)
+  [31] bouton « Vérifier » (plus bas, faire défiler)
+  [32] bouton « Approfondir » (plus bas, faire défiler)
+FIL (fin) : « s » Relancer la lecture intégrale de la page HAL INRAE pour confirmer s'il s'agit d'une méta-analyse quantitative ou d'un état de l'art narratif. Passer Envoyer »
+  [33] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [34] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [35] bouton « Écouter » (plus haut, faire défiler)
+  [36] bouton « 10 sources » (plus haut, faire défiler)
+  [37] bouton « Éditer » (plus haut, faire défiler)
+  [38] bouton « Annoter » (plus haut, faire défiler)
+  [39] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [40] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [41] bouton « Écouter » (plus haut, faire défiler)
+  [42] bouton « 9 sources » (plus haut, faire défiler)
+ONGLETS
+  [43] onglet « Paramètres »
+  [44] onglet « Ma bibliothèque »
+  [45] onglet « La Une »
+  [46] onglet « Contexte projet »
+  [47] onglet « Notes »
+  [48] onglet « Plan »
+  [49] onglet « Carte »
+  [50] onglet « Documenter » (ouvert)
+  [51] onglet « Sommaire »
+  [52] onglet « Produire »
+  [53] onglet « Illustrer »
+BANDEAU
+  [54] bouton « Crédits : 2 299 / 5 500 »
+  [55] bouton « Comparaison bienfaits jardins partagés en ville »
+  [56] case « Mode clair ou sombre »
+  [57] bouton « Menu utilisateur — compte connecté »
+  [58] bouton « Aide du mode Documenter »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 348 023 jetons Jetons de cette conversation : entrée, sortie — »
+  [59] bouton « Azoth · MAESTRO_A »
+  [60] bouton « Inconnu »
+  [61] bouton « Web »
+  [62] bouton « 348 023 jetons »
+  [63] case « Modèle local ou API » (ouvert)
+  [64] case « Pseudonymisation »
+AUTRE
+  [65] bouton « Afficher le menu »
+  [66] bouton « Fils et projets »
+  [67] bouton « Outils »

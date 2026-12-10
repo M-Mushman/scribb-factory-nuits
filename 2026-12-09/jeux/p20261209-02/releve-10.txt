@@ -1,0 +1,68 @@
+ONGLET : Documenter
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Affine ta recherche, ou passe-la à un autre mode Affine ta recherche, ou passe-la à un autre mode »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (« Recherche web sourcée des conseils de sé… »)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+  [5] bouton « Envoyer »
+PAGE
+  [6] bouton « Maximiser : mode concentration »
+  [7] bouton « Aa à empattements » (ouvert)
+  [8] bouton « Aa sans empattements »
+  [9] bouton « Objectif »
+  [10] champ « Objectif » (« Recherche web sourcée des conseils de sé… »)
+  [11] bouton « Contraintes »
+  [12] champ « Contraintes » (vide)
+  [13] bouton « Hypothèses »
+  [14] champ « Hypothèses » (« Le fil concerne la structuration d'un gu… »)
+  [15] bouton « Période : Toute période · Sites : tout le web » (plus bas, faire défiler)
+FIL (fin) : « er pour une recherche sourcée. La proposition est faite, il vous appartient de cliquer « Go » pour que la recherche sourcée se lance dans l'onglet Documenter. 1 »
+  [16] bouton « Éditer »
+  [17] bouton « Annoter »
+  [18] bouton « Copier la réponse (Markdown) »
+  [19] bouton « Écouter »
+  [20] bouton « Éditer »
+  [21] bouton « Annoter »
+  [22] bouton « Faire de cette réponse un plan »
+  [23] bouton « Copier la réponse (Markdown) »
+  [24] bouton « Écouter »
+  [25] bouton « 1 source »
+  [26] bouton « Éditer » (plus bas, faire défiler)
+  [27] bouton « Annoter » (plus bas, faire défiler)
+  [28] bouton « Copier la réponse (Markdown) » (plus bas, faire défiler)
+  [29] bouton « Écouter » (plus bas, faire défiler)
+  [30] bouton « 1 source » (plus bas, faire défiler)
+ONGLETS
+  [31] onglet « Paramètres »
+  [32] onglet « Ma bibliothèque »
+  [33] onglet « La Une »
+  [34] onglet « Contexte projet »
+  [35] onglet « Notes »
+  [36] onglet « Plan »
+  [37] onglet « Carte »
+  [38] onglet « Documenter » (ouvert)
+  [39] onglet « Sommaire »
+  [40] onglet « Produire »
+  [41] onglet « Illustrer »
+BANDEAU
+  [42] bouton « Crédits : 2 299 / 5 500 »
+  [43] bouton « GUIDE DE RANDONNÉE POUR DÉBUTANTS »
+  [44] case « Mode clair ou sombre »
+  [45] bouton « Menu utilisateur — compte connecté »
+  [46] bouton « Aide du mode Documenter »
+  [47] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 80 519 jetons Jetons de cette conversation : entrée, sortie —  »
+  [48] bouton « Azoth · MAESTRO_A »
+  [49] bouton « Inconnu »
+  [50] bouton « Web »
+  [51] bouton « 80 519 jetons »
+  [52] case « Modèle local ou API » (ouvert)
+  [53] case « Pseudonymisation »
+AUTRE
+  [54] bouton « Afficher le menu »
+  [55] bouton « Fils et projets »
+  [56] bouton « Outils »

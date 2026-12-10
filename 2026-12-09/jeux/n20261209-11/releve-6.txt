@@ -1,0 +1,88 @@
+ONGLET : La Une
+FENÊTRE : Contexte projet
+OCCUPÉ : non
+BULLE DE SAFO : « Clique un mot du nuage : ses cartes s'allument Continue, ou édite la réponse »
+ERREUR : aucune
+FENÊTRE
+  [1] bouton « Épingler »
+  [2] bouton « Fermer »
+  [3] bouton « But : Voici un article en anglais. Je veux son résumé en français, en dix lignes »
+SAISIE
+  [4] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [5] bouton « Plus d'actions »
+  [6] bouton « Écouter »
+  [7] bouton « Dicter »
+PAGE
+  [8] bouton « Résumé français d'article en anglais »
+  [9] bouton « Garder la Une »
+  [10] bouton « Écouter »
+  [11] bouton « Voix »
+  [12] bouton « Positions » (ouvert)
+  [13] bouton « Citations » (ouvert)
+  [14] bouton « Texte complet collé »
+  [15] bouton « « Quel article dois-je résumer ? » Utilisateur »
+  [16] bouton « Fichier nommé »
+  [17] bouton « Article très long »
+  [18] bouton « « Aucun article ne m'est parvenu dans cette conversation » »
+  [19] bouton « Article court »
+  [20] bouton « Sujets annexes » (ouvert)
+  [21] bouton « Résumé court »
+  [22] bouton « Synthèse bilingue »
+  [23] bouton « Article technique »
+  [24] bouton « Note de résumé »
+  [25] bouton « Article en anglais »
+  [26] bouton « Questions ouvertes » (ouvert)
+  [27] bouton « Mots » (ouvert)
+  [28] bouton « Que fait le document à résumer ? »
+  [29] bouton « article »
+  [30] bouton « français »
+  [31] bouton « lignes »
+  [32] bouton « Quelle est sa longueur approximative ? » (plus bas, faire défiler)
+  [33] bouton « gardé » (plus bas, faire défiler)
+  [34] bouton « anglais » (plus bas, faire défiler)
+  [35] bouton « rends » (plus bas, faire défiler)
+  [36] bouton « messages » (plus bas, faire défiler)
+  [37] bouton « collé » (plus bas, faire défiler)
+  [38] bouton « parvenu » (plus bas, faire défiler)
+  [39] bouton « prêt » (plus bas, faire défiler)
+  [40] bouton « réponse » (plus bas, faire défiler)
+  [41] bouton « Faut-il un ton simple ou précis ? » (plus bas, faire défiler)
+FIL (fin) : «  ne peux donc pas deviner lequel. Colle ici le texte de l'article (ou dis-moi son nom de fichier) et je te rends aussitôt son résumé en français, en dix lignes. »
+  [42] bouton « Précisions · répondues » (plus haut, faire défiler)
+  [43] bouton « Éditer » (plus haut, faire défiler)
+  [44] bouton « Annoter » (plus haut, faire défiler)
+  [45] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [46] bouton « Écouter » (plus haut, faire défiler)
+  [47] bouton « Éditer »
+  [48] bouton « Annoter »
+  [49] bouton « Copier la réponse (Markdown) »
+  [50] bouton « Écouter »
+ONGLETS
+  [51] onglet « Paramètres »
+  [52] onglet « Ma bibliothèque »
+  [53] onglet « La Une » (ouvert)
+  [54] onglet « Contexte projet » (ouvert)
+  [55] onglet « Notes »
+  [56] onglet « Plan »
+  [57] onglet « Carte »
+  [58] onglet « Documenter »
+  [59] onglet « Sommaire »
+  [60] onglet « Produire »
+  [61] onglet « Illustrer »
+BANDEAU
+  [62] bouton « Crédits : 2 299 / 5 500 »
+  [63] bouton « Résumé français d'article en anglais »
+  [64] case « Mode clair ou sombre » (ouvert)
+  [65] bouton « Menu utilisateur — compte connecté »
+  [66] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 75 156 jetons Jetons de cette conversation : entrée, sortie —  »
+  [67] bouton « Azoth · MAESTRO_A »
+  [68] bouton « Inconnu »
+  [69] bouton « Web »
+  [70] bouton « 75 156 jetons »
+  [71] case « Modèle local ou API » (ouvert)
+  [72] case « Pseudonymisation »
+AUTRE
+  [73] bouton « Afficher le menu »
+  [74] bouton « Fils et projets »
+  [75] bouton « Outils »

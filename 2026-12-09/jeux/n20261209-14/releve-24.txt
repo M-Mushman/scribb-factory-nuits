@@ -1,0 +1,82 @@
+ONGLET : Produire
+FENÊTRE : aucune
+OCCUPÉ : oui
+BULLE DE SAFO : « Attends la fin, ou ARRÊTER pour couper Attends la fin, ou ARRÊTER pour couper »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (désactivé)
+  [2] bouton « Plus d'actions » (désactivé)
+  [3] bouton « Arrêter »
+PAGE
+  [4] bouton « Maximiser : mode concentration »
+  [5] bouton « Texte »
+  [6] bouton « Image »
+  [7] bouton « Monter le bloc »
+  [8] bouton « Descendre le bloc »
+  [9] bouton « Monter le paragraphe »
+  [10] bouton « Descendre le paragraphe »
+  [11] bouton « Grille des faces »
+  [12] bouton « Carte d'anniversaire de Noé » (ouvert)
+  [13] bouton « Enregistrer l'image sur l'ordinateur »
+  [14] bouton « Remplacer par une image de l'ordinateur »
+  [15] bouton « Retirer »
+  [16] champ « Légende » (« Carte d'anniversaire de Noé »)
+  [17] champ « Retoucher la face 1 : une phrase » (vide)
+  [18] bouton « Retoucher » (désactivé)
+FIL (fin) : « yeux dix ans, Noé !Joyeux anniversaire ! Je prépare ma réponse… texte · en cours · 0/8 · Réflexion · moyen Modèle d'image : Azoth · image/flux2-klein-4b Générer »
+  [19] bouton « Éditer » (désactivé) (plus haut, faire défiler)
+  [20] bouton « Annoter » (désactivé) (plus haut, faire défiler)
+  [21] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [22] bouton « Écouter » (désactivé) (plus haut, faire défiler)
+  [23] bouton « Éditer » (désactivé) (plus haut, faire défiler)
+  [24] bouton « Annoter » (désactivé) (plus haut, faire défiler)
+  [25] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [26] bouton « Écouter » (désactivé) (plus haut, faire défiler)
+  [27] bouton « Éditer » (désactivé) (plus haut, faire défiler)
+  [28] bouton « Annoter » (désactivé) (plus haut, faire défiler)
+  [29] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [30] bouton « Écouter » (désactivé) (plus haut, faire défiler)
+  [31] bouton « Éditer » (désactivé) (plus haut, faire défiler)
+  [32] bouton « Annoter » (désactivé) (plus haut, faire défiler)
+  [33] bouton « Faire de cette réponse un plan » (désactivé) (plus haut, faire défiler)
+  [34] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [35] bouton « Écouter » (désactivé) (plus haut, faire défiler)
+  [36] bouton « Éditer » (désactivé) (plus haut, faire défiler)
+  [37] bouton « Annoter » (désactivé) (plus haut, faire défiler)
+  [38] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [39] bouton « Écouter » (désactivé) (plus haut, faire défiler)
+  [40] bouton « Éditer » (désactivé)
+  [41] bouton « Annoter » (désactivé)
+  [42] bouton « Copier la réponse (Markdown) »
+  [43] bouton « Écouter » (désactivé)
+  [44] bouton « Modèle d'image : Azoth · image/flux2-klein-4b »
+  [45] champ « Décrire l'image » (vide)
+  [46] bouton « Générer » (désactivé)
+ONGLETS
+  [47] onglet « Paramètres » (désactivé)
+  [48] onglet « Ma bibliothèque »
+  [49] onglet « La Une » (désactivé)
+  [50] onglet « Contexte projet »
+  [51] onglet « Notes » (désactivé)
+  [52] onglet « Plan » (désactivé)
+  [53] onglet « Carte »
+  [54] onglet « Documenter » (désactivé)
+  [55] onglet « Format »
+  [56] onglet « Produire » (désactivé)
+  [57] onglet « Illustrer » (désactivé)
+BANDEAU
+  [58] bouton « Crédits : 2 299 / 5 500 »
+  [59] bouton « Carte d'anniversaire pour Noé »
+  [60] case « Mode clair ou sombre »
+  [61] bouton « Menu utilisateur — compte connecté »
+  [62] bouton « Aide du mode Produire »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 179 841 jetons Jetons de cette conversation : entrée, sortie — Conve »
+  [63] bouton « Azoth · MAESTRO_A »
+  [64] bouton « Inconnu »
+  [65] bouton « 179 841 jetons »
+  [66] case « Modèle local ou API » (désactivé)
+  [67] case « Pseudonymisation »
+AUTRE
+  [68] bouton « Afficher le menu »
+  [69] bouton « Fils et projets »
+  [70] bouton « Outils » (désactivé)

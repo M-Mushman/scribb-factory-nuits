@@ -1,0 +1,129 @@
+ONGLET : Plan
+FENÊTRE : Contexte projet
+OCCUPÉ : non
+BULLE DE SAFO : « La poignée du haut : les outils de cet onglet Réponds pour affiner ton document »
+ERREUR : aucune
+FENÊTRE
+  [1] bouton « Épingler »
+  [2] bouton « Fermer »
+  [3] bouton « GUIDE DE RANDONNÉE POUR DÉBUTANTS »
+  [4] bouton « Description »
+  [5] bouton « Joindre un document »
+  [6] bouton « Depuis ma bibliothèque »
+  [7] bouton « Contexte du fil · 7 » (ouvert) (plus bas, faire défiler)
+  [8] bouton « But : Obtenir une liste prioritaire des équipements indispensables à emporter po »
+  [9] bouton « Web · 6 » (plus bas, faire défiler)
+  [10] bouton « Documents · 1 » (plus bas, faire défiler)
+  [11] bouton « Sources · 18 » (ouvert)
+  [12] bouton « W wilsa-outdoor.com [1] Les consignes de sécurité en montagne essentielles - Wil »
+  [13] case « S+ » (ouvert)
+  [14] bouton « O ossau.app [2] Météo en Montagne : Le Guide Complet pour Randonner en Sécurité  »
+  [15] case « S+ » (ouvert)
+  [16] bouton « B bookatrekking.com [3] Conseils de sécurité par temps pour votre randonnée de r » (plus bas, faire défiler)
+  [17] case « S+ » (plus bas, faire défiler)
+  [18] bouton « A auvergne-rhone-alpes.ars.sante.fr [4] Balades et randonnées : comment se proté » (plus bas, faire défiler)
+  [19] case « S+ » (ouvert) (plus bas, faire défiler)
+  [20] bouton « A altituderando.com [5] Préparer sa première rando en montagne - Altituderando L » (plus bas, faire défiler)
+  [21] case « S+ » (plus bas, faire défiler)
+  [22] bouton « F facebook.com [6] La montagne ça se prépare ! Avant de partir en randonnée, s . » (plus bas, faire défiler)
+  [23] case « S+ » (plus bas, faire défiler)
+  [24] bouton « F ffrandonnee.fr [7] La trousse de secours du randonneur 15 mars 2021 ... La tro » (plus bas, faire défiler)
+  [25] case « S+ » (ouvert) (plus bas, faire défiler)
+  [26] bouton « M mollow.eu [8] Matériel de randonnée : la checklist complète pour ne rien oubli » (plus bas, faire défiler)
+  [27] case « S+ » (plus bas, faire défiler)
+  [28] bouton « C conseilsport.decathlon.fr [9] La liste du matériel indispensable pour un trekk » (plus bas, faire défiler)
+  [29] case « S+ » (plus bas, faire défiler)
+  [30] bouton « S sac-cas.ch [10] Liste d'équipement de base | Club Alpin Suisse CAS Quel équipe » (plus bas, faire défiler)
+  [31] case « S+ » (plus bas, faire défiler)
+  [32] bouton « D decathlontravel.com [11] Randonnée à la journée : Liste des équipements à empo » (plus bas, faire défiler)
+  [33] case « S+ » (ouvert) (plus bas, faire défiler)
+  [34] bouton « C cimalp.com [12] Que mettre dans sa trousse de secours en randonnée ? - Cimalp  » (plus bas, faire défiler)
+  [35] case « S+ » (plus bas, faire défiler)
+  [36] bouton « B babs.admin.ch [13] Aide à la conduite formation, les postes d'information, le  » (plus bas, faire défiler)
+  [37] case « S+ » (plus bas, faire défiler)
+  [38] bouton « K karakoramventure.com [14] Guide médecine et altitude pour le trekking au Pakis » (plus bas, faire défiler)
+  [39] case « S+ » (plus bas, faire défiler)
+  [40] bouton « G gallin.fr [15] CATALOGUE - Gallin La distribution de matériels de secours et d » (plus bas, faire défiler)
+  [41] case « S+ » (plus bas, faire défiler)
+  [42] bouton « B bouches-du-rhone.gouv.fr [16] Schéma Départemental d'Analyse et de Couverture  » (plus bas, faire défiler)
+  [43] case « S+ » (plus bas, faire défiler)
+  [44] bouton « G ge.ch [17] RD 1346 Rapport du Conseil d'Etat - ge.ch 3 juin 2020 ... Une fois  » (plus bas, faire défiler)
+  [45] case « S+ » (plus bas, faire défiler)
+  [46] bouton « V vie-publique.fr [18] La prise en charge des patients susceptibles d'être dange » (plus bas, faire défiler)
+  [47] case « S+ » (plus bas, faire défiler)
+FIL (fin) : « le profil : couteau, torcher, provisions, protection solaire (crème, lunettes de neige au-dessus de 1 800 m), et un kit d'altitude si le trek dépasse 3 000 m. 7 »
+  [48] champ « Éditer » (« Un bon guide de randonnée pour débutants… ») (plus haut, faire défiler)
+  [49] bouton « Annuler » (plus haut, faire défiler)
+  [50] bouton « Enregistrer » (plus haut, faire défiler)
+  [51] bouton « Éditer » (plus haut, faire défiler)
+  [52] bouton « Annoter » (plus haut, faire défiler)
+  [53] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [54] bouton « Écouter » (plus haut, faire défiler)
+  [55] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [56] bouton « Écouter » (plus haut, faire défiler)
+  [57] bouton « 1 source » (plus haut, faire défiler)
+  [58] bouton « Éditer » (plus haut, faire défiler)
+  [59] bouton « Annoter » (plus haut, faire défiler)
+  [60] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [61] bouton « Écouter » (plus haut, faire défiler)
+  [62] bouton « 1 source » (plus haut, faire défiler)
+  [63] bouton « Éditer » (plus bas, faire défiler)
+  [64] bouton « Annoter » (plus bas, faire défiler)
+  [65] bouton « Copier la réponse (Markdown) » (plus bas, faire défiler)
+  [66] bouton « Écouter » (plus bas, faire défiler)
+  [67] bouton « 10 sources » (plus bas, faire défiler)
+  [68] bouton « Éditer » (plus bas, faire défiler)
+  [69] bouton « Annoter » (plus bas, faire défiler)
+  [70] bouton « Copier la réponse (Markdown) » (plus bas, faire défiler)
+  [71] bouton « Écouter » (plus bas, faire défiler)
+  [72] bouton « 6 sources » (plus bas, faire défiler)
+  [73] bouton « Copier la réponse (Markdown) » (plus bas, faire défiler)
+  [74] bouton « Écouter » (plus bas, faire défiler)
+  [75] bouton « 8 sources » (plus bas, faire défiler)
+  [76] bouton « Éditer » (plus bas, faire défiler)
+  [77] bouton « Annoter » (plus bas, faire défiler)
+  [78] bouton « Copier la réponse (Markdown) » (plus bas, faire défiler)
+  [79] bouton « Écouter » (plus bas, faire défiler)
+  [80] bouton « 7 sources » (plus bas, faire défiler)
+  [81] bouton « Copier l'image » (plus bas, faire défiler)
+  [82] bouton « Éditer » (plus bas, faire défiler)
+  [83] bouton « Annoter » (plus bas, faire défiler)
+  [84] bouton « Copier la réponse (Markdown) » (plus bas, faire défiler)
+  [85] bouton « Écouter » (plus bas, faire défiler)
+  [86] bouton « 7 sources » (plus bas, faire défiler)
+  [87] bouton « Éditer » (plus bas, faire défiler)
+  [88] bouton « Annoter » (plus bas, faire défiler)
+  [89] bouton « Copier la réponse (Markdown) » (plus bas, faire défiler)
+  [90] bouton « Écouter » (plus bas, faire défiler)
+  [91] bouton « 7 sources » (plus bas, faire défiler)
+  [92] bouton « Éditer » (plus bas, faire défiler)
+  [93] bouton « Annoter » (plus bas, faire défiler)
+  [94] bouton « Copier la réponse (Markdown) » (plus bas, faire défiler)
+  [95] bouton « Écouter » (plus bas, faire défiler)
+  [96] bouton « 6 sources » (plus bas, faire défiler)
+  [97] bouton « Éditer » (plus bas, faire défiler)
+  [98] bouton « Annoter » (plus bas, faire défiler)
+  [99] bouton « Copier la réponse (Markdown) » (plus bas, faire défiler)
+  [100] bouton « Écouter » (plus bas, faire défiler)
+  [101] bouton « 6 sources » (plus bas, faire défiler)
+  [102] bouton « Éditer » (plus bas, faire défiler)
+  [103] bouton « Annoter » (plus bas, faire défiler)
+  [104] bouton « Copier la réponse (Markdown) » (plus bas, faire défiler)
+  [105] bouton « Écouter » (plus bas, faire défiler)
+  [106] bouton « 7 sources » (plus bas, faire défiler)
+  [107] bouton « Éditer » (plus bas, faire défiler)
+  [108] bouton « Annoter » (plus bas, faire défiler)
+  [109] bouton « Copier la réponse (Markdown) » (plus bas, faire défiler)
+  [110] bouton « Écouter » (plus bas, faire défiler)
+  [111] bouton « 7 sources » (plus bas, faire défiler)
+ONGLETS
+  [112] onglet « Paramètres »
+  [113] onglet « Ma bibliothèque »
+  [114] onglet « La Une »
+  [115] onglet « Contexte projet » (ouvert)
+  [116] onglet « Notes »
+  [117] onglet « Plan » (ouvert)
+  [118] onglet « Carte »
+  [119] onglet « Documenter »
+  [120] onglet « Sommaire »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 841 665 jetons Jetons de cette conversation : entrée, sortie — »

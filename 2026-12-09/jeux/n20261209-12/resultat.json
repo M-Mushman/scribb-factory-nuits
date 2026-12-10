@@ -1,0 +1,42 @@
+{
+ "id": "n20261209-12",
+ "intention": "loisirs-quiz",
+ "persona": "suit-safo",
+ "meneur": "suit-safo",
+ "modele": "MAESTRO_A",
+ "abouti": false,
+ "fin": "abandon",
+ "gestes": 3,
+ "invalides": 0,
+ "credits_depenses": 0,
+ "jalons_atteints": 1,
+ "jalons_total": 2,
+ "restants": [
+  {
+   "export": {
+    "ext": "pdf",
+    "pages_min": 1
+   }
+  }
+ ],
+ "detours": {
+  "annonces": [],
+  "joues": []
+ },
+ "duree_s": 65,
+ "duree_sans_blocage_s": 65,
+ "signaux": [
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "plus rien n'est proposé par l'assistante",
+   "pas": 3
+  },
+  {
+   "detecteur": "livrable_manquant",
+   "gravite": "bloquant",
+   "detail": "{\"export\":{\"ext\":\"pdf\",\"pages_min\":1}}",
+   "pas": 3
+  }
+ ]
+}

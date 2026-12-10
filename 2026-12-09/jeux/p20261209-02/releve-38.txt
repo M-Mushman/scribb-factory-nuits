@@ -1,0 +1,132 @@
+ONGLET : Documenter
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Affine ta recherche, ou passe-la à un autre mode Affine ta recherche, ou passe-la à un autre mode »
+ERREUR : aucune
+FICHE « Précisions »
+  question « Et ensuite ? »
+  [1] choix « Rédiger 4 parties → Plan (recommandé) » (choisi)
+  [2] choix « Rester dans Documenter »
+  [3] bouton « Envoyer » (recommandé)
+SAISIE
+  [4] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (« Le matériel – tout ce qu'il faut emporte… »)
+  [5] bouton « Plus d'actions »
+  [6] bouton « Écouter »
+  [7] bouton « Dicter »
+  [8] bouton « Envoyer »
+PAGE
+  [9] bouton « Maximiser : mode concentration »
+  [10] bouton « n° 1 »
+  [11] bouton « n° 2 »
+  [12] bouton « n° 3 » (ouvert)
+  [13] bouton « Écouter »
+  [14] bouton « Voix »
+  [15] bouton « Aa à empattements » (ouvert)
+  [16] bouton « Aa sans empattements »
+  [17] bouton « Objectif »
+  [18] champ « Objectif » (« Recherche web sourcée des conseils de sé… »)
+  [19] bouton « Contraintes »
+  [20] champ « Contraintes » (« Deux conseils distincts, chacun appuyé s… »)
+  [21] bouton « Hypothèses »
+  [22] champ « Hypothèses » (« Aucun lieu, aucune période ni aucun form… »)
+  [23] bouton « Période : Toute période · Sites : tout le web »
+  [24] bouton « Exporter les données » (plus bas, faire défiler)
+  [25] bouton « Copier » (plus bas, faire défiler)
+  [26] bouton « CSV » (plus bas, faire défiler)
+  [27] bouton « Vérifier » (plus bas, faire défiler)
+  [28] bouton « Vérifier » (plus bas, faire défiler)
+  [29] bouton « Vérifier » (plus bas, faire défiler)
+  [30] bouton « Vérifier » (plus bas, faire défiler)
+  [31] bouton « Approfondir » (plus bas, faire défiler)
+FIL (fin) : « e trousse de premiers secours adaptée à la montagne. 6 Précisions Et ensuite ? Et ensuite ? Rédiger 4 parties → Plan (recommandé) Rester dans Documenter Envoyer »
+  [32] bouton « Éditer » (plus haut, faire défiler)
+  [33] bouton « Annoter » (plus haut, faire défiler)
+  [34] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [35] bouton « Écouter » (plus haut, faire défiler)
+  [36] bouton « Éditer » (plus haut, faire défiler)
+  [37] bouton « Annoter » (plus haut, faire défiler)
+  [38] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [39] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [40] bouton « Écouter » (plus haut, faire défiler)
+  [41] bouton « 1 source » (plus haut, faire défiler)
+  [42] bouton « Éditer » (plus haut, faire défiler)
+  [43] bouton « Annoter » (plus haut, faire défiler)
+  [44] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [45] bouton « Écouter » (plus haut, faire défiler)
+  [46] bouton « 1 source » (plus haut, faire défiler)
+  [47] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [48] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [49] bouton « Écouter » (plus haut, faire défiler)
+  [50] bouton « 18 sources » (plus haut, faire défiler)
+  [51] champ « Éditer » (« ## Brief - Objectif : Recherche web sour… ») (plus haut, faire défiler)
+  [52] bouton « Annuler » (plus haut, faire défiler)
+  [53] bouton « Enregistrer » (plus haut, faire défiler)
+  [54] bouton « Éditer » (plus haut, faire défiler)
+  [55] bouton « Annoter » (plus haut, faire défiler)
+  [56] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [57] bouton « Écouter » (plus haut, faire défiler)
+  [58] bouton « 10 sources » (plus haut, faire défiler)
+  [59] bouton « Éditer » (plus haut, faire défiler)
+  [60] bouton « Annoter » (plus haut, faire défiler)
+  [61] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [62] bouton « Écouter » (plus haut, faire défiler)
+  [63] bouton « 6 sources » (plus haut, faire défiler)
+  [64] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [65] bouton « Écouter » (plus haut, faire défiler)
+  [66] bouton « 8 sources » (plus haut, faire défiler)
+  [67] bouton « Éditer » (plus haut, faire défiler)
+  [68] bouton « Annoter » (plus haut, faire défiler)
+  [69] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [70] bouton « Écouter » (plus haut, faire défiler)
+  [71] bouton « 7 sources » (plus haut, faire défiler)
+  [72] bouton « Copier l'image » (plus haut, faire défiler)
+  [73] bouton « Éditer » (plus haut, faire défiler)
+  [74] bouton « Annoter » (plus haut, faire défiler)
+  [75] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [76] bouton « Écouter » (plus haut, faire défiler)
+  [77] bouton « 7 sources » (plus haut, faire défiler)
+  [78] bouton « Éditer » (plus haut, faire défiler)
+  [79] bouton « Annoter » (plus haut, faire défiler)
+  [80] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [81] bouton « Écouter » (plus haut, faire défiler)
+  [82] bouton « 7 sources » (plus haut, faire défiler)
+  [83] bouton « Éditer » (plus haut, faire défiler)
+  [84] bouton « Annoter » (plus haut, faire défiler)
+  [85] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [86] bouton « Écouter » (plus haut, faire défiler)
+  [87] bouton « 6 sources » (plus haut, faire défiler)
+  [88] bouton « Éditer »
+  [89] bouton « Annoter »
+  [90] bouton « Copier la réponse (Markdown) »
+  [91] bouton « Écouter »
+  [92] bouton « 6 sources »
+ONGLETS
+  [93] onglet « Paramètres »
+  [94] onglet « Ma bibliothèque »
+  [95] onglet « La Une »
+  [96] onglet « Contexte projet »
+  [97] onglet « Notes »
+  [98] onglet « Plan »
+  [99] onglet « Carte »
+  [100] onglet « Documenter » (ouvert)
+  [101] onglet « Sommaire »
+  [102] onglet « Produire »
+  [103] onglet « Illustrer »
+BANDEAU
+  [104] bouton « Crédits : 2 299 / 5 500 »
+  [105] bouton « GUIDE DE RANDONNÉE POUR DÉBUTANTS »
+  [106] case « Mode clair ou sombre »
+  [107] bouton « Menu utilisateur — compte connecté »
+  [108] bouton « Aide du mode Documenter »
+  [109] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 736 343 jetons Jetons de cette conversation : entrée, sortie — »
+  [110] bouton « Azoth · MAESTRO_A »
+  [111] bouton « Inconnu »
+  [112] bouton « Web »
+  [113] bouton « 736 343 jetons »
+  [114] case « Modèle local ou API » (ouvert)
+  [115] case « Pseudonymisation »
+AUTRE
+  [116] bouton « Afficher le menu »
+  [117] bouton « Fils et projets »
+  [118] bouton « Outils »

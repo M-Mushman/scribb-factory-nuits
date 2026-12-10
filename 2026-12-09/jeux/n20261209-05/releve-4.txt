@@ -1,0 +1,69 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ton plan est prêt Réponds pour affiner ton document »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Texte » (ouvert)
+  [7] bouton « Map »
+  [8] bouton « Nodes »
+  [9] bouton « Ajouter »
+  [10] bouton « Écouter »
+  [11] bouton « Voix »
+  [12] bouton « Aa à empattements » (ouvert)
+  [13] bouton « Aa sans empattements »
+  [14] champ « Titre du plan » (« Le télétravail dans les petites entrepri… »)
+  [15] champ « Titre de la partie 1 » (« introduction »)
+  [16] bouton « Avancer la partie » (désactivé)
+  [17] bouton « Reculer la partie »
+  [18] bouton « Retirer la partie »
+  [19] champ « Résumé de la partie 1 » (« Objectif : situer le télétravail dans la… »)
+  [20] champ « Titre de la partie 2 » (« les défis pratiques du télétravail ») (plus bas, faire défiler)
+  [21] bouton « Avancer la partie » (plus bas, faire défiler)
+  [22] bouton « Reculer la partie » (plus bas, faire défiler)
+  [23] bouton « Retirer la partie » (plus bas, faire défiler)
+  [24] champ « Résumé de la partie 2 » (« Objectif : décrire, de façon concrète et… ») (plus bas, faire défiler)
+  [25] champ « Titre de la partie 3 » (« manager à distance, solutions et habitud… ») (plus bas, faire défiler)
+  [26] bouton « Avancer la partie » (plus bas, faire défiler)
+  [27] bouton « Reculer la partie » (désactivé) (plus bas, faire défiler)
+  [28] bouton « Retirer la partie » (plus bas, faire défiler)
+  [29] champ « Résumé de la partie 3 » (« Objectif : proposer des méthodes concrèt… ») (plus bas, faire défiler)
+FIL (fin) : « t pouvoir les faire correspondre. Elle fait écho à l'introduction, en rappelant que l'organisation du télétravail est un choix assumé, pas une obligation subie. »
+  [30] bouton « Éditer »
+  [31] bouton « Annoter »
+  [32] bouton « Copier la réponse (Markdown) »
+  [33] bouton « Écouter »
+ONGLETS
+  [34] onglet « Paramètres »
+  [35] onglet « Ma bibliothèque »
+  [36] onglet « La Une »
+  [37] onglet « Contexte projet »
+  [38] onglet « Notes »
+  [39] onglet « Plan » (ouvert)
+  [40] onglet « Carte »
+  [41] onglet « Documenter »
+  [42] onglet « Sommaire »
+  [43] onglet « Produire »
+  [44] onglet « Illustrer »
+BANDEAU
+  [45] bouton « Crédits : 2 299 / 5 500 »
+  [46] bouton « Propose un plan de synthèse en trois par… »
+  [47] case « Mode clair ou sombre » (ouvert)
+  [48] bouton « Menu utilisateur — compte connecté »
+  [49] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 25 201 jetons Jetons de cette conversation : entrée, sortie — Conver »
+  [50] bouton « Azoth · MAESTRO_A »
+  [51] bouton « Inconnu »
+  [52] bouton « 25 201 jetons »
+  [53] case « Modèle local ou API » (ouvert)
+  [54] case « Pseudonymisation »
+AUTRE
+  [55] bouton « Afficher le menu »
+  [56] bouton « Fils et projets »
+  [57] bouton « Outils »

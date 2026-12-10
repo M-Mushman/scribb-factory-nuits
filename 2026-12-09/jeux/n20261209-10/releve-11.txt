@@ -1,0 +1,97 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ton plan est prêt Choisis MAGIC MODE ou EXPERT MODE pour continuer »
+ERREUR : aucune
+FICHE « Précisions »
+  question « Choisir le parcours »
+  [1] choix « Éditer le plan »
+  [2] choix « MAGIC MODE (recommandé) » (choisi)
+  [3] choix « EXPERT MODE »
+  question « Générer les images ? »
+  [4] choix « Avec images (recommandé) » (choisi)
+  [5] choix « Sans images »
+  [6] bouton « Envoyer » (recommandé)
+  [7] bouton « Annuler »
+  [8] bouton « Passer »
+SAISIE
+  [9] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [10] bouton « Plus d'actions »
+  [11] bouton « Écouter »
+  [12] bouton « Dicter »
+PAGE
+  [13] bouton « Maximiser : mode concentration »
+  [14] bouton « Texte » (ouvert)
+  [15] bouton « Map »
+  [16] bouton « Nodes »
+  [17] bouton « Ajouter »
+  [18] bouton « Écouter »
+  [19] bouton « Voix »
+  [20] bouton « Aa à empattements » (ouvert)
+  [21] bouton « Aa sans empattements »
+  [22] champ « Titre du plan » (« État des toits végétalisés en ville »)
+  [23] champ « Titre de la partie 1 » (« Une pratique qui s'installe »)
+  [24] bouton « Avancer la partie » (désactivé)
+  [25] bouton « Reculer la partie »
+  [26] bouton « Retirer la partie »
+  [27] champ « Résumé de la partie 1 » (« - **Objectif** : Poser ce qu'est un toit… »)
+  [28] champ « Titre de la partie 2 » (« Des bénéfices pour l'urbanisme ») (plus bas, faire défiler)
+  [29] bouton « Avancer la partie » (plus bas, faire défiler)
+  [30] bouton « Reculer la partie » (plus bas, faire défiler)
+  [31] bouton « Retirer la partie » (plus bas, faire défiler)
+  [32] champ « Résumé de la partie 2 » (« - **Objectif** : Présenter de manière hi… ») (plus bas, faire défiler)
+  [33] champ « Titre de la partie 3 » (« Des limites et conditions ») (plus bas, faire défiler)
+  [34] bouton « Avancer la partie » (plus bas, faire défiler)
+  [35] bouton « Reculer la partie » (plus bas, faire défiler)
+  [36] bouton « Retirer la partie » (plus bas, faire défiler)
+  [37] champ « Résumé de la partie 3 » (« - **Objectif** : Exposer honnêtement les… ») (plus bas, faire défiler)
+  [38] champ « Titre de la partie 4 » (« Où on en est ») (plus bas, faire défiler)
+  [39] bouton « Avancer la partie » (plus bas, faire défiler)
+  [40] bouton « Reculer la partie » (désactivé) (plus bas, faire défiler)
+  [41] bouton « Retirer la partie » (plus bas, faire défiler)
+  [42] champ « Résumé de la partie 4 » (« - **Objectif** : Situer la trajectoire a… ») (plus bas, faire défiler)
+FIL (fin) : « arcours Éditer le plan MAGIC MODE (recommandé) EXPERT MODE Générer les images ? Générer les images ? Avec images (recommandé) Sans images Annuler Passer Envoyer »
+  [43] bouton « Lire la réponse » (plus haut, faire défiler)
+  [44] bouton « Éditer » (plus haut, faire défiler)
+  [45] bouton « Annoter » (plus haut, faire défiler)
+  [46] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [47] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [48] bouton « Écouter » (plus haut, faire défiler)
+  [49] bouton « Éditer » (plus haut, faire défiler)
+  [50] bouton « Annoter » (plus haut, faire défiler)
+  [51] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [52] bouton « Écouter » (plus haut, faire défiler)
+  [53] bouton « Éditer »
+  [54] bouton « Annoter »
+  [55] bouton « Copier la réponse (Markdown) »
+  [56] bouton « Écouter »
+  [57] bouton « 1 source »
+ONGLETS
+  [58] onglet « Paramètres »
+  [59] onglet « Ma bibliothèque »
+  [60] onglet « La Une »
+  [61] onglet « Contexte projet »
+  [62] onglet « Notes »
+  [63] onglet « Plan » (ouvert)
+  [64] onglet « Carte »
+  [65] onglet « Documenter »
+  [66] onglet « Sommaire »
+  [67] onglet « Produire »
+  [68] onglet « Illustrer »
+BANDEAU
+  [69] bouton « Crédits : 2 299 / 5 500 »
+  [70] bouton « TOITS VÉGÉTALISÉS EN VILLE »
+  [71] case « Mode clair ou sombre »
+  [72] bouton « Menu utilisateur — compte connecté »
+  [73] bouton « Aide du mode Plan »
+  [74] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 114 829 jetons Jetons de cette conversation : entrée, sortie — Conve »
+  [75] bouton « Azoth · MAESTRO_A »
+  [76] bouton « Inconnu »
+  [77] bouton « 114 829 jetons »
+  [78] case « Modèle local ou API » (ouvert)
+  [79] case « Pseudonymisation »
+AUTRE
+  [80] bouton « Afficher le menu »
+  [81] bouton « Fils et projets »
+  [82] bouton « Outils »

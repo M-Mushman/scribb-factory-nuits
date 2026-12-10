@@ -1,0 +1,74 @@
+ONGLET : Documenter
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Écris /discute pour discuter de ta recherche Écris /discute pour discuter de ta recherche »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Écouter »
+  [7] bouton « Voix »
+  [8] bouton « Aa à empattements » (ouvert)
+  [9] bouton « Aa sans empattements »
+  [10] bouton « Objectif »
+  [11] champ « Objectif » (« sources sérieuses histoire moulins à eau… »)
+  [12] bouton « Contraintes »
+  [13] champ « Contraintes » (« — »)
+  [14] bouton « Hypothèses »
+  [15] champ « Hypothèses » (« Le fil porte sur la rédaction d'un petit… »)
+  [16] bouton « Période : Toute période · Sites : tout le web » (plus bas, faire défiler)
+  [17] bouton « Vérifier » (plus bas, faire défiler)
+  [18] bouton « Vérifier » (plus bas, faire défiler)
+  [19] bouton « Vérifier » (plus bas, faire défiler)
+  [20] bouton « Vérifier » (plus bas, faire défiler)
+  [21] bouton « Approfondir » (plus bas, faire défiler)
+FIL (fin) : « s de France (FDMF) — fdmf.fr — maintient une bibliographie dédiée aux moulins et inventaires, ainsi qu'une section technique sur les roues des moulins à eau… 18 »
+  [22] bouton « Éditer » (plus haut, faire défiler)
+  [23] bouton « Annoter » (plus haut, faire défiler)
+  [24] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [25] bouton « Écouter » (plus haut, faire défiler)
+  [26] bouton « Précisions · répondues » (plus haut, faire défiler)
+  [27] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [28] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [29] bouton « Écouter » (plus haut, faire défiler)
+  [30] bouton « Éditer »
+  [31] bouton « Annoter »
+  [32] bouton « Copier la réponse (Markdown) »
+  [33] bouton « Écouter »
+  [34] bouton « Faire de cette réponse un plan »
+  [35] bouton « Copier la réponse (Markdown) »
+  [36] bouton « Écouter »
+  [37] bouton « 18 sources »
+ONGLETS
+  [38] onglet « Paramètres »
+  [39] onglet « Ma bibliothèque »
+  [40] onglet « La Une »
+  [41] onglet « Contexte projet »
+  [42] onglet « Notes »
+  [43] onglet « Plan »
+  [44] onglet « Carte »
+  [45] onglet « Documenter » (ouvert)
+  [46] onglet « Sommaire »
+  [47] onglet « Produire »
+  [48] onglet « Illustrer »
+BANDEAU
+  [49] bouton « Crédits : 2 299 / 5 500 »
+  [50] bouton « Histoire générale des moulins à eau villageois »
+  [51] case « Mode clair ou sombre » (ouvert)
+  [52] bouton « Menu utilisateur — compte connecté »
+  [53] bouton « Aide du mode Documenter »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 204 740 jetons Jetons de cette conversation : entrée, sortie — »
+  [54] bouton « Azoth · MAESTRO_A »
+  [55] bouton « Inconnu »
+  [56] bouton « Web »
+  [57] bouton « 204 740 jetons »
+  [58] case « Modèle local ou API » (ouvert)
+  [59] case « Pseudonymisation »
+AUTRE
+  [60] bouton « Afficher le menu »
+  [61] bouton « Fils et projets »
+  [62] bouton « Outils »

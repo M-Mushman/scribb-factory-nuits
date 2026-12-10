@@ -1,0 +1,84 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Continue, ou édite la réponse Continue, ou édite la réponse »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter » (désactivé)
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Invitation pour les quatre-vingts ans de Marthe »
+  [6] bouton « Garder la Une »
+  [7] bouton « Écouter » (désactivé)
+  [8] bouton « Questions ouvertes » (ouvert)
+  [9] bouton « Référence » (ouvert)
+  [10] bouton « Voulez-vous un texte plus chaleureux ou plus formel ? »
+  [11] bouton « W fr.wikipedia.org Dimanche Le dimanche est le jour de la semaine privilégié pou »
+  [12] bouton « Puis-je générer l'image de bouquet directement ? »
+  [13] bouton « Faut-il ajouter une mention de gift ou de participation ? »
+  [14] bouton « Citations » (ouvert)
+  [15] bouton « « Pour célébrer les 80 ans de Marthe, dimanche 9 juin, à midi, salle du Verger.  »
+  [16] bouton « Au contexte »
+  [17] bouton « Approfondir en Documenter »
+  [18] bouton « Images du sujet » (ouvert)
+  [19] bouton « Mots » (ouvert)
+  [20] bouton « dimanche juin »
+  [21] bouton « salle du Verger »
+  [22] bouton « Marthe »
+  [23] bouton « midi » (plus bas, faire défiler)
+  [24] bouton « amis » (plus bas, faire défiler)
+  [25] bouton « bonjour » (plus bas, faire défiler)
+  [26] bouton « affection » (plus bas, faire défiler)
+  [27] bouton « bouquet » (plus bas, faire défiler)
+  [28] bouton « famille » (plus bas, faire défiler)
+  [29] bouton « invitation » (plus bas, faire défiler)
+  [30] bouton « salle » (plus bas, faire défiler)
+  [31] bouton « Verger » (plus bas, faire défiler)
+  [32] bouton « Sujets annexes » (ouvert) (plus bas, faire défiler)
+  [33] bouton « modèle d'invitation » (plus bas, faire défiler)
+  [34] bouton « bouquet de fleurs » (plus bas, faire défiler)
+  [35] bouton « salle du Verger » (plus bas, faire défiler)
+  [36] bouton « célébration anniversaire » (plus bas, faire défiler)
+  [37] bouton « Positions » (ouvert) (plus bas, faire défiler)
+  [38] bouton « Texte simple » (plus bas, faire défiler)
+  [39] bouton « Texte chaleureux » (plus bas, faire défiler)
+  [40] bouton « Avec illustration » (plus bas, faire défiler)
+  [41] bouton « À imprimer » (plus bas, faire défiler)
+FIL (fin) : « ournée si précieuse. Avec toute l'affection de la famille et des amis. Venez partager un moment de joie et de tendresse, et célébrer avec nous cette belle vie ! »
+  [42] bouton « Éditer »
+  [43] bouton « Annoter »
+  [44] bouton « Copier la réponse (Markdown) »
+  [45] bouton « Éditer »
+  [46] bouton « Annoter »
+  [47] bouton « Copier la réponse (Markdown) »
+ONGLETS
+  [48] onglet « Paramètres »
+  [49] onglet « Ma bibliothèque »
+  [50] onglet « La Une » (ouvert)
+  [51] onglet « Contexte projet »
+  [52] onglet « Notes » (désactivé)
+  [53] onglet « Plan » (désactivé)
+  [54] onglet « Carte »
+  [55] onglet « Documenter »
+  [56] onglet « Sommaire »
+  [57] onglet « Produire » (désactivé)
+  [58] onglet « Illustrer » (désactivé)
+BANDEAU
+  [59] bouton « UPGRADE SCRIBB »
+  [60] bouton « Invitation pour les quatre-vingts ans de Marthe »
+  [61] case « Mode clair ou sombre » (ouvert)
+  [62] bouton « Menu utilisateur »
+  [63] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 11 932 jetons Jetons de cette conversation : entrée, sortie —  »
+  [64] bouton « Azoth · MAESTRO_A »
+  [65] bouton « Inconnu »
+  [66] bouton « Web » (ouvert)
+  [67] bouton « 11 932 jetons »
+  [68] case « Modèle local ou API » (ouvert)
+  [69] case « Pseudonymisation »
+AUTRE
+  [70] bouton « Afficher le menu »
+  [71] bouton « Fils et projets »
+  [72] bouton « Outils »

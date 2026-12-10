@@ -1,0 +1,52 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Attends la fin, ou ARRÊTER pour couper Attends la fin, ou ARRÊTER pour couper »
+ERREUR : aucune
+FICHE « Précisions »
+  [1] bouton « Réduire »
+  question « Quelles sont tes idées principales pour le jeu de cartes ? »
+  [2] choix « J'ai déjà des idées précises que je veux noter »
+  [3] choix « J'ai un brouillon, je veux qu'on le structure »
+  [4] choix « Je veux explorer ensemble des directions » (choisi)
+  [5] choix « Je pars d'un jeu existant que je veux réinventer}]}], »
+  [6] choix « Autre »
+  [7] bouton « Annuler »
+  [8] bouton « Passer »
+  [9] bouton « Envoyer » (recommandé)
+SAISIE
+  [10] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (désactivé)
+  [11] bouton « Plus d'actions » (désactivé)
+  [12] bouton « Arrêter »
+PAGE
+  [13] bouton « Maximiser : mode concentration »
+  [14] bouton « Aa à empattements » (ouvert)
+  [15] bouton « Aa sans empattements »
+FIL (fin) : « rouillon, je veux qu'on le structure Je veux explorer ensemble des directions Je pars d'un jeu existant que je veux réinventer}]}], Autre Annuler Passer Envoyer »
+  [16] bouton « Précisions · en attente »
+ONGLETS
+  [17] onglet « Paramètres » (désactivé)
+  [18] onglet « Ma bibliothèque »
+  [19] onglet « La Une » (désactivé)
+  [20] onglet « Contexte projet »
+  [21] onglet « Notes » (désactivé)
+  [22] onglet « Plan » (désactivé)
+  [23] onglet « Carte »
+  [24] onglet « Documenter » (désactivé)
+  [25] onglet « Produire » (désactivé)
+  [26] onglet « Illustrer » (désactivé)
+BANDEAU
+  [27] bouton « Crédits : 2 299 / 5 500 »
+  [28] bouton « Aide-moi à noter mes idées pour un jeu d… »
+  [29] case « Mode clair ou sombre »
+  [30] bouton « Menu utilisateur — compte connecté »
+  [31] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu Local API Privé Public »
+  [32] bouton « Azoth · MAESTRO_A »
+  [33] bouton « Inconnu »
+  [34] case « Modèle local ou API » (désactivé)
+  [35] case « Pseudonymisation »
+AUTRE
+  [36] bouton « Afficher le menu »
+  [37] bouton « Fils et projets »
+  [38] bouton « Outils » (désactivé)

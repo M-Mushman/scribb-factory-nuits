@@ -1,0 +1,57 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta réponse est prête Continue, ou édite la réponse »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « moulin · dossier · histoire »
+  [6] bouton « Garder la Une »
+  [7] bouton « Écouter »
+  [8] bouton « Voix »
+  [9] bouton « Mots » (ouvert)
+  [10] bouton « moulin »
+  [11] bouton « dossier »
+  [12] bouton « histoire »
+  [13] bouton « villages »
+  [14] bouton « petit »
+  [15] bouton « général »
+  [16] bouton « lieu »
+FIL (fin) : « ielle, à partir du XIXe siècle, pousse la plupart d'entre eux dans l'oubli. Pour ancrer votre dossier : à quelle époque et quelle région se situe votre moulin ? »
+  [17] bouton « Éditer »
+  [18] bouton « Annoter »
+  [19] bouton « Copier la réponse (Markdown) »
+  [20] bouton « Écouter »
+ONGLETS
+  [21] onglet « Paramètres »
+  [22] onglet « Ma bibliothèque »
+  [23] onglet « La Une » (ouvert)
+  [24] onglet « Contexte projet »
+  [25] onglet « Notes »
+  [26] onglet « Plan »
+  [27] onglet « Carte »
+  [28] onglet « Documenter »
+  [29] onglet « Sommaire »
+  [30] onglet « Produire »
+  [31] onglet « Illustrer »
+BANDEAU
+  [32] bouton « Crédits : 2 299 / 5 500 »
+  [33] bouton « Dis-moi ce qu'on sait en général de l'hi… »
+  [34] case « Mode clair ou sombre » (ouvert)
+  [35] bouton « Menu utilisateur — compte connecté »
+  [36] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 17 376 jetons Jetons de cette conversation : entrée, sortie —  »
+  [37] bouton « Azoth · MAESTRO_A »
+  [38] bouton « Inconnu »
+  [39] bouton « Web » (ouvert)
+  [40] bouton « 17 376 jetons »
+  [41] case « Modèle local ou API » (ouvert)
+  [42] case « Pseudonymisation »
+AUTRE
+  [43] bouton « Afficher le menu »
+  [44] bouton « Fils et projets »
+  [45] bouton « Outils »

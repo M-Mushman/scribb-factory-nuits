@@ -1,0 +1,13 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Attends la fin, ou ARRÊTER pour couper Attends la fin, ou ARRÊTER pour couper »
+ERREUR : aucune
+PAGE
+  [1] lien « Comment adhérer » (plus bas, faire défiler)
+  [2] bouton « Nos activités » (plus bas, faire défiler)
+  [3] bouton « Comment adhérer » (plus bas, faire défiler)
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 340 mots | 78 174 jetons Jetons de cette conversation : entrée, sort »
+AUTRE
+  [4] bouton « Arrêter »
+  [5] bouton « Reprendre la main »

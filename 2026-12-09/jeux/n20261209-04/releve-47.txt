@@ -1,0 +1,46 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Corrige le texte ; SAFO te proposera Produire Corrige le texte ; SAFO te proposera Produire »
+ERREUR : aucune
+PAGE
+  [1] bouton « 3 Rédaction » (ouvert)
+  [2] bouton « Maximiser : mode concentration »
+  [3] champ « sans nom » (« Page de présentation de l'association de… »)
+  [4] champ « sans nom » (« Qui nous sommes Les Jardins du Tilleul e… »)
+  [5] champ « sans nom » (« Nos activités Notre atelier de semis et … ») (plus bas, faire défiler)
+  [6] champ « sans nom » (« Comment adhérer L'adhésion est ouverte à… ») (plus bas, faire défiler)
+ONGLETS
+  [7] onglet « Paramètres »
+  [8] onglet « Ma bibliothèque »
+  [9] onglet « La Une »
+  [10] onglet « Contexte projet »
+  [11] onglet « Notes »
+  [12] onglet « Plan » (ouvert)
+  [13] onglet « Carte »
+  [14] onglet « Documenter »
+  [15] onglet « Sommaire »
+  [16] onglet « Produire »
+  [17] onglet « Illustrer »
+BANDEAU
+  [18] bouton « Crédits : 2 299 / 5 500 »
+  [19] bouton « Page de présentation association jardiniers »
+  [20] case « Mode clair ou sombre » (ouvert)
+  [21] bouton « Menu utilisateur — compte connecté »
+  [22] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 340 mots | 129 795 jetons Jetons de cette conversation : entrée, sor »
+  [23] bouton « Azoth · MAESTRO_A »
+  [24] bouton « Inconnu »
+  [25] bouton « 340 mots »
+  [26] bouton « 129 795 jetons »
+  [27] case « Modèle local ou API » (ouvert)
+  [28] case « Pseudonymisation »
+AUTRE
+  [29] bouton « Afficher le menu »
+  [30] bouton « Fils et projets »
+  [31] bouton « Outils »
+  [32] bouton « Fermer »
+  [33] champ « Demander au modèle » (vide)
+  [34] bouton « Plus d'actions »
+  [35] bouton « Écouter »
+  [36] bouton « Envoyer » (désactivé)

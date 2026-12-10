@@ -1,0 +1,51 @@
+{
+ "id": "n20261209-19",
+ "graine": 776821172,
+ "intention": "loisirs-vignette-video",
+ "texte": "Je veux la vignette de ma vidéo « Mon premier potager en carrés », avec une image et le titre bien lisible.",
+ "persona": "methodique",
+ "matiere": "input:aucune",
+ "profil": "neuf",
+ "reglages": [
+  "setting:theme=light",
+  "setting:pseudo=off",
+  "setting:web=off"
+ ],
+ "detours": [
+  "fermer-rouvrir",
+  "annuler-fiche"
+ ],
+ "detour_pas": [
+  52,
+  41
+ ],
+ "couverture": [
+  "tool:usethis",
+  "tool:keep"
+ ],
+ "jalons": [
+  {
+   "image": {
+    "min": 1
+   }
+  },
+  {
+   "production": {
+    "formats": [
+     "format:youtube-thumbnail"
+    ]
+   }
+  },
+  {
+   "export": {
+    "ext": "png"
+   }
+  }
+ ],
+ "publics": [],
+ "budgets": {
+  "gestes": 80,
+  "minutes": 15,
+  "credits": 40
+ }
+}

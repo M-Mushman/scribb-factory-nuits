@@ -1,0 +1,82 @@
+ONGLET : Produire
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « La poignée du haut : les outils de cet onglet Choisis un style à droite, puis exporte depuis Outils »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Texte »
+  [7] bouton « Image »
+  [8] bouton « Monter le bloc »
+  [9] bouton « Descendre le bloc »
+  [10] bouton « Monter le paragraphe »
+  [11] bouton « Descendre le paragraphe »
+  [12] bouton « Grille des faces »
+  [13] bouton « Choisir »
+  [14] bouton « Générer »
+  [15] bouton « Retirer »
+  [16] champ « Légende » (« Carte d'anniversaire de Noé »)
+  [17] champ « Retoucher la face 1 : une phrase » (vide)
+  [18] bouton « Retoucher » (désactivé)
+FIL (fin) : «  « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » « Joyeux dix ans, Noé ! » Modèle d'image : Azoth · image/flux2-klein-4b Générer »
+  [19] bouton « Éditer » (plus haut, faire défiler)
+  [20] bouton « Annoter » (plus haut, faire défiler)
+  [21] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [22] bouton « Écouter » (plus haut, faire défiler)
+  [23] bouton « Éditer » (plus haut, faire défiler)
+  [24] bouton « Annoter » (plus haut, faire défiler)
+  [25] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [26] bouton « Écouter » (plus haut, faire défiler)
+  [27] bouton « Éditer » (plus haut, faire défiler)
+  [28] bouton « Annoter » (plus haut, faire défiler)
+  [29] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [30] bouton « Écouter » (plus haut, faire défiler)
+  [31] bouton « Éditer » (plus haut, faire défiler)
+  [32] bouton « Annoter » (plus haut, faire défiler)
+  [33] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [34] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [35] bouton « Écouter » (plus haut, faire défiler)
+  [36] bouton « Éditer »
+  [37] bouton « Annoter »
+  [38] bouton « Copier la réponse (Markdown) »
+  [39] bouton « Écouter »
+  [40] bouton « Éditer »
+  [41] bouton « Annoter »
+  [42] bouton « Copier la réponse (Markdown) »
+  [43] bouton « Écouter »
+  [44] bouton « Modèle d'image : Azoth · image/flux2-klein-4b » (plus bas, faire défiler)
+  [45] champ « Décrire l'image » (« Illustration de « Carte d'anniversaire d… ») (plus bas, faire défiler)
+  [46] bouton « Générer » (plus bas, faire défiler)
+ONGLETS
+  [47] onglet « Paramètres »
+  [48] onglet « Ma bibliothèque »
+  [49] onglet « La Une »
+  [50] onglet « Contexte projet »
+  [51] onglet « Notes »
+  [52] onglet « Plan »
+  [53] onglet « Carte »
+  [54] onglet « Documenter »
+  [55] onglet « Format »
+  [56] onglet « Produire » (ouvert)
+  [57] onglet « Illustrer »
+BANDEAU
+  [58] bouton « Crédits : 2 299 / 5 500 »
+  [59] bouton « Carte d'anniversaire pour Noé »
+  [60] case « Mode clair ou sombre »
+  [61] bouton « Menu utilisateur — compte connecté »
+  [62] bouton « Aide du mode Produire »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 179 841 jetons Jetons de cette conversation : entrée, sortie — Conve »
+  [63] bouton « Azoth · MAESTRO_A »
+  [64] bouton « Inconnu »
+  [65] bouton « 179 841 jetons »
+  [66] case « Modèle local ou API » (ouvert)
+  [67] case « Pseudonymisation »
+AUTRE
+  [68] bouton « Afficher le menu »
+  [69] bouton « Fils et projets »
+  [70] bouton « Outils »

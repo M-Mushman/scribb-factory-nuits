@@ -1,0 +1,105 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Corrige le texte ; SAFO te proposera Produire Corrige le texte ; SAFO te proposera Produire »
+ERREUR : aucune
+PAGE
+  [1] bouton « Annuler la frappe » (plus haut, faire défiler)
+  [2] bouton « Rétablir la frappe » (plus haut, faire défiler)
+  [3] bouton « Tableau » (plus haut, faire défiler)
+  [4] bouton « Séparateur » (plus haut, faire défiler)
+  [5] bouton « Saut de page » (plus haut, faire défiler)
+  [6] bouton « Diagramme » (plus haut, faire défiler)
+  [7] bouton « Bloc » (plus haut, faire défiler)
+  [8] bouton « Figure » (plus haut, faire défiler)
+  [9] bouton « 3 Rédaction » (ouvert)
+  [10] bouton « Maximiser : mode concentration »
+  [11] champ « sans nom » (« L'élan, planter trop vite La saison s'es… »)
+  [12] champ « sans nom » (« Au jaAu jardin partagé de Pierrefade, Lé… ») (plus bas, faire défiler)
+  [13] champ « sans nom » (« Je n’ai pas pu faire de recherche web da… ») (plus bas, faire défiler)
+  [14] bouton « Version précédente » (plus bas, faire défiler)
+  [15] champ « sans nom » (« Plan d’article de blog — Quatre parties … ») (plus bas, faire défiler)
+  [16] bouton « Réponse appliquée au bloc. La version d'avant se restaure ici. » (plus bas, faire défiler)
+  [17] bouton « Version précédente » (plus bas, faire défiler)
+  [18] champ « sans nom » (vide) (plus bas, faire défiler)
+ONGLETS
+  [19] onglet « Paramètres »
+  [20] onglet « Ma bibliothèque »
+  [21] onglet « La Une »
+  [22] onglet « Contexte projet »
+  [23] onglet « Notes »
+  [24] onglet « Plan » (ouvert)
+  [25] onglet « Carte »
+  [26] onglet « Documenter »
+  [27] onglet « Sommaire »
+  [28] onglet « Produire »
+  [29] onglet « Illustrer »
+BANDEAU
+  [30] bouton « Crédits : 2 299 / 5 500 »
+  [31] bouton « Erreurs du carnet de jardin »
+  [32] case « Mode clair ou sombre » (ouvert)
+  [33] bouton « Menu utilisateur — compte connecté »
+  [34] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 1 037 mots | Web | 1 019 609 jetons Jetons de cette conversation : e »
+  [35] bouton « Azoth · MAESTRO_A »
+  [36] bouton « Inconnu »
+  [37] bouton « 1 037 mots »
+  [38] bouton « Web »
+  [39] bouton « 1 019 609 jetons »
+  [40] case « Modèle local ou API » (ouvert)
+  [41] case « Pseudonymisation »
+AUTRE
+  [42] lien « azoth.tailaae476.ts.net:8443 » (plus haut, faire défiler)
+  [43] bouton « Appliquer au bloc « L'élan, planter trop vite » » (plus haut, faire défiler)
+  [44] bouton « Appliquer au bloc « Partie 2 » » (plus haut, faire défiler)
+  [45] bouton « Appliquer au bloc « Partie 3 » » (plus haut, faire défiler)
+  [46] bouton « Appliquer au bloc « Plan d’article de blog — Quatre parties » » (plus haut, faire défiler)
+  [47] bouton « Appliquer au bloc « Partie 5 » » (plus haut, faire défiler)
+  [48] bouton « Effacer » (plus haut, faire défiler)
+  [49] lien « azoth.tailaae476.ts.net:8443 » (plus haut, faire défiler)
+  [50] bouton « Appliquer au bloc « L'élan, planter trop vite » » (plus haut, faire défiler)
+  [51] bouton « Appliquer au bloc « Partie 2 » » (plus haut, faire défiler)
+  [52] bouton « Appliquer au bloc « Partie 3 » » (plus haut, faire défiler)
+  [53] bouton « Appliquer au bloc « Plan d’article de blog — Quatre parties » » (plus haut, faire défiler)
+  [54] bouton « Appliquer au bloc « Partie 5 » » (plus haut, faire défiler)
+  [55] bouton « Effacer » (plus haut, faire défiler)
+  [56] bouton « Appliquer au bloc « L'élan, planter trop vite » » (plus haut, faire défiler)
+  [57] bouton « Appliquer au bloc « Partie 2 » » (plus haut, faire défiler)
+  [58] bouton « Appliquer au bloc « Partie 3 » » (plus haut, faire défiler)
+  [59] bouton « Appliquer au bloc « Plan d’article de blog — Quatre parties » » (plus haut, faire défiler)
+  [60] bouton « Appliquer au bloc « Partie 5 » » (plus haut, faire défiler)
+  [61] bouton « Effacer » (plus haut, faire défiler)
+  [62] bouton « Appliquer au bloc « L'élan, planter trop vite » » (plus haut, faire défiler)
+  [63] bouton « Appliquer au bloc « Partie 2 » » (plus haut, faire défiler)
+  [64] bouton « Appliquer au bloc « Partie 3 » » (plus haut, faire défiler)
+  [65] bouton « Appliquer au bloc « Plan d’article de blog — Quatre parties » » (plus haut, faire défiler)
+  [66] bouton « Appliquer au bloc « Partie 5 » » (plus haut, faire défiler)
+  [67] bouton « Rétablir la version d'avant » (plus haut, faire défiler)
+  [68] bouton « Effacer » (plus haut, faire défiler)
+  [69] bouton « Appliquer au bloc « L'élan, planter trop vite » » (plus haut, faire défiler)
+  [70] bouton « Appliquer au bloc « Partie 2 » » (plus haut, faire défiler)
+  [71] bouton « Appliquer au bloc « Partie 3 » » (plus haut, faire défiler)
+  [72] bouton « Appliquer au bloc « Plan d’article de blog — Quatre parties » » (plus haut, faire défiler)
+  [73] bouton « Appliquer au bloc « Partie 5 » » (plus haut, faire défiler)
+  [74] bouton « Effacer » (plus haut, faire défiler)
+  [75] bouton « Appliquer au bloc « L'élan, planter trop vite » » (plus haut, faire défiler)
+  [76] bouton « Appliquer au bloc « Partie 2 » » (plus haut, faire défiler)
+  [77] bouton « Appliquer au bloc « Partie 3 » » (plus haut, faire défiler)
+  [78] bouton « Appliquer au bloc « Plan d’article de blog — Quatre parties » » (plus haut, faire défiler)
+  [79] bouton « Appliquer au bloc « Partie 5 » » (plus haut, faire défiler)
+  [80] bouton « Effacer » (plus haut, faire défiler)
+  [81] bouton « Afficher le menu »
+  [82] bouton « Fils et projets »
+  [83] bouton « Outils »
+  [84] bouton « Fermer »
+  [85] bouton « Appliquer au bloc « L'élan, planter trop vite » »
+  [86] bouton « Appliquer au bloc « Partie 2 » »
+  [87] bouton « Appliquer au bloc « Partie 3 » »
+  [88] bouton « Appliquer au bloc « Plan d’article de blog — Quatre parties » »
+  [89] bouton « Appliquer au bloc « Partie 5 » »
+  [90] bouton « Rétablir la version d'avant »
+  [91] bouton « Effacer »
+  [92] champ « Demander au modèle » (vide)
+  [93] bouton « Plus d'actions »
+  [94] bouton « Écouter »
+  [95] bouton « Envoyer » (désactivé)

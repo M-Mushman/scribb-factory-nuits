@@ -1,0 +1,133 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Réponds pour affiner ton document Réponds pour affiner ton document »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Texte » (ouvert)
+  [7] bouton « Map »
+  [8] bouton « Nodes »
+  … (11 autres éléments dans la page)
+FIL (fin) : « ] Le rôle du moulin dans un village de la Nouvelle-France · moulindesjesuites.org [100] Les anciens moulins et les meuniers de Trégunc · patrimoinetregunc.fr 25 »
+  [9] bouton « Éditer » (plus haut, faire défiler)
+  [10] bouton « Annoter » (plus haut, faire défiler)
+  [11] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [12] bouton « Écouter » (plus haut, faire défiler)
+  [13] bouton « Précisions · répondues » (plus haut, faire défiler)
+  [14] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [15] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [16] bouton « Écouter » (plus haut, faire défiler)
+  [17] bouton « Éditer » (plus haut, faire défiler)
+  [18] bouton « Annoter » (plus haut, faire défiler)
+  [19] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [20] bouton « Écouter » (plus haut, faire défiler)
+  [21] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [22] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [23] bouton « Écouter » (plus haut, faire défiler)
+  [24] bouton « 18 sources » (plus haut, faire défiler)
+  [25] lien « berose.fr » (plus haut, faire défiler)
+  [26] bouton « Éditer » (plus haut, faire défiler)
+  [27] bouton « Annoter » (plus haut, faire défiler)
+  [28] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [29] bouton « Écouter » (plus haut, faire défiler)
+  [30] bouton « 13 sources » (plus haut, faire défiler)
+  [31] lien « tharva.fr » (plus haut, faire défiler)
+  [32] lien « aouste-a-coeur.fr » (plus haut, faire défiler)
+  [33] lien « lignerolles-03.fr » (plus haut, faire défiler)
+  [34] lien « guyenne.fr » (plus haut, faire défiler)
+  [35] lien « facebook.com » (plus haut, faire défiler)
+  [36] lien « moulinsdefrance.org » (plus haut, faire défiler)
+  [37] bouton « Éditer » (plus haut, faire défiler)
+  [38] bouton « Annoter » (plus haut, faire défiler)
+  [39] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [40] bouton « Écouter » (plus haut, faire défiler)
+  [41] bouton « 26 sources » (plus haut, faire défiler)
+  [42] bouton « Éditer » (plus haut, faire défiler)
+  [43] bouton « Annoter » (plus haut, faire défiler)
+  [44] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [45] bouton « Écouter » (plus haut, faire défiler)
+  [46] bouton « 7 sources » (plus haut, faire défiler)
+  [47] bouton « Éditer » (plus haut, faire défiler)
+  [48] bouton « Annoter » (plus haut, faire défiler)
+  [49] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [50] bouton « Écouter » (plus haut, faire défiler)
+  [51] bouton « 7 sources » (plus haut, faire défiler)
+  [52] bouton « Éditer » (plus haut, faire défiler)
+  [53] bouton « Annoter » (plus haut, faire défiler)
+  [54] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [55] bouton « Écouter » (plus haut, faire défiler)
+  [56] bouton « 24 sources » (plus haut, faire défiler)
+  [57] bouton « Éditer » (plus haut, faire défiler)
+  [58] bouton « Annoter » (plus haut, faire défiler)
+  [59] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [60] bouton « Écouter » (plus haut, faire défiler)
+  [61] bouton « 7 sources » (plus haut, faire défiler)
+  [62] bouton « Éditer » (plus haut, faire défiler)
+  [63] bouton « Annoter » (plus haut, faire défiler)
+  [64] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [65] bouton « Écouter » (plus haut, faire défiler)
+  [66] bouton « 14 sources » (plus haut, faire défiler)
+  [67] lien « occitan-aveyron.fr » (plus haut, faire défiler)
+  [68] lien « persee.fr » (plus haut, faire défiler)
+  [69] lien « guide-tarn-aveyron.com » (plus haut, faire défiler)
+  [70] bouton « Éditer » (plus haut, faire défiler)
+  [71] bouton « Annoter » (plus haut, faire défiler)
+  [72] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [73] bouton « Écouter » (plus haut, faire défiler)
+  [74] bouton « 30 sources » (plus haut, faire défiler)
+  [75] lien « occitan-aveyron.fr » (plus haut, faire défiler)
+  [76] lien « persee.fr » (plus haut, faire défiler)
+  [77] lien « persee.fr » (plus haut, faire défiler)
+  [78] lien « occitan-aveyron.fr » (plus haut, faire défiler)
+  [79] lien « francearchives.gouv.fr » (plus haut, faire défiler)
+  [80] bouton « Éditer » (plus haut, faire défiler)
+  [81] bouton « Annoter » (plus haut, faire défiler)
+  [82] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [83] bouton « Écouter » (plus haut, faire défiler)
+  [84] bouton « 14 sources » (plus haut, faire défiler)
+  [85] lien « berose.fr »
+  [86] lien « facebook.com »
+  [87] lien « commune-genets.fr »
+  [88] lien « le-sablier.net »
+  [89] lien « moulindesjesuites.org »
+  [90] lien « patrimoinetregunc.fr »
+  [91] bouton « Copier la réponse (Markdown) »
+  [92] bouton « Éditer »
+  [93] bouton « Annoter »
+  [94] bouton « Écouter »
+  [95] bouton « 25 sources »
+ONGLETS
+  [96] onglet « Paramètres »
+  [97] onglet « Ma bibliothèque »
+  [98] onglet « La Une »
+  [99] onglet « Contexte projet »
+  [100] onglet « Notes »
+  [101] onglet « Plan » (ouvert)
+  [102] onglet « Carte »
+  [103] onglet « Documenter »
+  [104] onglet « Produire »
+  [105] onglet « Illustrer »
+BANDEAU
+  [106] bouton « Crédits : 2 299 / 5 500 »
+  [107] bouton « HISTOIRE GÉNÉRALE DES MOULINS À EAU VILLAGEOIS »
+  [108] case « Mode clair ou sombre » (ouvert)
+  [109] bouton « Menu utilisateur — compte connecté »
+  [110] bouton « Aide du mode Plan »
+  [111] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 2 178 119 jetons Jetons de cette conversation : entrée, sortie »
+  [112] bouton « Azoth · MAESTRO_A »
+  [113] bouton « Inconnu »
+  [114] bouton « Web »
+  [115] bouton « 2 178 119 jetons »
+  [116] case « Modèle local ou API » (ouvert)
+  [117] case « Pseudonymisation »
+AUTRE
+  [118] bouton « Afficher le menu »
+  [119] bouton « Fils et projets »
+  [120] bouton « Outils »

@@ -1,0 +1,22 @@
+{
+ "id": "n20261209-16",
+ "intention": "asso-statuts-resume",
+ "persona": "methodique",
+ "meneur": "azoth",
+ "modele": "MAESTRO_A",
+ "abouti": true,
+ "fin": "abouti",
+ "gestes": 2,
+ "invalides": 0,
+ "credits_depenses": 0,
+ "jalons_atteints": 2,
+ "jalons_total": 2,
+ "restants": [],
+ "detours": {
+  "annonces": [],
+  "joues": []
+ },
+ "duree_s": 104,
+ "duree_sans_blocage_s": 104,
+ "signaux": []
+}

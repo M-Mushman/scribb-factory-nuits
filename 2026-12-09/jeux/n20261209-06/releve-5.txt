@@ -1,0 +1,52 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ton plan est prêt Ajoute une partie par +, ou fais d'une réponse un plan »
+ERREUR : aucune
+FICHE « Précisions »
+  question « Et ensuite ? »
+  [1] choix « Chercher des sources → Documenter (recommandé) » (choisi)
+  [2] choix « Rester dans Plan »
+  [3] bouton « Envoyer » (recommandé)
+SAISIE
+  [4] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [5] bouton « Plus d'actions »
+  [6] bouton « Écouter »
+  [7] bouton « Dicter »
+PAGE
+  [8] bouton « Maximiser : mode concentration »
+  [9] bouton « Aa à empattements » (ouvert)
+  [10] bouton « Aa sans empattements »
+FIL (fin) : « et on attaque la partie une. Précisions · répondues Précisions Et ensuite ? Et ensuite ? Chercher des sources → Documenter (recommandé) Rester dans Plan Envoyer »
+  [11] bouton « Précisions · répondues »
+  [12] bouton « Éditer »
+  [13] bouton « Annoter »
+  [14] bouton « Copier la réponse (Markdown) »
+  [15] bouton « Écouter »
+ONGLETS
+  [16] onglet « Paramètres »
+  [17] onglet « Ma bibliothèque »
+  [18] onglet « La Une »
+  [19] onglet « Contexte projet »
+  [20] onglet « Notes »
+  [21] onglet « Plan » (ouvert)
+  [22] onglet « Carte »
+  [23] onglet « Documenter »
+  [24] onglet « Produire »
+  [25] onglet « Illustrer »
+BANDEAU
+  [26] bouton « Crédits : 2 299 / 5 500 »
+  [27] bouton « Aide-moi à noter mes idées pour un jeu d… »
+  [28] case « Mode clair ou sombre »
+  [29] bouton « Menu utilisateur — compte connecté »
+  [30] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 42 957 jetons Jetons de cette conversation : entrée, sortie — Conver »
+  [31] bouton « Azoth · MAESTRO_A »
+  [32] bouton « Inconnu »
+  [33] bouton « 42 957 jetons »
+  [34] case « Modèle local ou API » (ouvert)
+  [35] case « Pseudonymisation »
+AUTRE
+  [36] bouton « Afficher le menu »
+  [37] bouton « Fils et projets »
+  [38] bouton « Outils »

@@ -1,0 +1,44 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Attends la fin, ou ARRÊTER pour couper Attends la fin, ou ARRÊTER pour couper »
+ERREUR : aucune
+PAGE
+  [1] bouton « 3 Rédaction » (ouvert)
+  [2] bouton « Maximiser : mode concentration »
+  [3] lien « Étape 1 – La plante »
+  [4] lien « Étape 2 – L’attente »
+ONGLETS
+  [5] onglet « Paramètres » (désactivé)
+  [6] onglet « Ma bibliothèque »
+  [7] onglet « La Une » (désactivé)
+  [8] onglet « Contexte projet »
+  [9] onglet « Notes » (désactivé)
+  [10] onglet « Plan » (désactivé)
+  [11] onglet « Carte »
+  [12] onglet « Documenter » (désactivé)
+  [13] onglet « Sommaire »
+  [14] onglet « Produire » (désactivé)
+  [15] onglet « Illustrer » (désactivé)
+BANDEAU
+  [16] bouton « Crédits : 2 299 / 5 500 »
+  [17] bouton « Affiche expérience germination haricots »
+  [18] case « Mode clair ou sombre » (ouvert)
+  [19] bouton « Menu utilisateur — compte connecté »
+  [20] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 79 mots | 77 663 jetons Jetons de cette conversation : entrée, sorti »
+  [21] bouton « Azoth · MAESTRO_A »
+  [22] bouton « Inconnu »
+  [23] bouton « 79 mots »
+  [24] bouton « 77 663 jetons »
+  [25] case « Modèle local ou API » (désactivé)
+  [26] case « Pseudonymisation »
+AUTRE
+  [27] bouton « Afficher le menu »
+  [28] bouton « Fils et projets »
+  [29] bouton « Outils » (désactivé)
+  [30] bouton « Fermer »
+  [31] champ « Demander au modèle » (désactivé)
+  [32] bouton « Plus d'actions » (désactivé)
+  [33] bouton « Écouter »
+  [34] bouton « Envoyer » (désactivé)

@@ -1,0 +1,61 @@
+ONGLET : Produire
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Choisis un style à droite, puis exporte depuis Outils Choisis un style à droite, puis exporte depuis Outils »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Texte »
+  [7] bouton « Image »
+  [8] bouton « Monter le bloc »
+  [9] bouton « Descendre le bloc »
+  [10] bouton « Monter le paragraphe »
+  [11] bouton « Descendre le paragraphe »
+  [12] bouton « Qui nous sommes »
+  [13] lien « Qui nous sommes » (plus bas, faire défiler)
+  [14] lien « Nos activités » (plus bas, faire défiler)
+  [15] lien « Comment adhérer » (plus bas, faire défiler)
+  [16] bouton « Nos activités » (plus bas, faire défiler)
+  [17] bouton « Comment adhérer » (plus bas, faire défiler)
+FIL (fin) : « ins.tilleul@exemple.fr, ou nous trouver sur notre page web jardinsdu tilleul.fr. Venez à une première rencontre pour faire connaissance et commencer ensemble. 1 »
+  [18] lien « jardins.tilleul@exemple.fr »
+  [19] bouton « 1 source »
+  [20] bouton « Éditer »
+  [21] bouton « Annoter »
+  [22] bouton « Faire de cette réponse un plan »
+  [23] bouton « Copier la réponse (Markdown) »
+  [24] bouton « Écouter »
+ONGLETS
+  [25] onglet « Paramètres »
+  [26] onglet « Ma bibliothèque »
+  [27] onglet « La Une »
+  [28] onglet « Contexte projet »
+  [29] onglet « Notes »
+  [30] onglet « Plan »
+  [31] onglet « Carte »
+  [32] onglet « Documenter »
+  [33] onglet « Sommaire »
+  [34] onglet « Produire » (ouvert)
+  [35] onglet « Format »
+  [36] onglet « Illustrer »
+BANDEAU
+  [37] bouton « Crédits : 2 299 / 5 500 »
+  [38] bouton « Page de présentation association jardiniers »
+  [39] case « Mode clair ou sombre » (ouvert)
+  [40] bouton « Menu utilisateur — compte connecté »
+  [41] bouton « Aide du mode Produire »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 87 883 jetons Jetons de cette conversation : entrée, sortie — Conver »
+  [42] bouton « Azoth · MAESTRO_A »
+  [43] bouton « Inconnu »
+  [44] bouton « 87 883 jetons »
+  [45] case « Modèle local ou API » (ouvert)
+  [46] case « Pseudonymisation »
+AUTRE
+  [47] bouton « Afficher le menu »
+  [48] bouton « Fils et projets »
+  [49] bouton « Outils »

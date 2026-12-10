@@ -1,0 +1,113 @@
+ONGLET : Notes
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ton plan est prêt Réponds pour affiner ton document »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Titre 2 »
+  [7] bouton « Gras »
+  [8] bouton « Italique »
+  [9] bouton « Souligné »
+  [10] bouton « Aligner à gauche » (ouvert)
+  [11] bouton « Centrer »
+  [12] bouton « Aligner à droite »
+  [13] bouton « Justifier »
+  [14] bouton « Citation »
+  [15] bouton « Lien » (désactivé)
+  [16] bouton « Annuler la frappe » (désactivé)
+  [17] bouton « Rétablir la frappe » (désactivé)
+  [18] bouton « Ajouter une photo »
+  [19] bouton « Source Markdown »
+  [20] bouton « Aa à empattements »
+  [21] bouton « Aa sans empattements » (ouvert)
+  [22] champ « Titre de la note » (« Questions sur l'eau urbaine »)
+  [23] bouton « Enregistrer »
+  [24] bouton « Écouter »
+  [25] bouton « Voix »
+  [26] champ « sans nom » (« La fontaine de Belcastrel alimentait 34 … »)
+FIL (fin) : « , aborde la gestion de l'eau dans les villes méditerranéennes arides. C'est à vérifier dans la page complète avant d'en tirer un usage précis dans le mémoire. 7 »
+  [27] champ « Éditer » (« On peut interroger la ville par l'eau : … ») (plus haut, faire défiler)
+  [28] bouton « Annuler » (plus haut, faire défiler)
+  [29] bouton « Enregistrer » (plus haut, faire défiler)
+  [30] bouton « Éditer » (plus haut, faire défiler)
+  [31] bouton « Annoter » (plus haut, faire défiler)
+  [32] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [33] bouton « Écouter » (plus haut, faire défiler)
+  [34] bouton « Éditer » (plus haut, faire défiler)
+  [35] bouton « Annoter » (plus haut, faire défiler)
+  [36] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [37] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [38] bouton « Écouter » (plus haut, faire défiler)
+  [39] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [40] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [41] bouton « Écouter » (plus haut, faire défiler)
+  [42] bouton « 6 sources » (plus haut, faire défiler)
+  [43] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [44] bouton « Écouter » (plus haut, faire défiler)
+  [45] bouton « 7 sources » (plus haut, faire défiler)
+  [46] bouton « Éditer » (plus haut, faire défiler)
+  [47] bouton « Annoter » (plus haut, faire défiler)
+  [48] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [49] bouton « Écouter » (plus haut, faire défiler)
+  [50] bouton « 7 sources » (plus haut, faire défiler)
+  [51] bouton « Éditer » (plus haut, faire défiler)
+  [52] bouton « Annoter » (plus haut, faire défiler)
+  [53] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [54] bouton « Écouter » (plus haut, faire défiler)
+  [55] bouton « 7 sources » (plus haut, faire défiler)
+  [56] bouton « Éditer » (plus haut, faire défiler)
+  [57] bouton « Annoter » (plus haut, faire défiler)
+  [58] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [59] bouton « Écouter » (plus haut, faire défiler)
+  [60] bouton « 7 sources » (plus haut, faire défiler)
+  [61] bouton « Éditer » (plus haut, faire défiler)
+  [62] bouton « Annoter » (plus haut, faire défiler)
+  [63] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [64] bouton « Écouter » (plus haut, faire défiler)
+  [65] bouton « 7 sources » (plus haut, faire défiler)
+  [66] bouton « Éditer » (plus haut, faire défiler)
+  [67] bouton « Annoter » (plus haut, faire défiler)
+  [68] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [69] bouton « Écouter » (plus haut, faire défiler)
+  [70] bouton « 7 sources » (plus haut, faire défiler)
+  [71] bouton « Éditer »
+  [72] bouton « Annoter »
+  [73] bouton « Copier la réponse (Markdown) »
+  [74] bouton « Écouter »
+  [75] bouton « 7 sources »
+ONGLETS
+  [76] onglet « Paramètres »
+  [77] onglet « Ma bibliothèque »
+  [78] onglet « La Une »
+  [79] onglet « Contexte projet »
+  [80] onglet « Notes » (ouvert)
+  [81] onglet « Plan »
+  [82] onglet « Carte »
+  [83] onglet « Documenter »
+  [84] onglet « Produire »
+  [85] onglet « Illustrer »
+BANDEAU
+  [86] bouton « Crédits : 2 299 / 5 500 »
+  [87] bouton « QUESTIONS SUR L'EAU URBAINE »
+  [88] case « Mode clair ou sombre » (ouvert)
+  [89] bouton « Menu utilisateur — compte connecté »
+  [90] bouton « Aide du mode Notes »
+  [91] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 16 mots | Web | 753 117 jetons Jetons de cette conversation : entrée »
+  [92] bouton « Azoth · MAESTRO_A »
+  [93] bouton « Inconnu »
+  [94] bouton « 16 mots »
+  [95] bouton « Web »
+  [96] bouton « 753 117 jetons »
+  [97] case « Modèle local ou API » (ouvert)
+  [98] case « Pseudonymisation »
+AUTRE
+  [99] bouton « Afficher le menu »
+  [100] bouton « Fils et projets »
+  [101] bouton « Outils »

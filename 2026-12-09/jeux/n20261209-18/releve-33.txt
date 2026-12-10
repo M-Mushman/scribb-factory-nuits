@@ -1,0 +1,74 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Corrige le texte ; SAFO te proposera Produire Corrige le texte ; SAFO te proposera Produire »
+ERREUR : Le modèle n'a pas répondu : SAFO n'a pas pu répondre à cette demande. Réessayez, ou reformulez votre question.
+PAGE
+  [1] bouton « 3 Rédaction » (ouvert)
+  [2] bouton « Maximiser : mode concentration »
+  [3] bouton « Annuler la frappe »
+  [4] bouton « Rétablir la frappe »
+  [5] champ « sans nom » (« Cinq conseils pour bien composter en app… ») (plus bas, faire défiler)
+  [6] bouton « Réponse appliquée au bloc. La version d'avant se restaure ici. » (plus bas, faire défiler)
+  [7] bouton « Version précédente » (plus bas, faire défiler)
+  [8] champ « sans nom » (vide) (plus bas, faire défiler)
+  [9] champ « sans nom » (vide) (plus bas, faire défiler)
+  [10] champ « sans nom » (vide) (plus bas, faire défiler)
+  [11] champ « sans nom » (vide) (plus bas, faire défiler)
+  [12] champ « sans nom » (vide) (plus bas, faire défiler)
+ONGLETS
+  [13] onglet « Paramètres »
+  [14] onglet « Ma bibliothèque »
+  [15] onglet « La Une »
+  [16] onglet « Contexte projet »
+  [17] onglet « Notes »
+  [18] onglet « Plan » (ouvert)
+  [19] onglet « Carte »
+  [20] onglet « Documenter »
+  [21] onglet « Sommaire »
+  [22] onglet « Produire »
+  [23] onglet « Illustrer »
+BANDEAU
+  [24] bouton « Crédits : 2 299 / 5 500 »
+  [25] bouton « Carrousel LinkedIn de six pages sur « ci… »
+  [26] case « Mode clair ou sombre »
+  [27] bouton « Menu utilisateur — compte connecté »
+  [28] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 222 mots | 145 259 jetons Jetons de cette conversation : entrée, sor »
+  [29] bouton « Azoth · MAESTRO_A »
+  [30] bouton « Inconnu »
+  [31] bouton « 222 mots »
+  [32] bouton « 145 259 jetons »
+  [33] case « Modèle local ou API » (ouvert)
+  [34] case « Pseudonymisation »
+AUTRE
+  [35] bouton « Afficher le menu »
+  [36] bouton « Fils et projets »
+  [37] bouton « Outils »
+  [38] bouton « Fermer »
+  [39] bouton « Gras »
+  [40] bouton « Italique »
+  [41] bouton « Souligné »
+  [42] bouton « Barré »
+  [43] bouton « Code »
+  [44] bouton « Exposant »
+  [45] bouton « Indice »
+  [46] bouton « Couleur du texte »
+  [47] bouton « Surlignage »
+  [48] bouton « Effacer la mise en forme » (désactivé)
+  [49] bouton « Lien » (désactivé)
+  [50] bouton « Titres »
+  [51] bouton « Listes »
+  [52] bouton « Paragraphe »
+  [53] bouton « Appliquer au bloc « Cinq conseils pour bien composter en appartement » »
+  [54] bouton « Appliquer au bloc « Partie 2 » »
+  [55] bouton « Appliquer au bloc « Partie 3 » »
+  [56] bouton « Appliquer au bloc « Partie 4 » »
+  [57] bouton « Appliquer au bloc « Partie 5 » »
+  [58] bouton « Appliquer au bloc « Partie 6 » »
+  [59] bouton « Rétablir la version d'avant »
+  [60] bouton « Effacer »
+  [61] champ « Demander au modèle » (« Fais-moi un carrousel LinkedIn de 6 page… »)
+  [62] bouton « Plus d'actions »
+  [63] bouton « Écouter »
+  [64] bouton « Envoyer »

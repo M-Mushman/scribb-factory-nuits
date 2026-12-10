@@ -1,0 +1,58 @@
+ONGLET : Produire
+FENÊTRE : aucune
+OCCUPÉ : oui
+BULLE DE SAFO : « Attends la fin, ou ARRÊTER pour couper Attends la fin, ou ARRÊTER pour couper »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (désactivé)
+  [2] bouton « Plus d'actions » (désactivé)
+  [3] bouton « Arrêter »
+PAGE
+  [4] bouton « Maximiser : mode concentration »
+  [5] bouton « Texte »
+  [6] bouton « Image »
+  [7] bouton « Monter le bloc »
+  [8] bouton « Descendre le bloc »
+  [9] bouton « Monter le paragraphe »
+  [10] bouton « Descendre le paragraphe »
+FIL (fin) : « er Word (.docx) que je peux ouvrir et imprimer. du jardinier-animateur en DOCX pour impression Je prépare ma réponse… texte · en cours · 0/8 · Réflexion · moyen »
+  [11] bouton « Lire la réponse » (plus haut, faire défiler)
+  [12] bouton « Éditer » (désactivé) (plus haut, faire défiler)
+  [13] bouton « Annoter » (désactivé) (plus haut, faire défiler)
+  [14] bouton « Faire de cette réponse un plan » (désactivé) (plus haut, faire défiler)
+  [15] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [16] bouton « Écouter » (désactivé) (plus haut, faire défiler)
+  [17] bouton « Éditer » (désactivé)
+  [18] bouton « Annoter » (désactivé)
+  [19] bouton « Copier la réponse (Markdown) »
+  [20] bouton « Écouter » (désactivé)
+  [21] bouton « 1 source »
+ONGLETS
+  [22] onglet « Paramètres » (désactivé)
+  [23] onglet « Ma bibliothèque »
+  [24] onglet « La Une » (désactivé)
+  [25] onglet « Contexte projet »
+  [26] onglet « Notes » (désactivé)
+  [27] onglet « Plan » (désactivé)
+  [28] onglet « Carte »
+  [29] onglet « Documenter » (désactivé)
+  [30] onglet « Format »
+  [31] onglet « Produire » (désactivé)
+  [32] onglet « Illustrer » (désactivé)
+BANDEAU
+  [33] bouton « Crédits : 2 299 / 5 500 »
+  [34] bouton « FICHE DE POSTE JARDINIER-ANIMATEUR »
+  [35] case « Mode clair ou sombre »
+  [36] bouton « Menu utilisateur — compte connecté »
+  [37] bouton « Aide du mode Produire »
+  [38] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 104 463 jetons Jetons de cette conversation : entrée, sortie — Conve »
+  [39] bouton « Azoth · MAESTRO_A »
+  [40] bouton « Inconnu »
+  [41] bouton « 104 463 jetons »
+  [42] case « Modèle local ou API » (désactivé)
+  [43] case « Pseudonymisation »
+AUTRE
+  [44] bouton « Afficher le menu »
+  [45] bouton « Fils et projets »
+  [46] bouton « Outils » (désactivé)

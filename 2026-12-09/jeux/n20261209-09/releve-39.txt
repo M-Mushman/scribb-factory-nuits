@@ -1,0 +1,49 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Corrige le texte ; SAFO te proposera Produire Corrige le texte ; SAFO te proposera Produire »
+ERREUR : aucune
+PAGE
+  [1] bouton « 3 Rédaction » (ouvert)
+  [2] bouton « Maximiser : mode concentration »
+  [3] champ « sans nom » (« Étape 1 – La plante J’ai pris une graine… »)
+  [4] champ « sans nom » (« Étape 2 – L’attente Chaque jour, j’ai ar… »)
+  [5] champ « sans nom » (vide)
+ONGLETS
+  [6] onglet « Paramètres »
+  [7] onglet « Ma bibliothèque »
+  [8] onglet « La Une »
+  [9] onglet « Contexte projet »
+  [10] onglet « Notes »
+  [11] onglet « Plan » (ouvert)
+  [12] onglet « Carte »
+  [13] onglet « Documenter »
+  [14] onglet « Sommaire »
+  [15] onglet « Produire »
+  [16] onglet « Illustrer »
+BANDEAU
+  [17] bouton « Crédits : 2 299 / 5 500 »
+  [18] bouton « Affiche expérience germination haricots »
+  [19] case « Mode clair ou sombre » (ouvert)
+  [20] bouton « Menu utilisateur — compte connecté »
+  [21] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 79 mots | 500 075 jetons Jetons de cette conversation : entrée, sort »
+  [22] bouton « Azoth · MAESTRO_A »
+  [23] bouton « Inconnu »
+  [24] bouton « 79 mots »
+  [25] bouton « 500 075 jetons »
+  [26] case « Modèle local ou API » (ouvert)
+  [27] case « Pseudonymisation »
+AUTRE
+  [28] bouton « Afficher le menu »
+  [29] bouton « Fils et projets »
+  [30] bouton « Outils »
+  [31] bouton « Fermer »
+  [32] bouton « Appliquer au bloc « Étape 1 – La plante » »
+  [33] bouton « Appliquer au bloc « Étape 2 – L’attente » »
+  [34] bouton « Appliquer au bloc « Partie 3 » »
+  [35] bouton « Effacer »
+  [36] champ « Demander au modèle » (vide)
+  [37] bouton « Plus d'actions »
+  [38] bouton « Écouter »
+  [39] bouton « Envoyer » (désactivé)

@@ -1,0 +1,43 @@
+{
+ "id": "n20261209-05",
+ "graine": 780749949,
+ "intention": "travail-note-synthese",
+ "texte": "Je dois écrire une note de synthèse de trois parties sur le télétravail dans les petites entreprises, avec un plan validé avant de rédiger, en document Word.",
+ "persona": "novice",
+ "matiere": "input:pdf",
+ "profil": "neuf",
+ "reglages": [
+  "setting:theme=dark",
+  "setting:pseudo=off",
+  "setting:web=on"
+ ],
+ "detours": [],
+ "detour_pas": [],
+ "couverture": [
+  "tool:broaden",
+  "tool:decline"
+ ],
+ "jalons": [
+  {
+   "plan": {
+    "parties_min": 3
+   }
+  },
+  {
+   "redaction": {
+    "parties_min": 3
+   }
+  },
+  {
+   "export": {
+    "ext": "docx"
+   }
+  }
+ ],
+ "publics": [],
+ "budgets": {
+  "gestes": 80,
+  "minutes": 15,
+  "credits": 40
+ }
+}

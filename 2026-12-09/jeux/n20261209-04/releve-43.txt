@@ -1,0 +1,79 @@
+ONGLET : Produire
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Décline ce contenu dans un autre format : DÉCLINER Choisis un style à droite, puis exporte depuis Outils »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Texte »
+  [7] bouton « Image »
+  [8] bouton « Monter le bloc »
+  [9] bouton « Descendre le bloc »
+  [10] bouton « Monter le paragraphe »
+  [11] bouton « Descendre le paragraphe »
+  [12] bouton « Qui nous sommes » (ouvert)
+  [13] bouton « Enregistrer l'image sur l'ordinateur »
+  [14] bouton « Remplacer par une image de l'ordinateur »
+  [15] bouton « Retirer »
+  [16] champ « Légende » (« Qui nous sommes »)
+  [17] lien « Qui nous sommes » (plus bas, faire défiler)
+  [18] lien « Nos activités » (plus bas, faire défiler)
+  [19] lien « Comment adhérer » (plus bas, faire défiler)
+  [20] bouton « Nos activités » (plus bas, faire défiler)
+  [21] bouton « Comment adhérer » (plus bas, faire défiler)
+FIL (fin) : «  bloc de texte que vous pouvez modifier directement. Vous souhaitez que je vous y transfère maintenant ? 1 Modèle d'image : Azoth · image/flux2-klein-4b Générer »
+  [22] lien « jardins.tilleul@exemple.fr » (plus haut, faire défiler)
+  [23] bouton « Éditer » (plus haut, faire défiler)
+  [24] bouton « Annoter » (plus haut, faire défiler)
+  [25] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [26] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [27] bouton « Écouter » (plus haut, faire défiler)
+  [28] bouton « 1 source » (plus haut, faire défiler)
+  [29] bouton « Éditer » (plus haut, faire défiler)
+  [30] bouton « Annoter » (plus haut, faire défiler)
+  [31] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [32] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [33] bouton « Écouter » (plus haut, faire défiler)
+  [34] bouton « 1 source » (plus haut, faire défiler)
+  [35] bouton « Éditer »
+  [36] bouton « Annoter »
+  [37] bouton « Copier la réponse (Markdown) »
+  [38] bouton « Écouter »
+  [39] bouton « 1 source »
+  [40] bouton « Modèle d'image : Azoth · image/flux2-klein-4b »
+  [41] champ « Décrire l'image » (vide)
+  [42] bouton « Générer » (désactivé)
+ONGLETS
+  [43] onglet « Paramètres »
+  [44] onglet « Ma bibliothèque »
+  [45] onglet « La Une »
+  [46] onglet « Contexte projet »
+  [47] onglet « Notes »
+  [48] onglet « Plan »
+  [49] onglet « Carte »
+  [50] onglet « Documenter »
+  [51] onglet « Sommaire »
+  [52] onglet « Produire » (ouvert)
+  [53] onglet « Format »
+  [54] onglet « Illustrer »
+BANDEAU
+  [55] bouton « Crédits : 2 299 / 5 500 »
+  [56] bouton « Page de présentation association jardiniers »
+  [57] case « Mode clair ou sombre » (ouvert)
+  [58] bouton « Menu utilisateur — compte connecté »
+  [59] bouton « Aide du mode Produire »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 114 265 jetons Jetons de cette conversation : entrée, sortie — Conve »
+  [60] bouton « Azoth · MAESTRO_A »
+  [61] bouton « Inconnu »
+  [62] bouton « 114 265 jetons »
+  [63] case « Modèle local ou API » (ouvert)
+  [64] case « Pseudonymisation »
+AUTRE
+  [65] bouton « Afficher le menu »
+  [66] bouton « Fils et projets »
+  [67] bouton « Outils »

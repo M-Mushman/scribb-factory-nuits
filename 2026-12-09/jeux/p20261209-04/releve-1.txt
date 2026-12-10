@@ -1,0 +1,53 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta réponse est prête Continue, ou édite la réponse »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « ville · place · questions »
+  [6] bouton « Garder la Une »
+  [7] bouton « Écouter »
+  [8] bouton « Voix »
+  [9] bouton « Mots » (ouvert)
+  [10] bouton « ville »
+  [11] bouton « place »
+  [12] bouton « questions »
+FIL (fin) : « heresse, toits, sols, rivières, infrastructures. Elle est aussi technique, sociale, culturelle et écologique. Veux-tu que je la développe en plan de recherche ? »
+  [13] bouton « Éditer »
+  [14] bouton « Annoter »
+  [15] bouton « Copier la réponse (Markdown) »
+  [16] bouton « Écouter »
+ONGLETS
+  [17] onglet « Paramètres »
+  [18] onglet « Ma bibliothèque »
+  [19] onglet « La Une » (ouvert)
+  [20] onglet « Contexte projet »
+  [21] onglet « Notes »
+  [22] onglet « Plan »
+  [23] onglet « Carte »
+  [24] onglet « Documenter »
+  [25] onglet « Sommaire »
+  [26] onglet « Produire »
+  [27] onglet « Illustrer »
+BANDEAU
+  [28] bouton « Crédits : 2 299 / 5 500 »
+  [29] bouton « Quelles questions peut-on se poser sur l… »
+  [30] case « Mode clair ou sombre » (ouvert)
+  [31] bouton « Menu utilisateur — compte connecté »
+  [32] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 18 621 jetons Jetons de cette conversation : entrée, sortie —  »
+  [33] bouton « Azoth · MAESTRO_A »
+  [34] bouton « Inconnu »
+  [35] bouton « Web » (ouvert)
+  [36] bouton « 18 621 jetons »
+  [37] case « Modèle local ou API » (ouvert)
+  [38] case « Pseudonymisation »
+AUTRE
+  [39] bouton « Afficher le menu »
+  [40] bouton « Fils et projets »
+  [41] bouton « Outils »
