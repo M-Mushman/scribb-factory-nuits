@@ -1,0 +1,72 @@
+ONGLET : Documenter
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « La poignée du haut : les outils de cet onglet Écris /discute pour discuter de ta recherche »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (« Je veux savoir ce qu'on sait en général … »)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+  [5] bouton « Envoyer »
+PAGE
+  [6] bouton « Retour au contexte du fil »
+  [7] bouton « Aa à empattements » (ouvert)
+  [8] bouton « Aa sans empattements »
+  [9] bouton « Maximiser : mode concentration »
+  [10] bouton « Les moulins, un patrimoine discret au fil des vallées »
+  [11] bouton « Les moulins au XIXe siècle : de l'eau, de la farine et bien plus encore »
+  [12] case « S+ »
+  [13] case « S+ »
+  [14] bouton « Cette ville aux 37 moulins raconte l'âge d'or d'une cité prospère ... »
+  [15] bouton « Le patrimoine des moulins en région Centre »
+  [16] case « S+ »
+  [17] case « S+ » (ouvert)
+  [18] bouton « Un moulin, c'est un moulin ! - Escòla Gaston Febus »
+  [19] bouton « Moulins et meuniers d'Anjou du Moyen Âge au XXe siècle »
+  [20] case « S+ »
+  [21] case « S+ »
+  [22] bouton « Moulins et manufactures de Lozère » (plus bas, faire défiler)
+  [23] bouton « Moulins à vent en Provence - Persée » (plus bas, faire défiler)
+  [24] case « S+ » (plus bas, faire défiler)
+  [25] case « S+ » (plus bas, faire défiler)
+  [26] bouton « Concilier la continuité écologique des cours d'eau avec la ... » (plus bas, faire défiler)
+  [27] bouton « Le moulin, une machine à transformer (fin xve-xviiie siècle) » (plus bas, faire défiler)
+  [28] case « S+ » (plus bas, faire défiler)
+  [29] case « S+ » (plus bas, faire défiler)
+  [30] bouton « Concilier la continuité écologique des cours d'eau avec la ... » (plus bas, faire défiler)
+  [31] case « S+ » (plus bas, faire défiler)
+FIL (fin) : « le moulin à eau est né du Moyen Âge (VIIIe–Xe siècles) pour moudre le blé, puis il a alimenté de nombreuses activités : tisser, scier, forger, pomper [4][7]. 11 »
+  [32] bouton « Éditer »
+  [33] bouton « Annoter »
+  [34] bouton « Copier la réponse (Markdown) »
+  [35] bouton « Écouter »
+  [36] bouton « 11 sources »
+ONGLETS
+  [37] onglet « Paramètres »
+  [38] onglet « Ma bibliothèque »
+  [39] onglet « La Une »
+  [40] onglet « Contexte projet »
+  [41] onglet « Notes »
+  [42] onglet « Plan »
+  [43] onglet « Carte »
+  [44] onglet « Documenter » (ouvert)
+  [45] onglet « Produire »
+  [46] onglet « Illustrer »
+BANDEAU
+  [47] bouton « Crédits : 2 286 / 5 500 »
+  [48] bouton « Histoire des moulins à eau villageois »
+  [49] case « Mode clair ou sombre »
+  [50] bouton « Menu utilisateur — compte connecté »
+  [51] bouton « Aide du mode Documenter »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 119 924 jetons Jetons de cette conversation : entrée, sortie — »
+  [52] bouton « Azoth · MAESTRO_A »
+  [53] bouton « Inconnu »
+  [54] bouton « Web »
+  [55] bouton « 119 924 jetons »
+  [56] case « Modèle local ou API » (ouvert)
+  [57] case « Pseudonymisation »
+AUTRE
+  [58] bouton « Afficher le menu »
+  [59] bouton « Fils et projets »
+  [60] bouton « Outils »

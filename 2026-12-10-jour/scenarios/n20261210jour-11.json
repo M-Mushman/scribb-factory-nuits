@@ -1,0 +1,39 @@
+{
+ "id": "n20261210jour-11",
+ "graine": 863392092,
+ "intention": "travail-ordre-du-jour",
+ "texte": "Je prépare la réunion d'équipe de lundi : je veux un ordre du jour en cinq points, avec la durée de chacun, sur une page à imprimer.",
+ "persona": "presse",
+ "matiere": "input:aucune",
+ "profil": "habite",
+ "reglages": [
+  "setting:theme=light",
+  "setting:pseudo=off",
+  "setting:web=off"
+ ],
+ "detours": [],
+ "detour_pas": [],
+ "couverture": [
+  "tool:face",
+  "tool:images"
+ ],
+ "jalons": [
+  {
+   "reponse": {
+    "mots_min": 60
+   }
+  },
+  {
+   "export": {
+    "ext": "pdf",
+    "pages_min": 1
+   }
+  }
+ ],
+ "publics": [],
+ "budgets": {
+  "gestes": 80,
+  "minutes": 15,
+  "credits": 40
+ }
+}

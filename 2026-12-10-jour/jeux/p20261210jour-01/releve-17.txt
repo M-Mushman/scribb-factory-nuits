@@ -1,0 +1,95 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Continue, ou édite la réponse Continue, ou édite la réponse »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Revenir à la Une »
+  [7] bouton « Aa à empattements » (ouvert)
+  [8] bouton « Aa sans empattements »
+  [9] lien « frontenayrr.fr »
+  [10] lien « inventaire-patrimoine.centre-valdeloire.fr »
+  [11] lien « berose.fr »
+  [12] bouton « Les moulins, un patrimoine discret au fil des vallées »
+  [13] bouton « Les moulins au XIXe siècle : de l'eau, de la farine et bien plus encore »
+  [14] case « S+ » (ouvert)
+  [15] case « S+ »
+  [16] bouton « Cette ville aux 37 moulins raconte l'âge d'or d'une cité prospère ... » (plus bas, faire défiler)
+  [17] bouton « Le patrimoine des moulins en région Centre » (plus bas, faire défiler)
+  [18] case « S+ » (plus bas, faire défiler)
+  [19] case « S+ » (ouvert) (plus bas, faire défiler)
+  [20] bouton « Un moulin, c'est un moulin ! - Escòla Gaston Febus » (plus bas, faire défiler)
+  [21] bouton « Moulins et meuniers d'Anjou du Moyen Âge au XXe siècle » (plus bas, faire défiler)
+  [22] case « S+ » (plus bas, faire défiler)
+  [23] case « S+ » (plus bas, faire défiler)
+  [24] bouton « Moulins et manufactures de Lozère » (plus bas, faire défiler)
+  [25] bouton « Moulins à vent en Provence - Persée » (plus bas, faire défiler)
+  [26] case « S+ » (plus bas, faire défiler)
+  [27] case « S+ » (plus bas, faire défiler)
+  [28] bouton « Concilier la continuité écologique des cours d'eau avec la ... » (plus bas, faire défiler)
+  [29] bouton « Le moulin, une machine à transformer (fin xve-xviiie siècle) » (plus bas, faire défiler)
+  [30] case « S+ » (plus bas, faire défiler)
+  [31] case « S+ » (plus bas, faire défiler)
+  [32] bouton « Concilier la continuité écologique des cours d'eau avec la ... » (plus bas, faire défiler)
+  [33] case « S+ » (plus bas, faire défiler)
+FIL (fin) : « org [18] Du meunier au moulinier - Fédération des Moulins de France · fdmf.fr [20] Lavoirs, moulins et fours à pain de Frontenay-Rohan-Rohan · frontenayrr.fr 16 »
+  [34] bouton « Revenir à la Une » (ouvert)
+  [35] bouton « Éditer »
+  [36] bouton « Annoter »
+  [37] bouton « Copier la réponse (Markdown) »
+  [38] bouton « Écouter »
+  [39] bouton « 11 sources »
+  [40] lien « frontenayrr.fr » (plus bas, faire défiler)
+  [41] lien « france3-regions.franceinfo.fr » (plus bas, faire défiler)
+  [42] lien « archives.maine-et-loire.fr » (plus bas, faire défiler)
+  [43] lien « saleich.fr » (plus bas, faire défiler)
+  [44] lien « tf1info.fr » (plus bas, faire défiler)
+  [45] lien « moulindevensac.fr » (plus bas, faire défiler)
+  [46] lien « fdmf.fr » (plus bas, faire défiler)
+  [47] lien « moulindesjesuites.org » (plus bas, faire défiler)
+  [48] lien « fdmf.fr » (plus bas, faire défiler)
+  [49] lien « frontenayrr.fr » (plus bas, faire défiler)
+  [50] bouton « Éditer » (plus bas, faire défiler)
+  [51] bouton « Annoter » (plus bas, faire défiler)
+  [52] bouton « Copier la réponse (Markdown) » (plus bas, faire défiler)
+  [53] bouton « Écouter » (plus bas, faire défiler)
+  [54] bouton « 16 sources » (plus bas, faire défiler)
+ONGLETS
+  [55] onglet « Paramètres »
+  [56] onglet « Ma bibliothèque »
+  [57] onglet « La Une » (ouvert)
+  [58] onglet « Contexte projet »
+  [59] onglet « Notes »
+  [60] onglet « Plan »
+  [61] onglet « Carte »
+  [62] onglet « Documenter »
+  [63] onglet « Produire »
+  [64] onglet « Illustrer »
+BANDEAU
+  [65] bouton « Crédits : 2 286 / 5 500 »
+  [66] bouton « HISTOIRE DES MOULINS À EAU VILLAGEOIS »
+  [67] case « Mode clair ou sombre »
+  [68] bouton « Menu utilisateur — compte connecté »
+  [69] bouton « Aide du mode La Une »
+  [70] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 204 819 jetons Jetons de cette conversation : entrée, sortie — »
+  [71] bouton « Azoth · MAESTRO_A »
+  [72] bouton « Inconnu »
+  [73] bouton « Web » (ouvert)
+  [74] bouton « 204 819 jetons »
+  [75] case « Modèle local ou API » (ouvert)
+  [76] case « Pseudonymisation »
+AUTRE
+  [77] bouton « Afficher le menu »
+  [78] bouton « Fils et projets »
+  [79] bouton « Outils »
+  [80] bouton « Je veux savoir ce qu'on sait en général de l'histoire des moulins à eau dans le… »
+  [81] bouton « En Europe, le moulin à eau est né du Moyen Âge (VIIIe–Xe siècles) pour moudre l… » (ouvert)
+  [82] bouton « Je veux savoir ce qu'on saUtilise les sources pour compléter ma note sur le tra… »
+  [83] bouton « Le meunier était, au fil des siècles, la figure centrale du moulin. Son travail… »

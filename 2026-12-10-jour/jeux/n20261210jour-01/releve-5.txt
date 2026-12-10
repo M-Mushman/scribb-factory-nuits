@@ -1,0 +1,72 @@
+ONGLET : Notes
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ton plan est prêt Réponds pour affiner ton document »
+ERREUR : aucune
+FICHE « Précisions »
+  question « Et ensuite ? »
+  [1] choix « Chercher des sources → Documenter (recommandé) » (choisi)
+  [2] choix « Rester dans Notes »
+  [3] bouton « Envoyer » (recommandé)
+SAISIE
+  [4] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [5] bouton « Plus d'actions »
+  [6] bouton « Écouter »
+  [7] bouton « Dicter »
+PAGE
+  [8] bouton « Maximiser : mode concentration »
+  [9] bouton « Titre 2 »
+  [10] bouton « Gras »
+  [11] bouton « Italique »
+  [12] bouton « Souligné »
+  [13] bouton « Aligner à gauche » (ouvert)
+  [14] bouton « Centrer »
+  [15] bouton « Aligner à droite »
+  [16] bouton « Justifier »
+  [17] bouton « Citation »
+  [18] bouton « Lien » (désactivé)
+  [19] bouton « Annuler la frappe » (désactivé)
+  [20] bouton « Rétablir la frappe » (désactivé)
+  [21] bouton « Ajouter une photo »
+  [22] bouton « Source Markdown »
+  [23] bouton « Aa à empattements » (ouvert)
+  [24] bouton « Aa sans empattements »
+  [25] champ « Titre de la note » (« Réponse polie d'une dizaine de lignes à … »)
+  [26] bouton « Écouter »
+  [27] bouton « Voix »
+  [28] champ « Texte de la note » (vide)
+FIL (fin) : «  l’avenir. Cordialement, SAFO Précisions · passées Précisions Et ensuite ? Et ensuite ? Chercher des sources → Documenter (recommandé) Rester dans Notes Envoyer »
+  [29] bouton « Précisions · passées »
+  [30] bouton « Éditer »
+  [31] bouton « Annoter »
+  [32] bouton « Copier la réponse (Markdown) »
+  [33] bouton « Écouter »
+ONGLETS
+  [34] onglet « Paramètres »
+  [35] onglet « Ma bibliothèque »
+  [36] onglet « La Une »
+  [37] onglet « Contexte projet »
+  [38] onglet « Notes » (ouvert)
+  [39] onglet « Plan »
+  [40] onglet « Carte »
+  [41] onglet « Documenter »
+  [42] onglet « Produire »
+  [43] onglet « Illustrer »
+BANDEAU
+  [44] bouton « Crédits : 2 287 / 5 500 »
+  [45] bouton « Rédige une réponse polie d'une dizaine d… »
+  [46] case « Mode clair ou sombre » (ouvert)
+  [47] bouton « Menu utilisateur — compte connecté »
+  [48] bouton « Aide du mode Notes »
+PIED : « SAFO Choisir le modèle — Hébergé en Suisse | CH | 0 mot | Crédits 2 287 −2 Solde de crédits du compte, relu après chaque réponse Pack suisse : modèles hébergés  »
+  [49] bouton « SAFO »
+  [50] bouton « CH »
+  [51] bouton « 0 mot »
+  [52] bouton « Crédits 2 287 −2 »
+  [53] bouton « 25 732 jetons »
+  [54] case « Modèle local ou API » (ouvert)
+  [55] case « Pseudonymisation »
+AUTRE
+  [56] bouton « Afficher le menu »
+  [57] bouton « Fils et projets »
+  [58] bouton « Outils »

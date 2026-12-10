@@ -1,0 +1,94 @@
+ONGLET : Notes
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ton plan est prêt Réponds pour affiner ton document »
+ERREUR : aucune
+FICHE « Précisions »
+  question « Et ensuite ? »
+  [1] choix « Faire le plan → Plan (recommandé) » (choisi)
+  [2] choix « Rester dans Notes »
+  [3] bouton « Envoyer » (recommandé)
+SAISIE
+  [4] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [5] bouton « Plus d'actions »
+  [6] bouton « Écouter »
+  [7] bouton « Dicter »
+PAGE
+  [8] bouton « Maximiser : mode concentration »
+  [9] bouton « Titre 2 »
+  [10] bouton « Gras »
+  [11] bouton « Italique »
+  [12] bouton « Souligné »
+  [13] bouton « Aligner à gauche » (ouvert)
+  [14] bouton « Centrer »
+  [15] bouton « Aligner à droite »
+  [16] bouton « Justifier »
+  [17] bouton « Citation »
+  [18] bouton « Lien » (désactivé)
+  [19] bouton « Annuler la frappe »
+  [20] bouton « Rétablir la frappe » (désactivé)
+  [21] bouton « Ajouter une photo »
+  [22] bouton « Source Markdown »
+  [23] bouton « Aa à empattements » (ouvert)
+  [24] bouton « Aa sans empattements »
+  [25] champ « Titre de la note » (« Histoire des moulins à eau villageois »)
+  [26] bouton « Enregistrer »
+  [27] bouton « Écouter »
+  [28] bouton « Voix »
+  [29] champ « Texte de la note » (« Le moulin de Pierrefade a été construit … »)
+FIL (fin) : « ns et fours à pain de Frontenay-Rohan-Rohan · frontenayrr.fr 16 Précisions Et ensuite ? Et ensuite ? Faire le plan → Plan (recommandé) Rester dans Notes Envoyer »
+  [30] bouton « Lire la réponse » (plus haut, faire défiler)
+  [31] bouton « Éditer » (plus haut, faire défiler)
+  [32] bouton « Annoter » (plus haut, faire défiler)
+  [33] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [34] bouton « Écouter » (plus haut, faire défiler)
+  [35] bouton « 11 sources » (plus haut, faire défiler)
+  [36] lien « frontenayrr.fr » (plus haut, faire défiler)
+  [37] lien « france3-regions.franceinfo.fr » (plus haut, faire défiler)
+  [38] lien « archives.maine-et-loire.fr » (plus haut, faire défiler)
+  [39] lien « saleich.fr » (plus haut, faire défiler)
+  [40] lien « tf1info.fr » (plus haut, faire défiler)
+  [41] lien « moulindevensac.fr » (plus haut, faire défiler)
+  [42] lien « fdmf.fr » (plus haut, faire défiler)
+  [43] lien « moulindesjesuites.org »
+  [44] lien « fdmf.fr »
+  [45] lien « frontenayrr.fr »
+  [46] bouton « Éditer »
+  [47] bouton « Annoter »
+  [48] bouton « Copier la réponse (Markdown) »
+  [49] bouton « Écouter »
+  [50] bouton « 16 sources »
+ONGLETS
+  [51] onglet « Paramètres »
+  [52] onglet « Ma bibliothèque »
+  [53] onglet « La Une »
+  [54] onglet « Contexte projet »
+  [55] onglet « Notes » (ouvert)
+  [56] onglet « Plan »
+  [57] onglet « Carte »
+  [58] onglet « Documenter »
+  [59] onglet « Produire »
+  [60] onglet « Illustrer »
+BANDEAU
+  [61] bouton « Crédits : 2 286 / 5 500 »
+  [62] bouton « HISTOIRE DES MOULINS À EAU VILLAGEOIS »
+  [63] case « Mode clair ou sombre »
+  [64] bouton « Menu utilisateur — compte connecté »
+  [65] bouton « Aide du mode Notes »
+  [66] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 17 mots | Web | 204 819 jetons Jetons de cette conversation : entrée »
+  [67] bouton « Azoth · MAESTRO_A »
+  [68] bouton « Inconnu »
+  [69] bouton « 17 mots »
+  [70] bouton « Web »
+  [71] bouton « 204 819 jetons »
+  [72] case « Modèle local ou API » (ouvert)
+  [73] case « Pseudonymisation »
+AUTRE
+  [74] bouton « Afficher le menu »
+  [75] bouton « Fils et projets »
+  [76] bouton « Outils »
+  [77] bouton « Je veux savoir ce qu'on sait en général de l'histoire des moulins à eau dans le… »
+  [78] bouton « En Europe, le moulin à eau est né du Moyen Âge (VIIIe–Xe siècles) pour moudre l… »
+  [79] bouton « Je veux savoir ce qu'on saUtilise les sources pour compléter ma note sur le tra… »
+  [80] bouton « Le meunier était, au fil des siècles, la figure centrale du moulin. Son travail… » (ouvert)

@@ -1,0 +1,166 @@
+{
+ "id": "p20261210jour-04",
+ "graine": 882322177,
+ "parcours": "coffre-blog",
+ "intention": "coffre-blog",
+ "texte": "À partir de mon carnet de jardin, je veux un article de blog sur ce que le potager m'a appris cette année, avec une image.",
+ "persona": "methodique",
+ "matiere": "input:coffre",
+ "profil": "coffre",
+ "reglages": [
+  "setting:theme=dark",
+  "setting:pseudo=off",
+  "setting:web=on"
+ ],
+ "detours": [],
+ "detour_pas": [],
+ "couverture": [],
+ "temoin": {
+  "phrase": "Au jardin partagé de Corbenoue, Jean Dupont a planté 19 rangs de haricots au printemps 1781.",
+  "cle": "Corbenoue"
+ },
+ "etapes": [
+  {
+   "id": "chercher-notes",
+   "onglet": "chat",
+   "dire": "Demande à SAFO ce que tes notes racontent de tes erreurs au jardin.",
+   "jalon": {
+    "sources": {
+     "coffre_min": 1
+    }
+   },
+   "outil_attendu": [
+    "tool:library_search",
+    "tool:babbel_lire"
+   ]
+  },
+  {
+   "id": "note-main",
+   "onglet": "notes",
+   "dire": "Écris toi-même une note avec un souvenir de cette année.",
+   "ecrire": "temoin",
+   "jalon": {
+    "note": {
+     "contient": "temoin"
+    }
+   }
+  },
+  {
+   "id": "complement",
+   "onglet": "search",
+   "dire": "Demande ce qu'on conseille pour associer les légumes au potager, et garde une source du web.",
+   "jalon": {
+    "sources": {
+     "min": 2
+    }
+   },
+   "outil_attendu": [
+    "tool:search",
+    "tool:web_search"
+   ]
+  },
+  {
+   "id": "plan",
+   "onglet": "document",
+   "dire": "Demande un plan de l'article en quatre parties, avec ton souvenir dedans.",
+   "jalon": {
+    "plan": {
+     "parties_min": 4,
+     "contient": "temoin"
+    }
+   }
+  },
+  {
+   "id": "plan-main",
+   "onglet": "document",
+   "dire": "Écris toi-même une conclusion : un titre et deux phrases.",
+   "ecrire": "libre",
+   "jalon": {
+    "plan": {
+     "contient": "ecrit"
+    }
+   }
+  },
+  {
+   "id": "image-contexte",
+   "onglet": "image",
+   "dire": "Demande une image du jardin de ton souvenir, sans redonner les détails.",
+   "jalon": {
+    "image": {
+     "min": 1
+    }
+   },
+   "verifier": {
+    "image": {
+     "invite_contient": "temoin"
+    }
+   }
+  },
+  {
+   "id": "retour-une",
+   "onglet": "chat",
+   "dire": "Reviens à la discussion et demande à SAFO ce que contient ton article.",
+   "jalon": {
+    "reponse": {
+     "contient": "temoin"
+    }
+   },
+   "verifier": {
+    "une": {
+     "contient": "temoin"
+    }
+   }
+  },
+  {
+   "id": "ordre",
+   "onglet": "document",
+   "dire": "Change l'ordre : ton souvenir passe en premier.",
+   "jalon": {
+    "plan": {
+     "ordre_change": true
+    }
+   }
+  },
+  {
+   "id": "rediger",
+   "onglet": "document",
+   "dire": "Demande à SAFO de rédiger l'article.",
+   "jalon": {
+    "redaction": {
+     "parties_min": 3
+    }
+   }
+  },
+  {
+   "id": "exporter",
+   "onglet": "layout",
+   "dire": "Demande l'article en document Word, pour le relire avant de le publier.",
+   "jalon": {
+    "export": {
+     "ext": "docx",
+     "mots": [
+      "Corbenoue"
+     ]
+    }
+   }
+  }
+ ],
+ "jalons": [
+  {
+   "export": {
+    "ext": "docx",
+    "mots": [
+     "Corbenoue"
+    ]
+   }
+  }
+ ],
+ "publics": [
+  "obsidian"
+ ],
+ "budgets": {
+  "gestes": 250,
+  "minutes": 60,
+  "credits": 120
+ }
+}

@@ -1,0 +1,57 @@
+ONGLET : Documenter
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Écris /discute pour discuter de ta recherche Écris /discute pour discuter de ta recherche »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (« Je veux savoir ce qu'on sait en général … »)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+  [5] bouton « Envoyer »
+PAGE
+  [6] bouton « Maximiser : mode concentration »
+  [7] bouton « Aa à empattements » (ouvert)
+  [8] bouton « Aa sans empattements »
+  [9] bouton « Objectif »
+  [10] champ « Objectif » (« Je veux savoir ce qu'on sait en général … »)
+  [11] bouton « Contraintes »
+  [12] champ « Contraintes » (vide)
+  [13] bouton « Hypothèses »
+  [14] champ « Hypothèses » (vide)
+  [15] bouton « Période : Toute période · Sites : tout le web »
+FIL (fin) : « le moulin à eau est né du Moyen Âge (VIIIe–Xe siècles) pour moudre le blé, puis il a alimenté de nombreuses activités : tisser, scier, forger, pomper [4][7]. 11 »
+  [16] bouton « Éditer »
+  [17] bouton « Annoter »
+  [18] bouton « Copier la réponse (Markdown) »
+  [19] bouton « Écouter »
+  [20] bouton « 11 sources »
+ONGLETS
+  [21] onglet « Paramètres »
+  [22] onglet « Ma bibliothèque »
+  [23] onglet « La Une »
+  [24] onglet « Contexte projet »
+  [25] onglet « Notes »
+  [26] onglet « Plan »
+  [27] onglet « Carte »
+  [28] onglet « Documenter » (ouvert)
+  [29] onglet « Sommaire »
+  [30] onglet « Produire »
+  [31] onglet « Illustrer »
+BANDEAU
+  [32] bouton « Crédits : 2 286 / 5 500 »
+  [33] bouton « Je veux savoir ce qu'on sait en général … »
+  [34] case « Mode clair ou sombre »
+  [35] bouton « Menu utilisateur — compte connecté »
+  [36] bouton « Aide du mode Documenter »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 119 924 jetons Jetons de cette conversation : entrée, sortie — »
+  [37] bouton « Azoth · MAESTRO_A »
+  [38] bouton « Inconnu »
+  [39] bouton « Web »
+  [40] bouton « 119 924 jetons »
+  [41] case « Modèle local ou API » (ouvert)
+  [42] case « Pseudonymisation »
+AUTRE
+  [43] bouton « Afficher le menu »
+  [44] bouton « Fils et projets »
+  [45] bouton « Outils »

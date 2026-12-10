@@ -1,0 +1,60 @@
+ONGLET : Notes
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Décris ton document, ou écris sur la feuille Décris ton document, ou écris sur la feuille »
+ERREUR : Une note a besoin d'un titre pour être enregistrée
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Dicter »
+PAGE
+  [4] bouton « Maximiser : mode concentration »
+  [5] bouton « Titre 2 »
+  [6] bouton « Gras »
+  [7] bouton « Italique »
+  [8] bouton « Souligné »
+  [9] bouton « Aligner à gauche » (ouvert)
+  [10] bouton « Centrer »
+  [11] bouton « Aligner à droite »
+  [12] bouton « Justifier »
+  [13] bouton « Citation »
+  [14] bouton « Lien » (désactivé)
+  [15] bouton « Annuler la frappe »
+  [16] bouton « Rétablir la frappe » (désactivé)
+  [17] bouton « Ajouter une photo »
+  [18] bouton « Source Markdown »
+  [19] bouton « Aa à empattements » (ouvert)
+  [20] bouton « Aa sans empattements »
+  [21] champ « Titre de la note » (vide)
+  [22] bouton « Enregistrer »
+  [23] bouton « Écouter »
+  [24] bouton « Voix »
+  [25] champ « Texte de la note » (« Une note pour essayer : le potager, les … »)
+FIL (fin) : « Bonjour Léa. SAFO, à ton service. »
+ONGLETS
+  [26] onglet « Paramètres »
+  [27] onglet « Ma bibliothèque »
+  [28] onglet « La Une »
+  [29] onglet « Contexte projet »
+  [30] onglet « Notes » (ouvert)
+  [31] onglet « Plan »
+  [32] onglet « Carte »
+  [33] onglet « Documenter »
+  [34] onglet « Produire »
+  [35] onglet « Illustrer »
+BANDEAU
+  [36] bouton « Crédits : 2 299 / 5 500 »
+  [37] case « Mode clair ou sombre » (ouvert)
+  [38] bouton « Menu utilisateur — compte connecté »
+  [39] bouton « Aide du mode Notes »
+PIED : « SAFO Choisir le modèle — Hébergé en Suisse | CH | 14 mots | Crédits 2 299 Solde de crédits du compte, relu après chaque réponse Pack suisse : modèles hébergés e »
+  [40] bouton « SAFO »
+  [41] bouton « CH »
+  [42] bouton « 14 mots »
+  [43] bouton « Crédits 2 299 »
+  [44] case « Modèle local ou API » (ouvert)
+  [45] case « Pseudonymisation »
+AUTRE
+  [46] bouton « Afficher le menu »
+  [47] bouton « Fils et projets »
+  [48] bouton « Outils »

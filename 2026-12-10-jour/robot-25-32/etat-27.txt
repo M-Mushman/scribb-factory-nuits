@@ -1,0 +1,18 @@
+ONGLET : Documenter
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Dis-moi ce que je dois chercher sur le web Dis-moi ce que je dois chercher sur le web »
+ERREUR : aucune
+MENU
+  [1] menu « résume » (désactivé)
+  [2] menu « compare » (désactivé)
+  [3] menu « élargis » (désactivé)
+  [4] menu « précise » (désactivé)
+  [5] menu « approfondis » (désactivé)
+  [6] menu « bibliographie » (désactivé)
+  [7] menu « plan » (désactivé)
+  [8] menu « rapport » (désactivé)
+  [9] menu « illustre » (désactivé)
+  [10] menu « +3 »
+FIL (fin) : « Re-bonjour Léa. On reprend ? »
+PIED : « SAFO Choisir le modèle — Hébergé en Suisse | CH | Crédits 2 295 Solde de crédits du compte, relu après chaque réponse Pack suisse : modèles hébergés en Suisse | »

@@ -1,0 +1,76 @@
+ONGLET : Notes
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Attends la fin, ou ARRÊTER pour couper Attends la fin, ou ARRÊTER pour couper »
+ERREUR : aucune
+FICHE « Précisions »
+  [1] bouton « Réduire »
+  question « Choisis une de ces deux options pour personnaliser ta réponse : »
+  [2] choix « Quelle est l’adresse email ou postale du client ? »
+  [3] choix « Quel est le nom de l’entreprise ou du contact concerné ? »
+  [4] choix « Autre » (choisi)
+  [5] champ « Autre » (vide)
+  question « Préfères-tu inclure un contact spécifique ou une mention générique ? »
+  [6] choix « La réponse doit être adressée au siège social (avec mention) »
+  [7] choix « La réponse doit être adressée à un contact spécifique (nom, »
+  [8] choix « La réponse doit être générale et adressée à « Cher client » »
+  [9] choix « Autre » (plus bas, faire défiler)
+  [10] bouton « Annuler » (plus bas, faire défiler)
+  [11] bouton « Passer » (plus bas, faire défiler)
+  [12] bouton « Envoyer » (désactivé) (recommandé) (plus bas, faire défiler)
+SAISIE
+  [13] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (désactivé)
+  [14] bouton « Plus d'actions » (désactivé)
+  [15] bouton « Arrêter »
+PAGE
+  [16] bouton « Maximiser : mode concentration »
+  [17] bouton « Titre 2 »
+  [18] bouton « Gras »
+  [19] bouton « Italique »
+  [20] bouton « Souligné »
+  [21] bouton « Aligner à gauche » (ouvert)
+  [22] bouton « Centrer »
+  [23] bouton « Aligner à droite »
+  [24] bouton « Justifier »
+  [25] bouton « Citation »
+  [26] bouton « Lien » (désactivé)
+  [27] bouton « Annuler la frappe » (désactivé)
+  [28] bouton « Rétablir la frappe » (désactivé)
+  [29] bouton « Ajouter une photo »
+  [30] bouton « Source Markdown »
+  [31] bouton « Aa à empattements » (ouvert)
+  [32] bouton « Aa sans empattements »
+  [33] champ « Titre de la note » (« Réponse polie d'une dizaine de lignes à … »)
+  [34] bouton « Écouter »
+  [35] bouton « Voix »
+  [36] champ « Texte de la note » (vide)
+FIL (fin) : « ec mention) La réponse doit être adressée à un contact spécifique (nom, La réponse doit être générale et adressée à « Cher client » Autre Annuler Passer Envoyer »
+  [37] bouton « Précisions · en attente » (plus haut, faire défiler)
+ONGLETS
+  [38] onglet « Paramètres » (désactivé)
+  [39] onglet « Ma bibliothèque »
+  [40] onglet « La Une » (désactivé)
+  [41] onglet « Contexte projet »
+  [42] onglet « Notes » (désactivé)
+  [43] onglet « Plan » (désactivé)
+  [44] onglet « Carte »
+  [45] onglet « Documenter » (désactivé)
+  [46] onglet « Produire » (désactivé)
+  [47] onglet « Illustrer » (désactivé)
+BANDEAU
+  [48] bouton « Crédits : 2 289 / 5 500 »
+  [49] bouton « Rédige une réponse polie d'une dizaine d… »
+  [50] case « Mode clair ou sombre » (ouvert)
+  [51] bouton « Menu utilisateur — compte connecté »
+  [52] bouton « Aide du mode Notes »
+PIED : « SAFO Choisir le modèle — Hébergé en Suisse | CH | 0 mot | Crédits 2 289 Solde de crédits du compte, relu après chaque réponse Pack suisse : modèles hébergés en  »
+  [53] bouton « SAFO »
+  [54] bouton « CH »
+  [55] bouton « 0 mot »
+  [56] bouton « Crédits 2 289 »
+  [57] case « Modèle local ou API » (désactivé)
+  [58] case « Pseudonymisation »
+AUTRE
+  [59] bouton « Afficher le menu »
+  [60] bouton « Fils et projets »
+  [61] bouton « Outils » (désactivé)

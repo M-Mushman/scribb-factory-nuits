@@ -1,0 +1,33 @@
+{
+ "id": "n20261210jour-01",
+ "graine": 767108151,
+ "intention": "travail-reponse-reclamation",
+ "texte": "J'ai reçu la réclamation d'un client (je la fournis). Je veux une réponse polie d'une dizaine de lignes, qui propose une solution, que je puisse copier.",
+ "persona": "novice",
+ "matiere": "input:pdf",
+ "profil": "neuf",
+ "reglages": [
+  "setting:theme=dark",
+  "setting:pseudo=off",
+  "setting:web=off"
+ ],
+ "detours": [],
+ "detour_pas": [],
+ "couverture": [
+  "tool:export",
+  "tool:keep"
+ ],
+ "jalons": [
+  {
+   "reponse": {
+    "mots_min": 80
+   }
+  }
+ ],
+ "publics": [],
+ "budgets": {
+  "gestes": 80,
+  "minutes": 15,
+  "credits": 40
+ }
+}

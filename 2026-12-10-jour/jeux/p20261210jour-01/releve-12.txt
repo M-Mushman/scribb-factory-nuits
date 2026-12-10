@@ -1,0 +1,89 @@
+ONGLET : Notes
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Réponds pour affiner ton document Réponds pour affiner ton document »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Titre 2 »
+  [7] bouton « Gras »
+  [8] bouton « Italique »
+  [9] bouton « Souligné »
+  [10] bouton « Aligner à gauche » (ouvert)
+  [11] bouton « Centrer »
+  [12] bouton « Aligner à droite »
+  [13] bouton « Justifier »
+  [14] bouton « Citation »
+  [15] bouton « Lien » (désactivé)
+  [16] bouton « Annuler la frappe »
+  [17] bouton « Rétablir la frappe » (désactivé)
+  [18] bouton « Ajouter une photo »
+  [19] bouton « Source Markdown »
+  [20] bouton « Aa à empattements » (ouvert)
+  [21] bouton « Aa sans empattements »
+  [22] champ « Titre de la note » (« Histoire des moulins à eau villageois »)
+  [23] bouton « Enregistrer »
+  [24] bouton « Écouter »
+  [25] bouton « Voix »
+  [26] champ « Texte de la note » (« Le moulin de Pierrefade a été construit … »)
+FIL (fin) : « org [18] Du meunier au moulinier - Fédération des Moulins de France · fdmf.fr [20] Lavoirs, moulins et fours à pain de Frontenay-Rohan-Rohan · frontenayrr.fr 16 »
+  [27] bouton « Lire la réponse » (plus haut, faire défiler)
+  [28] bouton « Éditer » (plus haut, faire défiler)
+  [29] bouton « Annoter » (plus haut, faire défiler)
+  [30] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [31] bouton « Écouter » (plus haut, faire défiler)
+  [32] bouton « 11 sources » (plus haut, faire défiler)
+  [33] lien « frontenayrr.fr » (plus haut, faire défiler)
+  [34] lien « france3-regions.franceinfo.fr » (plus haut, faire défiler)
+  [35] lien « archives.maine-et-loire.fr »
+  [36] lien « saleich.fr »
+  [37] lien « tf1info.fr »
+  [38] lien « moulindevensac.fr »
+  [39] lien « fdmf.fr »
+  [40] lien « moulindesjesuites.org »
+  [41] lien « fdmf.fr »
+  [42] lien « frontenayrr.fr »
+  [43] bouton « Éditer »
+  [44] bouton « Annoter »
+  [45] bouton « Copier la réponse (Markdown) »
+  [46] bouton « Écouter »
+  [47] bouton « 16 sources »
+ONGLETS
+  [48] onglet « Paramètres »
+  [49] onglet « Ma bibliothèque »
+  [50] onglet « La Une »
+  [51] onglet « Contexte projet »
+  [52] onglet « Notes » (ouvert)
+  [53] onglet « Plan »
+  [54] onglet « Carte »
+  [55] onglet « Documenter »
+  [56] onglet « Produire »
+  [57] onglet « Illustrer »
+BANDEAU
+  [58] bouton « Crédits : 2 286 / 5 500 »
+  [59] bouton « HISTOIRE DES MOULINS À EAU VILLAGEOIS »
+  [60] case « Mode clair ou sombre »
+  [61] bouton « Menu utilisateur — compte connecté »
+  [62] bouton « Aide du mode Notes »
+  [63] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 17 mots | Web | 204 819 jetons Jetons de cette conversation : entrée »
+  [64] bouton « Azoth · MAESTRO_A »
+  [65] bouton « Inconnu »
+  [66] bouton « 17 mots »
+  [67] bouton « Web »
+  [68] bouton « 204 819 jetons »
+  [69] case « Modèle local ou API » (ouvert)
+  [70] case « Pseudonymisation »
+AUTRE
+  [71] bouton « Afficher le menu »
+  [72] bouton « Fils et projets »
+  [73] bouton « Outils »
+  [74] bouton « Je veux savoir ce qu'on sait en général de l'histoire des moulins à eau dans le… »
+  [75] bouton « En Europe, le moulin à eau est né du Moyen Âge (VIIIe–Xe siècles) pour moudre l… »
+  [76] bouton « Je veux savoir ce qu'on saUtilise les sources pour compléter ma note sur le tra… »
+  [77] bouton « Le meunier était, au fil des siècles, la figure centrale du moulin. Son travail… » (ouvert)

@@ -1,0 +1,60 @@
+{
+ "v": [
+  {
+   "meta": {
+    "mode": "document",
+    "updated_at": 1796895867679,
+    "persona_id": "nabu",
+    "search_mode": "standard",
+    "project_id": null,
+    "retrieval_scope": null,
+    "id": "1796895858976-h25on2t",
+    "chat_web": false,
+    "context_servers": null,
+    "title": "Rédige une réponse polie d'une dizaine d…",
+    "message_count": 2,
+    "created_at": 1796895858976
+   },
+   "messages": [
+    {
+     "kara_debit": null,
+     "completion_tokens": null,
+     "safo_like": null,
+     "role": "user",
+     "tool_calls_json": null,
+     "intent": "notes",
+     "model": null,
+     "sent_to_plan": null,
+     "content": "Rédige une réponse polie d'une dizaine de lignes à un client qui a reçu une réclamation. Propose une solution et propose de l'appliquer.",
+     "id": "1796895867965-yunqc4m",
+     "provider_id": null,
+     "followups_json": null,
+     "prompt_tokens": null,
+     "session_id": "1796895858976-h25on2t",
+     "timestamp": 1796895867679,
+     "sources_json": null,
+     "layout_id": null
+    },
+    {
+     "kara_debit": 2,
+     "completion_tokens": 3739,
+     "safo_like": "",
+     "role": "assistant",
+     "tool_calls_json": "[{\"call_id\":\"1796895867679-r9warye:c1\",\"server_name\":\"orchestrateur/SAFO\",\"tool_name\":\"ask_user\",\"arguments\":null,\"risk\":\"read_only_declared\",\"decision\":\"auto\",\"clarification\":{\"pivot\":{\"v\":1,\"request_id\":\"1796895867679-r9warye:c1\",\"kind\":\"questions\",\"source\":{\"kind\":\"orchestrator\",\"name\":\"orchestrateur/SAFO\",\"provider_id\":\"karayan_cloud\",\"server_id\":null,\"pseudonymized\":false},\"message\":\"\",\"plan\":{\"title\":\"\",\"summary\":\"Préparer une réponse au client ayant reçu une réclamation, sans les informations manquantes pour une personnalisation exacte.\",\"steps\":[]},\"questions\":[{\"id\":\"etape_1\",\"header\":\"\",\"question\":\"Choisis une de ces deux options pour personnaliser ta réponse :\",\"select\":\"single\",\"required\":true,\"options\":[{\"value\":\"1\",\"label\":\"Quelle est l’adresse email ou postale du client ?\",\"description\":\"\",\"recommended\":false},{\"value\":\"2\",\"label\":\"Quel est le nom de l’entreprise ou du contact concerné ?\",\"description\":\"\",\"recommended\":false}],\"allow_other\":true,\"text\":null,\"min_items\":null,\"max_items\":null},{\"id\":\"etape_2\",\"header\":\"\",\"question\":\"Préfères-tu inclure un contact spécifique ou une mention générique ?\",\"select\":\"single\",\"required\":true,\"options\":[{\"value\":\"1\",\"label\":\"La réponse doit être adressée au siège social (avec mention)\",\"description\":\"\",\"recommended\":false},{\"value\":\"2\",\"label\":\"La réponse doit être adressée à un contact spécifique (nom,\",\"description\":\"\",\"recommended\":false},{\"value\":\"3\",\"label\":\"La réponse doit être générale et adressée à « Cher client »\",\"description\":\"\",\"recommended\":false}],\"allow_other\":true,\"text\":null,\"min_items\":null,\"max_items\":null}],\"warning\":null,\"round\":1},\"asked_at\":1796895875067,\"answer\":{\"outcome\":\"decline\",\"answers\":{},\"other\":{},\"note\":\"\"},\"outcome\":\"decline\",\"line\":\"Précisions demandées : l'utilisateur a passé la question.\",\"closed_at\":1796895890574},\"mode\":\"chat\",\"step\":null}]",
+     "intent": "notes",
+     "model": "orchestrateur/SAFO",
+     "sent_to_plan": null,
+     "content": "**Objet : Notre réponse à votre réclamation**\n\nBonjour [Nom du client],\n\nVotre message nous a été transmis et nous comprenons tout à fait votre déception concernant [raison de la réclamation, par exemple un colis endommagé ou un retard de livraison]. Nous vous présentons nos excuses pour ce contretemps et tenons à vous remercier de nous avoir signalé ce problème, ce qui nous permet d’y remédier rapidement.\n\nAfin de régler cette situation, nous vous proposons [solution : par exemple, un remboursement intégral, un avoir de 10 % sur votre prochaine commande, ou une relance immédiate de votre colis]. Cette solution vous convient-elle ? Si vous l’acceptez, nous l’appliquerons sans attendre et vous tiendrons informé(e) des étapes de sa mise en œuvre.\n\nNous restons à votre disposition pour [autre formule de disponibilité et de solution : par exemple, toute information complémentaire ou un accompagnement personnalisé], et espérons regagner votre confiance à l’avenir.\n\nCordialement,\nSAFO",
+     "id": "1796895867966-q5xf77l",
+     "provider_id": "karayan_cloud",
+     "followups_json": null,
+     "prompt_tokens": 21993,
+     "session_id": "1796895858976-h25on2t",
+     "timestamp": 1796895867679,
+     "sources_json": null,
+     "layout_id": null
+    }
+   ]
+  }
+ ]
+}

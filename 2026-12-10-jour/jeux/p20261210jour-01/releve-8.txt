@@ -1,0 +1,69 @@
+ONGLET : Notes
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Réponds pour affiner ton document Réponds pour affiner ton document »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (« Je veux savoir ce qu'on sait en général … »)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+  [5] bouton « Envoyer »
+PAGE
+  [6] bouton « Maximiser : mode concentration »
+  [7] bouton « Titre 2 »
+  [8] bouton « Gras »
+  [9] bouton « Italique »
+  [10] bouton « Souligné »
+  [11] bouton « Aligner à gauche » (ouvert)
+  [12] bouton « Centrer »
+  [13] bouton « Aligner à droite »
+  [14] bouton « Justifier »
+  [15] bouton « Citation »
+  [16] bouton « Lien » (désactivé)
+  [17] bouton « Annuler la frappe » (désactivé)
+  [18] bouton « Rétablir la frappe » (désactivé)
+  [19] bouton « Ajouter une photo »
+  [20] bouton « Source Markdown »
+  [21] bouton « Aa à empattements » (ouvert)
+  [22] bouton « Aa sans empattements »
+  [23] champ « Titre de la note » (« Histoire des moulins à eau villageois »)
+  [24] bouton « Écouter »
+  [25] bouton « Voix »
+  [26] champ « Texte de la note » (vide)
+FIL (fin) : « ge, redevances, meunier au cœur des relations sociales — et formait, avec ses cours et ses barrages, une économie de la ressource en eau [7]. Lire la réponse 11 »
+  [27] bouton « Lire la réponse »
+  [28] bouton « Éditer »
+  [29] bouton « Annoter »
+  [30] bouton « Copier la réponse (Markdown) »
+  [31] bouton « Écouter »
+  [32] bouton « 11 sources »
+ONGLETS
+  [33] onglet « Paramètres »
+  [34] onglet « Ma bibliothèque »
+  [35] onglet « La Une »
+  [36] onglet « Contexte projet »
+  [37] onglet « Notes » (ouvert)
+  [38] onglet « Plan »
+  [39] onglet « Carte »
+  [40] onglet « Documenter »
+  [41] onglet « Produire »
+  [42] onglet « Illustrer »
+BANDEAU
+  [43] bouton « Crédits : 2 286 / 5 500 »
+  [44] bouton « Histoire des moulins à eau villageois »
+  [45] case « Mode clair ou sombre »
+  [46] bouton « Menu utilisateur — compte connecté »
+  [47] bouton « Aide du mode Notes »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 0 mot | Web | 119 924 jetons Jetons de cette conversation : entrée,  »
+  [48] bouton « Azoth · MAESTRO_A »
+  [49] bouton « Inconnu »
+  [50] bouton « 0 mot »
+  [51] bouton « Web »
+  [52] bouton « 119 924 jetons »
+  [53] case « Modèle local ou API » (ouvert)
+  [54] case « Pseudonymisation »
+AUTRE
+  [55] bouton « Afficher le menu »
+  [56] bouton « Fils et projets »
+  [57] bouton « Outils »

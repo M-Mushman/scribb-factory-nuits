@@ -1,0 +1,63 @@
+état 1 : accueil (avant ENTRER)
+état 2 : Paramètres, fil neuf
+état 3 : La Une, fil neuf
+état 11 : Notes, note écrite
+état 16 : fenêtre Ma bibliothèque ouverte
+état 17 : fenêtre Contexte projet ouverte
+état 25 : outils ouverts dans Notes
+état 26 : outils ouverts dans Plan
+état 27 : outils ouverts dans Documenter
+état 28 : outils ouverts dans Produire
+état 29 : outils ouverts dans Illustrer
+état 31 : outils ouverts : Notes, note écrite
+robot : 8 états, 8 clics, 0 signaux
+projet « Potager 2027 »
+projet « Voyage à Lisbonne »
+projet « Club de lecture »
+projet « Rénovation de la cuisine »
+projet « Association du quartier »
+projet « Cours de photographie »
+projet « Mariage de Jean Dupont »
+projet « Recettes de famille »
+projet « Course à pied »
+projet « Déménagement »
+file:///home/lea/factory-scripts/scripts/recette-reelle/wd.mjs:33
+      const err = new Error(`WebDriver ${method} ${path} : ${json.value?.error ?? res.status} ${json.value?.message ?? ""}`.trim());
+                  ^
+
+Error: WebDriver POST /element/node-A70A0F04-09FB-4107-827D-3A91EC4515C7/click : element not interactable
+    at Driver.call (file:///home/lea/factory-scripts/scripts/recette-reelle/wd.mjs:33:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async Driver.clickWhere (file:///home/lea/factory-scripts/scripts/recette-reelle/wd.mjs:134:7)
+    at async importerCarnet (file:///home/lea/factory-scripts/factory/user-test/lib/profils.mjs:65:3)
+    at async file:///home/lea/factory-scripts/factory/user-test/lib/profils.mjs:90:7 {
+  code: 'element not interactable'
+}
+
+Node.js v20.20.2
+profil coffre inachevé : non archivé
+20 scénarios dans /home/lea/factory-scripts/factory/user-test/../nuits/2026-12-10-jour/scenarios
+4 parcours dans /home/lea/factory-scripts/factory/user-test/../nuits/2026-12-10-jour/scenarios
+pas 1 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 2 cliquer « Envoyer » → —
+pas 3 cliquer « Répondre ici, sur la feuille » → —
+pas 4 cliquer « Autre » → —
+pas 5 cliquer « Passer » → —
+ABOUTI n20261210jour-01 (abouti) — 5 gestes, 1/1 jalons, 79 s sans blocage
+pas 1 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → erreur_cachee(majeur), erreur_cachee(majeur), erreur_cachee(majeur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur)
+pas 2 cliquer « Envoyer » → —
+pas 3 cliquer « 11 sources » → —
+pas 4 cliquer « S+ » → chevauchement(mineur)
+pas 5 cliquer « Cette ville aux 37 moulins raconte l'âge d'or d'une cité prospère ... » → —
+pas 6 cliquer « Les moulins, un patrimoine discret au fil des vallées » → —
+pas 7 cliquer « S+ » → —
+pas 8 cliquer « Notes » → —
+pas 9 ecrire « Texte de la note » → —
+pas 10 cliquer « Non merci » → —
+pas 11 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → chevauchement(mineur)
+pas 12 cliquer « Rester dans Notes » → chevauchement(mineur)
+pas 13 cliquer « Le meunier était, au fil des siècles, la figure centrale du moulin. Son travail… » → chevauchement(mineur)
+pas 14 cliquer « Lire la réponse » → chevauchement(mineur)
+pas 15 cliquer « Copier la réponse (Markdown) » → chevauchement(mineur)
+pas 16 cliquer « Notes » → chevauchement(mineur)
+pas 17 cliquer « Lire la réponse » → chevauchement(mineur)

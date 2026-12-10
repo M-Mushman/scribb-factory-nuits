@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/home/lea/factory-scripts/factory/user-test/execution/matieres.py", line 133, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/lea/factory-scripts/factory/user-test/execution/matieres.py", line 113, in main
+    subprocess.run([sys.executable, str(FABRIQUER), str(recette)], check=True, capture_output=True, timeout=600)
+  File "/usr/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/usr/bin/python3', '/home/lea/factory-scripts/scripts/recette-reelle/fixtures/fabriquer.py', '/tmp/recette-reelle/matieres/.recette']' returned non-zero exit status 1.
+
+Session terminated, killing shell... ...killed.

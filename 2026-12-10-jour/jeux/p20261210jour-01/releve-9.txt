@@ -1,0 +1,78 @@
+ONGLET : Notes
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Réponds pour affiner ton document Réponds pour affiner ton document »
+ERREUR : aucune
+FICHE « Précisions »
+  question « La complétion de vos phrases, en grisé pendant que vous écrivez, est éteinte sur ce poste. L'allumer »
+  [1] choix « Sur cet ordinateur »
+  [2] choix « En ligne (crédits) »
+  [3] choix « Non merci »
+  [4] bouton « Non »
+  [5] bouton « Confirmer » (désactivé) (recommandé)
+SAISIE
+  [6] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (« Je veux savoir ce qu'on sait en général … »)
+  [7] bouton « Plus d'actions »
+  [8] bouton « Écouter »
+  [9] bouton « Dicter »
+  [10] bouton « Envoyer »
+PAGE
+  [11] bouton « Maximiser : mode concentration »
+  [12] bouton « Titre 2 »
+  [13] bouton « Gras »
+  [14] bouton « Italique »
+  [15] bouton « Souligné »
+  [16] bouton « Aligner à gauche » (ouvert)
+  [17] bouton « Centrer »
+  [18] bouton « Aligner à droite »
+  [19] bouton « Justifier »
+  [20] bouton « Citation »
+  [21] bouton « Lien » (désactivé)
+  [22] bouton « Annuler la frappe »
+  [23] bouton « Rétablir la frappe » (désactivé)
+  [24] bouton « Ajouter une photo »
+  [25] bouton « Source Markdown »
+  [26] bouton « Aa à empattements » (ouvert)
+  [27] bouton « Aa sans empattements »
+  [28] champ « Titre de la note » (« Histoire des moulins à eau villageois »)
+  [29] bouton « Enregistrer »
+  [30] bouton « Écouter »
+  [31] bouton « Voix »
+  [32] champ « Texte de la note » (« Le moulin de Pierrefade a été construit … »)
+FIL (fin) : « omplétion de vos phrases, en grisé pendant que vous écrivez, est éteinte sur ce poste. L'allumer ? Sur cet ordinateur En ligne (crédits) Non merci Non Confirmer »
+  [33] bouton « Lire la réponse »
+  [34] bouton « Éditer »
+  [35] bouton « Annoter »
+  [36] bouton « Copier la réponse (Markdown) »
+  [37] bouton « Écouter »
+  [38] bouton « 11 sources »
+ONGLETS
+  [39] onglet « Paramètres »
+  [40] onglet « Ma bibliothèque »
+  [41] onglet « La Une »
+  [42] onglet « Contexte projet »
+  [43] onglet « Notes » (ouvert)
+  [44] onglet « Plan »
+  [45] onglet « Carte »
+  [46] onglet « Documenter »
+  [47] onglet « Produire »
+  [48] onglet « Illustrer »
+BANDEAU
+  [49] bouton « Crédits : 2 286 / 5 500 »
+  [50] bouton « HISTOIRE DES MOULINS À EAU VILLAGEOIS »
+  [51] case « Mode clair ou sombre »
+  [52] bouton « Menu utilisateur — compte connecté »
+  [53] bouton « Aide du mode Notes »
+  [54] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 17 mots | Web | 119 924 jetons Jetons de cette conversation : entrée »
+  [55] bouton « Azoth · MAESTRO_A »
+  [56] bouton « Inconnu »
+  [57] bouton « 17 mots »
+  [58] bouton « Web »
+  [59] bouton « 119 924 jetons »
+  [60] case « Modèle local ou API » (ouvert)
+  [61] case « Pseudonymisation »
+AUTRE
+  [62] bouton « Afficher le menu »
+  [63] bouton « Fils et projets »
+  [64] bouton « Outils »

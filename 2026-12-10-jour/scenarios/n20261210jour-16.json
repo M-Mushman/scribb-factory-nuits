@@ -1,0 +1,38 @@
+{
+ "id": "n20261210jour-16",
+ "graine": 763036522,
+ "intention": "asso-dossier-subvention",
+ "texte": "Je monte un dossier de demande de subvention pour un jardin partagé : je veux le plan du dossier en quatre parties, puis la première partie rédigée.",
+ "persona": "novice",
+ "matiere": "input:md",
+ "profil": "habite",
+ "reglages": [
+  "setting:theme=dark",
+  "setting:pseudo=off",
+  "setting:web=off"
+ ],
+ "detours": [],
+ "detour_pas": [],
+ "couverture": [
+  "tool:refine",
+  "pass:search>document"
+ ],
+ "jalons": [
+  {
+   "plan": {
+    "parties_min": 4
+   }
+  },
+  {
+   "redaction": {
+    "parties_min": 1
+   }
+  }
+ ],
+ "publics": [],
+ "budgets": {
+  "gestes": 80,
+  "minutes": 15,
+  "credits": 40
+ }
+}

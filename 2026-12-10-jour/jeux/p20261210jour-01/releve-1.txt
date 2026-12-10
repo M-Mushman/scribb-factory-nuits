@@ -1,0 +1,98 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta réponse est prête Continue, ou édite la réponse »
+ERREUR : aucune
+FICHE « Précisions »
+  question « On approfondit dans Documenter ? »
+  [1] choix « Go (recommandé) » (choisi)
+  [2] choix « On continue à discuter »
+  [3] bouton « Envoyer » (recommandé)
+SAISIE
+  [4] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [5] bouton « Plus d'actions »
+  [6] bouton « Écouter »
+  [7] bouton « Dicter »
+PAGE
+  [8] bouton « moulins · patrimoine · siècle »
+  [9] bouton « moulins · patrimoine · siècle »
+  [10] bouton « Garder la Une »
+  [11] bouton « Écouter »
+  [12] bouton « Voix »
+  [13] bouton « Mots »
+  [14] bouton « Liens » (ouvert)
+  [15] bouton « Sources du fil · 5 »
+  [16] bouton « 5 sources »
+  [17] bouton « Liens » (ouvert)
+  [18] bouton « Mots » (ouvert)
+  [19] bouton « Les moulins, un patrimoine discret au fil des vallées [1] · atlas-de-paysages.la »
+  [20] bouton « Garder la page au contexte du fil »
+  [21] bouton « Les moulins au XIXe siècle : de l'eau, de la farine et bien plus encore [2] · fr »
+  [22] bouton « Garder la page au contexte du fil »
+  [23] bouton « moulins »
+  [24] bouton « patrimoine »
+  [25] bouton « siècle »
+  [26] bouton « farine »
+  [27] bouton « continuité écologique »
+  [28] bouton « Cette ville aux 37 moulins raconte l'âge d'or d'une cité prospère ... [3] · fran »
+  [29] bouton « Garder la page au contexte du fil »
+  [30] bouton « écologique des cours »
+  [31] bouton « XIXe siècle »
+  [32] bouton « meuniers »
+  [33] bouton « région »
+  [34] bouton « villages »
+  [35] bouton « histoire des moulins »
+  [36] bouton « sociale »
+  [37] bouton « vent »
+  [38] bouton « Le patrimoine des moulins en région Centre [4] · inventaire-patrimoine.centre-va »
+  [39] bouton « Garder la page au contexte du fil »
+  [40] bouton « dossier »
+  [41] bouton « Un moulin, c'est un moulin ! - Escòla Gaston Febus [5] · escolagastonfebus.com »
+  [42] bouton « Garder la page au contexte du fil »
+  [43] bouton « Sources du fil · 5 » (ouvert)
+  [44] bouton « A atlas-de-paysages.lavienne86.fr [1] Les moulins, un patrimoine discret au fil  » (plus bas, faire défiler)
+  [45] bouton « Garder la page au contexte du fil »
+  [46] bouton « F frontenayrr.fr [2] Les moulins au XIXe siècle : de l'eau, de la farine et bien » (plus bas, faire défiler)
+  [47] bouton « Garder la page au contexte du fil »
+  [48] bouton « F france3-regions.franceinfo.fr [3] Cette ville aux 37 moulins raconte l'âge d'o » (plus bas, faire défiler)
+  [49] bouton « Garder la page au contexte du fil » (plus bas, faire défiler)
+  [50] bouton « I inventaire-patrimoine.centre-valdeloire.fr [4] Le patrimoine des moulins en ré » (plus bas, faire défiler)
+  [51] bouton « Garder la page au contexte du fil » (plus bas, faire défiler)
+  [52] bouton « E escolagastonfebus.com [5] Un moulin, c'est un moulin ! - Escòla Gaston Febus 2 » (plus bas, faire défiler)
+  [53] bouton « Garder la page au contexte du fil » (plus bas, faire défiler)
+FIL (fin) : « ource en eau [7]. Lire la réponse 11 Précisions On approfondit dans Documenter ? On approfondit dans Documenter ? Go (recommandé) On continue à discuter Envoyer »
+  [54] bouton « Lire la réponse »
+  [55] bouton « Éditer »
+  [56] bouton « Annoter »
+  [57] bouton « Copier la réponse (Markdown) »
+  [58] bouton « Écouter »
+  [59] bouton « 11 sources »
+ONGLETS
+  [60] onglet « Paramètres »
+  [61] onglet « Ma bibliothèque »
+  [62] onglet « La Une » (ouvert)
+  [63] onglet « Contexte projet »
+  [64] onglet « Notes »
+  [65] onglet « Plan »
+  [66] onglet « Carte »
+  [67] onglet « Documenter »
+  [68] onglet « Sommaire »
+  [69] onglet « Produire »
+  [70] onglet « Illustrer »
+BANDEAU
+  [71] bouton « Crédits : 2 286 / 5 500 »
+  [72] bouton « Je veux savoir ce qu'on sait en général … »
+  [73] case « Mode clair ou sombre »
+  [74] bouton « Menu utilisateur — compte connecté »
+  [75] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 119 924 jetons Jetons de cette conversation : entrée, sortie — »
+  [76] bouton « Azoth · MAESTRO_A »
+  [77] bouton « Inconnu »
+  [78] bouton « Web » (ouvert)
+  [79] bouton « 119 924 jetons »
+  [80] case « Modèle local ou API » (ouvert)
+  [81] case « Pseudonymisation »
+AUTRE
+  [82] bouton « Afficher le menu »
+  [83] bouton « Fils et projets »
+  [84] bouton « Outils »
