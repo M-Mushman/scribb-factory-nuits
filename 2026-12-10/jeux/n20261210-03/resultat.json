@@ -1,0 +1,583 @@
+{
+ "id": "n20261210-03",
+ "intention": "etudes-fiche-revision",
+ "persona": "distrait",
+ "meneur": "azoth",
+ "modele": "MAESTRO_A",
+ "abouti": false,
+ "fin": "temps",
+ "gestes": 47,
+ "invalides": 2,
+ "credits_depenses": 0,
+ "jalons_atteints": 1,
+ "jalons_total": 2,
+ "restants": [
+  {
+   "export": {
+    "ext": "pdf",
+    "pages_min": 1,
+    "mots": [
+     "1789"
+    ]
+   }
+  }
+ ],
+ "detours": {
+  "annonces": [
+   "nouveau-fil"
+  ],
+  "joues": [
+   "nouveau-fil"
+  ]
+ },
+ "duree_s": 922,
+ "duree_sans_blocage_s": 413,
+ "signaux": [
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Titre 2 »",
+   "pas": 2
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Gras »",
+   "pas": 2
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Italique »",
+   "pas": 2
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Souligné »",
+   "pas": 2
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Aligner à gauche »",
+   "pas": 2
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Centrer »",
+   "pas": 2
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Aligner à droite »",
+   "pas": 2
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Justifier »",
+   "pas": 2
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Citation »",
+   "pas": 2
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Lien »",
+   "pas": 2
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Annuler la frappe »",
+   "pas": 2
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Rétablir la frappe »",
+   "pas": 2
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Ajouter une photo »",
+   "pas": 2
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Source Markdown »",
+   "pas": 2
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Titre 2 »",
+   "pas": 3
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Gras »",
+   "pas": 3
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Italique »",
+   "pas": 3
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Souligné »",
+   "pas": 3
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Aligner à gauche »",
+   "pas": 3
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Centrer »",
+   "pas": 3
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Aligner à droite »",
+   "pas": 3
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Justifier »",
+   "pas": 3
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Citation »",
+   "pas": 3
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Lien »",
+   "pas": 3
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Annuler la frappe »",
+   "pas": 3
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Rétablir la frappe »",
+   "pas": 3
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Ajouter une photo »",
+   "pas": 3
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Source Markdown »",
+   "pas": 3
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Titre 2 »",
+   "pas": 4
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Gras »",
+   "pas": 4
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Italique »",
+   "pas": 4
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Souligné »",
+   "pas": 4
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Aligner à gauche »",
+   "pas": 4
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Centrer »",
+   "pas": 4
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Aligner à droite »",
+   "pas": 4
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Justifier »",
+   "pas": 4
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Citation »",
+   "pas": 4
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Lien »",
+   "pas": 4
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Annuler la frappe »",
+   "pas": 4
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Rétablir la frappe »",
+   "pas": 4
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Ajouter une photo »",
+   "pas": 4
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Source Markdown »",
+   "pas": 4
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une fiche de révision d'une page sur la Révolution française, avec les… »",
+   "pas": 7
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une fiche de révision d'une page sur la Révolution française, avec les… »",
+   "pas": 8
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une fiche de révision d'une page sur la Révolution française, avec les… »",
+   "pas": 9
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une fiche de révision d'une page sur la Révolution française, avec les… »",
+   "pas": 10
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 13
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 14
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 15
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 16
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 17
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 18
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 19
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 20
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une fiche de révision d'une page sur la Révolution française, avec les… »",
+   "pas": 22
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une fiche de révision d'une page sur la Révolution française, avec les… »",
+   "pas": 23
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une fiche de révision d'une page sur la Révolution française, avec les… »",
+   "pas": 24
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une fiche de révision d'une page sur la Révolution française, avec les… »",
+   "pas": 26
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une fiche de révision d'une page sur la Révolution française, avec les… »",
+   "pas": 28
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une fiche de révision d'une page sur la Révolution française, avec les… »",
+   "pas": 29
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une fiche de révision d'une page sur la Révolution française, avec les… »",
+   "pas": 30
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une fiche de révision d'une page sur la Révolution française, avec les… »",
+   "pas": 31
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 32
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une fiche de révision d'une page sur la Révolution française, avec les… »",
+   "pas": 32
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 33
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une fiche de révision d'une page sur la Révolution française, avec les… »",
+   "pas": 33
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 34
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une fiche de révision d'une page sur la Révolution française, avec les… »",
+   "pas": 34
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 35
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une fiche de révision d'une page sur la Révolution française, avec les… »",
+   "pas": 35
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 36
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une fiche de révision d'une page sur la Révolution française, avec les… »",
+   "pas": 36
+  },
+  {
+   "detecteur": "clic_sans_effet",
+   "gravite": "mineur",
+   "detail": "« Je propose d'exporter la fiche en PDF (format A4, une seule page) avec les deux… » (autre)",
+   "pas": 37
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 37
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une fiche de révision d'une page sur la Révolution française, avec les… »",
+   "pas": 37
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 38
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une fiche de révision d'une page sur la Révolution française, avec les… »",
+   "pas": 38
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 39
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une fiche de révision d'une page sur la Révolution française, avec les… »",
+   "pas": 39
+  },
+  {
+   "detecteur": "clic_sans_effet",
+   "gravite": "mineur",
+   "detail": "« Je propose d'exporter la fiche en PDF (format A4, une seule page) avec les deux… » (autre)",
+   "pas": 40
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 40
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une fiche de révision d'une page sur la Révolution française, avec les… »",
+   "pas": 40
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 41
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une fiche de révision d'une page sur la Révolution française, avec les… »",
+   "pas": 41
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 42
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une fiche de révision d'une page sur la Révolution française, avec les… »",
+   "pas": 42
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 43
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une fiche de révision d'une page sur la Révolution française, avec les… »",
+   "pas": 43
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 44
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une fiche de révision d'une page sur la Révolution française, avec les… »",
+   "pas": 44
+  },
+  {
+   "detecteur": "livrable_manquant",
+   "gravite": "bloquant",
+   "detail": "{\"export\":{\"ext\":\"pdf\",\"pages_min\":1,\"mots\":[\"1789\"]}}",
+   "pas": 47
+  }
+ ]
+}

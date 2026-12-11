@@ -1,0 +1,81 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Continue, ou édite la réponse Continue, ou édite la réponse »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Notes sans mention sur les tomates »
+  [6] bouton « Notes sans mention sur les tomates »
+  [7] bouton « Gardée dans la Bibliothèque » (désactivé)
+  [8] bouton « Écouter »
+  [9] bouton « Voix »
+  [10] bouton « Référence »
+  [11] bouton « Questions ouvertes » (ouvert)
+  [12] bouton « Mots »
+  [13] bouton « Citations »
+  [14] bouton « Positions »
+  [15] bouton « Sujets annexes »
+  [16] bouton « Questions ouvertes » (ouvert)
+  [17] bouton « Référence » (ouvert)
+  [18] bouton « Quelles notes ai-je déposées sur le mobilier ? »
+  [19] bouton « W fr.wikipedia.org Tomate La tomate est une espèce de plantes herbacées du genre »
+  [20] bouton « Peux-tu résumer le projet Turrini ? »
+  [21] bouton « Quels coloris sont mentionnés dans mes documents ? »
+  [22] bouton « Mots » (ouvert)
+  [23] bouton « tomates »
+  [24] bouton « disent »
+  [25] bouton « Au contexte »
+  [26] bouton « Approfondir en Documenter »
+  [27] bouton « aucune »
+  [28] bouton « source »
+  [29] bouton « Citations » (ouvert)
+  [30] bouton « Positions » (ouvert)
+  [31] bouton « « Aucune mention de tomates dans tes documents : la recherche a renvoyé des extr »
+  [32] bouton « chercher dans tous les documents »
+  [33] bouton « vérifier les documents un par un »
+  [34] bouton « dépôt manquant possible »
+  [35] bouton « Sujets annexes » (ouvert) (plus bas, faire défiler)
+  [36] bouton « mobilier et projets Turrini » (plus bas, faire défiler)
+  [37] bouton « coloris et références » (plus bas, faire défiler)
+  [38] bouton « dépôt de nouveaux documents » (plus bas, faire défiler)
+  [39] bouton « recherche dans le brain » (plus bas, faire défiler)
+  [40] bouton « facturation de mobilier » (plus bas, faire défiler)
+FIL (fin) : « ec le sujet. Si tu avais déposé un fichier spécifique sur ce thème, dis-le moi et je le relis directement. Sources Aucune source n'est citée dans cette réponse. »
+  [41] bouton « Éditer »
+  [42] bouton « Annoter »
+  [43] bouton « Copier la réponse (Markdown) »
+  [44] bouton « Écouter »
+ONGLETS
+  [45] onglet « Paramètres »
+  [46] onglet « Ma bibliothèque »
+  [47] onglet « La Une » (ouvert)
+  [48] onglet « Contexte projet »
+  [49] onglet « Notes »
+  [50] onglet « Plan »
+  [51] onglet « Carte »
+  [52] onglet « Documenter »
+  [53] onglet « Sommaire »
+  [54] onglet « Produire »
+  [55] onglet « Illustrer »
+BANDEAU
+  [56] bouton « Crédits : 2 274 / 5 500 »
+  [57] bouton « Notes sans mention sur les tomates »
+  [58] case « Mode clair ou sombre » (ouvert)
+  [59] bouton « Menu utilisateur — compte connecté »
+  [60] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 37 722 jetons Jetons de cette conversation : entrée, sortie —  »
+  [61] bouton « Azoth · MAESTRO_A »
+  [62] bouton « Inconnu »
+  [63] bouton « Web » (ouvert)
+  [64] bouton « 37 722 jetons »
+  [65] case « Modèle local ou API » (ouvert)
+  [66] case « Pseudonymisation »
+AUTRE
+  [67] bouton « Afficher le menu »
+  [68] bouton « Fils et projets »
+  [69] bouton « Outils »

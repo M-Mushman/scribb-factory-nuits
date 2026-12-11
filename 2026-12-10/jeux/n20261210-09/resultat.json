@@ -1,0 +1,90 @@
+{
+ "id": "n20261210-09",
+ "intention": "histoire-fiche-synthese",
+ "persona": "suit-safo",
+ "meneur": "suit-safo",
+ "modele": "MAESTRO_A",
+ "abouti": false,
+ "fin": "abandon",
+ "gestes": 8,
+ "invalides": 0,
+ "credits_depenses": 0,
+ "jalons_atteints": 1,
+ "jalons_total": 3,
+ "restants": [
+  {
+   "plan": {
+    "parties_min": 3
+   }
+  },
+  {
+   "export": {
+    "ext": "pdf",
+    "pages_min": 2,
+    "sources": true
+   }
+  }
+ ],
+ "detours": {
+  "annonces": [],
+  "joues": []
+ },
+ "duree_s": 535,
+ "duree_sans_blocage_s": 534,
+ "signaux": [
+  {
+   "detecteur": "attente_sans_fin",
+   "gravite": "majeur",
+   "detail": "occupé plus de 180 s",
+   "pas": 2
+  },
+  {
+   "detecteur": "attente_sans_fin",
+   "gravite": "majeur",
+   "detail": "occupé plus de 180 s",
+   "pas": 5
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Je fais une recherche sur l'histoire des canaux de navigation en France au XIXe… »",
+   "pas": 5
+  },
+  {
+   "detecteur": "erreur_montree",
+   "gravite": "majeur",
+   "detail": "SAFO n'a pas pu répondre",
+   "pas": 6
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Je fais une recherche sur l'histoire des canaux de navigation en France au XIXe… »",
+   "pas": 6
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Je fais une recherche sur l'histoire des canaux de navigation en France au XIXe… »",
+   "pas": 7
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "plus rien n'est proposé par l'assistante",
+   "pas": 8
+  },
+  {
+   "detecteur": "livrable_manquant",
+   "gravite": "bloquant",
+   "detail": "{\"plan\":{\"parties_min\":3}}",
+   "pas": 8
+  },
+  {
+   "detecteur": "livrable_manquant",
+   "gravite": "bloquant",
+   "detail": "{\"export\":{\"ext\":\"pdf\",\"pages_min\":2,\"sources\":true}}",
+   "pas": 8
+  }
+ ]
+}

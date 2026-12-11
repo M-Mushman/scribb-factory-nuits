@@ -1,0 +1,60 @@
+{
+ "v": [
+  {
+   "meta": {
+    "mode": "chat",
+    "updated_at": 1796964728459,
+    "persona_id": "nabu",
+    "search_mode": "standard",
+    "project_id": null,
+    "retrieval_scope": null,
+    "id": "1796964728064-y99tl3d",
+    "chat_web": true,
+    "context_servers": null,
+    "title": "Fais-moi une fiche de révision d'une pag…",
+    "message_count": 2,
+    "created_at": 1796964728064
+   },
+   "messages": [
+    {
+     "kara_debit": null,
+     "completion_tokens": null,
+     "safo_like": null,
+     "role": "user",
+     "tool_calls_json": null,
+     "intent": "chat",
+     "model": null,
+     "sent_to_plan": null,
+     "content": "Fais-moi une fiche de révision d'une page sur la Révolution française, avec les dates clés et trois notions à retenir.",
+     "id": "1796964728475-xzr0ngm",
+     "provider_id": null,
+     "followups_json": null,
+     "prompt_tokens": null,
+     "session_id": "1796964728064-y99tl3d",
+     "timestamp": 1796964728459,
+     "sources_json": null,
+     "layout_id": null
+    },
+    {
+     "kara_debit": 2,
+     "completion_tokens": 2359,
+     "safo_like": null,
+     "role": "assistant",
+     "tool_calls_json": "[{\"call_id\":\"1796964728459-rhkul23:c1\",\"server_name\":\"orchestrateur/SAFO\",\"tool_name\":\"ask_user\",\"arguments\":null,\"risk\":\"read_only_declared\",\"decision\":\"auto\",\"clarification\":{\"pivot\":{\"v\":1,\"request_id\":\"1796964728459-rhkul23:c1\",\"kind\":\"questions\",\"source\":{\"kind\":\"orchestrator\",\"name\":\"orchestrateur/SAFO\",\"provider_id\":\"karayan_cloud\",\"server_id\":null,\"pseudonymized\":false},\"message\":\"\",\"plan\":{\"title\":\"\",\"summary\":\"clarifier le public de la fiche\",\"steps\":[]},\"questions\":[{\"id\":\"public_cible\",\"header\":\"\",\"question\":\"Pour quel public souhaites-tu cette fiche ?\",\"select\":\"single\",\"required\":true,\"options\":[{\"value\":\"1\",\"label\":\"Public français\",\"description\":\"\",\"recommended\":true},{\"value\":\"2\",\"label\":\"Public international\",\"description\":\"\",\"recommended\":false}],\"allow_other\":true,\"text\":null,\"min_items\":null,\"max_items\":null},{\"id\":\"longueur\",\"header\":\"\",\"question\":\"Quel format préferes-tu pour la fiche ?\",\"select\":\"single\",\"required\":true,\"options\":[{\"value\":\"1\",\"label\":\"1 page (page de révision traditionnelle)\",\"description\":\"\",\"recommended\":false},{\"value\":\"2\",\"label\":\":page\",\"description\":\"\",\"recommended\":false}],\"allow_other\":true,\"text\":null,\"min_items\":null,\"max_items\":null}],\"warning\":null,\"round\":1},\"asked_at\":1796964732754,\"answer\":{\"outcome\":\"decline\",\"answers\":{},\"other\":{},\"note\":\"\"},\"outcome\":\"decline\",\"line\":\"Précisions demandées : l'utilisateur a passé la question.\",\"closed_at\":1796964742058},\"mode\":\"chat\",\"step\":null}]",
+     "intent": "chat",
+     "model": "orchestrateur/SAFO",
+     "sent_to_plan": null,
+     "content": "# Fiche de révision : La Révolution française\n\n## Causes principales\nLa Révolution française trouve son origine dans une crise financière profonde du royaume, accentuée par les dépenses excessives de la cour et les coûts de la guerre, notamment la guerre d'Indépendance américaine. Elle est aussi marquée par un mécontentement général envers les privilèges de la noblesse et du clergé, ainsi qu’une volonté croissante de justice sociale et d’égalité, portée par les Lumières, un mouvement intellectuel prônant la raison et la critique des institutions.\n\n## Dates clés\n- **1789** : Prise de la Bastille le 14 juillet, symbole de la chute de l’Ancien Régime et de la fin de la monarchie absolue. Les États généraux s’ouvrent en mai, et la Constitution civile du clergé est adoptée en juillet.\n- **1791** : Fuite de Varennes en juin, qui discrédite la monarchie et accélère les tensions. La Constitution de 1791 est promulguée en septembre, marquant la fin de la monarchie absolue et le début de la monarchie constitutionnelle.\n- **1792** : Proclamation de la République le 21 septembre, après la victoire des sans-culottes à Valmy et l’abolition de la royauté.\n- **1793** : Exécution de Louis XVI le 21 janvier, début du régime de la Terreur dirigé par Robespierre, qui durera jusqu’en 1794.\n- **1799** : Coup d’État du 18 brumaire (9-10 novembre) par Bonaparte marque la fin de la Révolution et le début de l’Empire.\n\n## Conséquences\nLa Révolution française a profondément transformé la société française : elle abolit les privilèges, proclame les droits de l’homme et du citoyen, et instaure l’égalité devant la loi. Elle a aussi redéfini les structures politiques, passant de la monarchie absolue à la souveraineté nationale et à la démocratie. Enfin, ses idéaux inspirent des mouvements révolutionnaires en Europe et ailleurs, notamment par son appel à la liberté et à l’égalité.\n\n## Figures emblématiques\n- **Rousseau** : Philosophe des Lumières dont les idées, comme la souveraineté populaire et l’éducation, ont influencé les révolutionnaires.\n- **Robespierre** : Avocat et homme politique, leader controversé du mouvement de la Terreur, qui incarne l’usage de la violence révolutionnaire au nom de la justice.\n- **Napoléon Bonaparte** : Stratège militaire et figure politique, il met fin à l’instabilité révolutionnaire en instaurant un régime autoritaire en 1799.\n\n## Symboles forts\n- **La cocarde tricolore** (bleu, blanc, rouge) : Emblème de la Révolution, adoptée en 1789 et symbolisant l’union entre le roi et le peuple, puis l’unité nationale.\n- **Le bonnet phrygien** : Coiffure portée par les révolutionnaires, notamment lors de la prise de la Bastille, pour représenter la liberté et la rupture avec l’Ancien Régime.\n- **La Déclaration des droits de l’homme et du citoyen** : Texte fondateur de 1789, proclamant les droits naturels comme la liberté, l’égalité et la résistance à l’oppression.",
+     "id": "1796964728475-v3vqhz6",
+     "provider_id": "karayan_cloud",
+     "followups_json": null,
+     "prompt_tokens": 25149,
+     "session_id": "1796964728064-y99tl3d",
+     "timestamp": 1796964728459,
+     "sources_json": null,
+     "layout_id": null
+    }
+   ]
+  }
+ ]
+}

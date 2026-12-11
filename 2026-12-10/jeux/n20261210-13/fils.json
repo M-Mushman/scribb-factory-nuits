@@ -1,0 +1,60 @@
+{
+ "v": [
+  {
+   "meta": {
+    "mode": "document",
+    "updated_at": 1796960649876,
+    "persona_id": "nabu",
+    "search_mode": "standard",
+    "project_id": null,
+    "retrieval_scope": null,
+    "id": "1796960649760-c3nu8wf",
+    "chat_web": true,
+    "context_servers": null,
+    "title": "plan déménagement sur quatre semaines",
+    "message_count": 2,
+    "created_at": 1796960649760
+   },
+   "messages": [
+    {
+     "kara_debit": null,
+     "completion_tokens": null,
+     "safo_like": null,
+     "role": "user",
+     "tool_calls_json": null,
+     "intent": "chat",
+     "model": null,
+     "sent_to_plan": null,
+     "content": "Fais-moi une note : ma liste de ce que je dois faire pour déménager dans un mois, semaine par semaine sur quatre semaines.",
+     "id": "1796960649964-io7y8uc",
+     "provider_id": null,
+     "followups_json": null,
+     "prompt_tokens": null,
+     "session_id": "1796960649760-c3nu8wf",
+     "timestamp": 1796960649876,
+     "sources_json": null,
+     "layout_id": null
+    },
+    {
+     "kara_debit": null,
+     "completion_tokens": 3108,
+     "safo_like": null,
+     "role": "assistant",
+     "tool_calls_json": null,
+     "intent": "chat",
+     "model": "orchestrateur/MAESTRO_A",
+     "sent_to_plan": true,
+     "content": "# Déménagement — plan sur quatre semaines\n\n## Semaine 1 — décider et trier\n\n- Faire la liste de tout ce que vous possédez, pièce par pièce.\n- Décider pour chaque objet : garder, vendre, donner ou jeter.\n- Commander les cartons, le film et la corde ; faire le devis des transporteurs.\n- Prévenir votre ancien bailleur de la date du départ et la demander par écrit.\n- Réserver le jour du transport : le samedi, entre 10 h et 16 h, si possible.\n- Désabonner ou transférer les contrats : électricité, eau, téléphone, internet.\n- Noter les adresses de livraison des boîtes de transporteurs.\n- Identifier un lieu de dépôt pour les objets fragiles jusqu'à la fin du mois.\n- Rester sur une liste de trois questions par objet : ai-je besoin, ai-je l'espace, ai-je le temps de ranger ?\n\n## Semaine 2 — trier et préparer\n\n- Vider la cuisine, le bureau et la chambre une pièce par jour.\n- Récupérer ou emprunter les caisses de carton vides et les étiquettes.\n- Noter chaque carton : contenu, pièce d'origine, fragile ou pas.\n- Désabonner les journaux, les abonnements, les cartes de fidélité.\n- Annuler ou transférer le courrier : service de transfert postal, adresse provisoire.\n- Identifier le matériel fragile : vaisselle, cadres, instruments, électronique.\n- Préparer une valise de survie pour la première nuit : linge, médicaments, chargeur, clé, papiers d'identité.\n- Mettre à jour l'adresse sur les documents officiels, les banques, les employeurs.\n- Faire un état des lieux de l'ancien logement avec une copie de votre contrat.\n- Demander une attestation de non-valeur du logement : les frais, les objets à remettre.\n\n## Semaine 3 — emballer et organiser\n\n- Emballer la cuisine, la salle de bains, la chambre : dernier étage de la maison.\n- Déconnecter et déviser les meubles lourds si nécessaire.\n- Noter sur chaque carton le nom de la pièce de destination.\n- Emballer les objets fragile dans du papier, pas de tissu, pas de plastique.\n- Noter sur les étiquettes : « fragile », « ce côté en haut », « fragile ».\n- Mettre de côté les médicaments, les papiers, les objets précieux : garder sur vous.\n- Réserver une salle ou un local de stockage si le transporteur est au-delà du mois.\n- Faire une photo de chaque pièce avant de vider.\n- Préparer une liste des choses à faire le jour de l'arrivée : brancher le lave-linge, changer les filtres, ouvrir le frigo.\n- Préparer une boîte de « première nuit » : vaisselle, serviettes, linge de lit, chargeur.\n\n## Semaine 4 — transport et installation\n\n- Émbarquer le jour du transport, matinée, pas d'après-midi.\n- Noter sur chaque carton : numéro de carton, contenu, pièce de destination.\n- Préparer l'espace de la nouvelle maison avant d'arriver : électricité, eau, internet.\n- Faire le lit, poser les vaisselle, ouvrir le frigo avec l'eau et les produits non périmés.\n- Noter la facture des services publics : électricité, eau, internet, gaz.\n- Noter les contacts : transporteur, nouveau voisin, bailleur, voisinage.\n- Faire un état des lieux de la nouvelle maison.\n- Préparer une boîte « première semaine » : produits de ménage, bougies, chargeur.\n- Noter les adresses des commerces proches : pharmacie, boulangerie, boucherie, marché.\n- Faire un état des lieux de l'ancien logement : les objets à remettre, les objets à prendre.",
+     "id": "1796960649964-ouem67w",
+     "provider_id": "custom_azoth",
+     "followups_json": null,
+     "prompt_tokens": 14935,
+     "session_id": "1796960649760-c3nu8wf",
+     "timestamp": 1796960649876,
+     "sources_json": null,
+     "layout_id": null
+    }
+   ]
+  }
+ ]
+}

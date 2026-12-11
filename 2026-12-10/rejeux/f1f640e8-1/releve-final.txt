@@ -1,0 +1,71 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta réponse est prête /rapport, dans les outils, en fait un document »
+ERREUR : aucune
+FICHE « Précisions »
+  question « Le document est prêt : on l'exporte ? »
+  [1] choix « Exporter la réponse (recommandé) » (choisi)
+  [2] choix « Plus tard »
+  [3] bouton « Envoyer » (recommandé)
+SAISIE
+  [4] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [5] bouton « Plus d'actions »
+  [6] bouton « Écouter »
+  [7] bouton « Dicter »
+PAGE
+  [8] bouton « société · archipel · climat »
+  [9] bouton « Garder la Une »
+  [10] bouton « Écouter »
+  [11] bouton « Voix »
+  [12] bouton « Mots » (ouvert)
+  [13] bouton « société »
+  [14] bouton « archipel »
+  [15] bouton « climat »
+  [16] bouton « ressources »
+  [17] bouton « faune »
+  [18] bouton « fiche »
+  [19] bouton « légendes »
+  [20] bouton « cristaux »
+  [21] bouton « brumes »
+  [22] bouton « luminis »
+  [23] bouton « lave »
+  [24] bouton « univers »
+  [25] bouton « plantes »
+  [26] bouton « nuits »
+FIL (fin) : « uminis Lire la réponse Précisions Le document est prêt : on l'exporte ? Le document est prêt : on l'exporte ? Exporter la réponse (recommandé) Plus tard Envoyer »
+  [27] bouton « Lire la réponse »
+  [28] bouton « Éditer »
+  [29] bouton « Annoter »
+  [30] bouton « Copier la réponse (Markdown) »
+  [31] bouton « Écouter »
+ONGLETS
+  [32] onglet « Paramètres »
+  [33] onglet « Ma bibliothèque »
+  [34] onglet « La Une » (ouvert)
+  [35] onglet « Contexte projet »
+  [36] onglet « Notes »
+  [37] onglet « Plan »
+  [38] onglet « Carte »
+  [39] onglet « Documenter »
+  [40] onglet « Sommaire »
+  [41] onglet « Produire »
+  [42] onglet « Illustrer »
+BANDEAU
+  [43] bouton « Crédits : 2 205 / 5 500 »
+  [44] bouton « J'invente un univers de jeu de rôle, un … »
+  [45] case « Mode clair ou sombre » (ouvert)
+  [46] bouton « Menu utilisateur — compte connecté »
+  [47] bouton « Aide du mode La Une »
+PIED : « SAFO Choisir le modèle — Hébergé en Suisse | CH | Crédits 2 205 −2 Solde de crédits du compte, relu après chaque réponse Pack suisse : modèles hébergés en Suiss »
+  [48] bouton « SAFO »
+  [49] bouton « CH »
+  [50] bouton « Crédits 2 205 −2 »
+  [51] bouton « Web » (ouvert)
+  [52] bouton « 17 011 jetons »
+  [53] case « Modèle local ou API » (ouvert)
+  [54] case « Pseudonymisation »
+AUTRE
+  [55] bouton « Afficher le menu »
+  [56] bouton « Fils et projets »
+  [57] bouton « Outils »

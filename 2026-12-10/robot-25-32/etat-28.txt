@@ -1,0 +1,34 @@
+ONGLET : Produire
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Choisis un format : post, carrousel, rapport… Choisis un format : post, carrousel, rapport… »
+ERREUR : aucune
+MENU
+  [1] menu « images » (désactivé)
+  [2] menu « réécrire » (désactivé)
+  [3] menu « remplace » (désactivé)
+  [4] menu « face » (désactivé)
+  [5] menu « décline » (désactivé)
+  [6] menu « export » (désactivé)
+  [7] menu « bibliographie » (désactivé)
+  [8] menu « version » (désactivé)
+PAGE
+  [9] bouton « Carte pliée » (plus bas, faire défiler)
+  [10] bouton « Carte postale » (plus bas, faire défiler)
+  [11] bouton « Diapositives 16:9 » (plus bas, faire défiler)
+  [12] bouton « Diapositives 4:3 » (plus bas, faire défiler)
+  [13] bouton « Diapositives A4 » (plus bas, faire défiler)
+  [14] bouton « Diapositives Lettre US » (plus bas, faire défiler)
+  [15] bouton « Bannière X ou Bluesky » (plus bas, faire défiler)
+  [16] bouton « Bannière LinkedIn » (plus bas, faire défiler)
+  [17] bouton « Vignette YouTube » (plus bas, faire défiler)
+  [18] bouton « Carrousel carré » (plus bas, faire défiler)
+  [19] bouton « Post carré » (plus bas, faire défiler)
+  [20] bouton « Carrousel LinkedIn » (plus bas, faire défiler)
+  [21] bouton « Carrousel Instagram » (plus bas, faire défiler)
+  [22] bouton « Post portrait 4:5 » (plus bas, faire défiler)
+  [23] bouton « Story » (plus bas, faire défiler)
+  [24] bouton « Page web » (plus bas, faire défiler)
+  [25] bouton « Lettre d'information » (plus bas, faire défiler)
+FIL (fin) : « Re-bonjour Léa. On reprend ? »
+PIED : « SAFO Choisir le modèle — Hébergé en Suisse | CH | Crédits 2 284 Solde de crédits du compte, relu après chaque réponse Pack suisse : modèles hébergés en Suisse L »

@@ -1,0 +1,24 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Corrige le texte ; SAFO te proposera Produire Corrige le texte ; SAFO te proposera Produire »
+ERREUR : aucune
+MENU
+  [1] menu « Nouveau fil »
+  [2] menu « Nouveau projet »
+  [3] menu « Gérer les projets »
+PAGE
+  [4] champ « Texte de la partie 2 » (« Semaine 2 — préparer et réduire Ranger l… ») (plus bas, faire défiler)
+  [5] bouton « Version précédente » (plus bas, faire défiler)
+  [6] champ « Texte de la partie 3 » (« Semaine 3 — confirmer et simplifier Conf… ») (plus bas, faire défiler)
+  [7] bouton « Version précédente » (plus bas, faire défiler)
+  [8] champ « Texte de la partie 4 » (« Semaine 4 — déménager et installer Prépa… ») (plus bas, faire défiler)
+  [9] bouton « Version précédente » (plus bas, faire défiler)
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 393 mots | 90 119 jetons Jetons de cette conversation : entrée, sort »
+AUTRE
+  [10] bouton « Rétablir la version d'avant » (plus bas, faire défiler)
+  [11] bouton « Appliquer au bloc « Semaine 1 — décider et trier » » (plus bas, faire défiler)
+  [12] bouton « Appliquer au bloc « Semaine 2 — préparer et réduire » » (plus bas, faire défiler)
+  [13] bouton « Appliquer au bloc « Semaine 3 — confirmer et simplifier » » (plus bas, faire défiler)
+  [14] bouton « Appliquer au bloc « Semaine 4 — déménager et installer » » (plus bas, faire défiler)
+  [15] bouton « Effacer » (plus bas, faire défiler)

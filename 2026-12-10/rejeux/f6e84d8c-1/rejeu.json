@@ -1,0 +1,32 @@
+{
+ "journal": "/home/lea/factory-scripts/factory/nuits/2026-12-10/jeux/n20261210-02/journal.jsonl",
+ "pas": [
+  {
+   "n": 1,
+   "action": "ecrire",
+   "label": "Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne)",
+   "empreinte": "70be94a1be0b17eb74bc307663b83a0c71d1701b",
+   "signaux": []
+  }
+ ],
+ "signaux": [
+  {
+   "detecteur": "rejeu_diverge",
+   "gravite": "mineur",
+   "detail": "« Envoyer » introuvable",
+   "pas": 2
+  }
+ ],
+ "empreinte_finale": "25a6e0a9189c202455086e65273dc411eae1798e",
+ "diverge": {
+  "pas": 2,
+  "cible": {
+   "role": "bouton",
+   "label": "Envoyer",
+   "zone": "fiche",
+   "testid": "clarify-send",
+   "chemin": "[data-testid='clarify-send']"
+  }
+ },
+ "forme_finale": "c47f8e7b6e631267f39316a07ef88dc1d17a479e"
+}

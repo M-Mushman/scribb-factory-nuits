@@ -1,0 +1,5 @@
+Error: WebDriver POST /element/node-5BEC01E2-73BD-4D15-AB19-C3F965089046/value : invalid argument Missing text parameter
+    at Driver.call (file:///home/lea/factory-scripts/scripts/recette-reelle/wd.mjs:33:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async agir (file:///home/lea/factory-scripts/factory/user-test/execution/agir.mjs:195:7)
+    at async file:///home/lea/factory-scripts/factory/user-test/execution/jouer-scenario.mjs:320:19

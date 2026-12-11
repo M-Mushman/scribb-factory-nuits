@@ -1,0 +1,60 @@
+{
+ "v": [
+  {
+   "meta": {
+    "mode": "chat",
+    "updated_at": 1796964076254,
+    "persona_id": "nabu",
+    "search_mode": "standard",
+    "project_id": null,
+    "retrieval_scope": null,
+    "id": "1796964076051-fvlbtnf",
+    "chat_web": true,
+    "context_servers": null,
+    "title": "Je veux une bannière pour la page Linked…",
+    "message_count": 2,
+    "created_at": 1796964076051
+   },
+   "messages": [
+    {
+     "kara_debit": null,
+     "completion_tokens": null,
+     "safo_like": null,
+     "role": "user",
+     "tool_calls_json": null,
+     "intent": "chat",
+     "model": null,
+     "sent_to_plan": null,
+     "content": "Je veux une bannière pour la page LinkedIn de mon association de jardiniers, avec son nom « Les Jardins de Léa » et une image de potager.",
+     "id": "1796964076285-quvglys",
+     "provider_id": null,
+     "followups_json": null,
+     "prompt_tokens": null,
+     "session_id": "1796964076051-fvlbtnf",
+     "timestamp": 1796964076254,
+     "sources_json": null,
+     "layout_id": null
+    },
+    {
+     "kara_debit": 2,
+     "completion_tokens": 1858,
+     "safo_like": null,
+     "role": "assistant",
+     "tool_calls_json": "[{\"call_id\":\"1796964076254-r9sp9i9:c1\",\"server_name\":\"orchestrateur/SAFO\",\"tool_name\":\"ask_user\",\"arguments\":null,\"risk\":\"read_only_declared\",\"decision\":\"auto\",\"clarification\":{\"pivot\":{\"v\":1,\"request_id\":\"1796964076254-r9sp9i9:c1\",\"kind\":\"questions\",\"source\":{\"kind\":\"orchestrator\",\"name\":\"orchestrateur/SAFO\",\"provider_id\":\"karayan_cloud\",\"server_id\":null,\"pseudonymized\":false},\"message\":\"\",\"plan\":{\"title\":\"\",\"summary\":\"presentation_jardiniers_leaflet\",\"steps\":[]},\"questions\":[{\"id\":\"public\",\"header\":\"\",\"question\":\"Qui est le public visé par ton association de jardiniers ? De qui est-elle composée ?\",\"select\":\"single\",\"required\":true,\"options\":[{\"value\":\"1\",\"label\":\"Paysagistes et jardiniers amateurs\",\"description\":\"\",\"recommended\":true},{\"value\":\"2\",\"label\":\"Public général des réseaux sociaux\",\"description\":\"\",\"recommended\":false},{\"value\":\"3\",\"label\":\"Membres de l'association (instructions internes)\",\"description\":\"\",\"recommended\":false},{\"value\":\"4\",\"label\":\"Autre public à préciser\",\"description\":\"\",\"recommended\":false}],\"allow_other\":true,\"text\":null,\"min_items\":null,\"max_items\":null},{\"id\":\"presentation\",\"header\":\"\",\"question\":\"Dans quel style souhaites-tu que ce message soit présenté ? Souhaites-tu une annonce simple ou une mise en scène autour de l'image ?\",\"select\":\"single\",\"required\":true,\"options\":[{\"value\":\"1\",\"label\":\"Présentation des activités et de l'association de manière br\",\"description\":\"\",\"recommended\":true},{\"value\":\"2\",\"label\":\"Une mise en scène de l'image de potager (exemple : famille,\",\"description\":\"\",\"recommended\":false},{\"value\":\"3\",\"label\":\"Une ambiance visuelle exemple : campagne, terreau, saison\",\"description\":\"\",\"recommended\":false}],\"allow_other\":true,\"text\":null,\"min_items\":null,\"max_items\":null}],\"warning\":null,\"round\":1},\"asked_at\":1796964079949,\"answer\":{\"outcome\":\"accept\",\"answers\":{\"public\":\"1\",\"presentation\":\"1\"},\"other\":{},\"note\":\"\"},\"outcome\":\"accept\",\"line\":\"Précisions de l'utilisateur : Qui est le public visé par ton association de jardiniers ? De qui est-elle composée ? — Paysagistes et jardiniers amateurs ; Dans quel style souhaites-tu que ce message soit présenté ? Souhaites-tu une annonce simple ou une mise en scène autour de l'image ? — Présentation des activités et de l'association de manière br.\",\"closed_at\":1796964081781},\"mode\":\"chat\",\"step\":null}]",
+     "intent": "chat",
+     "model": "orchestrateur/SAFO",
+     "sent_to_plan": null,
+     "content": "Voici une proposition visuelle pour l'illustration de votre bannière :\n*« Une bannière LinkedIn pour [Les Jardins de Léa], centrée sur une illustration lumineuse d’un potager généreux et coloré, entourée d’étiquettes élégantes avec le nom de l’association en évidence. Le style est chaleureux, végétal et légèrement vintage, pour évoquer l’artisanat et la nature. »*\n\n---\nJe vais créer l’image correspondante dans l’onglet **Illustrer** pour que vous puissiez l’utiliser directement.",
+     "id": "1796964076285-rflna0y",
+     "provider_id": "karayan_cloud",
+     "followups_json": null,
+     "prompt_tokens": 25426,
+     "session_id": "1796964076051-fvlbtnf",
+     "timestamp": 1796964076254,
+     "sources_json": null,
+     "layout_id": null
+    }
+   ]
+  }
+ ]
+}

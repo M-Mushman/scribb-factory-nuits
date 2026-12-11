@@ -1,0 +1,65 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Continue, ou édite la réponse Continue, ou édite la réponse »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « potager · association · Jardins »
+  [6] bouton « Garder la Une »
+  [7] bouton « Écouter »
+  [8] bouton « Voix »
+  [9] bouton « Mots » (ouvert)
+  [10] bouton « Référence » (ouvert)
+  [11] bouton « W fr.wikipedia.org Jardin potager Un jardin potager ou un potager est un jardin  »
+  [12] bouton « potager »
+  [13] bouton « association »
+  [14] bouton « Jardins »
+  [15] bouton « bannière »
+  [16] bouton « LinkedIn »
+  [17] bouton « page »
+  [18] bouton « jardiniers »
+  [19] bouton « partagés »
+  [20] bouton « Au contexte »
+  [21] bouton « Approfondir en Documenter »
+FIL (fin) : « ardinage solidaire et aux potagers partagés. (Dans l'onglet Illustrer, vous pourrez affiner l'image ou sa description selon vos besoins.) Précisions · répondues »
+  [22] lien « 🖼 Potager verdoyant avec légumes variés (via.placeholder.com) »
+  [23] bouton « Précisions · répondues »
+  [24] bouton « Éditer »
+  [25] bouton « Annoter »
+  [26] bouton « Copier la réponse (Markdown) »
+  [27] bouton « Écouter »
+ONGLETS
+  [28] onglet « Paramètres »
+  [29] onglet « Ma bibliothèque »
+  [30] onglet « La Une » (ouvert)
+  [31] onglet « Contexte projet »
+  [32] onglet « Notes »
+  [33] onglet « Plan »
+  [34] onglet « Carte »
+  [35] onglet « Documenter »
+  [36] onglet « Sommaire »
+  [37] onglet « Produire »
+  [38] onglet « Illustrer »
+BANDEAU
+  [39] bouton « Crédits : 2 236 / 5 500 »
+  [40] bouton « Je veux une bannière pour la page Linked… »
+  [41] case « Mode clair ou sombre » (ouvert)
+  [42] bouton « Menu utilisateur — compte connecté »
+  [43] bouton « Aide du mode La Une »
+PIED : « SAFO Choisir le modèle — Hébergé en Suisse | CH | Crédits 2 236 −2 Solde de crédits du compte, relu après chaque réponse Pack suisse : modèles hébergés en Suiss »
+  [44] bouton « SAFO »
+  [45] bouton « CH »
+  [46] bouton « Crédits 2 236 −2 »
+  [47] bouton « Web » (ouvert)
+  [48] bouton « 29 052 jetons »
+  [49] case « Modèle local ou API » (ouvert)
+  [50] case « Pseudonymisation »
+AUTRE
+  [51] bouton « Afficher le menu »
+  [52] bouton « Fils et projets »
+  [53] bouton « Outils »

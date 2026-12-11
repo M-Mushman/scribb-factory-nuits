@@ -1,0 +1,69 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « /rapport, dans les outils, en fait un document /rapport, dans les outils, en fait un document »
+ERREUR : aucune
+FICHE « Précisions »
+  question « C'est un plan. On va le voir dans l'atelier de Plan ? »
+  [1] choix « Go (recommandé) » (choisi)
+  [2] choix « On continue à discuter »
+  [3] bouton « Envoyer » (recommandé)
+SAISIE
+  [4] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [5] bouton « Plus d'actions »
+  [6] bouton « Écouter » (désactivé)
+  [7] bouton « Dicter »
+PAGE
+  [8] bouton « bonheur · heureux · partie »
+  [9] bouton « Garder la Une »
+  [10] bouton « Écouter » (désactivé)
+  [11] bouton « Mots » (ouvert)
+  [12] bouton « bonheur »
+  [13] bouton « heureux »
+  [14] bouton « partie »
+  [15] bouton « conditions »
+  [16] bouton « apprentissage »
+  [17] bouton « dissertation »
+  [18] bouton « limites »
+  [19] bouton « plan »
+  [20] bouton « pratique »
+  [21] bouton « apprentissage du bonheur »
+  [22] bouton « détaillé »
+  [23] bouton « trois »
+  [24] bouton « bien-être »
+  [25] bouton « certaine »
+FIL (fin) : « sions C'est un plan. On va le voir dans l'atelier de Plan ? C'est un plan. On va le voir dans l'atelier de Plan ? Go (recommandé) On continue à discuter Envoyer »
+  [26] bouton « Lire la réponse »
+  [27] bouton « Éditer »
+  [28] bouton « Annoter »
+  [29] bouton « Faire de cette réponse un plan »
+  [30] bouton « Copier la réponse (Markdown) »
+ONGLETS
+  [31] onglet « Paramètres »
+  [32] onglet « Ma bibliothèque »
+  [33] onglet « La Une » (ouvert)
+  [34] onglet « Contexte projet »
+  [35] onglet « Notes » (désactivé)
+  [36] onglet « Plan » (désactivé)
+  [37] onglet « Carte »
+  [38] onglet « Documenter »
+  [39] onglet « Sommaire »
+  [40] onglet « Produire » (désactivé)
+  [41] onglet « Illustrer » (désactivé)
+BANDEAU
+  [42] bouton « Une conversation qui cherche, cite ses sources et garde le fil de votre projet. »
+  [43] bouton « Fais-moi un plan détaillé en trois parti… »
+  [44] case « Mode clair ou sombre » (ouvert)
+  [45] bouton « Menu utilisateur »
+  [46] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 6 437 jetons Jetons de cette conversation : entrée, sortie — C »
+  [47] bouton « Azoth · MAESTRO_A »
+  [48] bouton « Inconnu »
+  [49] bouton « Web » (ouvert)
+  [50] bouton « 6 437 jetons »
+  [51] case « Modèle local ou API » (ouvert)
+  [52] case « Pseudonymisation »
+AUTRE
+  [53] bouton « Afficher le menu »
+  [54] bouton « Fils et projets »
+  [55] bouton « Outils »

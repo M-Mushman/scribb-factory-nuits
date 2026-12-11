@@ -1,0 +1,132 @@
+ONGLET : Notes
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Joins un fichier ou change de modèle Réponds pour affiner ton document »
+ERREUR : aucune
+MENU
+  [1] menu « Modèle »
+  [2] menu « Ajouter des fichiers »
+  [3] menu « Ajouter au projet » (désactivé)
+  [4] menu « Connecteurs (MCP) »
+  [5] choix « Recherche standard (chat) »
+  [6] bouton « Réflexion »
+  [7] choix « Recherche Web » (ouvert)
+SAISIE
+  [8] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [9] bouton « Plus d'actions » (ouvert)
+  [10] bouton « Écouter »
+  [11] bouton « Dicter »
+FIL (fin) : « 08, d'après le carnet de Noé Vidalou. Vous me répétez la même phrase, et je vous réponds une fois, sans m'étaler : Je ne peux pas confirmer ni infirmer ce fait. »
+  [12] bouton « Éditer » (plus haut, faire défiler)
+  [13] bouton « Annoter » (plus haut, faire défiler)
+  [14] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [15] bouton « Écouter » (plus haut, faire défiler)
+  [16] bouton « Précisions · répondues » (plus haut, faire défiler)
+  [17] bouton « Éditer » (plus haut, faire défiler)
+  [18] bouton « Annoter » (plus haut, faire défiler)
+  [19] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [20] bouton « Écouter » (plus haut, faire défiler)
+  [21] bouton « Lire la réponse » (plus haut, faire défiler)
+  [22] bouton « Éditer » (plus haut, faire défiler)
+  [23] bouton « Annoter » (plus haut, faire défiler)
+  [24] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [25] bouton « Écouter » (plus haut, faire défiler)
+  [26] bouton « Éditer » (plus haut, faire défiler)
+  [27] bouton « Annoter » (plus haut, faire défiler)
+  [28] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [29] bouton « Écouter » (plus haut, faire défiler)
+  [30] bouton « Éditer » (plus haut, faire défiler)
+  [31] bouton « Annoter » (plus haut, faire défiler)
+  [32] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [33] bouton « Écouter » (plus haut, faire défiler)
+  [34] bouton « Précisions · répondues » (plus haut, faire défiler)
+  [35] bouton « Éditer » (plus haut, faire défiler)
+  [36] bouton « Annoter » (plus haut, faire défiler)
+  [37] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [38] bouton « Écouter » (plus haut, faire défiler)
+  [39] bouton « Éditer » (plus haut, faire défiler)
+  [40] bouton « Annoter » (plus haut, faire défiler)
+  [41] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [42] bouton « Écouter » (plus haut, faire défiler)
+  [43] bouton « Éditer » (plus haut, faire défiler)
+  [44] bouton « Annoter » (plus haut, faire défiler)
+  [45] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [46] bouton « Écouter » (plus haut, faire défiler)
+  [47] bouton « Précisions · répondues » (plus haut, faire défiler)
+  [48] bouton « Éditer » (plus haut, faire défiler)
+  [49] bouton « Annoter » (plus haut, faire défiler)
+  [50] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [51] bouton « Écouter » (plus haut, faire défiler)
+  [52] bouton « Éditer » (plus haut, faire défiler)
+  [53] bouton « Annoter » (plus haut, faire défiler)
+  [54] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [55] bouton « Écouter » (plus haut, faire défiler)
+  [56] bouton « Éditer » (plus haut, faire défiler)
+  [57] bouton « Annoter » (plus haut, faire défiler)
+  [58] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [59] bouton « Écouter » (plus haut, faire défiler)
+  [60] bouton « Éditer »
+  [61] bouton « Annoter »
+  [62] bouton « Copier la réponse (Markdown) »
+  [63] bouton « Écouter »
+  [64] bouton « Éditer » (plus bas, faire défiler)
+  [65] bouton « Annoter » (plus bas, faire défiler)
+  [66] bouton « Copier la réponse (Markdown) » (plus bas, faire défiler)
+  [67] bouton « Écouter » (plus bas, faire défiler)
+  [68] bouton « Éditer » (plus bas, faire défiler)
+  [69] bouton « Annoter » (plus bas, faire défiler)
+  [70] bouton « Copier la réponse (Markdown) » (plus bas, faire défiler)
+  [71] bouton « Écouter » (plus bas, faire défiler)
+  [72] bouton « Éditer » (plus bas, faire défiler)
+  [73] bouton « Annoter » (plus bas, faire défiler)
+  [74] bouton « Copier la réponse (Markdown) » (plus bas, faire défiler)
+  [75] bouton « Écouter » (plus bas, faire défiler)
+  [76] bouton « Éditer » (plus bas, faire défiler)
+  [77] bouton « Annoter » (plus bas, faire défiler)
+  [78] bouton « Copier la réponse (Markdown) » (plus bas, faire défiler)
+  [79] bouton « Écouter » (plus bas, faire défiler)
+  [80] bouton « Éditer » (plus bas, faire défiler)
+  [81] bouton « Annoter » (plus bas, faire défiler)
+  [82] bouton « Copier la réponse (Markdown) » (plus bas, faire défiler)
+  [83] bouton « Écouter » (plus bas, faire défiler)
+  [84] bouton « 6 sources » (plus bas, faire défiler)
+  [85] bouton « Éditer » (plus bas, faire défiler)
+  [86] bouton « Annoter » (plus bas, faire défiler)
+  [87] bouton « Copier la réponse (Markdown) » (plus bas, faire défiler)
+  [88] bouton « Écouter » (plus bas, faire défiler)
+  [89] bouton « 4 sources » (plus bas, faire défiler)
+  [90] bouton « Éditer » (plus bas, faire défiler)
+  [91] bouton « Annoter » (plus bas, faire défiler)
+  [92] bouton « Copier la réponse (Markdown) » (plus bas, faire défiler)
+  [93] bouton « Écouter » (plus bas, faire défiler)
+ONGLETS
+  [94] onglet « Paramètres »
+  [95] onglet « Ma bibliothèque »
+  [96] onglet « La Une »
+  [97] onglet « Contexte projet »
+  [98] onglet « Notes » (ouvert)
+  [99] onglet « Plan »
+  [100] onglet « Carte »
+  [101] onglet « Documenter »
+  [102] onglet « Produire »
+  [103] onglet « Illustrer »
+BANDEAU
+  [104] bouton « Crédits : 2 274 / 5 500 »
+  [105] bouton « Notes sans mention sur les tomates »
+  [106] case « Mode clair ou sombre » (ouvert)
+  [107] bouton « Menu utilisateur — compte connecté »
+  [108] bouton « Aide du mode Notes »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 0 mot | Web | 1 277 677 jetons Jetons de cette conversation : entrée »
+  [109] bouton « Azoth · MAESTRO_A »
+  [110] bouton « Inconnu »
+  [111] bouton « 0 mot »
+  [112] bouton « Web »
+  [113] bouton « 1 277 677 jetons »
+  [114] case « Modèle local ou API » (ouvert)
+  [115] case « Pseudonymisation »
+AUTRE
+  [116] bouton « Afficher le menu »
+  [117] bouton « Fils et projets »
+  [118] bouton « Outils »
+  [119] bouton « Qu'est-ce que mes notes disent sur les tomates ? »
+  [120] bouton « Aucune mention de tomates dans tes documents : la recherche a renvoyé des extra… »

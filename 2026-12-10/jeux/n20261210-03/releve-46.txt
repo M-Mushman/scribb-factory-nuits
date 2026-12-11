@@ -1,0 +1,65 @@
+ONGLET : Produire
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Je suis SAFO, ta scribe. Que veux-tu faire ? Je suis SAFO, ta scribe. Que veux-tu faire ? »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Dicter »
+PAGE
+  [4] bouton « Maximiser : mode concentration »
+  [5] bouton « Rapport A4 »
+  [6] bouton « Article »
+  [7] bouton « Lettre »
+  [8] bouton « Fiche »
+  [9] bouton « Flyer A5 »
+  [10] bouton « Faire-part »
+  [11] bouton « Affiche A3 »
+  [12] bouton « Imprimé carré »
+  [13] bouton « Rapport Lettre US »
+  [14] bouton « Carte pliée » (plus bas, faire défiler)
+  [15] bouton « Carte postale » (plus bas, faire défiler)
+  [16] bouton « Diapositives 16:9 » (plus bas, faire défiler)
+  [17] bouton « Diapositives 4:3 » (plus bas, faire défiler)
+  [18] bouton « Diapositives A4 » (plus bas, faire défiler)
+  [19] bouton « Diapositives Lettre US » (plus bas, faire défiler)
+  [20] bouton « Bannière X ou Bluesky » (plus bas, faire défiler)
+  [21] bouton « Bannière LinkedIn » (plus bas, faire défiler)
+  [22] bouton « Vignette YouTube » (plus bas, faire défiler)
+  [23] bouton « Carrousel carré » (plus bas, faire défiler)
+  [24] bouton « Post carré » (plus bas, faire défiler)
+  [25] bouton « Carrousel LinkedIn » (plus bas, faire défiler)
+  [26] bouton « Carrousel Instagram » (plus bas, faire défiler)
+  [27] bouton « Post portrait 4:5 » (plus bas, faire défiler)
+  [28] bouton « Story » (plus bas, faire défiler)
+  [29] bouton « Page web » (plus bas, faire défiler)
+  [30] bouton « Lettre d'information » (plus bas, faire défiler)
+FIL (fin) : « Tu travailles tard, Léa. Je suis là. »
+ONGLETS
+  [31] onglet « Paramètres »
+  [32] onglet « Ma bibliothèque »
+  [33] onglet « La Une »
+  [34] onglet « Contexte projet »
+  [35] onglet « Notes »
+  [36] onglet « Plan »
+  [37] onglet « Carte »
+  [38] onglet « Documenter »
+  [39] onglet « Format »
+  [40] onglet « Produire » (ouvert)
+  [41] onglet « Illustrer »
+BANDEAU
+  [42] bouton « Crédits : 2 274 / 5 500 »
+  [43] bouton « FICHE DE RÉVISION RÉVOLUTION FRANÇAISE »
+  [44] case « Mode clair ou sombre »
+  [45] bouton « Menu utilisateur — compte connecté »
+  [46] bouton « Aide du mode Produire »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu Local API Privé Public »
+  [47] bouton « Azoth · MAESTRO_A »
+  [48] bouton « Inconnu »
+  [49] case « Modèle local ou API » (ouvert)
+  [50] case « Pseudonymisation »
+AUTRE
+  [51] bouton « Afficher le menu »
+  [52] bouton « Fils et projets »
+  [53] bouton « Outils »

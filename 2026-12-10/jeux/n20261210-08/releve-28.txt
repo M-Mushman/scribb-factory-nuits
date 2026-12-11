@@ -1,0 +1,99 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Continue, ou édite la réponse Continue, ou édite la réponse »
+ERREUR : aucune
+FICHE « Précisions »
+  question « J'ai un texte. Je le mets dans tes Notes ? »
+  [1] choix « Go (recommandé) » (choisi) (plus bas, faire défiler)
+  [2] choix « On continue à discuter » (plus bas, faire défiler)
+  [3] bouton « Envoyer » (recommandé) (plus bas, faire défiler)
+SAISIE
+  [4] bouton « Retirer l'image »
+  [5] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [6] bouton « Plus d'actions »
+  [7] bouton « Écouter » (désactivé)
+  [8] bouton « Dicter »
+PAGE
+  [9] bouton « Retranscription recette pain d'épices » (plus haut, faire défiler)
+  [10] bouton « Garder la Une » (plus haut, faire défiler)
+  [11] bouton « Écouter » (désactivé) (plus haut, faire défiler)
+  [12] bouton « Questions ouvertes » (ouvert) (plus haut, faire défiler)
+  [13] bouton « Référence » (ouvert) (plus haut, faire défiler)
+  [14] bouton « Que faire si la reconnaissance de texte échoue ? » (plus haut, faire défiler)
+  [15] bouton « W fr.wikipedia.org Colombo (recette) Le colombo est d'une part un mélange d'épic »
+  [16] bouton « Comment formater la recette en note ? »
+  [17] bouton « Retranscription recette pain d'épices »
+  [18] bouton « Référence »
+  [19] bouton « Questions ouvertes »
+  [20] bouton « Mots »
+  [21] bouton « Positions »
+  [22] bouton « Sujets annexes » (ouvert)
+  [23] bouton « Le manuscrit contient-il des notes ou variantes ? »
+  [24] bouton « Mots » (ouvert)
+  [25] bouton « étapes »
+  [26] bouton « ingrédients »
+  [27] bouton « recette »
+  [28] bouton « pain »
+  [29] bouton « manuscrit »
+  [30] bouton « épices »
+  [31] bouton « restant fidèle »
+  [32] bouton « abord »
+  [33] bouton « demande »
+  [34] bouton « grand-mère »
+  [35] bouton « liste »
+  [36] bouton « ordre »
+  [37] bouton « recettJe »
+  [38] bouton « Au contexte »
+  [39] bouton « Approfondir en Documenter »
+  [40] bouton « retranscrives »
+  [41] bouton « Positions » (ouvert)
+  [42] bouton « Sujets annexes » (ouvert)
+  [43] bouton « jointure directe »
+  [44] bouton « transcription manuscrite »
+  [45] bouton « dépôt dans le brain »
+  [46] bouton « archive familiale »
+  [47] bouton « notes de cuisine »
+  [48] bouton « traitement par l'onglet Illustrer »
+  [49] bouton « pseudonymisation des recettes »
+FIL (fin) : «  Lire la réponse Précisions J'ai un texte. Je le mets dans tes Notes ? J'ai un texte. Je le mets dans tes Notes ? Go (recommandé) On continue à discuter Envoyer »
+  [50] bouton « Éditer »
+  [51] bouton « Annoter »
+  [52] bouton « Copier la réponse (Markdown) »
+  [53] bouton « Lire la réponse » (plus bas, faire défiler)
+  [54] bouton « Éditer » (plus bas, faire défiler)
+  [55] bouton « Annoter » (plus bas, faire défiler)
+  [56] bouton « Copier la réponse (Markdown) » (plus bas, faire défiler)
+ONGLETS
+  [57] onglet « Paramètres »
+  [58] onglet « Ma bibliothèque »
+  [59] onglet « La Une » (ouvert)
+  [60] onglet « Contexte projet »
+  [61] onglet « Notes » (désactivé)
+  [62] onglet « Plan » (désactivé)
+  [63] onglet « Carte »
+  [64] onglet « Documenter »
+  [65] onglet « Sommaire »
+  [66] onglet « Produire » (désactivé)
+  [67] onglet « Illustrer » (désactivé)
+BANDEAU
+  [68] bouton « UPGRADE SCRIBB »
+  [69] bouton « Retranscription recette pain d'épices »
+  [70] case « Mode clair ou sombre »
+  [71] bouton « Menu utilisateur »
+  [72] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 25 375 jetons Jetons de cette conversation : entrée, sortie —  »
+  [73] bouton « Azoth · MAESTRO_A »
+  [74] bouton « Inconnu »
+  [75] bouton « Web » (ouvert)
+  [76] bouton « 25 375 jetons »
+  [77] case « Modèle local ou API » (ouvert)
+  [78] case « Pseudonymisation »
+AUTRE
+  [79] bouton « Afficher le menu »
+  [80] bouton « Fils et projets »
+  [81] bouton « Outils »
+  [82] bouton « J'ai une photo de la recettJe te demande de retranscrire la photo de la recette… »
+  [83] bouton « Je ne vois aucune photo jointe à ce message : il n'y a aucun fichier, aucune im… » (ouvert)
+  [84] bouton « Peux-tu lire la photo du manuscrit du pain d'épices et me rédiger une note prop… »
+  [85] bouton « Je n'ai pas d'image dans ce fil : rien n'est joint au message, je ne peux donc … »

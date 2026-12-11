@@ -1,0 +1,46 @@
+{
+ "journal": "/home/lea/factory-scripts/factory/nuits/2026-12-10/jeux/n20261210-03/journal.jsonl",
+ "pas": [
+  {
+   "n": 1,
+   "action": "ecrire",
+   "label": "Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne)",
+   "empreinte": "e230be825823075bf4b323c66684b74cb2f15d9c",
+   "signaux": []
+  },
+  {
+   "n": 2,
+   "action": "cliquer",
+   "label": "Envoyer",
+   "empreinte": "e230be825823075bf4b323c66684b74cb2f15d9c",
+   "signaux": []
+  },
+  {
+   "n": 3,
+   "action": "cliquer",
+   "label": "Passer",
+   "empreinte": "12ba7802721299b051164c81ccb119a250493bb7",
+   "signaux": []
+  }
+ ],
+ "signaux": [
+  {
+   "detecteur": "rejeu_diverge",
+   "gravite": "mineur",
+   "detail": "« FICHE DE RÉVISION RÉVOLUTION FRANÇAISE » introuvable",
+   "pas": 4
+  }
+ ],
+ "empreinte_finale": "12ba7802721299b051164c81ccb119a250493bb7",
+ "diverge": {
+  "pas": 4,
+  "cible": {
+   "role": "bouton",
+   "label": "FICHE DE RÉVISION RÉVOLUTION FRANÇAISE",
+   "zone": "bandeau",
+   "testid": "project-name",
+   "chemin": "[data-testid='project-name']"
+  }
+ },
+ "forme_finale": "da6a56aac73661a10f169258e63d6ab35309fc1f"
+}

@@ -1,0 +1,79 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Corrige le texte ; SAFO te proposera Produire Corrige le texte ; SAFO te proposera Produire »
+ERREUR : aucune
+PAGE
+  [1] bouton « 3 Rédaction » (ouvert)
+  [2] bouton « Maximiser : mode concentration »
+  [3] bouton « Annuler la frappe »
+  [4] bouton « Rétablir la frappe »
+  [5] bouton « Tableau »
+  [6] bouton « Séparateur »
+  [7] bouton « Saut de page »
+  [8] bouton « Diagramme »
+  [9] bouton « Bloc »
+  [10] bouton « Figure »
+  [11] champ « Texte de la partie 1 » (« Conseil 1 — Vérifier la météo et choisir… »)
+  [12] bouton « Version précédente »
+  [13] champ « Texte de la partie 2 » (« Étape 1 — Préparer la marche Vérifier la… ») (plus bas, faire défiler)
+  [14] bouton « Version précédente » (plus bas, faire défiler)
+  [15] champ « Texte de la partie 3 » (« Étape 2 — Gagner de l’altitude Avancer e… ») (plus bas, faire défiler)
+  [16] bouton « Version précédente » (plus bas, faire défiler)
+  [17] champ « Texte de la partie 4 » (« Étape 3 — Traverser le point le plus exp… ») (plus bas, faire défiler)
+  [18] bouton « Version précédente » (plus bas, faire défiler)
+  [19] champ « Texte de la partie 5 » (« Étape 4 — Remonter et refermer le circui… ») (plus bas, faire défiler)
+  [20] bouton « Version précédente » (plus bas, faire défiler)
+  [21] champ « Texte de la partie 6 » (« Conseil 1 — Vérifier la météo et choisir… ») (plus bas, faire défiler)
+  [22] bouton « Réponse appliquée au bloc. La version d'avant se restaure ici. » (plus bas, faire défiler)
+  [23] bouton « Version précédente » (plus bas, faire défiler)
+  [24] champ « Texte de la partie 7 » (« Prévoir des couches supplémentairesLe ve… ») (plus bas, faire défiler)
+ONGLETS
+  [25] onglet « Paramètres »
+  [26] onglet « Ma bibliothèque »
+  [27] onglet « La Une »
+  [28] onglet « Contexte projet »
+  [29] onglet « Notes »
+  [30] onglet « Plan » (ouvert)
+  [31] onglet « Carte »
+  [32] onglet « Documenter »
+  [33] onglet « Sommaire »
+  [34] onglet « Produire »
+  [35] onglet « Illustrer »
+BANDEAU
+  [36] bouton « Crédits : 2 274 / 5 500 »
+  [37] bouton « Guide randonnée débutants montagne »
+  [38] case « Mode clair ou sombre » (ouvert)
+  [39] bouton « Menu utilisateur — compte connecté »
+  [40] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 903 mots | 551 930 jetons Jetons de cette conversation : entrée, sor »
+  [41] bouton « Azoth · MAESTRO_A »
+  [42] bouton « Inconnu »
+  [43] bouton « 903 mots »
+  [44] bouton « 551 930 jetons »
+  [45] case « Modèle local ou API » (ouvert)
+  [46] case « Pseudonymisation »
+AUTRE
+  [47] bouton « Afficher le menu »
+  [48] bouton « Fils et projets »
+  [49] bouton « Outils »
+  [50] bouton « Fermer »
+  [51] bouton « Appliquer au bloc « Partie 1 » »
+  [52] bouton « Appliquer au bloc « Étape 1 — Préparer la marche » »
+  [53] bouton « Appliquer au bloc « Étape 2 — Gagner de l’altitude » »
+  [54] bouton « Appliquer au bloc « Étape 3 — Traverser le point le plus exposé » »
+  [55] bouton « Appliquer au bloc « Étape 4 — Remonter et refermer le circuit » »
+  [56] bouton « Appliquer au bloc « Partie 6 » »
+  [57] bouton « Appliquer au bloc « Partie 7 » »
+  [58] bouton « Rétablir la version d'avant »
+  [59] bouton « Effacer »
+  [60] bouton « Écrit dans le document : Partie 1, Partie 2, Partie 3, Partie 4 »
+  [61] bouton « Rétablir la version d'avant »
+  [62] champ « Demander au modèle » (vide)
+  [63] bouton « Plus d'actions »
+  [64] bouton « Écouter »
+  [65] bouton « Envoyer » (désactivé)
+  [66] bouton « Écrit dans le document : Partie 1, Partie 2, Partie 3, Partie 4 » (plus bas, faire défiler)
+  [67] bouton « Rétablir la version d'avant » (plus bas, faire défiler)
+  [68] bouton « Écrit dans le document : Partie 1, Partie 2, Partie 3, Partie 4, Partie 5 » (plus bas, faire défiler)
+  [69] bouton « Rétablir la version d'avant » (plus bas, faire défiler)

@@ -1,0 +1,44 @@
+{
+ "id": "n20261210-15",
+ "graine": 603974067,
+ "intention": "loisirs-carnet-importe",
+ "texte": "J'ai un carnet de jardin en notes, que j'importe. Je veux retrouver ce que j'y ai écrit sur le verger et en faire un résumé dans une nouvelle note.",
+ "persona": "methodique",
+ "matiere": "input:coffre",
+ "profil": "coffre",
+ "reglages": [
+  "setting:theme=dark",
+  "setting:pseudo=on",
+  "setting:web=off"
+ ],
+ "detours": [
+  "revenir-onglet"
+ ],
+ "detour_pas": [
+  40
+ ],
+ "couverture": [
+  "tool:insert",
+  "tool:stow"
+ ],
+ "jalons": [
+  {
+   "reponse": {
+    "mots_min": 60
+   }
+  },
+  {
+   "note": {
+    "mots_min": 60
+   }
+  }
+ ],
+ "publics": [
+  "obsidian"
+ ],
+ "budgets": {
+  "gestes": 80,
+  "minutes": 15,
+  "credits": 40
+ }
+}

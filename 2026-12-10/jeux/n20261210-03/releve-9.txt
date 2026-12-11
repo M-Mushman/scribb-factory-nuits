@@ -1,0 +1,76 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ton plan est prêt Réponds pour affiner ton document »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Texte » (ouvert)
+  [7] bouton « Map »
+  [8] bouton « Nodes »
+  [9] bouton « Ajouter »
+  [10] bouton « Écouter »
+  [11] bouton « Voix »
+  [12] bouton « Aa à empattements » (ouvert)
+  [13] bouton « Aa sans empattements »
+  [14] champ « Titre du plan » (« Fiche de révision. La Révolution françai… »)
+  [15] champ « Titre de la partie 1 » (« Dates clés »)
+  [16] bouton « Avancer la partie » (désactivé)
+  [17] bouton « Reculer la partie »
+  [18] bouton « Retirer la partie »
+  [19] champ « Résumé de la partie 1 » (« - 1789 : assemblée des États généraux, p… »)
+  [20] champ « Titre de la partie 2 » (« Trois notions à retenir »)
+  [21] bouton « Avancer la partie »
+  [22] bouton « Reculer la partie » (désactivé)
+  [23] bouton « Retirer la partie »
+  [24] champ « Résumé de la partie 2 » (« 1. La souveraineté change de titulaire. … ») (plus bas, faire défiler)
+FIL (fin) : « en lisible. Je t'envoie vers l'onglet Produire, où le bouton d'export PDF prendra le relais et posera la fiche exactement sur une page. Précisions · répondues 1 »
+  [25] bouton « Lire la réponse »
+  [26] bouton « Éditer »
+  [27] bouton « Annoter »
+  [28] bouton « Copier la réponse (Markdown) »
+  [29] bouton « Écouter »
+  [30] bouton « Précisions · répondues »
+  [31] bouton « Éditer »
+  [32] bouton « Annoter »
+  [33] bouton « Copier la réponse (Markdown) »
+  [34] bouton « Écouter »
+  [35] bouton « 1 source »
+ONGLETS
+  [36] onglet « Paramètres »
+  [37] onglet « Ma bibliothèque »
+  [38] onglet « La Une »
+  [39] onglet « Contexte projet »
+  [40] onglet « Notes »
+  [41] onglet « Plan » (ouvert)
+  [42] onglet « Carte »
+  [43] onglet « Documenter »
+  [44] onglet « Sommaire »
+  [45] onglet « Produire »
+  [46] onglet « Illustrer »
+BANDEAU
+  [47] bouton « Crédits : 2 274 / 5 500 »
+  [48] bouton « FICHE DE RÉVISION RÉVOLUTION FRANÇAISE »
+  [49] case « Mode clair ou sombre »
+  [50] bouton « Menu utilisateur — compte connecté »
+  [51] bouton « Aide du mode Plan »
+  [52] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 77 028 jetons Jetons de cette conversation : entrée, sortie — Conver »
+  [53] bouton « Azoth · MAESTRO_A »
+  [54] bouton « Inconnu »
+  [55] bouton « 77 028 jetons »
+  [56] case « Modèle local ou API » (ouvert)
+  [57] case « Pseudonymisation »
+AUTRE
+  [58] bouton « Afficher le menu »
+  [59] bouton « Fils et projets »
+  [60] bouton « Outils »
+  [61] bouton « Fais-moi une fiche de révision d'une page sur la Révolution française, avec les… »
+  [62] bouton « # Fiche de révision. La Révolution française ## Dates clés - 1789 : assemblée d… »
+  [63] bouton « Pour finir, exporte cette fiche en PDF, une seule page, je dois pouvoir y lire … »
+  [64] bouton « C'est noté : A4 portrait, une seule page, 1789 bien lisible. Je t'envoie vers l… » (ouvert)

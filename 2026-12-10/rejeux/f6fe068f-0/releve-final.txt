@@ -1,0 +1,67 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta réponse est prête Ta demande va mieux dans un autre onglet »
+ERREUR : aucune
+FICHE « Précisions »
+  question « On passe dans Illustrer. On y va ? »
+  [1] choix « Go (recommandé) » (choisi)
+  [2] choix « Rester dans La Une »
+  [3] bouton « Envoyer » (recommandé)
+SAISIE
+  [4] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [5] bouton « Plus d'actions »
+  [6] bouton « Écouter »
+  [7] bouton « Dicter »
+PAGE
+  [8] bouton « association · bannière · Jardins »
+  [9] bouton « Garder la Une »
+  [10] bouton « Écouter »
+  [11] bouton « Voix »
+  [12] bouton « Mots » (ouvert)
+  [13] bouton « Référence » (ouvert)
+  [14] bouton « W fr.wikipedia.org Le Jardin des délices Le Jardin des délices est une peinture  »
+  [15] bouton « association »
+  [16] bouton « bannière »
+  [17] bouton « Jardins »
+  [18] bouton « LinkedIn »
+  [19] bouton « page »
+  [20] bouton « jardiniers »
+  [21] bouton « Au contexte »
+  [22] bouton « Approfondir en Documenter »
+FIL (fin) : « ***. Courant. Précisions · répondues Précisions On passe dans Illustrer. On y va ? On passe dans Illustrer. On y va ? Go (recommandé) Rester dans La Une Envoyer »
+  [23] bouton « Précisions · répondues »
+  [24] bouton « Éditer »
+  [25] bouton « Annoter »
+  [26] bouton « Copier la réponse (Markdown) »
+  [27] bouton « Écouter »
+ONGLETS
+  [28] onglet « Paramètres »
+  [29] onglet « Ma bibliothèque »
+  [30] onglet « La Une » (ouvert)
+  [31] onglet « Contexte projet »
+  [32] onglet « Notes »
+  [33] onglet « Plan »
+  [34] onglet « Carte »
+  [35] onglet « Documenter »
+  [36] onglet « Sommaire »
+  [37] onglet « Produire »
+  [38] onglet « Illustrer »
+BANDEAU
+  [39] bouton « Crédits : 2 244 / 5 500 »
+  [40] bouton « Je veux une bannière pour la page Linked… »
+  [41] case « Mode clair ou sombre » (ouvert)
+  [42] bouton « Menu utilisateur — compte connecté »
+  [43] bouton « Aide du mode La Une »
+PIED : « SAFO Choisir le modèle — Hébergé en Suisse | CH | Crédits 2 244 −2 Solde de crédits du compte, relu après chaque réponse Pack suisse : modèles hébergés en Suiss »
+  [44] bouton « SAFO »
+  [45] bouton « CH »
+  [46] bouton « Crédits 2 244 −2 »
+  [47] bouton « Web » (ouvert)
+  [48] bouton « 55 061 jetons »
+  [49] case « Modèle local ou API » (ouvert)
+  [50] case « Pseudonymisation »
+AUTRE
+  [51] bouton « Afficher le menu »
+  [52] bouton « Fils et projets »
+  [53] bouton « Outils »

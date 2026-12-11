@@ -1,0 +1,73 @@
+ONGLET : Documenter
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta réponse est prête Ta demande va mieux dans un autre onglet »
+ERREUR : aucune
+FICHE « Précisions »
+  question « On passe dans Plan. On y va ? »
+  [1] choix « Go (recommandé) » (choisi)
+  [2] choix « Rester dans Documenter »
+  [3] bouton « Envoyer » (recommandé)
+SAISIE
+  [4] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [5] bouton « Plus d'actions »
+  [6] bouton « Écouter »
+  [7] bouton « Dicter »
+PAGE
+  [8] bouton « Maximiser : mode concentration »
+  [9] bouton « Merci » (ouvert)
+  [10] bouton « Brief »
+  [11] bouton « Synthèse »
+  [12] bouton « Écouter »
+  [13] bouton « Voix »
+  [14] bouton « Aa à empattements » (ouvert)
+  [15] bouton « Aa sans empattements »
+  [16] bouton « Objectif »
+  [17] champ « Objectif » (« Merci. Pour ma note de synthèse sur le t… »)
+  [18] bouton « Contraintes »
+  [19] champ « Contraintes » (vide)
+  [20] bouton « Hypothèses »
+  [21] champ « Hypothèses » (vide)
+  [22] bouton « Période : Toute période · Sites : tout le web »
+FIL (fin) : «  « Go » pour être posé dans l'onglet Plan. Précisions On passe dans Plan. On y va ? On passe dans Plan. On y va ? Go (recommandé) Rester dans Documenter Envoyer »
+  [23] bouton « Éditer » (plus haut, faire défiler)
+  [24] bouton « Annoter » (plus haut, faire défiler)
+  [25] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [26] bouton « Écouter » (plus haut, faire défiler)
+  [27] bouton « Éditer »
+  [28] bouton « Annoter »
+  [29] bouton « Copier la réponse (Markdown) »
+  [30] bouton « Écouter »
+ONGLETS
+  [31] onglet « Paramètres »
+  [32] onglet « Ma bibliothèque »
+  [33] onglet « La Une »
+  [34] onglet « Contexte projet »
+  [35] onglet « Notes »
+  [36] onglet « Plan »
+  [37] onglet « Carte »
+  [38] onglet « Documenter » (ouvert)
+  [39] onglet « Sommaire »
+  [40] onglet « Produire »
+  [41] onglet « Illustrer »
+BANDEAU
+  [42] bouton « Crédits : 2 246 / 5 500 »
+  [43] bouton « Plan synthèse télétravail petites entreprises »
+  [44] case « Mode clair ou sombre » (ouvert)
+  [45] bouton « Menu utilisateur — compte connecté »
+  [46] bouton « Aide du mode Documenter »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 168 916 jetons Jetons de cette conversation : entrée, sortie — »
+  [47] bouton « Azoth · MAESTRO_A »
+  [48] bouton « Inconnu »
+  [49] bouton « Web »
+  [50] bouton « 168 916 jetons »
+  [51] case « Modèle local ou API » (ouvert)
+  [52] case « Pseudonymisation »
+AUTRE
+  [53] bouton « Afficher le menu »
+  [54] bouton « Fils et projets »
+  [55] bouton « Outils »
+  [56] bouton « Fais-moi un plan de ma note de synthèse sur le télétravail dans les petites ent… »
+  [57] bouton « # Le télétravail dans les petites entreprises : note de synthèse ## Cadre Rédig… »
+  [58] bouton « Merci. Pour ma note de synthèse sur le télétravail dans les petites entreprises… »
+  [59] bouton « Le plan est prêt : il attend ton « Go » pour être posé dans l'onglet Plan. » (ouvert)

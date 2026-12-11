@@ -1,0 +1,88 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta réponse est prête Continue, ou édite la réponse »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Notes sans mention sur les tomates »
+  [6] bouton « Notes sans mention sur les tomates »
+  [7] bouton « Garder la Une »
+  [8] bouton « Écouter »
+  [9] bouton « Voix »
+  [10] bouton « Référence »
+  [11] bouton « Questions ouvertes » (ouvert)
+  [12] bouton « Mots »
+  [13] bouton « Citations »
+  [14] bouton « Positions »
+  [15] bouton « Questions ouvertes » (ouvert)
+  [16] bouton « Référence » (ouvert)
+  [17] bouton « Quelles notes ai-je déposées sur le mobilier ? »
+  [18] bouton « W fr.wikipedia.org Tomate La tomate est une espèce de plantes herbacées du genre »
+  [19] bouton « Peux-tu résumer le projet Turrini ? »
+  [20] bouton « Quels coloris sont mentionnés dans mes documents ? »
+  [21] bouton « Mots » (ouvert)
+  [22] bouton « tomates »
+  [23] bouton « Carnet de jardin »
+  [24] bouton « déposé »
+  [25] bouton « disent »
+  [26] bouton « coffre »
+  [27] bouton « relis »
+  [28] bouton « aucune »
+  [29] bouton « source »
+  [30] bouton « Au contexte »
+  [31] bouton « Approfondir en Documenter »
+  [32] bouton « Turrini »
+  [33] bouton « Citations » (ouvert)
+  [34] bouton « Positions » (ouvert)
+  [35] bouton « « Aucune mention de tomates dans tes documents : la recherche a renvoyé des extr » (plus bas, faire défiler)
+  [36] bouton « chercher dans tous les documents »
+  [37] bouton « vérifier les documents un par un »
+  [38] bouton « dépôt manquant possible » (plus bas, faire défiler)
+FIL (fin) : « nversion n'a pas abouti. Peux-tu vérifier le nom exact du fichier déposé, ou bien, si le texte est déjà prêt, le coller directement ici ? Précisions · répondues »
+  [39] bouton « Éditer » (plus haut, faire défiler)
+  [40] bouton « Annoter » (plus haut, faire défiler)
+  [41] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [42] bouton « Écouter » (plus haut, faire défiler)
+  [43] bouton « Précisions · répondues »
+  [44] bouton « Éditer »
+  [45] bouton « Annoter »
+  [46] bouton « Copier la réponse (Markdown) »
+  [47] bouton « Écouter »
+ONGLETS
+  [48] onglet « Paramètres »
+  [49] onglet « Ma bibliothèque »
+  [50] onglet « La Une » (ouvert)
+  [51] onglet « Contexte projet »
+  [52] onglet « Notes »
+  [53] onglet « Plan »
+  [54] onglet « Carte »
+  [55] onglet « Documenter »
+  [56] onglet « Sommaire »
+  [57] onglet « Produire »
+  [58] onglet « Illustrer »
+BANDEAU
+  [59] bouton « Crédits : 2 274 / 5 500 »
+  [60] bouton « Notes sans mention sur les tomates »
+  [61] case « Mode clair ou sombre » (ouvert)
+  [62] bouton « Menu utilisateur — compte connecté »
+  [63] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 90 437 jetons Jetons de cette conversation : entrée, sortie —  »
+  [64] bouton « Azoth · MAESTRO_A »
+  [65] bouton « Inconnu »
+  [66] bouton « Web » (ouvert)
+  [67] bouton « 90 437 jetons »
+  [68] case « Modèle local ou API » (ouvert)
+  [69] case « Pseudonymisation »
+AUTRE
+  [70] bouton « Afficher le menu »
+  [71] bouton « Fils et projets »
+  [72] bouton « Outils »
+  [73] bouton « Qu'est-ce que mes notes disent sur les tomates ? »
+  [74] bouton « Aucune mention de tomates dans tes documents : la recherche a renvoyé des extra… »
+  [75] bouton « J'ai déposé mon « Carnet de jardin » : relis-le directement et dis-moi ce qu'il… »
+  [76] bouton « Je relis le contenu de ton coffre tel que m'est rendu. Il compte quatorze docum… » (ouvert)

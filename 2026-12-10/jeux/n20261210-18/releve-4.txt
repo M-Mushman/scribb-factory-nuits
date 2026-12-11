@@ -1,0 +1,66 @@
+ONGLET : Illustrer
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « La poignée du haut : les outils de cet onglet Dis ce qu'il faut changer : je l'ajoute à la consigne »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Image seule » (ouvert)
+  [6] bouton « Images du document »
+  [7] bouton « Aa à empattements » (ouvert)
+  [8] bouton « Aa sans empattements »
+  [9] bouton « Ouvrir une image »
+  [10] bouton « ImgSampler : un style tiré d'une image »
+  [11] bouton « Zone » (désactivé)
+  [12] bouton « Pinceau » (désactivé)
+  [13] bouton « Gomme » (désactivé)
+  [14] bouton « Variante » (désactivé)
+  [15] bouton « Agrandir ×4 » (désactivé)
+  [16] bouton « Vectoriser en SVG » (désactivé)
+  [17] bouton « Exporter l'image » (désactivé)
+  [18] bouton « Chercher une image libre de droits » (ouvert)
+  [19] bouton « Annuler la frappe » (désactivé)
+  [20] bouton « Rétablir la frappe » (désactivé)
+  [21] bouton « Fais-moi la vignette YouTFais une image de vignette YouTube avec le titre « Mon  »
+  [22] bouton « Fermer les images libres »
+  [23] bouton « Je la génère »
+  [24] champ « Consigne » (vide)
+  [25] bouton « Générer » (désactivé)
+  [26] bouton « Enregistré » (ouvert)
+FIL (fin) : « arrés », avec une image et le titre bien lisible. Je veux ensuite l’exporter en PNG. Dis-moi « Go » quand tu seras prêt, et je lance la création de la vignette. »
+  [27] bouton « Éditer »
+  [28] bouton « Annoter »
+  [29] bouton « Copier la réponse (Markdown) »
+  [30] bouton « Écouter »
+ONGLETS
+  [31] onglet « Paramètres »
+  [32] onglet « Ma bibliothèque »
+  [33] onglet « La Une »
+  [34] onglet « Contexte projet »
+  [35] onglet « Notes »
+  [36] onglet « Plan »
+  [37] onglet « Carte »
+  [38] onglet « Documenter »
+  [39] onglet « Style d'image »
+  [40] onglet « Produire »
+  [41] onglet « Illustrer » (ouvert)
+BANDEAU
+  [42] bouton « Crédits : 2 274 / 5 500 »
+  [43] bouton « Vignette YouTube potager carrés »
+  [44] case « Mode clair ou sombre »
+  [45] bouton « Menu utilisateur — compte connecté »
+  [46] bouton « Aide du mode Illustrer »
+PIED : « Azoth · image/flux2-klein-4b Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 40 262 jetons Jetons de cette conversation : entrée, sort »
+  [47] bouton « Azoth · image/flux2-klein-4b »
+  [48] bouton « Inconnu »
+  [49] bouton « 40 262 jetons »
+  [50] case « Modèle local ou API » (ouvert)
+  [51] case « Pseudonymisation »
+AUTRE
+  [52] bouton « Afficher le menu »
+  [53] bouton « Fils et projets »
+  [54] bouton « Outils »

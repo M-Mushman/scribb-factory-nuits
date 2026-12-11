@@ -1,0 +1,61 @@
+ONGLET : Produire
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Illustre une figure, ou exporte depuis Outils Illustre une figure, ou exporte depuis Outils »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Texte »
+  [7] bouton « Image »
+  [8] bouton « Monter le bloc »
+  [9] bouton « Descendre le bloc »
+  [10] bouton « Monter le paragraphe »
+  [11] bouton « Descendre le paragraphe »
+  [12] bouton « Dates clés »
+  [13] bouton « Trois notions à retenir »
+FIL (fin) : « sera la fiche exactement sur une page. Précisions · répondues 1 Produire · Fiche — Fiche de révision Révolution française — Description : L'utilisateur demande… »
+  [14] bouton « Précisions · répondues »
+  [15] bouton « Éditer »
+  [16] bouton « Annoter »
+  [17] bouton « Copier la réponse (Markdown) »
+  [18] bouton « Écouter »
+  [19] bouton « 1 source »
+ONGLETS
+  [20] onglet « Paramètres »
+  [21] onglet « Ma bibliothèque »
+  [22] onglet « La Une »
+  [23] onglet « Contexte projet »
+  [24] onglet « Notes »
+  [25] onglet « Plan »
+  [26] onglet « Carte »
+  [27] onglet « Documenter »
+  [28] onglet « Sommaire »
+  [29] onglet « Produire » (ouvert)
+  [30] onglet « Format »
+  [31] onglet « Illustrer »
+BANDEAU
+  [32] bouton « Crédits : 2 274 / 5 500 »
+  [33] bouton « FICHE DE RÉVISION RÉVOLUTION FRANÇAISE »
+  [34] case « Mode clair ou sombre »
+  [35] bouton « Menu utilisateur — compte connecté »
+  [36] bouton « Aide du mode Produire »
+  [37] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 130 697 jetons Jetons de cette conversation : entrée, sortie — Conve »
+  [38] bouton « Azoth · MAESTRO_A »
+  [39] bouton « Inconnu »
+  [40] bouton « 130 697 jetons »
+  [41] case « Modèle local ou API » (ouvert)
+  [42] case « Pseudonymisation »
+AUTRE
+  [43] bouton « Afficher le menu »
+  [44] bouton « Fils et projets »
+  [45] bouton « Outils »
+  [46] bouton « Fais-moi une fiche de révision d'une page sur la Révolution française, avec les… »
+  [47] bouton « Pour finir, exporte cette fiche en PDF, une seule page, je dois pouvoir y lire … »
+  [48] bouton « C'est noté : A4 portrait, une seule page, 1789 bien lisible. Je t'envoie vers l… »
+  [49] bouton « Produire · Fiche — Fiche de révision Révolution française — Description : L'uti… » (ouvert)

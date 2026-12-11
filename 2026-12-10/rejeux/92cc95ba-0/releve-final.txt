@@ -1,0 +1,67 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta réponse est prête /rapport, dans les outils, en fait un document »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Révolution française · révolutionnaires · égalité »
+  [6] bouton « Garder la Une »
+  [7] bouton « Écouter »
+  [8] bouton « Voix »
+  [9] bouton « Mots » (ouvert)
+  [10] bouton « Révolution française »
+  [11] bouton « révolutionnaires »
+  [12] bouton « égalité »
+  [13] bouton « dates clés »
+  [14] bouton « fiche de révision »
+  [15] bouton « Révolution »
+  [16] bouton « début »
+  [17] bouton « droits »
+  [18] bouton « homme »
+  [19] bouton « liberté »
+  [20] bouton « mouvement »
+  [21] bouton « page »
+  [22] bouton « monarchie absolue »
+  [23] bouton « monarchie »
+FIL (fin) : « ’homme et du citoyen : Texte fondateur de 1789, proclamant les droits naturels comme la liberté, l’égalité et la résistance à l’oppression. Précisions · passées »
+  [24] bouton « Précisions · passées »
+  [25] bouton « Éditer »
+  [26] bouton « Annoter »
+  [27] bouton « Faire de cette réponse un plan »
+  [28] bouton « Copier la réponse (Markdown) »
+  [29] bouton « Écouter »
+ONGLETS
+  [30] onglet « Paramètres »
+  [31] onglet « Ma bibliothèque »
+  [32] onglet « La Une » (ouvert)
+  [33] onglet « Contexte projet »
+  [34] onglet « Notes »
+  [35] onglet « Plan »
+  [36] onglet « Carte »
+  [37] onglet « Documenter »
+  [38] onglet « Sommaire »
+  [39] onglet « Produire »
+  [40] onglet « Illustrer »
+BANDEAU
+  [41] bouton « Crédits : 2 216 / 5 500 »
+  [42] bouton « Fais-moi une fiche de révision d'une pag… »
+  [43] case « Mode clair ou sombre » (ouvert)
+  [44] bouton « Menu utilisateur — compte connecté »
+  [45] bouton « Aide du mode La Une »
+PIED : « SAFO Choisir le modèle — Hébergé en Suisse | CH | Crédits 2 216 −2 Solde de crédits du compte, relu après chaque réponse Pack suisse : modèles hébergés en Suiss »
+  [46] bouton « SAFO »
+  [47] bouton « CH »
+  [48] bouton « Crédits 2 216 −2 »
+  [49] bouton « Web » (ouvert)
+  [50] bouton « 27 508 jetons »
+  [51] case « Modèle local ou API » (ouvert)
+  [52] case « Pseudonymisation »
+AUTRE
+  [53] bouton « Afficher le menu »
+  [54] bouton « Fils et projets »
+  [55] bouton « Outils »

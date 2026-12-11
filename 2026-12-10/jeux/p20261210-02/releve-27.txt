@@ -1,0 +1,70 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Corrige le texte ; SAFO te proposera Produire Corrige le texte ; SAFO te proposera Produire »
+ERREUR : aucune
+PAGE
+  [1] bouton « Annuler la frappe »
+  [2] bouton « Rétablir la frappe »
+  [3] bouton « 3 Rédaction » (ouvert)
+  [4] bouton « Maximiser : mode concentration »
+  [5] bouton « Tableau »
+  [6] bouton « Séparateur »
+  [7] bouton « Saut de page »
+  [8] bouton « Diagramme »
+  [9] bouton « Bloc »
+  [10] bouton « Figure »
+  [11] champ « Texte de la partie 1 » (« Le coLe col de Ravenouille se franchit e… »)
+  [12] champ « Texte de la partie 2 » (vide)
+  [13] champ « Texte de la partie 3 » (vide) (plus bas, faire défiler)
+  [14] champ « Texte de la partie 4 » (vide) (plus bas, faire défiler)
+  [15] champ « Texte de la partie 5 » (vide) (plus bas, faire défiler)
+  [16] champ « Texte de la partie 6 » (vide) (plus bas, faire défiler)
+  [17] champ « Texte de la partie 7 » (vide) (plus bas, faire défiler)
+ONGLETS
+  [18] onglet « Paramètres »
+  [19] onglet « Ma bibliothèque »
+  [20] onglet « La Une »
+  [21] onglet « Contexte projet »
+  [22] onglet « Notes »
+  [23] onglet « Plan » (ouvert)
+  [24] onglet « Carte »
+  [25] onglet « Documenter »
+  [26] onglet « Produire »
+  [27] onglet « Illustrer »
+BANDEAU
+  [28] bouton « Crédits : 2 274 / 5 500 »
+  [29] bouton « Guide randonnée débutants montagne »
+  [30] case « Mode clair ou sombre » (ouvert)
+  [31] bouton « Menu utilisateur — compte connecté »
+  [32] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 233 mots | 17 914 jetons Jetons de cette conversation : entrée, sort »
+  [33] bouton « Azoth · MAESTRO_A »
+  [34] bouton « Inconnu »
+  [35] bouton « 233 mots »
+  [36] bouton « 17 914 jetons »
+  [37] case « Modèle local ou API » (ouvert)
+  [38] case « Pseudonymisation »
+AUTRE
+  [39] bouton « Afficher le menu »
+  [40] bouton « Fils et projets »
+  [41] bouton « Outils »
+  [42] bouton « Fermer »
+  [43] bouton « Code »
+  [44] bouton « Gras »
+  [45] bouton « Italique »
+  [46] bouton « Souligné »
+  [47] bouton « Barré »
+  [48] bouton « Exposant »
+  [49] bouton « Indice »
+  [50] bouton « Couleur du texte »
+  [51] bouton « Surlignage »
+  [52] bouton « Effacer la mise en forme » (désactivé)
+  [53] bouton « Lien » (désactivé)
+  [54] bouton « Titres »
+  [55] bouton « Listes »
+  [56] bouton « Paragraphe »
+  [57] champ « Demander au modèle » (vide)
+  [58] bouton « Plus d'actions »
+  [59] bouton « Écouter »
+  [60] bouton « Envoyer » (désactivé)

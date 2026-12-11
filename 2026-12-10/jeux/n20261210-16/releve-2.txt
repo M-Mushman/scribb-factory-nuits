@@ -1,0 +1,16 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « /rapport, dans les outils, en fait un document /rapport, dans les outils, en fait un document »
+ERREUR : aucune
+PAGE
+  [1] bouton « Sujets annexes » (ouvert) (plus bas, faire défiler)
+  [2] bouton « porteur et statut » (plus bas, faire défiler)
+  [3] bouton « budget détaillé » (plus bas, faire défiler)
+  [4] bouton « partenaires associés » (plus bas, faire défiler)
+  [5] bouton « planning d'aménagement » (plus bas, faire défiler)
+FIL (fin) : « sions C'est un plan. On va le voir dans l'atelier de Plan ? C'est un plan. On va le voir dans l'atelier de Plan ? Go (recommandé) On continue à discuter Envoyer »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 6 230 jetons Jetons de cette conversation : entrée, sortie — C »
+AUTRE
+  [6] bouton « Se connecter pour créer un document »
+  [7] bouton « Annuler »

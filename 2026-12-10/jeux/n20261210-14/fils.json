@@ -1,0 +1,60 @@
+{
+ "v": [
+  {
+   "meta": {
+    "mode": "document",
+    "updated_at": 1796961616955,
+    "persona_id": "nabu",
+    "search_mode": "standard",
+    "project_id": null,
+    "retrieval_scope": null,
+    "id": "1796961608151-qh2jp1m",
+    "chat_web": false,
+    "context_servers": null,
+    "title": "Plan dossier subvention jardin partagé",
+    "message_count": 2,
+    "created_at": 1796961608152
+   },
+   "messages": [
+    {
+     "kara_debit": null,
+     "completion_tokens": null,
+     "safo_like": null,
+     "role": "user",
+     "tool_calls_json": null,
+     "intent": "document",
+     "model": null,
+     "sent_to_plan": null,
+     "content": "Je prépare un dossier de demande de subvention pour un jardin partagé. Fais-moi d'abord le plan du dossier en quatre parties, puis rédige la première partie. Je joins un compte-rendu qui peut t'aider.",
+     "id": "1796961617066-8whahpo",
+     "provider_id": null,
+     "followups_json": null,
+     "prompt_tokens": null,
+     "session_id": "1796961608151-qh2jp1m",
+     "timestamp": 1796961616955,
+     "sources_json": null,
+     "layout_id": null
+    },
+    {
+     "kara_debit": null,
+     "completion_tokens": 7317,
+     "safo_like": "",
+     "role": "assistant",
+     "tool_calls_json": "[{\"call_id\":\"1796961616955-fv4icai:c1\",\"server_name\":\"orchestrateur/MAESTRO_A\",\"tool_name\":\"ask_user\",\"arguments\":null,\"risk\":\"read_only_declared\",\"decision\":\"auto\",\"clarification\":{\"pivot\":{\"v\":1,\"request_id\":\"1796961616955-fv4icai:c1\",\"kind\":\"questions\",\"source\":{\"kind\":\"orchestrator\",\"name\":\"orchestrateur/MAESTRO_A\",\"provider_id\":\"custom_azoth\",\"server_id\":null,\"pseudonymized\":false},\"message\":\"\",\"plan\":null,\"questions\":[{\"id\":\"documents\",\"header\":\"Compte-rendu\",\"question\":\"Le compte-rendu que vous mentionnez ne figure pas encore dans notre échange. Voulez-vous le coller ici, ou préférez-vous que je rédige le plan et la première partie sans lui ?\",\"select\":\"single\",\"required\":true,\"options\":[{\"value\":\"1\",\"label\":\"Je le colle ici\",\"description\":\"Je colle le compte-rendu dans la conversation pour que vous en tiriez les informations utiles.\",\"recommended\":true},{\"value\":\"2\",\"label\":\"Travailler sans lui\",\"description\":\"\",\"recommended\":false}],\"allow_other\":true,\"text\":null,\"min_items\":null,\"max_items\":null}],\"warning\":null,\"round\":1},\"asked_at\":1796961659850,\"answer\":{\"outcome\":\"decline\",\"answers\":{},\"other\":{},\"note\":\"\"},\"outcome\":\"decline\",\"line\":\"Précisions demandées : l'utilisateur a passé la question.\",\"closed_at\":1796961667462},\"mode\":\"document\",\"step\":\"plan\"}]",
+     "intent": "document",
+     "model": "orchestrateur/MAESTRO_A",
+     "sent_to_plan": null,
+     "content": "Hypothèses que je retiens : le dossier s'adresse à une collectivité locale ou un fonds municipal de subventions ; le jardin partagé est une initiative associative ou citoyenne en phase de création ou de démarrage ; la longueur visée est de huit à dix pages ; le ton est formel, factuel et engageant ; le projet se situe dans un cadre urbain ou périurbain. Le compte-rendu joint n'étant pas visible dans notre échange, je m'appuie sur les éléments standards d'une demande de subvention pour un jardin partagé.\n\n# Dossier de demande de subvention – Jardin partagé\n\n## Cadre\n\n**Rôle du rédacteur.** Rédiger un dossier de demande de subvention destiné à une commission ou un comité de subventions.\n\n**Public.** Les évaluateurs du fonds de subventions : élus locaux, techniciens de la politique urbaine et environnementale, éventuellement des représentants d'associations partenaires.\n\n**Ton.** Formel, factuel, engageant. Le texte présente le projet avec précision, sans jargon, en appuyant chaque affirmation sur un chiffre, une date ou un fait vérifiable.\n\n**Objectif.** Obtenir une subvention pour financer la création ou la relance d'un jardin partagé. Le document doit convaincre que le projet est viable, utile à la communauté et que les moyens demandés sont proportionnés.\n\n**Longueur totale.** Huit à dix pages, soit environ 2 500 à 3 500 mots pour l'ensemble du dossier.\n\n## Partie 1 : Présentation du projet et de son contexte\n\n**Objectif.** Poser les fondements du dossier : qui est le porteur du projet, où et pourquoi il se situate, et quel besoin local il répond. Cette partie doit donner au lecteur l'impression immédiate que le projet est ancré, légitime et nécessaire.\n\n**Contenu attendu.**\n- Identité du porteur de projet : nom de l'association ou du groupe porteur, statut juridique, siège social, année de création, nombre de membres actifs.\n- Localisation du jardin : quartier, arrondissement, accès, proximité des habitants (nombre d'habitants dans un rayon d'un kilomètre), type de terrain (terrain municipal, terrain privé en prêt, friche urbaine).\n- Présentation du jardin partagé : superficie, nombre de parcelles ou d'espaces collectifs, état du site, aménagements prévus (murs, serre, compost, espace enfants, bancs).\n- Contexte local : besoins identifiés (isolement, manque d'espaces verts, besoin de lien social, éducation alimentaire), politiques publiques locales qui soutiennent ce type de projet (plan vert, plan climat, politique de développement durable).\n- Historique du projet : date de la première idée, réunions fondateur, premiers adhérents, étapes déjà franchies (permis, accords fonciers, premiers aménagements).\n- Le compte-rendu joint doit être intégré ici pour appuyer les faits : dates de réunion, personnes présentes, décisions prises, points d'avancement.\n\n**Longueur visée.** Deux à trois pages, environ 800 à 1 000 mots.\n\n**Liens avec les autres parties.** La localisation et la superficie introduisent les chiffres du budget (partie 3). Le contexte local justifie les objectifs social et environnemental (partie 2). Les étapes déjà franchies prouvent la crédibilité du porteur (partie 4, fiabilité).\n\n## Partie 2 : Objectifs, activités et calendrier du projet\n\n**Objectif.** Montrer au comité ce que le projet va concrètement faire, pour qui, et sur quelle durée. Cette partie est le cœur opérationnel du dossier : elle transforme la volonté en action planifiable.\n\n**Contenu attendu.**\n- Objectifs stratégiques : trois à cinq objectifs clairement formulés, à la fois sociaux (lien intergénérationnel, inclusion, lutte contre l'isolement) et environnementaux (biodiversité, réduction des déchets, production de nourriture, éducation aux pratiques durables).\n- Activités prévues : ateliers semis, entretien collectif, compostage, visites pour écoles, journées portes ouvertes, animation par un animateur ou un jardinier référent, accompagnement des participants.\n- Publics cibles : habitants du quartier, familles avec enfants, personnes âgées, jeunes, écoles, associations locales.\n- Calendrier détaillé : phase 1 (aménagement du terrain, mois 1 à 3), phase 2 (installation des parcelles et premières plantations, mois 4 à 6), phase 3 (animer, former, ouvrir aux habitants, mois 7 à 12), phase 4 (évaluation et consolidation à partir de l'année 2).\n- Indicateurs de réussite : nombre de parcelles occupées, nombre d'habitants impliqués, nombre d'heures d'animation, tonnes de déchets compostés, nombre de visites scolaires.\n- Gouvernance : qui décide, qui agit, qui finance : conseil d'administration, comité de pilotage, animateur, bénévoles.\n\n**Longueur visée.** Deux à trois pages, environ 800 à 1 000 mots.\n\n**Liens avec les autres parties.** Les objectifs justifient les montants demandés (partie 3). Les activités et le calendrier donnent une base au plan de pérennisation (partie 4). Les publics cibles reflètent les besoins identifiés en partie 1.\n\n## Partie 3 : Budget et plan de financement\n\n**Objectif.** Présenter de façon transparente et crédible les besoins financiers, la répartition des dépenses, et la part du financement déjà réunie. Cette partie doit rassurer le comité sur la maîtrise financière du porteur.\n\n**Contenu attendu.**\n- Budget global prévisionnel sur trois ans : montant total en euros.\n- Détail des dépenses :\n  - Aménagement du terrain (terrassement, clôture, bancs, toilettes, eau) ;\n  - Matériel (outils, seedings, compost, serre, arrosage) ;\n  - Humains (animateur, technicien, coordination, éventuellement un chargé de communication à mi-temps) ;\n  - Fonctionnement (assurance, électricité, eau, frais administratifs, formation des bénévoles).\n- Tableau de financement : part demandée à la subvention, part auto-financée (cotisations des adhérents, donations), autres partenaires (collectivités, entreprises, fondations).\n- Répartitions chiffrées : chaque ligne budgétaire doit avoir un montant, une justification et une date de dépense prévue.\n- Justification de chaque poste : pourquoi ce montant, pas plus, pas moins.\n- Mention expresse : si le compte-rendu joint contient des décisions budgétaires ou des estimations, elles doivent y être reprises.\n\n**Longueur visée.** Deux à trois pages, environ 800 à 1 000 mots, incluant un tableau en Markdown.\n\n**Liens avec les autres parties.** Le budget décompose concrètement les activités de la partie 2. Les coûts de l'aménagement correspondent à la superficie et à la localisation de la partie 1. Le plan de financement montre la capacité de pérennisation visée en partie 4.\n\n## Partie 4 : Pérennisation, impact et engagements\n\n**Objectif.** Démontrer que le projet ne dépend pas de la subvention seule et qu'il continuera à vivre après la fin du financement. Cette partie répond à la question fondamentale du comité : que se passe-t-il dans trois, cinq, dix ans ?\n\n**Contenu attendu.**\n- Modèle économique : cotisations annuelles des adhérents, événements payants (journées portes ouvertes, ateliers payants), éventuelles partenariats avec des écoles ou des restaurants pour la vente de production, subventions récurrentes de la collectivité.\n- Gouvernance à long terme : statut associatif consolidé, renouvellement du conseil, formation continue des animateurs, plan de succession.\n- Impact attendu : sur le tissu social du quartier (nombre de liens créés, événements communaux), sur l'environnement (m² de végétation, production de compost, réduction de la chaleur urbaine), sur la santé et l'éducation (heures d'activité physique, nombre d'élèves formés).\n- Engagements du porteur : respect des conditions de la subvention, reporting annuel, compte-rendu financier, évaluation à 12 et 36 mois.\n- Risques identifiés et plan de mitigation : dépendance à la météo, attrition de bénévoles, tension foncière, manque de financement ; pour chacun, la mesure prise.\n- Conclusion : une phrase ou deux qui résume la force du projet et la demande.\n\n**Longueur visée.** Deux à trois pages, environ 800 à 1 000 mots.\n\n**Liens avec les autres parties.** La pérennisation répond aux questions que le budget (partie 3) soulève. L'impact attendu mesure les objectifs posés en partie 2. Les engagements garantissent que le contexte et les promesses de la partie 1 seront tenus.",
+     "id": "1796961617066-dtnsgye",
+     "provider_id": "custom_azoth",
+     "followups_json": null,
+     "prompt_tokens": 37480,
+     "session_id": "1796961608151-qh2jp1m",
+     "timestamp": 1796961616955,
+     "sources_json": null,
+     "layout_id": "strada:doc/rapport"
+    }
+   ]
+  }
+ ]
+}

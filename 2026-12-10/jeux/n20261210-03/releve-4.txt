@@ -1,0 +1,79 @@
+ONGLET : Notes
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Réponds pour affiner ton document Réponds pour affiner ton document »
+ERREUR : aucune
+MENU
+  [1] menu « Nouveau »
+  [2] menu « Nouveau fil du projet »
+  [3] menu « Fiche de révision Révolution française » (ouvert)
+  [4] bouton « Épingler »
+  [5] menu « Gérer les projets »
+SAISIE
+  [6] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [7] bouton « Plus d'actions »
+  [8] bouton « Écouter »
+  [9] bouton « Dicter »
+PAGE
+  [10] bouton « Aa à empattements » (ouvert) (plus haut, faire défiler)
+  [11] bouton « Aa sans empattements » (plus haut, faire défiler)
+  [12] champ « Titre de la note » (« Fiche de révision. La Révolution françai… ») (plus haut, faire défiler)
+  [13] bouton « Enregistrer » (plus haut, faire défiler)
+  [14] bouton « Écouter » (plus haut, faire défiler)
+  [15] bouton « Voix » (plus haut, faire défiler)
+  [16] champ « Texte de la note » (« Fiche de révision. La Révolution françai… »)
+  [17] bouton « Maximiser : mode concentration »
+  [18] bouton « Fiche de révision. La Révolution française »
+  [19] bouton « Dates clés » (ouvert)
+  [20] bouton « Titre 2 »
+  [21] bouton « Gras »
+  [22] bouton « Italique »
+  [23] bouton « Souligné »
+  [24] bouton « Aligner à gauche » (ouvert)
+  [25] bouton « Centrer »
+  [26] bouton « Aligner à droite »
+  [27] bouton « Justifier »
+  [28] bouton « Citation »
+  [29] bouton « Lien » (désactivé)
+  [30] bouton « Annuler la frappe » (désactivé)
+  [31] bouton « Rétablir la frappe » (désactivé)
+  [32] bouton « Ajouter une photo »
+  [33] bouton « Source Markdown »
+  [34] bouton « Trois notions à retenir »
+FIL (fin) : « on d'une page sur la Révolution française, avec les dates clés et trois notions à retenir. Un texte : Fiche de révision. La Révolution française Lire la réponse »
+  [35] bouton « Lire la réponse »
+  [36] bouton « Éditer »
+  [37] bouton « Annoter »
+  [38] bouton « Faire de cette réponse un plan »
+  [39] bouton « Copier la réponse (Markdown) »
+  [40] bouton « Écouter »
+ONGLETS
+  [41] onglet « Paramètres »
+  [42] onglet « Ma bibliothèque »
+  [43] onglet « La Une »
+  [44] onglet « Contexte projet »
+  [45] onglet « Notes » (ouvert)
+  [46] onglet « Plan »
+  [47] onglet « Carte »
+  [48] onglet « Documenter »
+  [49] onglet « Sommaire »
+  [50] onglet « Produire »
+  [51] onglet « Illustrer »
+BANDEAU
+  [52] bouton « Crédits : 2 274 / 5 500 »
+  [53] bouton « FICHE DE RÉVISION RÉVOLUTION FRANÇAISE » (ouvert)
+  [54] case « Mode clair ou sombre »
+  [55] bouton « Menu utilisateur — compte connecté »
+  [56] bouton « Aide du mode Notes »
+  [57] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 170 mots | 20 675 jetons Jetons de cette conversation : entrée, sort »
+  [58] bouton « Azoth · MAESTRO_A »
+  [59] bouton « Inconnu »
+  [60] bouton « 170 mots »
+  [61] bouton « 20 675 jetons »
+  [62] case « Modèle local ou API » (ouvert)
+  [63] case « Pseudonymisation »
+AUTRE
+  [64] bouton « Afficher le menu »
+  [65] bouton « Fils et projets »
+  [66] bouton « Outils »

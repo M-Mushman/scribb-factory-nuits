@@ -1,0 +1,91 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Corrige le texte ; SAFO te proposera Produire Corrige le texte ; SAFO te proposera Produire »
+ERREUR : aucune
+PAGE
+  [1] champ « Texte de la partie 1 » (« Conseil 1 — Vérifier la météo et choisir… ») (plus haut, faire défiler)
+  [2] bouton « Version précédente » (plus haut, faire défiler)
+  [3] champ « Texte de la partie 2 » (« Étape 1 — Préparer la marche Vérifier la… ») (plus haut, faire défiler)
+  [4] bouton « Version précédente » (plus haut, faire défiler)
+  [5] champ « Texte de la partie 3 » (« Étape 2 — Gagner de l’altitude Avancer e… ») (plus haut, faire défiler)
+  [6] bouton « Version précédente » (plus haut, faire défiler)
+  [7] champ « Texte de la partie 4 » (« Étape 3 — Traverser le point le plus exp… ») (plus haut, faire défiler)
+  [8] bouton « Version précédente » (plus haut, faire défiler)
+  [9] champ « Texte de la partie 5 » (« Étape 4 — Remonter et refermer le circui… »)
+  [10] bouton « 3 Rédaction » (ouvert)
+  [11] bouton « Maximiser : mode concentration »
+  [12] bouton « Version précédente »
+  [13] bouton « Annuler la frappe »
+  [14] bouton « Rétablir la frappe »
+  [15] bouton « Tableau »
+  [16] bouton « Séparateur »
+  [17] bouton « Saut de page »
+  [18] bouton « Diagramme »
+  [19] bouton « Bloc »
+  [20] bouton « Figure »
+  [21] champ « Texte de la partie 6 » (« Ce qu'il faut emporterPrends une gourde,… »)
+  [22] champ « Texte de la partie 7 » (vide)
+ONGLETS
+  [23] onglet « Paramètres »
+  [24] onglet « Ma bibliothèque »
+  [25] onglet « La Une »
+  [26] onglet « Contexte projet »
+  [27] onglet « Notes »
+  [28] onglet « Plan » (ouvert)
+  [29] onglet « Carte »
+  [30] onglet « Documenter »
+  [31] onglet « Sommaire »
+  [32] onglet « Produire »
+  [33] onglet « Illustrer »
+BANDEAU
+  [34] bouton « Crédits : 2 274 / 5 500 »
+  [35] bouton « Guide randonnée débutants montagne »
+  [36] case « Mode clair ou sombre » (ouvert)
+  [37] bouton « Menu utilisateur — compte connecté »
+  [38] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 386 mots | 551 930 jetons Jetons de cette conversation : entrée, sor »
+  [39] bouton « Azoth · MAESTRO_A »
+  [40] bouton « Inconnu »
+  [41] bouton « 386 mots »
+  [42] bouton « 551 930 jetons »
+  [43] case « Modèle local ou API » (ouvert)
+  [44] case « Pseudonymisation »
+AUTRE
+  [45] bouton « Appliquer au bloc « Partie 1 » » (plus haut, faire défiler)
+  [46] bouton « Appliquer au bloc « Étape 1 — Préparer la marche » » (plus haut, faire défiler)
+  [47] bouton « Afficher le menu »
+  [48] bouton « Appliquer au bloc « Étape 2 — Gagner de l’altitude » » (plus haut, faire défiler)
+  [49] bouton « Appliquer au bloc « Étape 3 — Traverser le point le plus exposé » » (plus haut, faire défiler)
+  [50] bouton « Appliquer au bloc « Étape 4 — Remonter et refermer le circuit » » (plus haut, faire défiler)
+  [51] bouton « Fils et projets »
+  [52] bouton « Appliquer au bloc « Partie 6 » »
+  [53] bouton « Appliquer au bloc « Partie 7 » »
+  [54] bouton « Outils »
+  [55] bouton « Fermer »
+  [56] bouton « Rétablir la version d'avant »
+  [57] bouton « Effacer »
+  [58] bouton « Écrit dans le document : Partie 1, Partie 2, Partie 3, Partie 4 »
+  [59] bouton « Rétablir la version d'avant »
+  [60] bouton « Écrit dans le document : Partie 1, Partie 2, Partie 3, Partie 4 »
+  [61] bouton « Rétablir la version d'avant »
+  [62] bouton « Exposant »
+  [63] bouton « Gras »
+  [64] bouton « Italique »
+  [65] bouton « Souligné »
+  [66] bouton « Barré »
+  [67] bouton « Code »
+  [68] bouton « Indice »
+  [69] bouton « Couleur du texte »
+  [70] bouton « Surlignage »
+  [71] bouton « Effacer la mise en forme » (désactivé)
+  [72] bouton « Lien » (désactivé)
+  [73] bouton « Titres »
+  [74] bouton « Listes »
+  [75] bouton « Paragraphe »
+  [76] bouton « Écrit dans le document : Partie 1, Partie 2, Partie 3, Partie 4, Partie 5 »
+  [77] bouton « Rétablir la version d'avant »
+  [78] champ « Demander au modèle » (vide)
+  [79] bouton « Plus d'actions »
+  [80] bouton « Écouter »
+  [81] bouton « Envoyer » (désactivé)

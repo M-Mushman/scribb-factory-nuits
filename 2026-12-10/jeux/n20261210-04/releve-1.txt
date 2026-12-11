@@ -1,0 +1,61 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « C'est-à-dire...? Attends la fin, ou ARRÊTER pour couper »
+ERREUR : aucune
+FICHE « Précisions »
+  [1] bouton « Réduire »
+  question « Quel ton donner à l'archipel ? »
+  [2] choix « Fantasy classique (recommandé) Magie, races, royaumes, archipel peuplé de mythol » (choisi)
+  [3] choix « Steampunk Mécanismes, vapeur, inventions et colonies fluviales ou maritimes. »
+  [4] choix « SF archipelique Stationnaire, terraforming, bases spatiales ou villes flottantes »
+  [5] choix « Historique Insulares méditerranéens, canadiens, indiens ou caribés, sans magie. »
+  [6] choix « Autre »
+  question « Quel niveau de détail pour la fiche de chaque île ? »
+  [7] choix « Fiches synthétiques Une à deux pages par île, 300 à 500 mots, pour une première  »
+  [8] choix « Fiches détaillées Une fiche complète par île : histoire, population, économie, l » (plus bas, faire défiler)
+  [9] choix « Fiches canoniques Texte prêt à insérer dans le livret, avec noms propres, lieux  » (plus bas, faire défiler)
+  [10] choix « Autre » (plus bas, faire défiler)
+  question « Quelle illustration voulez-vous pour l'archipel ? »
+  [11] choix « Carte imagée Vue d'ensemble des cinq îles, style illustration de livre. » (plus bas, faire défiler)
+  [12] choix « Carte technique Plan des îles, relief, ports, routes et repères lisibles. » (plus bas, faire défiler)
+  [13] choix « Paysage de l'archipel Une image de paysage plutôt qu'une carte, pour l'accroche  » (plus bas, faire défiler)
+  [14] choix « Autre » (plus bas, faire défiler)
+  [15] bouton « Annuler » (plus bas, faire défiler)
+  [16] bouton « Passer » (plus bas, faire défiler)
+  [17] bouton « Envoyer » (désactivé) (recommandé) (plus bas, faire défiler)
+SAISIE
+  [18] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (désactivé)
+  [19] bouton « Plus d'actions » (désactivé)
+  [20] bouton « Arrêter »
+PAGE
+  [21] bouton « J'invente un univers de jeu de rôle, un … »
+FIL (fin) : « lief, ports, routes et repères lisibles. Paysage de l'archipel Une image de paysage plutôt qu'une carte, pour l'accroche du livret. Autre Annuler Passer Envoyer »
+  [22] bouton « Précisions · en attente » (plus haut, faire défiler)
+ONGLETS
+  [23] onglet « Paramètres » (désactivé)
+  [24] onglet « Ma bibliothèque »
+  [25] onglet « La Une » (désactivé)
+  [26] onglet « Contexte projet »
+  [27] onglet « Notes » (désactivé)
+  [28] onglet « Plan » (désactivé)
+  [29] onglet « Carte »
+  [30] onglet « Documenter » (désactivé)
+  [31] onglet « Produire » (désactivé)
+  [32] onglet « Illustrer » (désactivé)
+BANDEAU
+  [33] bouton « Crédits : 2 274 / 5 500 »
+  [34] bouton « J'invente un univers de jeu de rôle, un … »
+  [35] case « Mode clair ou sombre »
+  [36] bouton « Menu utilisateur — compte connecté »
+  [37] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web Local API Privé Public »
+  [38] bouton « Azoth · MAESTRO_A »
+  [39] bouton « Inconnu »
+  [40] bouton « Web » (ouvert)
+  [41] case « Modèle local ou API » (désactivé)
+  [42] case « Pseudonymisation »
+AUTRE
+  [43] bouton « Afficher le menu »
+  [44] bouton « Fils et projets »
+  [45] bouton « Outils » (désactivé)

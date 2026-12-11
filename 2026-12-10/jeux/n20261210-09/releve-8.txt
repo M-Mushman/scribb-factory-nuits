@@ -1,0 +1,82 @@
+ONGLET : Documenter
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Renvoie ton message, ou change de modèle en bas Renvoie ton message, ou change de modèle en bas »
+ERREUR : SAFO n'a pas pu répondre
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Je fais une recherche sur l'histoire des canaux de navigation en France au XIXe… » (ouvert)
+  [7] bouton « Brief »
+  [8] bouton « Avancement »
+  [9] bouton « Synthèse »
+  [10] bouton « Écouter »
+  [11] bouton « Voix »
+  [12] bouton « Aa à empattements » (ouvert)
+  [13] bouton « Aa sans empattements »
+  [14] bouton « Le contexte : une navigation fluviale à régulariser »
+  [15] bouton « Le plan Becquey : une vision d'ensemble (années 1820) »
+  [16] bouton « Les canaux parisiens »
+  [17] bouton « Le canal du Midi et les grands axes »
+  [18] bouton « L'extension du réseau : 3 000 km de voies navigables »
+  [19] bouton « La concurrence du ferroviaire »
+  [20] bouton « Données »
+  [21] bouton « Points à vérifier »
+  [22] bouton « Pistes »
+  [23] bouton « Objectif »
+  [24] champ « Objectif » (« fiche de synthèse de deux pages sur l'hi… »)
+  [25] bouton « Contraintes »
+  [26] champ « Contraintes » (« forme de fiche de deux pages, français, … »)
+  [27] bouton « Hypothèses »
+  [28] champ « Hypothèses » (« « deux pages » = un texte dense mais lis… »)
+  [29] bouton « Période : Toute période · Sites : tout le web »
+  [30] bouton « Exporter les données » (plus bas, faire défiler)
+  [31] bouton « Copier » (plus bas, faire défiler)
+  [32] bouton « CSV » (plus bas, faire défiler)
+  [33] bouton « Vérifier » (plus bas, faire défiler)
+  [34] bouton « Vérifier » (plus bas, faire défiler)
+  [35] bouton « Vérifier » (plus bas, faire défiler)
+  [36] bouton « Vérifier » (plus bas, faire défiler)
+  [37] bouton « Approfondir » (plus bas, faire défiler)
+FIL (fin) : « des canaux parisiens. Erreur : SAFO n'a pas pu répondre à cette demande. Réessayez, ou reformulez votre question. Message de SCRIBB — le modèle n'a pas répondu. »
+  [38] bouton « Faire de cette réponse un plan »
+  [39] bouton « Copier la réponse (Markdown) »
+  [40] bouton « Écouter »
+  [41] bouton « 20 sources »
+ONGLETS
+  [42] onglet « Paramètres »
+  [43] onglet « Ma bibliothèque »
+  [44] onglet « La Une »
+  [45] onglet « Contexte projet »
+  [46] onglet « Notes »
+  [47] onglet « Plan »
+  [48] onglet « Carte »
+  [49] onglet « Documenter » (ouvert)
+  [50] onglet « Sommaire »
+  [51] onglet « Produire »
+  [52] onglet « Illustrer »
+BANDEAU
+  [53] bouton « Crédits : 2 274 / 5 500 »
+  [54] bouton « Recherche canaux de navigation XIXe »
+  [55] case « Mode clair ou sombre » (ouvert)
+  [56] bouton « Menu utilisateur — compte connecté »
+  [57] bouton « Aide du mode Documenter »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 200 129 jetons Jetons de cette conversation : entrée, sortie — »
+  [58] bouton « Azoth · MAESTRO_A »
+  [59] bouton « Inconnu »
+  [60] bouton « Web »
+  [61] bouton « 200 129 jetons »
+  [62] case « Modèle local ou API » (ouvert)
+  [63] case « Pseudonymisation »
+AUTRE
+  [64] bouton « Afficher le menu »
+  [65] bouton « Fils et projets »
+  [66] bouton « Outils »
+  [67] bouton « Je fais une recherche sur l'histoire des canaux de navigation en France au XIXe… »
+  [68] bouton « ## Brief - **Objectif** : fiche de synthèse de deux pages sur l'histoire des ca… »
+  [69] bouton « Approfondis cette piste, en gardant ce qui est déjà établi : « plan Becquey can… »
+  [70] bouton « Erreur : SAFO n'a pas pu répondre à cette demande. Réessayez, ou reformulez vot… » (ouvert)

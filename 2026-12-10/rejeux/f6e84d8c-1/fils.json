@@ -1,0 +1,60 @@
+{
+ "v": [
+  {
+   "meta": {
+    "mode": "chat",
+    "updated_at": 1796964392145,
+    "persona_id": "nabu",
+    "search_mode": "standard",
+    "project_id": null,
+    "retrieval_scope": null,
+    "id": "1796964391968-alo07dh",
+    "chat_web": true,
+    "context_servers": null,
+    "title": "Je veux une bannière pour la page Linked…",
+    "message_count": 2,
+    "created_at": 1796964391968
+   },
+   "messages": [
+    {
+     "kara_debit": null,
+     "completion_tokens": null,
+     "safo_like": null,
+     "role": "user",
+     "tool_calls_json": null,
+     "intent": "chat",
+     "model": null,
+     "sent_to_plan": null,
+     "content": "Je veux une bannière pour la page LinkedIn de mon association de jardiniers, avec son nom « Les Jardins de Léa » et une image de potager.",
+     "id": "1796964392345-gi6x4p3",
+     "provider_id": null,
+     "followups_json": null,
+     "prompt_tokens": null,
+     "session_id": "1796964391968-alo07dh",
+     "timestamp": 1796964392145,
+     "sources_json": null,
+     "layout_id": null
+    },
+    {
+     "kara_debit": 1,
+     "completion_tokens": 488,
+     "safo_like": null,
+     "role": "assistant",
+     "tool_calls_json": null,
+     "intent": "chat",
+     "model": "orchestrateur/SAFO",
+     "sent_to_plan": null,
+     "content": "Pour créer une bannière LinkedIn pour ton association « Les Jardins de Léa », avec une image de potager comme visuel principal, il faut passer par l'onglet **Illustrer** pour dessiner ou retoucher l'image, puis **Produire** pour l'exporter dans le format adapté à LinkedIn.\n\nSouhaites-tu que je propose un style et des éléments graphiques pour cette bannière, ou préfères-tu une image réaliste d'un potager ? Si tu veux une image réaliste, je peux proposer une ambiance visuelle (couleurs, composition, détails) ou corriger une image existante.",
+     "id": "1796964392345-0vj7liv",
+     "provider_id": "karayan_cloud",
+     "followups_json": null,
+     "prompt_tokens": 13570,
+     "session_id": "1796964391968-alo07dh",
+     "timestamp": 1796964392145,
+     "sources_json": null,
+     "layout_id": null
+    }
+   ]
+  }
+ ]
+}

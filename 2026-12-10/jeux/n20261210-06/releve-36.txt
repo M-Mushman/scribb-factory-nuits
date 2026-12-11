@@ -1,0 +1,67 @@
+ONGLET : Produire
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « La poignée du haut : les outils de cet onglet Choisis un style à droite, puis exporte depuis Outils »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Texte »
+  [7] bouton « Image »
+  [8] bouton « Monter le bloc »
+  [9] bouton « Descendre le bloc »
+  [10] bouton « Monter le paragraphe »
+  [11] bouton « Descendre le paragraphe »
+  [12] bouton « Grille des faces »
+  [13] bouton « Bébé doux »
+  [14] champ « Retoucher la face 1 : une phrase » (vide)
+  [15] bouton « Retoucher » (désactivé)
+FIL (fin) : « alette pastel, fond blanc, style aquarelle tendre. Je t'ai proposé le passage dans l'onglet Illustrer pour créer cette illustration — dis « Go » pour y aller. 1 »
+  [16] bouton « Éditer »
+  [17] bouton « Annoter »
+  [18] bouton « Copier la réponse (Markdown) »
+  [19] bouton « Écouter »
+  [20] bouton « Éditer »
+  [21] bouton « Annoter »
+  [22] bouton « Copier la réponse (Markdown) »
+  [23] bouton « Écouter »
+  [24] bouton « 1 source »
+ONGLETS
+  [25] onglet « Paramètres »
+  [26] onglet « Ma bibliothèque »
+  [27] onglet « La Une »
+  [28] onglet « Contexte projet »
+  [29] onglet « Notes »
+  [30] onglet « Plan »
+  [31] onglet « Carte »
+  [32] onglet « Documenter »
+  [33] onglet « Sommaire »
+  [34] onglet « Produire » (ouvert)
+  [35] onglet « Format »
+  [36] onglet « Illustrer »
+BANDEAU
+  [37] bouton « Crédits : 2 274 / 5 500 »
+  [38] bouton « PROJET SANS TITRE »
+  [39] case « Mode clair ou sombre » (ouvert)
+  [40] bouton « Menu utilisateur — compte connecté »
+  [41] bouton « Aide du mode Produire »
+  [42] bouton « Faire-part de naissance de Léa »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 126 331 jetons Jetons de cette conversation : entrée, sortie — Conve »
+  [43] bouton « Azoth · MAESTRO_A »
+  [44] bouton « Inconnu »
+  [45] bouton « 126 331 jetons »
+  [46] case « Modèle local ou API » (ouvert)
+  [47] case « Pseudonymisation »
+AUTRE
+  [48] bouton « Afficher le menu »
+  [49] bouton « Fils et projets »
+  [50] bouton « Outils »
+  [51] bouton « Fais-moi une page de faire-part de naissance de Léa, née le 3 mai, avec une ill… »
+  [52] bouton « Pour la mise en page et l'export, je propose d'aller dans l'onglet Produire pou… »
+  [53] bouton « Produire · Faire-part — Faire-part de naissance de Léa — Description : Léa, née… »
+  [54] bouton « Créer une illustration douFais une illustration douce aquarelle de Léa, un bébé… »
+  [55] bouton « Je t'ai proposé le passage dans l'onglet Illustrer pour créer cette illustratio… » (ouvert)

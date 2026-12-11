@@ -1,0 +1,99 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta réponse est prête Continue, ou édite la réponse »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Erreurs au jardin selon le carnet »
+  [6] bouton « Erreurs au jardin selon le carnet »
+  [7] bouton « erreurs »
+  [8] bouton « Garder la Une »
+  [9] bouton « Écouter »
+  [10] bouton « Voix »
+  [11] bouton « Référence »
+  [12] bouton « Questions ouvertes » (ouvert)
+  [13] bouton « Mots »
+  [14] bouton « Positions »
+  [15] bouton « Questions ouvertes » (ouvert)
+  [16] bouton « Référence » (ouvert)
+  [17] bouton « Quelles erreurs le carnet mentionne-t-il ? »
+  [18] bouton « W fr.wikipedia.org La Leçon d'anatomie du docteur Tulp La Leçon d'anatomie du do »
+  [19] bouton « Quelle leçon tirer de chaque raté ? »
+  [20] bouton « Quels passages concernent les omissions ? »
+  [21] bouton « Comment résumer le bilan de l'année ? »
+  [22] bouton « Mots » (ouvert)
+  [23] bouton « erreurs » (ouvert)
+  [24] bouton « carnet de jardin »
+  [25] bouton « année »
+  [26] bouton « leçon »
+  [27] bouton « jardin »
+  [28] bouton « carnet »
+  [29] bouton « points »
+  [30] bouton « brain »
+  [31] bouton « ratés »
+  [32] bouton « saison »
+  [33] bouton « chacune »
+  [34] bouton « Au contexte »
+  [35] bouton « Approfondir en Documenter »
+  [36] bouton « colle »
+  [37] bouton « détail »
+  [38] bouton « principales »
+  [39] bouton « Positions » (ouvert) (plus bas, faire défiler)
+  [40] bouton « Lire les ratés » (plus bas, faire défiler)
+  [41] bouton « Lire les omissions » (plus bas, faire défiler)
+  [42] bouton « Lire la leçon » (plus bas, faire défiler)
+FIL (fin) : « u dépose-le dans ton brain avec l'outil /deposer — et je t'écris la synthèse détaillée sans rien inventer. Sources Aucune source n'est citée dans cette réponse. »
+  [43] bouton « Précisions · répondues » (ouvert) (plus haut, faire défiler)
+  [44] bouton « Éditer » (plus haut, faire défiler)
+  [45] bouton « Annoter » (plus haut, faire défiler)
+  [46] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [47] bouton « Écouter » (plus haut, faire défiler)
+  [48] bouton « Précisions · répondues » (plus haut, faire défiler)
+  [49] bouton « Éditer » (plus haut, faire défiler)
+  [50] bouton « Annoter » (plus haut, faire défiler)
+  [51] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [52] bouton « Écouter » (plus haut, faire défiler)
+  [53] bouton « Éditer »
+  [54] bouton « Annoter »
+  [55] bouton « Copier la réponse (Markdown) »
+  [56] bouton « Écouter »
+ONGLETS
+  [57] onglet « Paramètres »
+  [58] onglet « Ma bibliothèque »
+  [59] onglet « La Une » (ouvert)
+  [60] onglet « Contexte projet »
+  [61] onglet « Notes »
+  [62] onglet « Plan »
+  [63] onglet « Carte »
+  [64] onglet « Documenter »
+  [65] onglet « Sommaire »
+  [66] onglet « Produire »
+  [67] onglet « Illustrer »
+BANDEAU
+  [68] bouton « Crédits : 2 274 / 5 500 »
+  [69] bouton « Erreurs au jardin selon le carnet »
+  [70] case « Mode clair ou sombre » (ouvert)
+  [71] bouton « Menu utilisateur — compte connecté »
+  [72] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 179 141 jetons Jetons de cette conversation : entrée, sortie — »
+  [73] bouton « Azoth · MAESTRO_A »
+  [74] bouton « Inconnu »
+  [75] bouton « Web » (ouvert)
+  [76] bouton « 179 141 jetons »
+  [77] case « Modèle local ou API » (ouvert)
+  [78] case « Pseudonymisation »
+AUTRE
+  [79] bouton « Afficher le menu »
+  [80] bouton « Fils et projets »
+  [81] bouton « Outils »
+  [82] bouton « Qu'est-ce que mon carnet de jardin dit de mes erreurs au jardin cette année ? »
+  [83] bouton « Je suis prête. Colle le carnet dans la conversation — toutes les pages, ou seul… »
+  [84] bouton « Peux-tu résumer en 3 points les erreurs principales et la leçon de chacune ? »
+  [85] bouton « J'ai fait une recherche dans ton brain et je n'y ai trouvé aucun carnet de jard… »
+  [86] bouton « Qu'est-ce que mon carnet de jardin dit concrètement de mes erreurs cette saison… »
+  [87] bouton « J'ai cherché dans ton brain : il ne contient aucun carnet de jardin, seulement … » (ouvert)

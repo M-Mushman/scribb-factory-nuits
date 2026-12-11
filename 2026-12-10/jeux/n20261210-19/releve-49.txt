@@ -1,0 +1,62 @@
+ONGLET : Produire
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ce travail attend un plan validé : je m'arrête. Choisis un style à droite, puis exporte depuis Outils »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Texte »
+  [7] bouton « Image »
+  [8] bouton « Monter le bloc »
+  [9] bouton « Descendre le bloc »
+  [10] bouton « Monter le paragraphe »
+  [11] bouton « Descendre le paragraphe »
+FIL (fin) : « ument Word (format A4) contenant le plan validé — ses trois parties, leurs sous-points et l'objectif de chacune — que tu pourras ensuite exporter et partager. 1 »
+  [12] bouton « Éditer »
+  [13] bouton « Annoter »
+  [14] bouton « Copier la réponse (Markdown) »
+  [15] bouton « Écouter »
+  [16] bouton « Éditer »
+  [17] bouton « Annoter »
+  [18] bouton « Copier la réponse (Markdown) »
+  [19] bouton « Écouter »
+  [20] bouton « 1 source »
+ONGLETS
+  [21] onglet « Paramètres »
+  [22] onglet « Ma bibliothèque »
+  [23] onglet « La Une »
+  [24] onglet « Contexte projet »
+  [25] onglet « Notes »
+  [26] onglet « Plan »
+  [27] onglet « Carte »
+  [28] onglet « Documenter »
+  [29] onglet « Format »
+  [30] onglet « Produire » (ouvert)
+  [31] onglet « Illustrer »
+BANDEAU
+  [32] bouton « Crédits : 2 246 / 5 500 »
+  [33] bouton « Plan synthèse télétravail petites entreprises »
+  [34] case « Mode clair ou sombre » (ouvert)
+  [35] bouton « Menu utilisateur — compte connecté »
+  [36] bouton « Aide du mode Produire »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 228 668 jetons Jetons de cette conversation : entrée, sortie — »
+  [37] bouton « Azoth · MAESTRO_A »
+  [38] bouton « Inconnu »
+  [39] bouton « Web »
+  [40] bouton « 228 668 jetons »
+  [41] case « Modèle local ou API » (ouvert)
+  [42] case « Pseudonymisation »
+AUTRE
+  [43] bouton « Afficher le menu »
+  [44] bouton « Fils et projets »
+  [45] bouton « Outils »
+  [46] bouton « Fais-moi un plan de ma note de synthèse sur le télétravail dans les petites ent… »
+  [47] bouton « Merci. Pour ma note de synthèse sur le télétravail dans les petites entreprises… »
+  [48] bouton « Le plan est prêt : il attend ton « Go » pour être posé dans l'onglet Plan. »
+  [49] bouton « Placer le plan à trois partiJ'ai validé le plan à trois parties. Maintenant, ex… »
+  [50] bouton « Je propose de générer un document Word (format A4) contenant le plan validé — s… » (ouvert)

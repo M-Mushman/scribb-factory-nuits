@@ -1,0 +1,64 @@
+ONGLET : Documenter
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « /rapport, dans les outils, en fait un document /rapport, dans les outils, en fait un document »
+ERREUR : aucune
+FICHE « Précisions »
+  question « Objectif »
+  [1] champ « Objectif » (« Fais-moi un plan de ma note de synthèse … »)
+  question « Contraintes »
+  [2] champ « Contraintes » (« La note doit avoir trois parties distinc… »)
+  question « Hypothèses »
+  [3] champ « Hypothèses » (« L'utilisateur demande un plan de note de… »)
+  [4] bouton « Passer »
+  [5] bouton « Envoyer » (recommandé)
+SAISIE
+  [6] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [7] bouton « Plus d'actions »
+  [8] bouton « Écouter »
+  [9] bouton « Dicter »
+PAGE
+  [10] bouton « Maximiser : mode concentration »
+  [11] bouton « Aa à empattements » (ouvert)
+  [12] bouton « Aa sans empattements »
+  [13] bouton « Objectif »
+  [14] champ « Objectif » (« Fais-moi un plan de ma note de synthèse … »)
+  [15] bouton « Contraintes »
+  [16] champ « Contraintes » (vide)
+  [17] bouton « Hypothèses »
+  [18] champ « Hypothèses » (« L'utilisateur demande un plan de note de… »)
+  [19] bouton « Période : Toute période · Sites : tout le web » (plus bas, faire défiler)
+FIL (fin) : « souhaitent évaluer l'intégration du télétravail dans leurs structures. Précisions Objectif Objectif Contraintes Contraintes Hypothèses Hypothèses Passer Envoyer »
+  [20] bouton « Éditer »
+  [21] bouton « Annoter »
+  [22] bouton « Copier la réponse (Markdown) »
+  [23] bouton « Écouter »
+ONGLETS
+  [24] onglet « Paramètres »
+  [25] onglet « Ma bibliothèque »
+  [26] onglet « La Une »
+  [27] onglet « Contexte projet »
+  [28] onglet « Notes »
+  [29] onglet « Plan »
+  [30] onglet « Carte »
+  [31] onglet « Documenter » (ouvert)
+  [32] onglet « Sommaire »
+  [33] onglet « Produire »
+  [34] onglet « Illustrer »
+BANDEAU
+  [35] bouton « Crédits : 2 274 / 5 500 »
+  [36] bouton « Plan synthèse télétravail petites entreprises »
+  [37] case « Mode clair ou sombre » (ouvert)
+  [38] bouton « Menu utilisateur — compte connecté »
+  [39] bouton « Aide du mode Documenter »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 72 483 jetons Jetons de cette conversation : entrée, sortie —  »
+  [40] bouton « Azoth · MAESTRO_A »
+  [41] bouton « Inconnu »
+  [42] bouton « Web »
+  [43] bouton « 72 483 jetons »
+  [44] case « Modèle local ou API » (ouvert)
+  [45] case « Pseudonymisation »
+AUTRE
+  [46] bouton « Afficher le menu »
+  [47] bouton « Fils et projets »
+  [48] bouton « Outils »

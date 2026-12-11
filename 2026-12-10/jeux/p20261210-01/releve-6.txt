@@ -1,0 +1,95 @@
+ONGLET : Documenter
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « /rapport, dans les outils, en fait un document /rapport, dans les outils, en fait un document »
+ERREUR : aucune
+FICHE « Précisions »
+  question « Quelle piste approfondir ? — plusieurs choix »
+  [1] case « « Voreppe et ses moulins du XVIIIe au début du XIXe siècle » — thèse DUMAS (CNRS »
+  [2] case « « «L'apport des sources écrites à l'archéologie du moulin à eau médiéval» HAL »  »
+  [3] case « « Les moulins hydrauliques à l'Époque moderne : L'exemple du bassin versant de l » (ouvert)
+  [4] case « « Le patrimoine des moulins en région Centre » — dossier pédagogique institution »
+  [5] case « « Moulins et meuniers dans la littérature médiévale » — article PUMI portant sur »
+  [6] bouton « Passer » (plus bas, faire défiler)
+  [7] bouton « Envoyer » (recommandé) (plus bas, faire défiler)
+SAISIE
+  [8] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [9] bouton « Plus d'actions »
+  [10] bouton « Écouter »
+  [11] bouton « Dicter »
+PAGE
+  [12] bouton « Maximiser : mode concentration »
+  [13] bouton « Sérieuses sur l'histoire des moulins à eau et garde les deux meilleures » (ouvert)
+  [14] bouton « Brief »
+  [15] bouton « Avancement »
+  [16] bouton « Synthèse »
+  [17] bouton « n° 1 »
+  [18] bouton « n° 2 » (ouvert)
+  [19] bouton « Écouter »
+  [20] bouton « Voix »
+  [21] bouton « Aa à empattements » (ouvert)
+  [22] bouton « Aa sans empattements »
+  [23] bouton « Points à vérifier »
+  [24] bouton « Pistes »
+  [25] bouton « Objectif »
+  [26] champ « Objectif » (« Identifier les deux meilleures sources s… »)
+  [27] bouton « Contraintes »
+  [28] champ « Contraintes » (« aucune »)
+  [29] bouton « Hypothèses »
+  [30] champ « Hypothèses » (« Le fil aborde l'histoire générale des mo… »)
+  [31] bouton « Période : Toute période · Sites : tout le web »
+  [32] bouton « Vérifier » (plus bas, faire défiler)
+  [33] bouton « Vérifier » (plus bas, faire défiler)
+  [34] bouton « Vérifier » (plus bas, faire défiler)
+  [35] bouton « Vérifier » (plus bas, faire défiler)
+  [36] bouton « Approfondir » (plus bas, faire défiler)
+FIL (fin) : « lins et meuniers dans la littérature médiévale » — article PUMI portant sur la représentation du moulin et du meunier dans les sources médiévales Passer Envoyer »
+  [37] bouton « Éditer » (plus haut, faire défiler)
+  [38] bouton « Annoter » (plus haut, faire défiler)
+  [39] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [40] bouton « Écouter » (plus haut, faire défiler)
+  [41] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [42] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [43] bouton « Écouter » (plus haut, faire défiler)
+  [44] bouton « 17 sources » (plus haut, faire défiler)
+  [45] bouton « Éditer » (plus haut, faire défiler)
+  [46] bouton « Annoter » (plus haut, faire défiler)
+  [47] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [48] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [49] bouton « Écouter » (plus haut, faire défiler)
+  [50] bouton « 27 sources » (plus haut, faire défiler)
+ONGLETS
+  [51] onglet « Paramètres »
+  [52] onglet « Ma bibliothèque »
+  [53] onglet « La Une »
+  [54] onglet « Contexte projet »
+  [55] onglet « Notes »
+  [56] onglet « Plan »
+  [57] onglet « Carte »
+  [58] onglet « Documenter » (ouvert)
+  [59] onglet « Sommaire »
+  [60] onglet « Produire »
+  [61] onglet « Illustrer »
+BANDEAU
+  [62] bouton « Crédits : 2 274 / 5 500 »
+  [63] bouton « Histoire des moulins à eau villageois »
+  [64] case « Mode clair ou sombre »
+  [65] bouton « Menu utilisateur — compte connecté »
+  [66] bouton « Aide du mode Documenter »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 504 977 jetons Jetons de cette conversation : entrée, sortie — »
+  [67] bouton « Azoth · MAESTRO_A »
+  [68] bouton « Inconnu »
+  [69] bouton « Web »
+  [70] bouton « 504 977 jetons »
+  [71] case « Modèle local ou API » (ouvert)
+  [72] case « Pseudonymisation »
+AUTRE
+  [73] bouton « Afficher le menu »
+  [74] bouton « Fils et projets »
+  [75] bouton « Outils »
+  [76] bouton « Qu'est-ce que l'on sait en général de l'histoire des moulins à eau dans les vil… »
+  [77] bouton « Le moulin à eau a structuré la vie des villages durant des siècles, de l'Antiqu… »
+  [78] bouton « Cherche-moi des sources sérieuses sur l'histoire des moulins à eau et garde les… »
+  [79] bouton « ## Brief Objectif : Identifier les deux meilleures sources sérieuses sur l'hist… »
+  [80] bouton « Cherche-moi des sources sérieuses sur l'histoire des moulins à eau et garde les… »
+  [81] bouton « ## Brief - Objectif : Identifier les deux meilleures sources sérieuses sur l'hi… » (ouvert)

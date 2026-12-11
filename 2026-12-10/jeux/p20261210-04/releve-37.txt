@@ -1,0 +1,106 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : oui
+BULLE DE SAFO : « Attends la fin, ou ARRÊTER pour couper Attends la fin, ou ARRÊTER pour couper »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (désactivé)
+  [2] bouton « Plus d'actions » (désactivé)
+  [3] bouton « Arrêter »
+PAGE
+  [4] bouton « Maximiser : mode concentration »
+  [5] bouton « Revenir à la Une »
+  [6] bouton « Aa à empattements » (ouvert)
+  [7] bouton « Aa sans empattements »
+FIL (fin) : « acune, sans rien inventer. Peux-tu maintenant me résumer ce que mon carnet dit des erreurs principales au jardin et la leçon de chacune ? Je prépare ma réponse… »
+  [8] bouton « Précisions · répondues » (ouvert) (plus haut, faire défiler)
+  [9] bouton « Éditer » (désactivé) (plus haut, faire défiler)
+  [10] bouton « Annoter » (désactivé) (plus haut, faire défiler)
+  [11] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [12] bouton « Écouter » (désactivé) (plus haut, faire défiler)
+  [13] bouton « Précisions · répondues » (plus haut, faire défiler)
+  [14] bouton « Éditer » (désactivé) (plus haut, faire défiler)
+  [15] bouton « Annoter » (désactivé) (plus haut, faire défiler)
+  [16] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [17] bouton « Écouter » (désactivé) (plus haut, faire défiler)
+  [18] bouton « Éditer » (désactivé) (plus haut, faire défiler)
+  [19] bouton « Annoter » (désactivé) (plus haut, faire défiler)
+  [20] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [21] bouton « Écouter » (désactivé) (plus haut, faire défiler)
+  [22] bouton « Lire la réponse » (plus haut, faire défiler)
+  [23] bouton « Éditer » (désactivé) (plus haut, faire défiler)
+  [24] bouton « Annoter » (désactivé) (plus haut, faire défiler)
+  [25] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [26] bouton « Écouter » (désactivé) (plus haut, faire défiler)
+  [27] bouton « Revenir à la Une » (ouvert) (plus haut, faire défiler)
+  [28] bouton « Éditer » (désactivé) (plus haut, faire défiler)
+  [29] bouton « Annoter » (désactivé) (plus haut, faire défiler)
+  [30] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [31] bouton « Écouter » (désactivé) (plus haut, faire défiler)
+  [32] lien « azoth.tailaae476.ts.net:8443 » (plus haut, faire défiler)
+  [33] bouton « Éditer » (désactivé) (plus haut, faire défiler)
+  [34] bouton « Annoter » (désactivé) (plus haut, faire défiler)
+  [35] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [36] bouton « Écouter » (désactivé) (plus haut, faire défiler)
+  [37] bouton « Précisions · répondues » (plus haut, faire défiler)
+  [38] bouton « Éditer » (désactivé) (plus haut, faire défiler)
+  [39] bouton « Annoter » (désactivé) (plus haut, faire défiler)
+  [40] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [41] bouton « Écouter » (désactivé) (plus haut, faire défiler)
+  [42] bouton « Éditer » (désactivé) (plus haut, faire défiler)
+  [43] bouton « Annoter » (désactivé) (plus haut, faire défiler)
+  [44] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [45] bouton « Écouter » (désactivé) (plus haut, faire défiler)
+  [46] bouton « Éditer » (désactivé)
+  [47] bouton « Annoter » (désactivé)
+  [48] bouton « Copier la réponse (Markdown) »
+  [49] bouton « Écouter » (désactivé)
+ONGLETS
+  [50] onglet « Paramètres » (désactivé)
+  [51] onglet « Ma bibliothèque »
+  [52] onglet « La Une » (désactivé)
+  [53] onglet « Contexte projet »
+  [54] onglet « Notes » (désactivé)
+  [55] onglet « Plan » (désactivé)
+  [56] onglet « Carte »
+  [57] onglet « Documenter » (désactivé)
+  [58] onglet « Produire » (désactivé)
+  [59] onglet « Illustrer » (désactivé)
+BANDEAU
+  [60] bouton « Crédits : 2 274 / 5 500 »
+  [61] bouton « ERREURS AU JARDIN SELON LE CARNET »
+  [62] case « Mode clair ou sombre » (ouvert)
+  [63] bouton « Menu utilisateur — compte connecté »
+  [64] bouton « Aide du mode La Une »
+  [65] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 492 488 jetons Jetons de cette conversation : entrée, sortie — »
+  [66] bouton « Azoth · MAESTRO_A »
+  [67] bouton « Inconnu »
+  [68] bouton « Web » (ouvert)
+  [69] bouton « 492 488 jetons »
+  [70] case « Modèle local ou API » (désactivé)
+  [71] case « Pseudonymisation »
+AUTRE
+  [72] bouton « Afficher le menu »
+  [73] bouton « Fils et projets »
+  [74] bouton « Outils » (désactivé)
+  [75] bouton « Qu'est-ce que mon carnet de jardin dit de mes erreurs au jardin cette année ? »
+  [76] bouton « Je suis prête. Colle le carnet dans la conversation — toutes les pages, ou seul… »
+  [77] bouton « Peux-tu résumer en 3 points les erreurs principales et la leçon de chacune ? »
+  [78] bouton « J'ai fait une recherche dans ton brain et je n'y ai trouvé aucun carnet de jard… »
+  [79] bouton « Qu'est-ce que mon carnet de jardin dit concrètement de mes erreurs cette saison… »
+  [80] bouton « J'ai cherché dans ton brain : il ne contient aucun carnet de jardin, seulement … »
+  [81] bouton « Mon carnet de jardin a été déposé. Peux-tu maintenant résumer ce qu'il dit de m… »
+  [82] bouton « J'ai relu ton brain. Je ne vois pas de carnet de jardin parmi les documents dép… »
+  [83] bouton « Peux-tu résumer en 3 points les erreurs principales au jardin et la leçon de ch… »
+  [84] bouton « Je viens relire tout ton coffre. Il ne contient **aucun carnet de jardin** : se… »
+  [85] bouton « Peux-tu relire maintenant le carnet de jardin que j'ai déposé dans la conversat… »
+  [86] bouton « Le carnet n'est toujours pas dans ton coffre, et je viens de le relancer : je n… »
+  [87] bouton « Peux-tu maintenant me résumer ce que mon carnet dit des erreurs principales au … »
+  [88] bouton « Le carnet n'est toujours pas dans votre coffre : j'ai relancé la liste, il n'y … »
+  [89] bouton « Je re-dépose le carnet de jardin dans cette conversation, puis tu me résumes le… »
+  [90] bouton « Je viens relire tout ton coffre, et le carnet de jardin n'y est toujours pas : … »
+  [91] bouton « Le carnet de jardin est maintenant déposé dans la conversation. Relis-le et dis… »
+  [92] bouton « J'ai relancé votre coffre : le carnet de jardin n'y figure pas, et son texte n'… »
+  [93] bouton « Peux-tu maintenant me résumer ce que mon carnet dit des erreurs principales au … »
+  [94] bouton « sans nom » (ouvert)

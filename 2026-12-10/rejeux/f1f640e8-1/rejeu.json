@@ -1,0 +1,32 @@
+{
+ "journal": "/home/lea/factory-scripts/factory/nuits/2026-12-10/jeux/n20261210-04/journal.jsonl",
+ "pas": [
+  {
+   "n": 1,
+   "action": "ecrire",
+   "label": "Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne)",
+   "empreinte": "8109508a367a262b2c44eef5ba1ab2e63e5c5088",
+   "signaux": []
+  }
+ ],
+ "signaux": [
+  {
+   "detecteur": "rejeu_diverge",
+   "gravite": "mineur",
+   "detail": "« Réduire » introuvable",
+   "pas": 2
+  }
+ ],
+ "empreinte_finale": "8109508a367a262b2c44eef5ba1ab2e63e5c5088",
+ "diverge": {
+  "pas": 2,
+  "cible": {
+   "role": "bouton",
+   "label": "Réduire",
+   "zone": "fiche",
+   "testid": "clarify-minimize",
+   "chemin": "[data-testid='clarify-minimize']"
+  }
+ },
+ "forme_finale": "b0510a76f667650d625854bcd7ff6d6d75e53b4a"
+}

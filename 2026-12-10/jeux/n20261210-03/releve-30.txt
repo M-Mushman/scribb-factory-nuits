@@ -1,0 +1,68 @@
+ONGLET : Produire
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ce travail attend un plan validé : je m'arrête. Choisis un style à droite, puis exporte depuis Outils »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Texte »
+  [7] bouton « Image »
+  [8] bouton « Monter le bloc »
+  [9] bouton « Descendre le bloc »
+  [10] bouton « Monter le paragraphe »
+  [11] bouton « Descendre le paragraphe »
+  [12] bouton « Dates clés »
+  [13] bouton « Trois notions à retenir »
+FIL (fin) : « e) avec les deux parties déjà rédigées — dates clés en bandeau, puis les trois notions. 1789 figurera en tête de la première tuile, bien lisible. Je le fais ? 1 »
+  [14] bouton « Précisions · répondues » (plus haut, faire défiler)
+  [15] bouton « Éditer »
+  [16] bouton « Annoter »
+  [17] bouton « Copier la réponse (Markdown) »
+  [18] bouton « Écouter »
+  [19] bouton « 1 source »
+  [20] bouton « Éditer »
+  [21] bouton « Annoter »
+  [22] bouton « Copier la réponse (Markdown) »
+  [23] bouton « Écouter »
+  [24] bouton « 1 source »
+ONGLETS
+  [25] onglet « Paramètres »
+  [26] onglet « Ma bibliothèque »
+  [27] onglet « La Une »
+  [28] onglet « Contexte projet »
+  [29] onglet « Notes »
+  [30] onglet « Plan »
+  [31] onglet « Carte »
+  [32] onglet « Documenter »
+  [33] onglet « Sommaire »
+  [34] onglet « Produire » (ouvert)
+  [35] onglet « Format »
+  [36] onglet « Illustrer »
+BANDEAU
+  [37] bouton « Crédits : 2 274 / 5 500 »
+  [38] bouton « FICHE DE RÉVISION RÉVOLUTION FRANÇAISE »
+  [39] case « Mode clair ou sombre »
+  [40] bouton « Menu utilisateur — compte connecté »
+  [41] bouton « Aide du mode Produire »
+  [42] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 162 510 jetons Jetons de cette conversation : entrée, sortie — Conve »
+  [43] bouton « Azoth · MAESTRO_A »
+  [44] bouton « Inconnu »
+  [45] bouton « 162 510 jetons »
+  [46] case « Modèle local ou API » (ouvert)
+  [47] case « Pseudonymisation »
+AUTRE
+  [48] bouton « Afficher le menu »
+  [49] bouton « Fils et projets »
+  [50] bouton « Outils »
+  [51] bouton « Fais-moi une fiche de révision d'une page sur la Révolution française, avec les… »
+  [52] bouton « Pour finir, exporte cette fiche en PDF, une seule page, je dois pouvoir y lire … »
+  [53] bouton « C'est noté : A4 portrait, une seule page, 1789 bien lisible. Je t'envoie vers l… »
+  [54] bouton « Produire · Fiche — Fiche de révision Révolution française — Description : L'uti… »
+  [55] bouton « Fais-moi une fiche de révision d'une page sur la Révolution française, avec les… »
+  [56] bouton « Je propose d'exporter la fiche en PDF (format A4, une seule page) avec les deux… » (ouvert)

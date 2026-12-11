@@ -1,0 +1,43 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ton document est rédigé Clique un passage pour l'éditer »
+ERREUR : aucune
+PAGE
+  [1] bouton « 3 Rédaction » (ouvert)
+  [2] bouton « Maximiser : mode concentration »
+  [3] lien « Semaine 1 — décider et trier »
+ONGLETS
+  [4] onglet « Paramètres »
+  [5] onglet « Ma bibliothèque »
+  [6] onglet « La Une »
+  [7] onglet « Contexte projet »
+  [8] onglet « Notes »
+  [9] onglet « Plan » (ouvert)
+  [10] onglet « Carte »
+  [11] onglet « Documenter »
+  [12] onglet « Sommaire »
+  [13] onglet « Produire »
+  [14] onglet « Illustrer »
+BANDEAU
+  [15] bouton « Crédits : 2 274 / 5 500 »
+  [16] bouton « plan déménagement sur quatre semaines »
+  [17] case « Mode clair ou sombre »
+  [18] bouton « Menu utilisateur — compte connecté »
+  [19] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 185 mots | 30 647 jetons Jetons de cette conversation : entrée, sort »
+  [20] bouton « Azoth · MAESTRO_A »
+  [21] bouton « Inconnu »
+  [22] bouton « 185 mots »
+  [23] bouton « 30 647 jetons »
+  [24] case « Modèle local ou API » (ouvert)
+  [25] case « Pseudonymisation »
+AUTRE
+  [26] bouton « Afficher le menu »
+  [27] bouton « Fils et projets »
+  [28] bouton « Outils »
+  [29] bouton « Fermer »
+  [30] champ « Demander au modèle » (vide)
+  [31] bouton « Plus d'actions »
+  [32] bouton « Écouter »
+  [33] bouton « Envoyer » (désactivé)

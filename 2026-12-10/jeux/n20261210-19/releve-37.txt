@@ -1,0 +1,47 @@
+ONGLET : Produire
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Illustre une figure, ou exporte depuis Outils Illustre une figure, ou exporte depuis Outils »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Texte »
+  [7] bouton « Image »
+  [8] bouton « Monter le bloc »
+  [9] bouton « Descendre le bloc »
+  [10] bouton « Monter le paragraphe »
+  [11] bouton « Descendre le paragraphe »
+FIL (fin) : « Fais-moi un plan de ma note de synthèse sur le télétravail dans les petites entreprises, en trois parties. »
+ONGLETS
+  [12] onglet « Paramètres »
+  [13] onglet « Ma bibliothèque »
+  [14] onglet « La Une »
+  [15] onglet « Contexte projet »
+  [16] onglet « Notes »
+  [17] onglet « Plan »
+  [18] onglet « Carte »
+  [19] onglet « Documenter »
+  [20] onglet « Format »
+  [21] onglet « Produire » (ouvert)
+  [22] onglet « Illustrer »
+BANDEAU
+  [23] bouton « Crédits : 2 274 / 5 500 »
+  [24] bouton « Plan synthèse télétravail petites entreprises »
+  [25] case « Mode clair ou sombre » (ouvert)
+  [26] bouton « Menu utilisateur — compte connecté »
+  [27] bouton « Aide du mode Produire »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 72 483 jetons Jetons de cette conversation : entrée, sortie — Conver »
+  [28] bouton « Azoth · MAESTRO_A »
+  [29] bouton « Inconnu »
+  [30] bouton « 72 483 jetons »
+  [31] case « Modèle local ou API » (ouvert)
+  [32] case « Pseudonymisation »
+AUTRE
+  [33] bouton « Afficher le menu »
+  [34] bouton « Fils et projets »
+  [35] bouton « Outils »

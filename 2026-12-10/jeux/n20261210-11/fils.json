@@ -1,0 +1,94 @@
+{
+ "v": [
+  {
+   "meta": {
+    "mode": "chat",
+    "updated_at": 1796960481970,
+    "persona_id": "nabu",
+    "search_mode": "standard",
+    "project_id": null,
+    "retrieval_scope": null,
+    "id": "1796960481846-5ukdr1d",
+    "chat_web": false,
+    "context_servers": null,
+    "title": "Ordre du jour réunion lundi",
+    "message_count": 2,
+    "created_at": 1796960481846
+   },
+   "messages": [
+    {
+     "kara_debit": null,
+     "completion_tokens": null,
+     "safo_like": null,
+     "role": "user",
+     "tool_calls_json": null,
+     "intent": "chat",
+     "model": null,
+     "sent_to_plan": null,
+     "content": "Fais-moi un ordre du jour pour une réunion d'équipe de lundi : cinq points, avec la durée de chacun, prêt à imprimer sur une seule page.",
+     "id": "1796960482159-esi9pjh",
+     "provider_id": null,
+     "followups_json": null,
+     "prompt_tokens": null,
+     "session_id": "1796960481846-5ukdr1d",
+     "timestamp": 1796960481970,
+     "sources_json": null,
+     "layout_id": null
+    },
+    {
+     "kara_debit": null,
+     "completion_tokens": 104,
+     "safo_like": null,
+     "role": "assistant",
+     "tool_calls_json": null,
+     "intent": "chat",
+     "model": "orchestrateur/MAESTRO_A",
+     "sent_to_plan": true,
+     "content": "# Ordre du jour — Réunion d'équipe — Lundi\n\n## 1. Accueil et rappel de l'objet\n10 min\n\n## 2. État d'avancement des actions en cours\n15 min\n\n## 3. Revue des points bloquants et priorités de la semaine\n20 min\n\n## 4. Coordination et partage des informations\n10 min\n\n## 5. Prochaines étapes et clôture\n5 min\n\nTotal : 60 minutes",
+     "id": "1796960482159-ai9bvmr",
+     "provider_id": "custom_azoth",
+     "followups_json": null,
+     "prompt_tokens": 5908,
+     "session_id": "1796960481846-5ukdr1d",
+     "timestamp": 1796960481970,
+     "sources_json": null,
+     "layout_id": null
+    }
+   ]
+  },
+  {
+   "meta": {
+    "mode": "document",
+    "updated_at": 1796853119580,
+    "persona_id": "nabu",
+    "search_mode": "standard",
+    "project_id": "1796853111794-35si8s4",
+    "retrieval_scope": null,
+    "id": "1796853119580-md303z8",
+    "chat_web": true,
+    "context_servers": null,
+    "title": "Nouvelle conversation",
+    "message_count": 0,
+    "created_at": 1796853119580
+   },
+   "messages": []
+  },
+  {
+   "meta": {
+    "mode": "document",
+    "updated_at": 1796853107604,
+    "persona_id": "nabu",
+    "search_mode": "standard",
+    "project_id": "1796853107687-m58qpbi",
+    "retrieval_scope": null,
+    "id": "1796853107604-9o6hkcw",
+    "chat_web": true,
+    "context_servers": null,
+    "title": "Nouvelle conversation",
+    "message_count": 0,
+    "created_at": 1796853107604
+   },
+   "messages": []
+  }
+ ]
+}

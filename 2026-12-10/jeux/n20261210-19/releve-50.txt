@@ -1,0 +1,16 @@
+ONGLET : Produire
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « La poignée du haut : les outils de cet onglet Choisis un style à droite, puis exporte depuis Outils »
+ERREUR : aucune
+MENU
+  [1] menu « images » (désactivé)
+  [2] menu « réécrire »
+  [3] menu « remplace »
+  [4] menu « face »
+  [5] menu « décline »
+  [6] menu « export »
+  [7] menu « bibliographie » (désactivé)
+  [8] menu « version »
+FIL (fin) : « ument Word (format A4) contenant le plan validé — ses trois parties, leurs sous-points et l'objectif de chacune — que tu pourras ensuite exporter et partager. 1 »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 228 668 jetons Jetons de cette conversation : entrée, sortie — »

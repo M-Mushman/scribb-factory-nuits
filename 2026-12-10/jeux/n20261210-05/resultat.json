@@ -1,0 +1,118 @@
+{
+ "id": "n20261210-05",
+ "intention": "maison-liste-demenagement",
+ "persona": "distrait",
+ "meneur": "azoth",
+ "modele": "MAESTRO_A",
+ "abouti": false,
+ "fin": "abandon",
+ "gestes": 21,
+ "invalides": 0,
+ "credits_depenses": 0,
+ "jalons_atteints": 0,
+ "jalons_total": 2,
+ "restants": [
+  {
+   "note": {
+    "mots_min": 100
+   }
+  },
+  {
+   "export": {
+    "ext": "md"
+   }
+  }
+ ],
+ "detours": {
+  "annonces": [],
+  "joues": []
+ },
+ "duree_s": 270,
+ "duree_sans_blocage_s": 132,
+ "signaux": [
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 6
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 7
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 8
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 14
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 15
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 16
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 17
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 18
+  },
+  {
+   "detecteur": "clic_sans_effet",
+   "gravite": "bloquant",
+   "detail": "« Semaine 1 — faire le tri » (page)",
+   "pas": 19
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 19
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 20
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "SAFO ne propose pas : une note de liste de déménagement en 4 semaines et son export en fichier texte",
+   "pas": 21
+  },
+  {
+   "detecteur": "livrable_manquant",
+   "gravite": "bloquant",
+   "detail": "{\"note\":{\"mots_min\":100}}",
+   "pas": 21
+  },
+  {
+   "detecteur": "livrable_manquant",
+   "gravite": "bloquant",
+   "detail": "{\"export\":{\"ext\":\"md\"}}",
+   "pas": 21
+  }
+ ]
+}

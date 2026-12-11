@@ -1,0 +1,65 @@
+ONGLET : Illustrer
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « La poignée du haut : les outils de cet onglet Dis ce qu'il faut changer : je l'ajoute à la consigne »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (« Créer une illustration douce et aquarell… »)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+  [5] bouton « Envoyer »
+PAGE
+  [6] bouton « Image seule » (ouvert)
+  [7] bouton « Images du document »
+  [8] bouton « Aa à empattements » (ouvert)
+  [9] bouton « Aa sans empattements »
+  [10] bouton « Ouvrir une image »
+  [11] bouton « ImgSampler : un style tiré d'une image »
+  [12] bouton « Zone » (désactivé)
+  [13] bouton « Pinceau » (désactivé)
+  [14] bouton « Gomme » (désactivé)
+  [15] bouton « Variante » (désactivé)
+  [16] bouton « Agrandir ×4 » (désactivé)
+  [17] bouton « Vectoriser en SVG » (désactivé)
+  [18] bouton « Exporter l'image » (désactivé)
+  [19] bouton « Chercher une image libre de droits »
+  [20] bouton « Annuler la frappe » (désactivé)
+  [21] bouton « Rétablir la frappe » (désactivé)
+  [22] champ « Consigne » (vide)
+  [23] bouton « Générer » (désactivé) (plus bas, faire défiler)
+  [24] bouton « Enregistré » (ouvert) (plus bas, faire défiler)
+FIL (fin) : « t l'export, je propose d'aller dans l'onglet Produire pour assembler une page A4 imprimable avec le texte et l'illustration — SCRIBB te demandera « On y va ? ». »
+  [25] bouton « Éditer »
+  [26] bouton « Annoter »
+  [27] bouton « Copier la réponse (Markdown) »
+  [28] bouton « Écouter »
+ONGLETS
+  [29] onglet « Paramètres »
+  [30] onglet « Ma bibliothèque »
+  [31] onglet « La Une »
+  [32] onglet « Contexte projet »
+  [33] onglet « Notes »
+  [34] onglet « Plan »
+  [35] onglet « Carte »
+  [36] onglet « Documenter »
+  [37] onglet « Style d'image »
+  [38] onglet « Produire »
+  [39] onglet « Illustrer » (ouvert)
+BANDEAU
+  [40] bouton « Crédits : 2 274 / 5 500 »
+  [41] bouton « PROJET SANS TITRE »
+  [42] case « Mode clair ou sombre » (ouvert)
+  [43] bouton « Menu utilisateur — compte connecté »
+  [44] bouton « Aide du mode Illustrer »
+  [45] bouton « Faire-part de naissance de Léa »
+PIED : « Azoth · image/flux2-klein-4b Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 67 611 jetons Jetons de cette conversation : entrée, sort »
+  [46] bouton « Azoth · image/flux2-klein-4b »
+  [47] bouton « Inconnu »
+  [48] bouton « 67 611 jetons »
+  [49] case « Modèle local ou API » (ouvert)
+  [50] case « Pseudonymisation »
+AUTRE
+  [51] bouton « Afficher le menu »
+  [52] bouton « Fils et projets »
+  [53] bouton « Outils »

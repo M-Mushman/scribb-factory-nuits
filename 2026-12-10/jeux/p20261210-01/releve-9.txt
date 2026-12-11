@@ -1,0 +1,117 @@
+ONGLET : Documenter
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta réponse est prête /rapport, dans les outils, en fait un document »
+ERREUR : aucune
+FICHE « Précisions »
+  question « Quelle piste approfondir ? — plusieurs choix »
+  [1] case « « L'apport des sources écrites à l'archéologie du moulin à eau médiéval » (J. Ro »
+  [2] case « « Remarques sur les fouilles de moulins à eau médiévaux en Europe » — article HA »
+  [3] case « « L'eau à Meaux au Moyen Âge » — article HAL-SHS qui rapproche sources archéolog »
+  [4] case « « Moulins et énergie à Paris du XIIIe au XVIe siècle » — thèse HAL (P. Marchandi »
+  [5] case « « Produire ou transporter? Usages de l'eau dans la basse vallée » — article HAL  »
+  [6] bouton « Passer »
+  [7] bouton « Envoyer » (désactivé) (recommandé)
+SAISIE
+  [8] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [9] bouton « Plus d'actions »
+  [10] bouton « Écouter »
+  [11] bouton « Dicter »
+PAGE
+  [12] bouton « Maximiser : mode concentration »
+  [13] bouton « Sérieuses sur l'histoire des moulins à eau et garde les deux meilleures » (ouvert)
+  [14] bouton « Brief »
+  [15] bouton « Avancement »
+  [16] bouton « Synthèse »
+  [17] bouton « n° 1 »
+  [18] bouton « n° 2 »
+  [19] bouton « n° 3 »
+  [20] bouton « n° 4 » (ouvert)
+  [21] bouton « Écouter »
+  [22] bouton « Voix »
+  [23] bouton « Aa à empattements » (ouvert)
+  [24] bouton « Aa sans empattements »
+  [25] bouton « Points à vérifier »
+  [26] bouton « Pistes »
+  [27] bouton « Objectif »
+  [28] champ « Objectif » (« Identifier les deux meilleures sources s… »)
+  [29] bouton « Contraintes »
+  [30] champ « Contraintes » (« aucune »)
+  [31] bouton « Hypothèses »
+  [32] champ « Hypothèses » (« Le fil aborde l'histoire générale des mo… »)
+  [33] bouton « Période : Toute période · Sites : tout le web » (plus bas, faire défiler)
+  [34] bouton « Vérifier » (plus bas, faire défiler)
+  [35] bouton « Vérifier » (plus bas, faire défiler)
+  [36] bouton « Vérifier » (plus bas, faire défiler)
+  [37] bouton « Vérifier » (plus bas, faire défiler)
+  [38] bouton « Vérifier » (plus bas, faire défiler)
+  [39] bouton « Vérifier » (plus bas, faire défiler)
+  [40] bouton « Vérifier » (plus bas, faire défiler)
+  [41] bouton « Vérifier » (plus bas, faire défiler)
+  [42] bouton « Approfondir » (plus bas, faire défiler)
+FIL (fin) : « ? Usages de l'eau dans la basse vallée » — article HAL qui croise les usages de l'eau et l'implantation des moulins, utile pour le cadre régional Passer Envoyer »
+  [43] bouton « Éditer » (plus haut, faire défiler)
+  [44] bouton « Annoter » (plus haut, faire défiler)
+  [45] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [46] bouton « Écouter » (plus haut, faire défiler)
+  [47] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [48] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [49] bouton « Écouter » (plus haut, faire défiler)
+  [50] bouton « 17 sources » (plus haut, faire défiler)
+  [51] bouton « Éditer » (plus haut, faire défiler)
+  [52] bouton « Annoter » (plus haut, faire défiler)
+  [53] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [54] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [55] bouton « Écouter » (plus haut, faire défiler)
+  [56] bouton « 27 sources » (plus haut, faire défiler)
+  [57] bouton « Éditer » (plus haut, faire défiler)
+  [58] bouton « Annoter » (plus haut, faire défiler)
+  [59] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [60] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [61] bouton « Écouter » (plus haut, faire défiler)
+  [62] bouton « 10 sources » (plus haut, faire défiler)
+  [63] bouton « Éditer » (plus haut, faire défiler)
+  [64] bouton « Annoter » (plus haut, faire défiler)
+  [65] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [66] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [67] bouton « Écouter » (plus haut, faire défiler)
+  [68] bouton « 14 sources » (plus haut, faire défiler)
+ONGLETS
+  [69] onglet « Paramètres »
+  [70] onglet « Ma bibliothèque »
+  [71] onglet « La Une »
+  [72] onglet « Contexte projet »
+  [73] onglet « Notes »
+  [74] onglet « Plan »
+  [75] onglet « Carte »
+  [76] onglet « Documenter » (ouvert)
+  [77] onglet « Sommaire »
+  [78] onglet « Produire »
+  [79] onglet « Illustrer »
+BANDEAU
+  [80] bouton « Crédits : 2 274 / 5 500 »
+  [81] bouton « Histoire des moulins à eau villageois »
+  [82] case « Mode clair ou sombre »
+  [83] bouton « Menu utilisateur — compte connecté »
+  [84] bouton « Aide du mode Documenter »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 881 244 jetons Jetons de cette conversation : entrée, sortie — »
+  [85] bouton « Azoth · MAESTRO_A »
+  [86] bouton « Inconnu »
+  [87] bouton « Web »
+  [88] bouton « 881 244 jetons »
+  [89] case « Modèle local ou API » (ouvert)
+  [90] case « Pseudonymisation »
+AUTRE
+  [91] bouton « Afficher le menu »
+  [92] bouton « Fils et projets »
+  [93] bouton « Outils »
+  [94] bouton « Qu'est-ce que l'on sait en général de l'histoire des moulins à eau dans les vil… »
+  [95] bouton « Le moulin à eau a structuré la vie des villages durant des siècles, de l'Antiqu… »
+  [96] bouton « Cherche-moi des sources sérieuses sur l'histoire des moulins à eau et garde les… »
+  [97] bouton « ## Brief Objectif : Identifier les deux meilleures sources sérieuses sur l'hist… »
+  [98] bouton « Cherche-moi des sources sérieuses sur l'histoire des moulins à eau et garde les… »
+  [99] bouton « ## Brief - Objectif : Identifier les deux meilleures sources sérieuses sur l'hi… »
+  [100] bouton « Approfondis cette piste, en gardant ce qui est déjà établi : « Les moulins hydr… »
+  [101] bouton « ## Brief - Objectif : Identifier les deux meilleures sources sérieuses sur l'hi… »
+  [102] bouton « Approfondis cette piste, en gardant ce qui est déjà établi : « L'apport des sou… »
+  [103] bouton « ## Brief - Objectif : Identifier les deux meilleures sources sérieuses sur l'hi… » (ouvert)

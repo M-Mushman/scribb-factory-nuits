@@ -1,0 +1,117 @@
+ONGLET : Documenter
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « C'est-à-dire...? Attends la fin, ou ARRÊTER pour couper »
+ERREUR : aucune
+FICHE « Précisions »
+  [1] bouton « Réduire »
+  question « Je n'ai pas accès au contenu du « Carnet de jardin » : le texte de ce fichier ne m'est pas transmis. »
+  [2] choix « Je colle le texte ici »
+  [3] choix « Le fichier n'existe pas »
+  [4] choix « Autre »
+  [5] bouton « Annuler »
+  [6] bouton « Passer »
+  [7] bouton « Envoyer » (désactivé) (recommandé)
+SAISIE
+  [8] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (désactivé)
+  [9] bouton « Plus d'actions » (désactivé)
+  [10] bouton « Arrêter »
+PAGE
+  [11] bouton « Écouter » (plus haut, faire défiler)
+  [12] bouton « Voix » (plus haut, faire défiler)
+  [13] bouton « Aa à empattements » (ouvert) (plus haut, faire défiler)
+  [14] bouton « Aa sans empattements » (plus haut, faire défiler)
+  [15] bouton « Maximiser : mode concentration »
+  [16] bouton « Vérifier le nom exact du fiLe fichier « Carnet de jardin » est bien déposé »
+  [17] bouton « Brief » (ouvert)
+  [18] bouton « Synthèse »
+  [19] bouton « Objectif »
+  [20] champ « Objectif » (désactivé)
+  [21] bouton « Contraintes »
+  [22] champ « Contraintes » (désactivé)
+  [23] bouton « Hypothèses »
+  [24] champ « Hypothèses » (désactivé)
+  [25] bouton « Période : Toute période · Sites : tout le web »
+FIL (fin) : «  les autres cultures, pouvez-vous coller le texte du carnet dans cette conversation ? Je colle le texte ici Le fichier n'existe pas Autre Annuler Passer Envoyer »
+  [26] bouton « Éditer » (désactivé) (plus haut, faire défiler)
+  [27] bouton « Annoter » (désactivé) (plus haut, faire défiler)
+  [28] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [29] bouton « Écouter » (désactivé) (plus haut, faire défiler)
+  [30] bouton « Précisions · répondues » (plus haut, faire défiler)
+  [31] bouton « Éditer » (désactivé) (plus haut, faire défiler)
+  [32] bouton « Annoter » (désactivé) (plus haut, faire défiler)
+  [33] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [34] bouton « Écouter » (désactivé) (plus haut, faire défiler)
+  [35] bouton « Éditer » (désactivé) (plus haut, faire défiler)
+  [36] bouton « Annoter » (désactivé) (plus haut, faire défiler)
+  [37] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [38] bouton « Écouter » (désactivé) (plus haut, faire défiler)
+  [39] bouton « Éditer » (désactivé) (plus haut, faire défiler)
+  [40] bouton « Annoter » (désactivé) (plus haut, faire défiler)
+  [41] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [42] bouton « Écouter » (désactivé) (plus haut, faire défiler)
+  [43] bouton « Éditer » (désactivé) (plus haut, faire défiler)
+  [44] bouton « Annoter » (désactivé) (plus haut, faire défiler)
+  [45] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [46] bouton « Écouter » (désactivé) (plus haut, faire défiler)
+  [47] bouton « Précisions · répondues » (plus haut, faire défiler)
+  [48] bouton « Éditer » (désactivé) (plus haut, faire défiler)
+  [49] bouton « Annoter » (désactivé) (plus haut, faire défiler)
+  [50] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [51] bouton « Écouter » (désactivé) (plus haut, faire défiler)
+  [52] bouton « Éditer » (désactivé) (plus haut, faire défiler)
+  [53] bouton « Annoter » (désactivé) (plus haut, faire défiler)
+  [54] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [55] bouton « Écouter » (désactivé) (plus haut, faire défiler)
+  [56] bouton « Éditer » (désactivé) (plus haut, faire défiler)
+  [57] bouton « Annoter » (désactivé) (plus haut, faire défiler)
+  [58] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [59] bouton « Écouter » (désactivé) (plus haut, faire défiler)
+  [60] bouton « Précisions · en attente »
+ONGLETS
+  [61] onglet « Paramètres » (désactivé)
+  [62] onglet « Ma bibliothèque »
+  [63] onglet « La Une » (désactivé)
+  [64] onglet « Contexte projet »
+  [65] onglet « Notes » (désactivé)
+  [66] onglet « Plan » (désactivé)
+  [67] onglet « Carte »
+  [68] onglet « Documenter » (désactivé)
+  [69] onglet « Sommaire »
+  [70] onglet « Produire » (désactivé)
+  [71] onglet « Illustrer » (désactivé)
+BANDEAU
+  [72] bouton « Crédits : 2 274 / 5 500 »
+  [73] bouton « Notes sans mention sur les tomates »
+  [74] case « Mode clair ou sombre » (ouvert)
+  [75] bouton « Menu utilisateur — compte connecté »
+  [76] bouton « Aide du mode Documenter »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 429 227 jetons Jetons de cette conversation : entrée, sortie — »
+  [77] bouton « Azoth · MAESTRO_A »
+  [78] bouton « Inconnu »
+  [79] bouton « Web »
+  [80] bouton « 429 227 jetons »
+  [81] case « Modèle local ou API » (désactivé)
+  [82] case « Pseudonymisation »
+AUTRE
+  [83] bouton « Afficher le menu »
+  [84] bouton « Fils et projets »
+  [85] bouton « Outils » (désactivé)
+  [86] bouton « Qu'est-ce que mes notes disent sur les tomates ? »
+  [87] bouton « Aucune mention de tomates dans tes documents : la recherche a renvoyé des extra… »
+  [88] bouton « J'ai déposé mon « Carnet de jardin » : relis-le directement et dis-moi ce qu'il… »
+  [89] bouton « Je relis le contenu de ton coffre tel que m'est rendu. Il compte quatorze docum… »
+  [90] bouton « Comment vérifier le nom exact du fichier « Carnet de jardin » ? »
+  [91] bouton « Le nom exact « Carnet de jardin » n'apparaît pas dans la liste des documents de… »
+  [92] bouton « Vérifier le nom exact du fiLe fichier « Carnet de jardin » est dans mes fichier… »
+  [93] bouton « Dans la liste des documents de ton coffre qui m'est rendue, je ne trouve pas de… »
+  [94] bouton « Vérifier le nom exact du fiLe fichier « Carnet de jardin » est bien déposé. Che… »
+  [95] bouton « Je viens de relire l'ensemble de votre coffre, 14 documents. Je vous le dis sim… »
+  [96] bouton « Merci de vérifier. Puisque je veux une fiche de synthèse de ma saison au potage… »
+  [97] bouton « Le texte du « Carnet de jardin » n'est pas encore dans le fil : seule la phrase… »
+  [98] bouton « Le texte du « Carnet de jardin » n'est pas dans le fil, donc je te demande de l… »
+  [99] bouton « Je viens de relire l'entireté de votre coffre : 14 documents, 4 convertis en no… »
+  [100] bouton « Merci de vérifier. Puisque je veux une fiche de synthèse de ma saison au potage… »
+  [101] bouton « Je viens de relire l'intégralité de votre coffre, et d'y chercher « tomates », … »
+  [102] bouton « Qu'est-ce que mes notes disent sur les tomates ? »
+  [103] bouton « sans nom » (ouvert)

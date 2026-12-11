@@ -1,0 +1,60 @@
+{
+ "v": [
+  {
+   "meta": {
+    "mode": "chat",
+    "updated_at": 1796939907556,
+    "persona_id": "nabu",
+    "search_mode": "standard",
+    "project_id": null,
+    "retrieval_scope": null,
+    "id": "1796939885461-hvqoyg7",
+    "chat_web": false,
+    "context_servers": null,
+    "title": "J'ai reçu cette réclamation d'un client.…",
+    "message_count": 2,
+    "created_at": 1796939885461
+   },
+   "messages": [
+    {
+     "kara_debit": null,
+     "completion_tokens": null,
+     "safo_like": null,
+     "role": "user",
+     "tool_calls_json": null,
+     "intent": "chat",
+     "model": null,
+     "sent_to_plan": null,
+     "content": "J'ai reçu cette réclamation d'un client. Écris-moi une réponse polie, d'environ 10 lignes, qui propose une solution simple. Je peux la copier telle quelle.",
+     "id": "1796939907652-8oi520a",
+     "provider_id": null,
+     "followups_json": null,
+     "prompt_tokens": null,
+     "session_id": "1796939885461-hvqoyg7",
+     "timestamp": 1796939907556,
+     "sources_json": null,
+     "layout_id": null
+    },
+    {
+     "kara_debit": 1,
+     "completion_tokens": 774,
+     "safo_like": null,
+     "role": "assistant",
+     "tool_calls_json": null,
+     "intent": "chat",
+     "model": "orchestrateur/SAFO",
+     "sent_to_plan": null,
+     "content": "Merci de m'avoir partagé cette demande. Voici une réponse polie et constructive, que vous pouvez copier directement :\n\n---\n\nChère Madame, Cher Monsieur,\n\nNous vous remercions d’avoir partagé votre réclamation et tenons à vous exprimer nos sincères excuses pour le désagrément que cette situation a pu entraîner. Votre satisfaction est au cœur de nos priorités, et nous comprenons à quel point un problème non résolu peut altérer votre confiance.\n\nPour y remédier au plus vite, nous vous proposons de regrouper les documents sous un format structuré, comme un plan détaillé ou un compte rendu clair, afin que vous puissiez identifier les priorités et avancer sereinement. Si vous le souhaitez, nous pouvons aussi vous accompagner dans la recherche de solutions adaptées à votre projet, pour garantir une réouverture fluide de la bibliothèque.\n\nN’hésitez pas à nous dire si cette suggestion vous convient, ou si vous avez d’autres attentes pour cette rénovation.\n\nBien cordialement,\n[Votre prénom et nom]\n[Votre poste]\nSAFO (orchestrateur Modèles SCRIBB)",
+     "id": "1796939907652-sgg6c6m",
+     "provider_id": "karayan_cloud",
+     "followups_json": null,
+     "prompt_tokens": 14386,
+     "session_id": "1796939885461-hvqoyg7",
+     "timestamp": 1796939907556,
+     "sources_json": "[{\"content\":\"Note de cadrage — Rénovation de la bibliothèque municipale\\n\\nRédigée par Léa Martin, directrice de la bibliothèque.\\n\\n1. Contexte\\nLa bibliothèque occupe depuis 1978 un bâtiment de 1 200 m² au centre de la \\ncommune. La fréquentation a\\naugmenté de 18 % en cinq ans, portée par les ateliers pour enfants et l'espace \\nde travail. Le bâtiment\\nest mal isolé : la facture de chauffage a doublé depuis 2019.\\n\\n2. Objectifs\\n- Isoler la toiture et remplacer les fenêtres de la façade nord.\\n- Créer une salle de travail silencieuse de 40 places.\\n- Rendre l'étage accessible par un ascenseur.\\n\\n3. Calendrier\\nÉtudes \",\"source\":\"note-de-cadrage.pdf\",\"score\":1,\"collection\":\"note-de-cadrage.pdf\",\"whole\":true}]",
+     "layout_id": null
+    }
+   ]
+  }
+ ]
+}

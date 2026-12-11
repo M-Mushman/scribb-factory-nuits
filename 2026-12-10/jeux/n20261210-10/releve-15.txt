@@ -1,0 +1,71 @@
+ONGLET : Produire
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Illustre une figure, ou exporte depuis Outils Illustre une figure, ou exporte depuis Outils »
+ERREUR : aucune
+MENU
+  [1] menu « ← Retour »
+  [2] champ « Chercher un modèle… » (vide)
+  [3] bouton « Effort léger »
+  [4] bouton « Effort moyen » (ouvert)
+  [5] bouton « Effort poussé »
+  [6] bouton « SAFO »
+  [7] menu « Modèles SCRIBB »
+  [8] menu « Ollama »
+  [9] menu « Azoth » (ouvert)
+  [10] choix « orchestrateur/CONSULTANT »
+  [11] choix « orchestrateur/FLAUBERT_A »
+  [12] choix « orchestrateur/MAESTRO_A » (ouvert)
+  [13] choix « orchestrateur/MENEUR »
+  [14] choix « orchestrateur/RALF_A »
+  [15] choix « orchestrateur/RALF_A_AGENT »
+  [16] choix « orchestrateur/RALF_A_ARTISAN » (plus bas, faire défiler)
+  [17] choix « llm/bonsai-2-27b » (plus bas, faire défiler)
+  [18] choix « llm/ministral-3:14b-instruct-2512-q4_K_M » (plus bas, faire défiler)
+  [19] choix « llm/qwen3.5:122b-a10b-q4_K_M » (plus bas, faire défiler)
+  [20] choix « llm/qwen3.5:35b-a3b-q4_K_M » (plus bas, faire défiler)
+  [21] menu « Configurer les fournisseurs… » (plus bas, faire défiler)
+SAISIE
+  [22] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [23] bouton « Plus d'actions » (ouvert)
+  [24] bouton « Écouter »
+  [25] bouton « Dicter »
+PAGE
+  [26] bouton « Maximiser : mode concentration »
+  [27] bouton « Texte »
+  [28] bouton « Image »
+  [29] bouton « Monter le bloc »
+  [30] bouton « Descendre le bloc »
+  [31] bouton « Monter le paragraphe »
+  [32] bouton « Descendre le paragraphe »
+  [33] lien « Nouvelle face »
+FIL (fin) : « Aide-moi à rédiger une lettre à ma mairie pour demander un emplacement de compost collectif dans ma rue, prête à imprimer. »
+ONGLETS
+  [34] onglet « Paramètres »
+  [35] onglet « Ma bibliothèque »
+  [36] onglet « La Une »
+  [37] onglet « Contexte projet »
+  [38] onglet « Notes »
+  [39] onglet « Plan »
+  [40] onglet « Carte »
+  [41] onglet « Documenter »
+  [42] onglet « Sommaire »
+  [43] onglet « Produire » (ouvert)
+  [44] onglet « Format »
+  [45] onglet « Illustrer »
+BANDEAU
+  [46] bouton « Crédits : 2 274 / 5 500 »
+  [47] bouton « Lettre mairie compost collectif »
+  [48] case « Mode clair ou sombre »
+  [49] bouton « Menu utilisateur — compte connecté »
+  [50] bouton « Aide du mode Produire »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 25 691 jetons Jetons de cette conversation : entrée, sortie — Conver »
+  [51] bouton « Azoth · MAESTRO_A »
+  [52] bouton « Inconnu »
+  [53] bouton « 25 691 jetons »
+  [54] case « Modèle local ou API » (ouvert)
+  [55] case « Pseudonymisation »
+AUTRE
+  [56] bouton « Afficher le menu »
+  [57] bouton « Fils et projets »
+  [58] bouton « Outils »

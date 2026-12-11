@@ -1,0 +1,95 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Continue, ou édite la réponse Continue, ou édite la réponse »
+ERREUR : aucune
+FICHE « Précisions »
+  question « Et ensuite ? »
+  [1] choix « Chercher des sources → Documenter (recommandé) » (choisi)
+  [2] choix « Faire le plan → Plan »
+  [3] choix « On continue à discuter »
+  [4] bouton « Envoyer » (recommandé)
+SAISIE
+  [5] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [6] bouton « Plus d'actions »
+  [7] bouton « Écouter » (désactivé)
+  [8] bouton « Dicter »
+PAGE
+  [9] bouton « Retranscription recette pain d'épices »
+  [10] bouton « Retranscription recette pain d'épices »
+  [11] bouton « Garder la Une »
+  [12] bouton « Écouter » (désactivé)
+  [13] bouton « Référence »
+  [14] bouton « Questions ouvertes » (ouvert)
+  [15] bouton « Mots »
+  [16] bouton « Citations »
+  [17] bouton « Positions »
+  [18] bouton « Sujets annexes »
+  [19] bouton « Questions ouvertes » (ouvert)
+  [20] bouton « Référence » (ouvert)
+  [21] bouton « Où puis-je déposer la photo du manuscrit ? »
+  [22] bouton « W fr.wikipedia.org Colombo (recette) Le colombo est d'une part un mélange d'épic »
+  [23] bouton « Que faire si la reconnaissance de texte échoue ? »
+  [24] bouton « Comment formater la recette en note ? »
+  [25] bouton « Mots » (ouvert)
+  [26] bouton « étapes »
+  [27] bouton « ingrédients »
+  [28] bouton « recette »
+  [29] bouton « pain »
+  [30] bouton « demande »
+  [31] bouton « épices »
+  [32] bouton « manuscrit »
+  [33] bouton « abord »
+  [34] bouton « grand-mère »
+  [35] bouton « liste »
+  [36] bouton « ordre »
+  [37] bouton « recettJe »
+  [38] bouton « retranscrives »
+  [39] bouton « Au contexte »
+  [40] bouton « Approfondir en Documenter »
+  [41] bouton « envoyée »
+  [42] bouton « Citations » (ouvert) (plus bas, faire défiler)
+  [43] bouton « Positions » (ouvert) (plus bas, faire défiler)
+  [44] bouton « « d'abord les ingrédients, ensuite les étapes, en restant fidèle à ce que dit le » (plus bas, faire défiler)
+  [45] bouton « jointure directe » (plus bas, faire défiler)
+  [46] bouton « dépôt dans le brain » (plus bas, faire défiler)
+  [47] bouton « traitement par l'onglet Illustrer » (plus bas, faire défiler)
+  [48] bouton « Sujets annexes » (ouvert) (plus bas, faire défiler)
+  [49] bouton « pseudonymisation des recettes » (plus bas, faire défiler)
+  [50] bouton « conversion PDF » (plus bas, faire défiler)
+  [51] bouton « notes de cuisine » (plus bas, faire défiler)
+  [52] bouton « archive familiale » (plus bas, faire défiler)
+  [53] bouton « transcription manuscrite » (plus bas, faire défiler)
+FIL (fin) : « élité au texte comprise. Précisions Et ensuite ? Et ensuite ? Chercher des sources → Documenter (recommandé) Faire le plan → Plan On continue à discuter Envoyer »
+  [54] bouton « Éditer »
+  [55] bouton « Annoter »
+  [56] bouton « Copier la réponse (Markdown) »
+ONGLETS
+  [57] onglet « Paramètres »
+  [58] onglet « Ma bibliothèque »
+  [59] onglet « La Une » (ouvert)
+  [60] onglet « Contexte projet »
+  [61] onglet « Notes » (désactivé)
+  [62] onglet « Plan » (désactivé)
+  [63] onglet « Carte »
+  [64] onglet « Documenter »
+  [65] onglet « Sommaire »
+  [66] onglet « Produire » (désactivé)
+  [67] onglet « Illustrer » (désactivé)
+BANDEAU
+  [68] bouton « UPGRADE SCRIBB »
+  [69] bouton « Retranscription recette pain d'épices »
+  [70] case « Mode clair ou sombre »
+  [71] bouton « Menu utilisateur »
+  [72] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 6 227 jetons Jetons de cette conversation : entrée, sortie — C »
+  [73] bouton « Azoth · MAESTRO_A »
+  [74] bouton « Inconnu »
+  [75] bouton « Web » (ouvert)
+  [76] bouton « 6 227 jetons »
+  [77] case « Modèle local ou API » (ouvert)
+  [78] case « Pseudonymisation »
+AUTRE
+  [79] bouton « Afficher le menu »
+  [80] bouton « Fils et projets »
+  [81] bouton « Outils »

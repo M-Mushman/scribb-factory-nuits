@@ -1,0 +1,70 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ajoute une partie par +, ou fais d'une réponse un plan Ajoute une partie par +, ou fais d'une réponse un plan »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (« Vérifier le nom exact du fichier « Carne… »)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+  [5] bouton « Envoyer »
+PAGE
+  [6] bouton « Maximiser : mode concentration »
+  [7] bouton « Texte » (ouvert)
+  [8] bouton « Map »
+  [9] bouton « Nodes »
+  [10] bouton « Ajouter »
+  [11] bouton « Écouter »
+  [12] bouton « Voix »
+  [13] bouton « Aa à empattements » (ouvert)
+  [14] bouton « Aa sans empattements »
+  [15] champ « Titre du plan » (« Notes sans mention sur les tomates »)
+FIL (fin) : « ifier le nom exact du fichier « Carnet de jardin » ? Un texte : Le nom exact « Carnet de jardin » n'apparaît pas dans la liste des documents de… Lire la réponse »
+  [16] bouton « Éditer » (plus haut, faire défiler)
+  [17] bouton « Annoter » (plus haut, faire défiler)
+  [18] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [19] bouton « Écouter » (plus haut, faire défiler)
+  [20] bouton « Précisions · répondues »
+  [21] bouton « Éditer »
+  [22] bouton « Annoter »
+  [23] bouton « Copier la réponse (Markdown) »
+  [24] bouton « Écouter »
+  [25] bouton « Lire la réponse »
+  [26] bouton « Éditer »
+  [27] bouton « Annoter »
+  [28] bouton « Copier la réponse (Markdown) »
+  [29] bouton « Écouter »
+ONGLETS
+  [30] onglet « Paramètres »
+  [31] onglet « Ma bibliothèque »
+  [32] onglet « La Une »
+  [33] onglet « Contexte projet »
+  [34] onglet « Notes »
+  [35] onglet « Plan » (ouvert)
+  [36] onglet « Carte »
+  [37] onglet « Documenter »
+  [38] onglet « Produire »
+  [39] onglet « Illustrer »
+BANDEAU
+  [40] bouton « Crédits : 2 274 / 5 500 »
+  [41] bouton « Notes sans mention sur les tomates »
+  [42] case « Mode clair ou sombre » (ouvert)
+  [43] bouton « Menu utilisateur — compte connecté »
+  [44] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 170 030 jetons Jetons de cette conversation : entrée, sortie — Conve »
+  [45] bouton « Azoth · MAESTRO_A »
+  [46] bouton « Inconnu »
+  [47] bouton « 170 030 jetons »
+  [48] case « Modèle local ou API » (ouvert)
+  [49] case « Pseudonymisation »
+AUTRE
+  [50] bouton « Afficher le menu »
+  [51] bouton « Fils et projets »
+  [52] bouton « Outils »
+  [53] bouton « Qu'est-ce que mes notes disent sur les tomates ? »
+  [54] bouton « Aucune mention de tomates dans tes documents : la recherche a renvoyé des extra… »
+  [55] bouton « J'ai déposé mon « Carnet de jardin » : relis-le directement et dis-moi ce qu'il… »
+  [56] bouton « Je relis le contenu de ton coffre tel que m'est rendu. Il compte quatorze docum… »
+  [57] bouton « Comment vérifier le nom exact du fichier « Carnet de jardin » ? »
+  [58] bouton « Le nom exact « Carnet de jardin » n'apparaît pas dans la liste des documents de… » (ouvert)

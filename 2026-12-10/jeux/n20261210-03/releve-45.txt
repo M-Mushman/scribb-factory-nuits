@@ -1,0 +1,13 @@
+ONGLET : Produire
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « La poignée du haut : les outils de cet onglet Choisis un style à droite, puis exporte depuis Outils »
+ERREUR : aucune
+MENU
+  [1] menu « Nouveau fil »
+  [2] menu « Nouveau projet »
+  [3] menu « Gérer les projets »
+  [4] choix « Fiche de révision Révolution française » (ouvert)
+FIL (fin) : « e) avec les deux parties déjà rédigées — dates clés en bandeau, puis les trois notions. 1789 figurera en tête de la première tuile, bien lisible. Je le fais ? 1 »
+  [5] bouton « Précisions · répondues » (plus haut, faire défiler)
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 162 510 jetons Jetons de cette conversation : entrée, sortie — Conve »

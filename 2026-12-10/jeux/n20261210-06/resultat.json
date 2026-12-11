@@ -1,0 +1,182 @@
+{
+ "id": "n20261210-06",
+ "intention": "famille-faire-part",
+ "persona": "methodique",
+ "meneur": "azoth",
+ "modele": "MAESTRO_A",
+ "abouti": false,
+ "fin": "temps",
+ "gestes": 46,
+ "invalides": 1,
+ "credits_depenses": 0,
+ "jalons_atteints": 1,
+ "jalons_total": 3,
+ "restants": [
+  {
+   "image": {
+    "min": 1
+   }
+  },
+  {
+   "export": {
+    "ext": "pdf",
+    "pages_min": 1,
+    "images_min": 1
+   }
+  }
+ ],
+ "detours": {
+  "annonces": [
+   "renommer"
+  ],
+  "joues": []
+ },
+ "duree_s": 901,
+ "duree_sans_blocage_s": 145,
+ "signaux": [
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 6
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 7
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 8
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 9
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 22
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 23
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 24
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une page de faire-part de naissance de Léa, née le 3 mai, avec une ill… »",
+   "pas": 25
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une page de faire-part de naissance de Léa, née le 3 mai, avec une ill… »",
+   "pas": 29
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une page de faire-part de naissance de Léa, née le 3 mai, avec une ill… »",
+   "pas": 32
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une page de faire-part de naissance de Léa, née le 3 mai, avec une ill… »",
+   "pas": 34
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une page de faire-part de naissance de Léa, née le 3 mai, avec une ill… »",
+   "pas": 35
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une page de faire-part de naissance de Léa, née le 3 mai, avec une ill… »",
+   "pas": 36
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une page de faire-part de naissance de Léa, née le 3 mai, avec une ill… »",
+   "pas": 37
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une page de faire-part de naissance de Léa, née le 3 mai, avec une ill… »",
+   "pas": 38
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une page de faire-part de naissance de Léa, née le 3 mai, avec une ill… »",
+   "pas": 39
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une page de faire-part de naissance de Léa, née le 3 mai, avec une ill… »",
+   "pas": 41
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une page de faire-part de naissance de Léa, née le 3 mai, avec une ill… »",
+   "pas": 42
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une page de faire-part de naissance de Léa, née le 3 mai, avec une ill… »",
+   "pas": 43
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une page de faire-part de naissance de Léa, née le 3 mai, avec une ill… »",
+   "pas": 44
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une page de faire-part de naissance de Léa, née le 3 mai, avec une ill… »",
+   "pas": 45
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une page de faire-part de naissance de Léa, née le 3 mai, avec une ill… »",
+   "pas": 46
+  },
+  {
+   "detecteur": "livrable_manquant",
+   "gravite": "bloquant",
+   "detail": "{\"image\":{\"min\":1}}",
+   "pas": 46
+  },
+  {
+   "detecteur": "livrable_manquant",
+   "gravite": "bloquant",
+   "detail": "{\"export\":{\"ext\":\"pdf\",\"pages_min\":1,\"images_min\":1}}",
+   "pas": 46
+  }
+ ]
+}

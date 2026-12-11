@@ -1,0 +1,20 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Continue, ou édite la réponse Continue, ou édite la réponse »
+ERREUR : aucune
+PAGE
+  [1] bouton « Retranscription recette pain d'épices » (plus haut, faire défiler)
+  [2] bouton « Garder la Une » (plus haut, faire défiler)
+  [3] bouton « Écouter » (désactivé) (plus haut, faire défiler)
+  [4] bouton « Questions ouvertes » (ouvert) (plus haut, faire défiler)
+  [5] bouton « Référence » (ouvert) (plus haut, faire défiler)
+  [6] bouton « Que faire si la reconnaissance de texte échoue ? » (plus haut, faire défiler)
+FIL (fin) : «  Lire la réponse Précisions J'ai un texte. Je le mets dans tes Notes ? J'ai un texte. Je le mets dans tes Notes ? Go (recommandé) On continue à discuter Envoyer »
+  [7] bouton « Éditer » (plus haut, faire défiler)
+  [8] bouton « Annoter » (plus haut, faire défiler)
+  [9] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 25 375 jetons Jetons de cette conversation : entrée, sortie —  »
+AUTRE
+  [10] bouton « Se connecter pour créer un document »
+  [11] bouton « Annuler »

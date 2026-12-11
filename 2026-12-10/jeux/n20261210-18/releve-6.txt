@@ -1,0 +1,76 @@
+ONGLET : Produire
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Choisis un format : post, carrousel, rapport… Choisis un format : post, carrousel, rapport… »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Rapport A4 »
+  [7] bouton « Article »
+  [8] bouton « Lettre »
+  [9] bouton « Fiche »
+  [10] bouton « Flyer A5 »
+  [11] bouton « Faire-part »
+  [12] bouton « Affiche A3 »
+  [13] bouton « Imprimé carré »
+  [14] bouton « Rapport Lettre US »
+  [15] bouton « Carte pliée » (plus bas, faire défiler)
+  [16] bouton « Carte postale » (plus bas, faire défiler)
+  [17] bouton « Diapositives 16:9 » (plus bas, faire défiler)
+  [18] bouton « Diapositives 4:3 » (plus bas, faire défiler)
+  [19] bouton « Diapositives A4 » (plus bas, faire défiler)
+  [20] bouton « Diapositives Lettre US » (plus bas, faire défiler)
+  [21] bouton « Bannière X ou Bluesky » (plus bas, faire défiler)
+  [22] bouton « Bannière LinkedIn » (plus bas, faire défiler)
+  [23] bouton « Vignette YouTube » (plus bas, faire défiler)
+  [24] bouton « Carrousel carré » (plus bas, faire défiler)
+  [25] bouton « Post carré » (plus bas, faire défiler)
+  [26] bouton « Carrousel LinkedIn » (plus bas, faire défiler)
+  [27] bouton « Carrousel Instagram » (plus bas, faire défiler)
+  [28] bouton « Post portrait 4:5 » (plus bas, faire défiler)
+  [29] bouton « Story » (plus bas, faire défiler)
+  [30] bouton « Page web » (plus bas, faire défiler)
+  [31] bouton « Lettre d'information » (plus bas, faire défiler)
+FIL (fin) : « e image et le titre bien lisible. Je veux ensuite l’exporter en PNG. Dis-moi « Go » quand tu seras prêt, et je lance la création de la vignette. Génère l'image. »
+  [32] bouton « Éditer »
+  [33] bouton « Annoter »
+  [34] bouton « Copier la réponse (Markdown) »
+  [35] bouton « Écouter »
+  [36] bouton « Copier l'image » (plus bas, faire défiler)
+ONGLETS
+  [37] onglet « Paramètres »
+  [38] onglet « Ma bibliothèque »
+  [39] onglet « La Une »
+  [40] onglet « Contexte projet »
+  [41] onglet « Notes »
+  [42] onglet « Plan »
+  [43] onglet « Carte »
+  [44] onglet « Documenter »
+  [45] onglet « Format »
+  [46] onglet « Produire » (ouvert)
+  [47] onglet « Illustrer »
+BANDEAU
+  [48] bouton « Crédits : 2 274 / 5 500 »
+  [49] bouton « Vignette YouTube potager carrés »
+  [50] case « Mode clair ou sombre »
+  [51] bouton « Menu utilisateur — compte connecté »
+  [52] bouton « Aide du mode Produire »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 40 262 jetons Jetons de cette conversation : entrée, sortie — Conver »
+  [53] bouton « Azoth · MAESTRO_A »
+  [54] bouton « Inconnu »
+  [55] bouton « 40 262 jetons »
+  [56] case « Modèle local ou API » (ouvert)
+  [57] case « Pseudonymisation »
+AUTRE
+  [58] bouton « Afficher le menu »
+  [59] bouton « Fils et projets »
+  [60] bouton « Outils »
+  [61] bouton « Fais-moi la vignette YouTube du titre « Mon premier potager en carrés », avec u… » (ouvert)
+  [62] bouton « Dis-moi « Go » quand tu seras prêt, et je lance la création de la vignette. »
+  [63] bouton « Génère l'image. »
+  [64] bouton « ![Fais-moi la vignette YouTFais une image de vignette YouTube avec le titre « M… »

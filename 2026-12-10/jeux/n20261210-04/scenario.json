@@ -1,0 +1,58 @@
+{
+ "id": "n20261210-04",
+ "graine": 254531451,
+ "intention": "univers-bible",
+ "texte": "J'invente un univers de jeu de rôle, un archipel de cinq îles. Je veux la fiche de chaque île dans mes notes, puis un livret d'univers en cinq parties avec une illustration de l'archipel, en PDF.",
+ "persona": "presse",
+ "matiere": "input:aucune",
+ "profil": "neuf",
+ "reglages": [
+  "setting:theme=light",
+  "setting:pseudo=off",
+  "setting:web=on"
+ ],
+ "detours": [
+  "fermer-rouvrir",
+  "fenetre-droite"
+ ],
+ "detour_pas": [
+  49,
+  56
+ ],
+ "couverture": [
+  "pass:notes>layout",
+  "pass:notes>document"
+ ],
+ "jalons": [
+  {
+   "note": {
+    "mots_min": 80
+   }
+  },
+  {
+   "plan": {
+    "parties_min": 5
+   }
+  },
+  {
+   "image": {
+    "min": 1
+   }
+  },
+  {
+   "export": {
+    "ext": "pdf",
+    "pages_min": 2,
+    "images_min": 1
+   }
+  }
+ ],
+ "publics": [
+  "univers"
+ ],
+ "budgets": {
+  "gestes": 80,
+  "minutes": 15,
+  "credits": 40
+ }
+}

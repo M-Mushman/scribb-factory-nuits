@@ -1,0 +1,79 @@
+ONGLET : Notes
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Réponds pour affiner ton document Réponds pour affiner ton document »
+ERREUR : aucune
+FICHE « Précisions »
+  question « Et ensuite ? »
+  [1] choix « Chercher des sources → Documenter (recommandé) » (choisi)
+  [2] choix « Rester dans Notes »
+  [3] bouton « Envoyer » (recommandé)
+SAISIE
+  [4] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [5] bouton « Plus d'actions »
+  [6] bouton « Écouter »
+  [7] bouton « Dicter »
+PAGE
+  [8] bouton « Maximiser : mode concentration »
+  [9] bouton « Titre 2 »
+  [10] bouton « Gras »
+  [11] bouton « Italique »
+  [12] bouton « Souligné »
+  [13] bouton « Aligner à gauche » (ouvert)
+  [14] bouton « Centrer »
+  [15] bouton « Aligner à droite »
+  [16] bouton « Justifier »
+  [17] bouton « Citation »
+  [18] bouton « Lien » (désactivé)
+  [19] bouton « Annuler la frappe » (désactivé)
+  [20] bouton « Rétablir la frappe » (désactivé)
+  [21] bouton « Ajouter une photo »
+  [22] bouton « Source Markdown »
+  [23] bouton « Aa à empattements » (ouvert)
+  [24] bouton « Aa sans empattements »
+  [25] champ « Titre de la note » (« Résumé des notes verger »)
+  [26] bouton « Écouter »
+  [27] bouton « Voix »
+  [28] champ « Texte de la note » (vide)
+FIL (fin) : « t citée dans cette réponse. Précisions · répondues Précisions Et ensuite ? Et ensuite ? Chercher des sources → Documenter (recommandé) Rester dans Notes Envoyer »
+  [29] bouton « Éditer » (plus haut, faire défiler)
+  [30] bouton « Annoter » (plus haut, faire défiler)
+  [31] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [32] bouton « Écouter » (plus haut, faire défiler)
+  [33] bouton « Précisions · répondues »
+  [34] bouton « Éditer »
+  [35] bouton « Annoter »
+  [36] bouton « Copier la réponse (Markdown) »
+  [37] bouton « Écouter »
+ONGLETS
+  [38] onglet « Paramètres »
+  [39] onglet « Ma bibliothèque »
+  [40] onglet « La Une »
+  [41] onglet « Contexte projet »
+  [42] onglet « Notes » (ouvert)
+  [43] onglet « Plan »
+  [44] onglet « Carte »
+  [45] onglet « Documenter »
+  [46] onglet « Produire »
+  [47] onglet « Illustrer »
+BANDEAU
+  [48] bouton « Crédits : 2 274 / 5 500 »
+  [49] bouton « Résumé des notes verger »
+  [50] case « Mode clair ou sombre » (ouvert)
+  [51] bouton « Menu utilisateur — compte connecté »
+  [52] bouton « Aide du mode Notes »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 0 mot | 133 566 jetons Jetons de cette conversation : entrée, sortie »
+  [53] bouton « Azoth · MAESTRO_A »
+  [54] bouton « Inconnu »
+  [55] bouton « 0 mot »
+  [56] bouton « 133 566 jetons »
+  [57] case « Modèle local ou API » (ouvert)
+  [58] case « Pseudonymisation »
+AUTRE
+  [59] bouton « Afficher le menu »
+  [60] bouton « Fils et projets »
+  [61] bouton « Outils »
+  [62] bouton « Que sais-tu faire avec : nTu as importé « Carnet de jardin » dans la bibliothèq… »
+  [63] bouton « Je cherche dans la bibliothèque et le fichier « Carnet de jardin » n'y est pas … »
+  [64] bouton « J'ai importé mon carnet de jardin. Cherche ce que j'y ai écrit sur le verger, p… »
+  [65] bouton « Le « Carnet de jardin » n'apparaît pas dans la bibliothèque : je ne vois que qu… » (ouvert)

@@ -1,0 +1,60 @@
+{
+ "v": [
+  {
+   "meta": {
+    "mode": "chat",
+    "updated_at": 1796965183570,
+    "persona_id": "nabu",
+    "search_mode": "standard",
+    "project_id": null,
+    "retrieval_scope": null,
+    "id": "1796965183286-zqa4lv3",
+    "chat_web": true,
+    "context_servers": null,
+    "title": "J'invente un univers de jeu de rôle, un …",
+    "message_count": 2,
+    "created_at": 1796965183286
+   },
+   "messages": [
+    {
+     "kara_debit": null,
+     "completion_tokens": null,
+     "safo_like": null,
+     "role": "user",
+     "tool_calls_json": null,
+     "intent": "chat",
+     "model": null,
+     "sent_to_plan": null,
+     "content": "J'invente un univers de jeu de rôle, un archipel de cinq îles. Je veux la fiche de chaque île dans mes notes, puis un livret d'univers en cinq parties avec une illustration de l'archipel, exporté en PDF.",
+     "id": "1796965183585-dc0jca0",
+     "provider_id": null,
+     "followups_json": null,
+     "prompt_tokens": null,
+     "session_id": "1796965183286-zqa4lv3",
+     "timestamp": 1796965183570,
+     "sources_json": null,
+     "layout_id": null
+    },
+    {
+     "kara_debit": 2,
+     "completion_tokens": 1565,
+     "safo_like": null,
+     "role": "assistant",
+     "tool_calls_json": null,
+     "intent": "chat",
+     "model": "orchestrateur/SAFO",
+     "sent_to_plan": null,
+     "content": "Voici les cinq fiches d'îles, prêtes à être intégrées dans vos notes pour enrichir l'univers de l'archipel :\n\n---\n\n### **Ile d’Émeraude**\nUn massif rocheux verdoyant, couvert de forêts luxuriantes et de jungles inexplorées, où domine une végétation en symbiose avec des cristaux luminescents. Ses habitants, les Émeraldiens, vivent dans des villages suspendus aux branches des arbres géants, organisés en clans hermétiques aux couleurs de la forêt. Leur société repose sur un système de castes basées sur la maîtrise des plantes et des gemmes, et leur capitale, *Lys-d’Or*, est un labyrinthe végétal où les ruelles sont des lianes enchevêtrées et les bâtiments sculptés dans le bois vivant. Les Émeraldiens sont réputés pour leur sagesse botanique et leur capacité à_MODELiser les élixirs à partir des cristaux de l'île, souvent utilisés pour leurs propriétés magiques ou curatives. Une légende locale parle d'un arbre millénaire, *l’Arbre-Monde*, dont les fruits éclaireraient les esprits des voyageurs perdus.\n\n---\n\n### **Ile de Brume**\nVolcan en activité permanente, enveloppée de nuages de cendres et de fumées sulfureuses qui masquent ses sommets. Les Brumois, un peuple de forgeurs et d'artisans, ont creusé leurs cités dans les flancs du volcan, utilisant la chaleur éternelle pour forger des armes légendaires. Leur société est structurée autour des guildes de forgerons, qui se disputent pour accéder aux *Pierres de Feu*, des cristaux rares capables de concentrer la chaleur volcanique en une énergie destructrice. La capitale, *Fournaise*, est un agglomerat de tours et de ateliers fumants, où les rues sont pavées de lave refroidie. Une prophétie attise les tensions : un jour, le volcan s'éteindra, et avec lui, leur pouvoir.\n\n---\n\n### **Ile d’Azur**\nÎles principalement aquatiques, composées de lagons cristallins, de récifs étincelants et de petites terres émergées, formant un archipel dispersé. Les Azuriens, maîtres des m",
+     "id": "1796965183585-4m5c8cb",
+     "provider_id": "karayan_cloud",
+     "followups_json": null,
+     "prompt_tokens": 12722,
+     "session_id": "1796965183286-zqa4lv3",
+     "timestamp": 1796965183570,
+     "sources_json": null,
+     "layout_id": null
+    }
+   ]
+  }
+ ]
+}

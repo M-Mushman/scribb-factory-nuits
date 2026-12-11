@@ -1,0 +1,37 @@
+{
+ "id": "n20261210-08",
+ "graine": 602125851,
+ "intention": "maison-notice-manuscrite",
+ "texte": "J'ai photographié la recette manuscrite du pain d'épices de ma grand-mère (je fournis la photo). Je veux la retranscrire dans une note propre, avec les ingrédients puis les étapes.",
+ "persona": "distrait",
+ "matiere": "input:photo",
+ "profil": "habite",
+ "reglages": [
+  "setting:theme=light",
+  "setting:pseudo=on",
+  "setting:web=on"
+ ],
+ "detours": [
+  "fenetre-droite"
+ ],
+ "detour_pas": [
+  40
+ ],
+ "couverture": [
+  "tool:illustrate",
+  "tool:websearch"
+ ],
+ "jalons": [
+  {
+   "note": {
+    "mots_min": 60
+   }
+  }
+ ],
+ "publics": [],
+ "budgets": {
+  "gestes": 80,
+  "minutes": 15,
+  "credits": 40
+ }
+}

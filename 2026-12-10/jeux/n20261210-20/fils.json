@@ -1,0 +1,94 @@
+{
+ "v": [
+  {
+   "meta": {
+    "mode": "chat",
+    "updated_at": 1796963953249,
+    "persona_id": "nabu",
+    "search_mode": "standard",
+    "project_id": null,
+    "retrieval_scope": null,
+    "id": "1796963952957-j0i3n7t",
+    "chat_web": true,
+    "context_servers": null,
+    "title": "Vignette vidéo potage carrés",
+    "message_count": 2,
+    "created_at": 1796963952957
+   },
+   "messages": [
+    {
+     "kara_debit": null,
+     "completion_tokens": null,
+     "safo_like": null,
+     "role": "user",
+     "tool_calls_json": null,
+     "intent": "chat",
+     "model": null,
+     "sent_to_plan": null,
+     "content": "Fais-moi la vignette de ma vidéo « Mon premier potager en carrés ». Met une image et le titre bien lisible.",
+     "id": "1796963953357-bnt6oqy",
+     "provider_id": null,
+     "followups_json": null,
+     "prompt_tokens": null,
+     "session_id": "1796963952957-j0i3n7t",
+     "timestamp": 1796963953249,
+     "sources_json": null,
+     "layout_id": null
+    },
+    {
+     "kara_debit": null,
+     "completion_tokens": 192,
+     "safo_like": null,
+     "role": "assistant",
+     "tool_calls_json": null,
+     "intent": "chat",
+     "model": "orchestrateur/MAESTRO_A",
+     "sent_to_plan": null,
+     "content": "Je propose de passer dans l'onglet Illustrer pour créer la vignette avec l'image et le titre lisible.",
+     "id": "1796963953357-e9rspc4",
+     "provider_id": "custom_azoth",
+     "followups_json": null,
+     "prompt_tokens": 17821,
+     "session_id": "1796963952957-j0i3n7t",
+     "timestamp": 1796963953249,
+     "sources_json": null,
+     "layout_id": null
+    }
+   ]
+  },
+  {
+   "meta": {
+    "mode": "document",
+    "updated_at": 1796853119580,
+    "persona_id": "nabu",
+    "search_mode": "standard",
+    "project_id": "1796853111794-35si8s4",
+    "retrieval_scope": null,
+    "id": "1796853119580-md303z8",
+    "chat_web": true,
+    "context_servers": null,
+    "title": "Nouvelle conversation",
+    "message_count": 0,
+    "created_at": 1796853119580
+   },
+   "messages": []
+  },
+  {
+   "meta": {
+    "mode": "document",
+    "updated_at": 1796853107604,
+    "persona_id": "nabu",
+    "search_mode": "standard",
+    "project_id": "1796853107687-m58qpbi",
+    "retrieval_scope": null,
+    "id": "1796853107604-9o6hkcw",
+    "chat_web": true,
+    "context_servers": null,
+    "title": "Nouvelle conversation",
+    "message_count": 0,
+    "created_at": 1796853107604
+   },
+   "messages": []
+  }
+ ]
+}

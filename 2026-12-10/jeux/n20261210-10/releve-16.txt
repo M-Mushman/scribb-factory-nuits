@@ -1,0 +1,62 @@
+ONGLET : Produire
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta réponse est prête Choisis un style à droite, puis exporte depuis Outils »
+ERREUR : aucune
+FICHE « Précisions »
+  question « Et ensuite ? »
+  [1] choix « Rédiger 7 parties → Plan (recommandé) » (choisi)
+  [2] choix « Rester dans Produire »
+  [3] bouton « Envoyer » (recommandé)
+SAISIE
+  [4] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [5] bouton « Plus d'actions »
+  [6] bouton « Écouter »
+  [7] bouton « Dicter »
+PAGE
+  [8] bouton « Maximiser : mode concentration »
+  [9] bouton « Texte »
+  [10] bouton « Image »
+  [11] bouton « Monter le bloc »
+  [12] bouton « Descendre le bloc »
+  [13] bouton « Monter le paragraphe »
+  [14] bouton « Descendre le paragraphe »
+  [15] lien « Nouvelle face »
+FIL (fin) : « xpression de nos salutations respectueuses. Prénom NOM 1 Précisions Et ensuite ? Et ensuite ? Rédiger 7 parties → Plan (recommandé) Rester dans Produire Envoyer »
+  [16] bouton « Éditer »
+  [17] bouton « Annoter »
+  [18] bouton « Copier la réponse (Markdown) »
+  [19] bouton « Écouter »
+  [20] bouton « 1 source »
+ONGLETS
+  [21] onglet « Paramètres »
+  [22] onglet « Ma bibliothèque »
+  [23] onglet « La Une »
+  [24] onglet « Contexte projet »
+  [25] onglet « Notes »
+  [26] onglet « Plan »
+  [27] onglet « Carte »
+  [28] onglet « Documenter »
+  [29] onglet « Sommaire »
+  [30] onglet « Produire » (ouvert)
+  [31] onglet « Format »
+  [32] onglet « Illustrer »
+BANDEAU
+  [33] bouton « Crédits : 2 274 / 5 500 »
+  [34] bouton « Lettre mairie compost collectif »
+  [35] case « Mode clair ou sombre »
+  [36] bouton « Menu utilisateur — compte connecté »
+  [37] bouton « Aide du mode Produire »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 33 248 jetons Jetons de cette conversation : entrée, sortie — Conver »
+  [38] bouton « Azoth · MAESTRO_A »
+  [39] bouton « Inconnu »
+  [40] bouton « 33 248 jetons »
+  [41] case « Modèle local ou API » (ouvert)
+  [42] case « Pseudonymisation »
+AUTRE
+  [43] bouton « Afficher le menu »
+  [44] bouton « Fils et projets »
+  [45] bouton « Outils »
+  [46] bouton « Aide-moi à rédiger une lettre à ma mairie pour demander un emplacement de compo… »
+  [47] bouton « Fais-moi une lettre formelle à ma mairie pour demander l'installation d'un empl… »
+  [48] bouton « Prénom NOM 12 rue des Lilas 75003 Paris Tél. : [numéro de téléphone] Mairie du … » (ouvert)

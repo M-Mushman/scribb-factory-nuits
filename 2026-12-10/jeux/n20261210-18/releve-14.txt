@@ -1,0 +1,70 @@
+ONGLET : Produire
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Illustre une figure, ou exporte depuis Outils Illustre une figure, ou exporte depuis Outils »
+ERREUR : aucune
+FICHE « Précisions »
+  question « Choisir le format »
+  [1] choix « PNG YouTube (recommandé) » (choisi)
+  [2] choix « JPEG »
+  [3] choix « PDF »
+  [4] bouton « Annuler »
+  [5] bouton « Passer »
+  [6] bouton « PNG YouTube » (recommandé)
+SAISIE
+  [7] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [8] bouton « Plus d'actions »
+  [9] bouton « Écouter »
+  [10] bouton « Dicter »
+PAGE
+  [11] bouton « Maximiser : mode concentration »
+  [12] bouton « Texte »
+  [13] bouton « Image »
+  [14] bouton « Monter le bloc »
+  [15] bouton « Descendre le bloc »
+  [16] bouton « Monter le paragraphe »
+  [17] bouton « Descendre le paragraphe »
+  [18] bouton « Grille des faces »
+  [19] bouton « Fais-moi la vignette YouTFais une image de vignette YouTube avec le titre « Mon  »
+  [20] champ « Retoucher la face 1 : une phrase » (vide)
+  [21] bouton « Retoucher » (désactivé)
+FIL (fin) : « er carrés — L'utilisateur demande la création d'une… Précisions Choisir le format Choisir le format PNG YouTube (recommandé) JPEG PDF Annuler Passer PNG YouTube »
+  [22] bouton « Éditer » (plus haut, faire défiler)
+  [23] bouton « Annoter » (plus haut, faire défiler)
+  [24] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [25] bouton « Écouter » (plus haut, faire défiler)
+  [26] bouton « Copier l'image »
+ONGLETS
+  [27] onglet « Paramètres »
+  [28] onglet « Ma bibliothèque »
+  [29] onglet « La Une »
+  [30] onglet « Contexte projet »
+  [31] onglet « Notes »
+  [32] onglet « Plan »
+  [33] onglet « Carte »
+  [34] onglet « Documenter »
+  [35] onglet « Sommaire »
+  [36] onglet « Produire » (ouvert)
+  [37] onglet « Format »
+  [38] onglet « Illustrer »
+BANDEAU
+  [39] bouton « Crédits : 2 274 / 5 500 »
+  [40] bouton « Vignette YouTube potager carrés »
+  [41] case « Mode clair ou sombre »
+  [42] bouton « Menu utilisateur — compte connecté »
+  [43] bouton « Aide du mode Produire »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 77 778 jetons Jetons de cette conversation : entrée, sortie — Conver »
+  [44] bouton « Azoth · MAESTRO_A »
+  [45] bouton « Inconnu »
+  [46] bouton « 77 778 jetons »
+  [47] case « Modèle local ou API » (ouvert)
+  [48] case « Pseudonymisation »
+AUTRE
+  [49] bouton « Afficher le menu »
+  [50] bouton « Fils et projets »
+  [51] bouton « Outils »
+  [52] bouton « Fais-moi la vignette YouTube du titre « Mon premier potager en carrés », avec u… »
+  [53] bouton « Dis-moi « Go » quand tu seras prêt, et je lance la création de la vignette. »
+  [54] bouton « Génère l'image. »
+  [55] bouton « ![Fais-moi la vignette YouTFais une image de vignette YouTube avec le titre « M… »
+  [56] bouton « Produire · Vignette YouTube — Vignette YouTube potager carrés — L'utilisateur d… » (ouvert)

@@ -1,0 +1,48 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Clique un passage pour l'éditer Clique un passage pour l'éditer »
+ERREUR : aucune
+PAGE
+  [1] lien « Semaine 1 — décider et trier » (plus haut, faire défiler)
+  [2] lien « Semaine 2 — préparer et réduire » (plus haut, faire défiler)
+  [3] lien « Semaine 3 — confirmer et simplifier » (plus haut, faire défiler)
+  [4] lien « Semaine 4 — déménager et installer » (plus haut, faire défiler)
+  [5] bouton « 3 Rédaction » (ouvert)
+  [6] bouton « Maximiser : mode concentration »
+ONGLETS
+  [7] onglet « Paramètres »
+  [8] onglet « Ma bibliothèque »
+  [9] onglet « La Une »
+  [10] onglet « Contexte projet »
+  [11] onglet « Notes »
+  [12] onglet « Plan » (ouvert)
+  [13] onglet « Carte »
+  [14] onglet « Documenter »
+  [15] onglet « Sommaire »
+  [16] onglet « Produire »
+  [17] onglet « Illustrer »
+BANDEAU
+  [18] bouton « Crédits : 2 274 / 5 500 »
+  [19] bouton « plan déménagement sur quatre semaines »
+  [20] case « Mode clair ou sombre »
+  [21] bouton « Menu utilisateur — compte connecté »
+  [22] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 454 mots | 50 056 jetons Jetons de cette conversation : entrée, sort »
+  [23] bouton « Azoth · MAESTRO_A »
+  [24] bouton « Inconnu »
+  [25] bouton « 454 mots »
+  [26] bouton « 50 056 jetons »
+  [27] case « Modèle local ou API » (ouvert)
+  [28] case « Pseudonymisation »
+AUTRE
+  [29] bouton « Afficher le menu »
+  [30] bouton « Fils et projets »
+  [31] bouton « Outils »
+  [32] bouton « Fermer »
+  [33] bouton « Écrit dans le document : Semaine 1 — décider et trier, Partie 2, Partie 3, Parti »
+  [34] bouton « Rétablir la version d'avant »
+  [35] champ « Demander au modèle » (« Fais-moi la liste de ce que je dois fair… »)
+  [36] bouton « Plus d'actions »
+  [37] bouton « Écouter »
+  [38] bouton « Envoyer »

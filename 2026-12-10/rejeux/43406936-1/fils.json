@@ -1,0 +1,60 @@
+{
+ "v": [
+  {
+   "meta": {
+    "mode": "document",
+    "updated_at": 1796964506268,
+    "persona_id": "nabu",
+    "search_mode": "standard",
+    "project_id": "1796964527749-tcjgt7n",
+    "retrieval_scope": null,
+    "id": "1796964506059-o32wn0l",
+    "chat_web": true,
+    "context_servers": null,
+    "title": "Fais-moi une fiche de révision d'une pag…",
+    "message_count": 2,
+    "created_at": 1796964506059
+   },
+   "messages": [
+    {
+     "kara_debit": null,
+     "completion_tokens": null,
+     "safo_like": null,
+     "role": "user",
+     "tool_calls_json": null,
+     "intent": "chat",
+     "model": null,
+     "sent_to_plan": null,
+     "content": "Fais-moi une fiche de révision d'une page sur la Révolution française, avec les dates clés et trois notions à retenir.",
+     "id": "1796964506375-x3v9k6j",
+     "provider_id": null,
+     "followups_json": null,
+     "prompt_tokens": null,
+     "session_id": "1796964506059-o32wn0l",
+     "timestamp": 1796964506268,
+     "sources_json": null,
+     "layout_id": null
+    },
+    {
+     "kara_debit": 2,
+     "completion_tokens": 2069,
+     "safo_like": null,
+     "role": "assistant",
+     "tool_calls_json": null,
+     "intent": "chat",
+     "model": "orchestrateur/SAFO",
+     "sent_to_plan": null,
+     "content": "---\n**Fiche de révision : La Révolution française (1789–1799)**\n\n#### **[[Dates clés]]]**\n[]\n- **14 juillet 1789** : Prise de la Bastille, symbole de la chute de l’Ancien Régime.\n- **26 août 1789** : Adoption de la *Déclaration des droits de l’homme et du citoyen*, fondement des principes révolutionnaires (liberté, égalité, fraternité).\n- **21 septembre 1792** : Proclamation de la Première République après la victoire de Valmy.\n\n[]\n- **21 janvier 1793** : Exécution de Louis XVI, marquant la radicalisation de la Révolution.\n- **1793–1794** : Période de la *Terreur*, dirigée par Robespierre, avec des milliers d’exécutions pour « contre-révolution ».\n\n[]\n- **1799** : Coup d’État du 18 Brumaire par Napoléon Bonaparte, mettant fin au Directoire et ouvrant la voie au Consulat.\n\n#### **[[Notions à retenir]]]**\n1. **[[Liberté et égalité]]\n   La Révolution française s’inspire des Lumières : elle rejette les privilèges et proclame l’égalité des droits devant la loi, ainsi que la liberté individuelle (abolition de la servitude, fin des corporations), inspirées par des philosophes comme Rousseau ou Montesquieu.\n\n2. **[[La souveraineté populaire]\n   Le pouvoir ne vient plus du roi, mais de la nation : les citoyens élisent des représentants, votent les lois et participent à la vie politique, via des assemblées comme la Convention nationale.\n\n3. **[[La violence révolutionnaire]\n   La Révolution bascule dans la Terreur (1793–1794) en réponse à la guerre civile, aux menaces extérieures, et à une radicalisation idéologique. Les exécutions massives, orchestrées par un État centralisé, illustrent la rupture avec les valeurs initiales de modération..",
+     "id": "1796964506375-9skjnvm",
+     "provider_id": "karayan_cloud",
+     "followups_json": null,
+     "prompt_tokens": 12503,
+     "session_id": "1796964506059-o32wn0l",
+     "timestamp": 1796964506268,
+     "sources_json": null,
+     "layout_id": null
+    }
+   ]
+  }
+ ]
+}

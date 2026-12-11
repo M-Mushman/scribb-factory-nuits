@@ -1,0 +1,106 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Continue, ou édite la réponse Continue, ou édite la réponse »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Erreurs au jardin selon le carnet »
+  [6] bouton « Erreurs au jardin selon le carnet »
+  [7] bouton « erreurs »
+  [8] bouton « Garder la Une »
+  [9] bouton « Écouter »
+  [10] bouton « Voix »
+  [11] bouton « Référence »
+  [12] bouton « Questions ouvertes » (ouvert)
+  [13] bouton « Mots »
+  [14] bouton « Images du sujet »
+  [15] bouton « Positions »
+  [16] bouton « Sujets annexes »
+  [17] bouton « Questions ouvertes » (ouvert)
+  [18] bouton « Référence » (ouvert)
+  [19] bouton « Quelles erreurs le carnet mentionne-t-il ? »
+  [20] bouton « W fr.wikipedia.org Les Carnets de l'Apothicaire Les Carnets de l'Apothicaire (薬屋 »
+  [21] bouton « Quelle leçon tirer de chaque raté ? »
+  [22] bouton « Quels passages concernent les omissions ? »
+  [23] bouton « Mots » (ouvert)
+  [24] bouton « erreurs » (ouvert)
+  [25] bouton « carnet de jardin »
+  [26] bouton « année »
+  [27] bouton « leçon »
+  [28] bouton « jardin »
+  [29] bouton « carnet »
+  [30] bouton « points »
+  [31] bouton « brain »
+  [32] bouton « ratés »
+  [33] bouton « saison »
+  [34] bouton « chacune »
+  [35] bouton « Au contexte »
+  [36] bouton « Approfondir en Documenter »
+  [37] bouton « colle »
+  [38] bouton « détail »
+  [39] bouton « principales »
+  [40] bouton « Images du sujet » (ouvert)
+  [41] bouton « Positions » (ouvert)
+  [42] bouton « Lire les ratés »
+  [43] bouton « Lire les omissions » (plus bas, faire défiler)
+  [44] bouton « Lire la leçon » (plus bas, faire défiler)
+  [45] bouton « Sujets annexes » (ouvert) (plus bas, faire défiler)
+  [46] bouton « bilan jardiner annuel » (plus bas, faire défiler)
+  [47] bouton « ratés jardinier saisonnier » (plus bas, faire défiler)
+  [48] bouton « conseils jardinier amélioration » (plus bas, faire défiler)
+  [49] bouton « calendrier jardinier saisonnier » (plus bas, faire défiler)
+FIL (fin) : « u dépose-le dans ton brain avec l'outil /deposer — et je t'écris la synthèse détaillée sans rien inventer. Sources Aucune source n'est citée dans cette réponse. »
+  [50] bouton « Précisions · répondues » (ouvert) (plus haut, faire défiler)
+  [51] bouton « Éditer » (plus haut, faire défiler)
+  [52] bouton « Annoter » (plus haut, faire défiler)
+  [53] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [54] bouton « Écouter » (plus haut, faire défiler)
+  [55] bouton « Précisions · répondues » (plus haut, faire défiler)
+  [56] bouton « Éditer » (plus haut, faire défiler)
+  [57] bouton « Annoter » (plus haut, faire défiler)
+  [58] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [59] bouton « Écouter » (plus haut, faire défiler)
+  [60] bouton « Éditer »
+  [61] bouton « Annoter »
+  [62] bouton « Copier la réponse (Markdown) »
+  [63] bouton « Écouter »
+ONGLETS
+  [64] onglet « Paramètres »
+  [65] onglet « Ma bibliothèque »
+  [66] onglet « La Une » (ouvert)
+  [67] onglet « Contexte projet »
+  [68] onglet « Notes »
+  [69] onglet « Plan »
+  [70] onglet « Carte »
+  [71] onglet « Documenter »
+  [72] onglet « Sommaire »
+  [73] onglet « Produire »
+  [74] onglet « Illustrer »
+BANDEAU
+  [75] bouton « Crédits : 2 274 / 5 500 »
+  [76] bouton « Erreurs au jardin selon le carnet »
+  [77] case « Mode clair ou sombre » (ouvert)
+  [78] bouton « Menu utilisateur — compte connecté »
+  [79] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 179 141 jetons Jetons de cette conversation : entrée, sortie — »
+  [80] bouton « Azoth · MAESTRO_A »
+  [81] bouton « Inconnu »
+  [82] bouton « Web » (ouvert)
+  [83] bouton « 179 141 jetons »
+  [84] case « Modèle local ou API » (ouvert)
+  [85] case « Pseudonymisation »
+AUTRE
+  [86] bouton « Afficher le menu »
+  [87] bouton « Fils et projets »
+  [88] bouton « Outils »
+  [89] bouton « Qu'est-ce que mon carnet de jardin dit de mes erreurs au jardin cette année ? »
+  [90] bouton « Je suis prête. Colle le carnet dans la conversation — toutes les pages, ou seul… »
+  [91] bouton « Peux-tu résumer en 3 points les erreurs principales et la leçon de chacune ? »
+  [92] bouton « J'ai fait une recherche dans ton brain et je n'y ai trouvé aucun carnet de jard… »
+  [93] bouton « Qu'est-ce que mon carnet de jardin dit concrètement de mes erreurs cette saison… »
+  [94] bouton « J'ai cherché dans ton brain : il ne contient aucun carnet de jardin, seulement … » (ouvert)

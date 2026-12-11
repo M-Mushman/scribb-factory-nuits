@@ -1,0 +1,10 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Clique un passage pour l'éditer Clique un passage pour l'éditer »
+ERREUR : aucune
+MENU
+  [1] menu « Nouveau fil »
+  [2] menu « Nouveau projet »
+  [3] menu « Gérer les projets »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 42 mots | 36 843 jetons Jetons de cette conversation : entrée, sorti »

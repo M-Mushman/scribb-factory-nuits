@@ -1,0 +1,80 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « C'est-à-dire...? Attends la fin, ou ARRÊTER pour couper »
+ERREUR : aucune
+FICHE « Précisions »
+  [1] bouton « Réduire »
+  question « Sur quelle page papier doit-on poser cette fiche, pour qu'elle tienne en une seule page et que 1789  »
+  [2] choix « A4 portrait »
+  [3] choix « A5 portrait »
+  [4] choix « Carte postale A6 paysage »
+  [5] choix « Autre »
+  [6] bouton « Annuler »
+  [7] bouton « Passer »
+  [8] bouton « Envoyer » (désactivé) (recommandé)
+SAISIE
+  [9] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (désactivé)
+  [10] bouton « Plus d'actions » (désactivé)
+  [11] bouton « Arrêter »
+PAGE
+  [12] bouton « Maximiser : mode concentration »
+  [13] bouton « Texte » (ouvert)
+  [14] bouton « Map »
+  [15] bouton « Nodes »
+  [16] bouton « Ajouter »
+  [17] bouton « Écouter »
+  [18] bouton « Voix »
+  [19] bouton « Aa à empattements » (ouvert)
+  [20] bouton « Aa sans empattements »
+  [21] champ « Titre du plan » (« Fiche de révision. La Révolution françai… »)
+  [22] champ « Titre de la partie 1 » (« Dates clés »)
+  [23] bouton « Avancer la partie » (désactivé)
+  [24] bouton « Reculer la partie »
+  [25] bouton « Retirer la partie »
+  [26] champ « Résumé de la partie 1 » (« - 1789 : assemblée des États généraux, p… »)
+  [27] champ « Titre de la partie 2 » (« Trois notions à retenir »)
+  [28] bouton « Avancer la partie »
+  [29] bouton « Reculer la partie » (désactivé)
+  [30] bouton « Retirer la partie »
+  [31] champ « Résumé de la partie 2 » (« 1. La souveraineté change de titulaire. … ») (plus bas, faire défiler)
+FIL (fin) : « ser cette fiche, pour qu'elle tienne en une seule page et que 1789 reste lisible ? A4 portrait A5 portrait Carte postale A6 paysage Autre Annuler Passer Envoyer »
+  [32] bouton « Lire la réponse » (plus haut, faire défiler)
+  [33] bouton « Éditer » (désactivé) (plus haut, faire défiler)
+  [34] bouton « Annoter » (désactivé) (plus haut, faire défiler)
+  [35] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [36] bouton « Écouter » (désactivé) (plus haut, faire défiler)
+  [37] bouton « Précisions · en attente »
+ONGLETS
+  [38] onglet « Paramètres » (désactivé)
+  [39] onglet « Ma bibliothèque »
+  [40] onglet « La Une » (désactivé)
+  [41] onglet « Contexte projet »
+  [42] onglet « Notes » (désactivé)
+  [43] onglet « Plan » (désactivé)
+  [44] onglet « Carte »
+  [45] onglet « Documenter » (désactivé)
+  [46] onglet « Sommaire »
+  [47] onglet « Produire » (désactivé)
+  [48] onglet « Illustrer » (désactivé)
+BANDEAU
+  [49] bouton « Crédits : 2 274 / 5 500 »
+  [50] bouton « FICHE DE RÉVISION RÉVOLUTION FRANÇAISE »
+  [51] case « Mode clair ou sombre »
+  [52] bouton « Menu utilisateur — compte connecté »
+  [53] bouton « Aide du mode Plan »
+  [54] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 20 675 jetons Jetons de cette conversation : entrée, sortie — Conver »
+  [55] bouton « Azoth · MAESTRO_A »
+  [56] bouton « Inconnu »
+  [57] bouton « 20 675 jetons »
+  [58] case « Modèle local ou API » (désactivé)
+  [59] case « Pseudonymisation »
+AUTRE
+  [60] bouton « Afficher le menu »
+  [61] bouton « Fils et projets »
+  [62] bouton « Outils » (désactivé)
+  [63] bouton « Fais-moi une fiche de révision d'une page sur la Révolution française, avec les… »
+  [64] bouton « # Fiche de révision. La Révolution française ## Dates clés - 1789 : assemblée d… »
+  [65] bouton « Pour finir, exporte cette fiche en PDF, une seule page, je dois pouvoir y lire … »
+  [66] bouton « sans nom » (ouvert)

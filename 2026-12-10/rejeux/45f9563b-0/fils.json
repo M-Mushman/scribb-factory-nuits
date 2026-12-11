@@ -1,0 +1,60 @@
+{
+ "v": [
+  {
+   "meta": {
+    "mode": "chat",
+    "updated_at": 1796964243682,
+    "persona_id": "nabu",
+    "search_mode": "standard",
+    "project_id": null,
+    "retrieval_scope": null,
+    "id": "1796964243651-p4mm0gr",
+    "chat_web": true,
+    "context_servers": null,
+    "title": "Je veux une bannière pour la page Linked…",
+    "message_count": 2,
+    "created_at": 1796964243651
+   },
+   "messages": [
+    {
+     "kara_debit": null,
+     "completion_tokens": null,
+     "safo_like": null,
+     "role": "user",
+     "tool_calls_json": null,
+     "intent": "chat",
+     "model": null,
+     "sent_to_plan": null,
+     "content": "Je veux une bannière pour la page LinkedIn de mon association de jardiniers, avec son nom « Les Jardins de Léa » et une image de potager.",
+     "id": "1796964243872-lhwyaca",
+     "provider_id": null,
+     "followups_json": null,
+     "prompt_tokens": null,
+     "session_id": "1796964243651-p4mm0gr",
+     "timestamp": 1796964243682,
+     "sources_json": null,
+     "layout_id": null
+    },
+    {
+     "kara_debit": 1,
+     "completion_tokens": 2616,
+     "safo_like": "",
+     "role": "assistant",
+     "tool_calls_json": "[{\"call_id\":\"1796964243682-rc400ho:c1\",\"server_name\":\"orchestrateur/SAFO\",\"tool_name\":\"ask_user\",\"arguments\":null,\"risk\":\"read_only_declared\",\"decision\":\"auto\",\"clarification\":{\"pivot\":{\"v\":1,\"request_id\":\"1796964243682-rc400ho:c1\",\"kind\":\"questions\",\"source\":{\"kind\":\"orchestrator\",\"name\":\"orchestrateur/SAFO\",\"provider_id\":\"karayan_cloud\",\"server_id\":null,\"pseudonymized\":false},\"message\":\"\",\"plan\":{\"title\":\"\",\"summary\":\"demander_orai\",\"steps\":[]},\"questions\":[{\"id\":\"besoin_image\",\"header\":\"vous\",\"question\":\"Préférez-vous un potager générique ou personnalisé pour la bannière de votre association ?\",\"select\":\"single\",\"required\":true,\"options\":[{\"value\":\"1\",\"label\":\"Une image générique de potager\",\"description\":\"\",\"recommended\":true},{\"value\":\"2\",\"label\":\"Une image personnalisée de potager (ton choix)\",\"description\":\"\",\"recommended\":false}],\"allow_other\":true,\"text\":null,\"min_items\":null,\"max_items\":null},{\"id\":\"format_image\",\"header\":\"vous\",\"question\":\"Quel format souhaitez-vous pour votre image LinkedIn ?\",\"select\":\"single\",\"required\":true,\"options\":[{\"value\":\"1\",\"label\":\"Carré\",\"description\":\"\",\"recommended\":true},{\"value\":\"2\",\"label\":\"Landscape\",\"description\":\"\",\"recommended\":false},{\"value\":\"3\",\"label\":\"Portrait\",\"description\":\"\",\"recommended\":false}],\"allow_other\":true,\"text\":null,\"min_items\":null,\"max_items\":null}],\"warning\":null,\"round\":1},\"asked_at\":1796964250858,\"answer\":{\"outcome\":\"accept\",\"answers\":{\"besoin_image\":\"1\",\"format_image\":\"1\"},\"other\":{},\"note\":\"\"},\"outcome\":\"accept\",\"line\":\"Précisions de l'utilisateur : vous — Une image générique de potager ; vous — Carré.\",\"closed_at\":1796964252671},\"mode\":\"chat\",\"step\":null}]",
+     "intent": "chat",
+     "model": "orchestrateur/SAFO",
+     "sent_to_plan": null,
+     "content": "Voici une proposition de contenu pour la bannière LinkedIn de votre association, au format carré (1080x1080 pixels), avec une image générique de potager et le nom \"Les Jardins de Léa\" :\n\n---\n![Potager verdoyant avec légumes variés](https://via.placeholder.com/1080x1080/2E8B57/FFFFFF?text=Potager+verdoyant+avec+légumes+variés)\n\n**Les Jardins de Léa**\n\n*🌱 Cultivons ensemble la nature et le partage 🌱*\n\nUne association dédiée au jardinage solidaire et aux potagers partagés.\n\n---\n(Dans l'onglet Illustrer, vous pourrez affiner l'image ou sa description selon vos besoins.)",
+     "id": "1796964243872-5d5wa8e",
+     "provider_id": "karayan_cloud",
+     "followups_json": null,
+     "prompt_tokens": 26436,
+     "session_id": "1796964243651-p4mm0gr",
+     "timestamp": 1796964243682,
+     "sources_json": null,
+     "layout_id": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Laisse-moi deux secondes... Attends la fin, ou ARRÊTER pour couper »
+ERREUR : aucune
+PAGE
+  [1] bouton « 3 Rédaction » (ouvert)
+  [2] bouton « Maximiser : mode concentration »
+ONGLETS
+  [3] onglet « Paramètres » (désactivé)
+  [4] onglet « Ma bibliothèque »
+  [5] onglet « La Une » (désactivé)
+  [6] onglet « Contexte projet »
+  [7] onglet « Notes » (désactivé)
+  [8] onglet « Plan » (désactivé)
+  [9] onglet « Carte »
+  [10] onglet « Documenter » (désactivé)
+  [11] onglet « Produire » (désactivé)
+  [12] onglet « Illustrer » (désactivé)
+BANDEAU
+  [13] bouton « Crédits : 2 274 / 5 500 »
+  [14] bouton « Plan synthèse télétravail petites entreprises »
+  [15] case « Mode clair ou sombre » (ouvert)
+  [16] bouton « Menu utilisateur — compte connecté »
+  [17] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 0 mot | 25 654 jetons Jetons de cette conversation : entrée, sortie  »
+  [18] bouton « Azoth · MAESTRO_A »
+  [19] bouton « Inconnu »
+  [20] bouton « 0 mot »
+  [21] bouton « 25 654 jetons »
+  [22] case « Modèle local ou API » (désactivé)
+  [23] case « Pseudonymisation »
+AUTRE
+  [24] bouton « Afficher le menu »
+  [25] bouton « Fils et projets »
+  [26] bouton « Outils » (désactivé)
+  [27] bouton « Fermer »
+  [28] champ « Demander au modèle » (désactivé)
+  [29] bouton « Plus d'actions » (désactivé)
+  [30] bouton « Écouter »
+  [31] bouton « Envoyer » (désactivé)

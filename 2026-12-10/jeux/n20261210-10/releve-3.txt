@@ -1,0 +1,95 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ton plan est prêt Choisis MAGIC MODE ou EXPERT MODE pour continuer »
+ERREUR : aucune
+FICHE « Précisions »
+  question « Choisir le parcours »
+  [1] choix « Éditer le plan »
+  [2] choix « MAGIC MODE (recommandé) » (choisi)
+  [3] choix « EXPERT MODE »
+  question « Générer les images ? »
+  [4] choix « Avec images (recommandé) » (choisi)
+  [5] choix « Sans images »
+  [6] bouton « Annuler »
+  [7] bouton « Passer »
+  [8] bouton « Envoyer » (recommandé)
+SAISIE
+  [9] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [10] bouton « Plus d'actions »
+  [11] bouton « Écouter »
+  [12] bouton « Dicter »
+PAGE
+  [13] bouton « Maximiser : mode concentration »
+  [14] bouton « Texte » (ouvert)
+  [15] bouton « Map »
+  [16] bouton « Nodes »
+  [17] bouton « Ajouter »
+  [18] bouton « Écouter »
+  [19] bouton « Voix »
+  [20] bouton « Aa à empattements » (ouvert)
+  [21] bouton « Aa sans empattements »
+  [22] champ « Titre du plan » (« Lettre à la mairie demandant un emplacem… »)
+  [23] champ « Titre de la partie 1 » (« expéditeur »)
+  [24] bouton « Avancer la partie » (désactivé)
+  [25] bouton « Reculer la partie »
+  [26] bouton « Retirer la partie »
+  [27] champ « Résumé de la partie 1 » (« Objectif : identifier clairement le cito… »)
+  [28] champ « Titre de la partie 2 » (« destinataire »)
+  [29] bouton « Avancer la partie »
+  [30] bouton « Reculer la partie »
+  [31] bouton « Retirer la partie »
+  [32] champ « Résumé de la partie 2 » (« Objectif : diriger la lettre à l'autorit… ») (plus bas, faire défiler)
+  [33] champ « Titre de la partie 3 » (« lieu et date ») (plus bas, faire défiler)
+  [34] bouton « Avancer la partie » (plus bas, faire défiler)
+  [35] bouton « Reculer la partie » (plus bas, faire défiler)
+  [36] bouton « Retirer la partie » (plus bas, faire défiler)
+  [37] champ « Résumé de la partie 3 » (« Objectif : situer la lettre dans le temp… ») (plus bas, faire défiler)
+  [38] champ « Titre de la partie 4 » (« objet et corps ») (plus bas, faire défiler)
+  [39] bouton « Avancer la partie » (plus bas, faire défiler)
+  [40] bouton « Reculer la partie » (plus bas, faire défiler)
+  [41] bouton « Retirer la partie » (plus bas, faire défiler)
+  [42] champ « Résumé de la partie 4 » (« Objectif : poser la demande et la justif… ») (plus bas, faire défiler)
+  [43] champ « Titre de la partie 5 » (« formule de politesse et conclusion ») (plus bas, faire défiler)
+  [44] bouton « Avancer la partie » (plus bas, faire défiler)
+  [45] bouton « Reculer la partie » (plus bas, faire défiler)
+  [46] bouton « Retirer la partie » (plus bas, faire défiler)
+  [47] champ « Résumé de la partie 5 » (« Objectif : clôturer le corps sur une not… ») (plus bas, faire défiler)
+  [48] champ « Titre de la partie 6 » (« signature ») (plus bas, faire défiler)
+  [49] bouton « Avancer la partie » (plus bas, faire défiler)
+  [50] bouton « Reculer la partie » (désactivé) (plus bas, faire défiler)
+  [51] bouton « Retirer la partie » (plus bas, faire défiler)
+  [52] champ « Résumé de la partie 6 » (« Objectif : identifier l'auteur sous le c… ») (plus bas, faire défiler)
+FIL (fin) : « arcours Éditer le plan MAGIC MODE (recommandé) EXPERT MODE Générer les images ? Générer les images ? Avec images (recommandé) Sans images Annuler Passer Envoyer »
+  [53] bouton « Éditer »
+  [54] bouton « Annoter »
+  [55] bouton « Copier la réponse (Markdown) »
+  [56] bouton « Écouter »
+ONGLETS
+  [57] onglet « Paramètres »
+  [58] onglet « Ma bibliothèque »
+  [59] onglet « La Une »
+  [60] onglet « Contexte projet »
+  [61] onglet « Notes »
+  [62] onglet « Plan » (ouvert)
+  [63] onglet « Carte »
+  [64] onglet « Documenter »
+  [65] onglet « Sommaire »
+  [66] onglet « Produire »
+  [67] onglet « Illustrer »
+BANDEAU
+  [68] bouton « Crédits : 2 274 / 5 500 »
+  [69] bouton « Aide-moi à rédiger une lettre à ma mairi… »
+  [70] case « Mode clair ou sombre »
+  [71] bouton « Menu utilisateur — compte connecté »
+  [72] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 25 691 jetons Jetons de cette conversation : entrée, sortie — Conver »
+  [73] bouton « Azoth · MAESTRO_A »
+  [74] bouton « Inconnu »
+  [75] bouton « 25 691 jetons »
+  [76] case « Modèle local ou API » (ouvert)
+  [77] case « Pseudonymisation »
+AUTRE
+  [78] bouton « Afficher le menu »
+  [79] bouton « Fils et projets »
+  [80] bouton « Outils »

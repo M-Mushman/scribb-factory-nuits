@@ -1,0 +1,60 @@
+{
+ "v": [
+  {
+   "meta": {
+    "mode": "document",
+    "updated_at": 1796956980763,
+    "persona_id": "nabu",
+    "search_mode": "standard",
+    "project_id": null,
+    "retrieval_scope": null,
+    "id": "1796956980549-gru8lei",
+    "chat_web": false,
+    "context_servers": null,
+    "title": "Liste de déménagement sur quatre semaines",
+    "message_count": 2,
+    "created_at": 1796956980549
+   },
+   "messages": [
+    {
+     "kara_debit": null,
+     "completion_tokens": null,
+     "safo_like": null,
+     "role": "user",
+     "tool_calls_json": null,
+     "intent": "chat",
+     "model": null,
+     "sent_to_plan": null,
+     "content": "Fais-moi une note, en quatre semaines, avec la liste des choses à faire pour mon déménagement. Je déménage dans un mois, et je veux pouvoir garder cette note et l'exporter en fichier texte.",
+     "id": "1796956980860-i56gl6s",
+     "provider_id": null,
+     "followups_json": null,
+     "prompt_tokens": null,
+     "session_id": "1796956980549-gru8lei",
+     "timestamp": 1796956980763,
+     "sources_json": null,
+     "layout_id": null
+    },
+    {
+     "kara_debit": null,
+     "completion_tokens": 3009,
+     "safo_like": null,
+     "role": "assistant",
+     "tool_calls_json": null,
+     "intent": "chat",
+     "model": "orchestrateur/MAESTRO_A",
+     "sent_to_plan": true,
+     "content": "# Mon déménagement en quatre semaines\n\n## Semaine 1 — faire le tri\n- Inventorier chaque pièce et trier ce qui reste, ce qui se vend, ce qui se donne et ce qui se jette.\n- Choisir une date de transport, puis la confirmer auprès de la société ou des démeneurs.\n- Faire un premier appel au locateur ou à la propriétaire : date de fin de bail, état des lieux, caution.\n- Demander la facture ou l'annulation des contrats liés à l'ancien domicile (électricité, gaz, téléphone, box internet).\n\n## Semaine 2 — réserver et préparer\n- Réserver le transport et, si besoin, l'ascenseur ou un parking dans l'immeuble d'arrivée.\n- Commander les cartons, bandes adhésives et cartons pour les objets fragiles.\n- Préparer un kit de première nécessité pour la nuit du déménagement : vaisselle quotidienne, serviettes, produits d'hygiène, médicaments, papiers.\n- Prévenir les administrations et les services de changement d'adresse.\n- Annuler ou déplacer les abonnements et les contrats qui suivent le domicile.\n\n## Semaine 3 — démarrer le déballage\n- Baliser les cartons par pièce et par usage, avec des étiquettes claires.\n- Mettre de côté les documents importants (état des lieux, clés, garanties, contrats).\n- Préparer la liste des fournisseurs à prévenir à l'arrivée (fournisseurs d'eau, d'électricité, de gaz, box internet, téléphone).\n- Réserver une journée libre pour le jour du déménagement et prévenir les voisins.\n\n## Semaine 4 — le jour J et après\n- Déposer les derniers cartons le jour même, sans rien retarder.\n- Vérifier que l'état des lieux est signé et que la caution est rendue.\n- Installer les priorités d'abord : salle de bain, cuisine, literie.\n- Faire les démarches administratives restées en attente, et noter les dates importantes.\n- Garder cette note sous la main ; elle sert de repère et peut être exportée en fichier texte.",
+     "id": "1796956980860-flnhk9y",
+     "provider_id": "custom_azoth",
+     "followups_json": null,
+     "prompt_tokens": 14837,
+     "session_id": "1796956980549-gru8lei",
+     "timestamp": 1796956980763,
+     "sources_json": null,
+     "layout_id": null
+    }
+   ]
+  }
+ ]
+}

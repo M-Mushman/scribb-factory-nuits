@@ -1,0 +1,86 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Choisis MAGIC MODE ou EXPERT MODE pour continuer Choisis MAGIC MODE ou EXPERT MODE pour continuer »
+ERREUR : aucune
+FICHE « Précisions »
+  question « Choisir le parcours »
+  [1] choix « Éditer le plan »
+  [2] choix « MAGIC MODE (recommandé) » (choisi)
+  [3] choix « EXPERT MODE »
+  question « Générer les images ? »
+  [4] choix « Avec images (recommandé) » (choisi)
+  [5] choix « Sans images »
+  [6] bouton « Annuler »
+  [7] bouton « Passer »
+  [8] bouton « Envoyer » (recommandé)
+SAISIE
+  [9] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [10] bouton « Plus d'actions »
+  [11] bouton « Écouter »
+  [12] bouton « Dicter »
+PAGE
+  [13] bouton « Maximiser : mode concentration »
+  [14] bouton « Texte » (ouvert)
+  [15] bouton « Map »
+  [16] bouton « Nodes »
+  [17] bouton « Ajouter »
+  [18] bouton « Écouter »
+  [19] bouton « Voix »
+  [20] bouton « Aa à empattements » (ouvert)
+  [21] bouton « Aa sans empattements »
+  [22] champ « Titre du plan » (« Déménagement — plan sur quatre semaines »)
+  [23] champ « Titre de la partie 1 » (« Semaine 1 — décider et trier »)
+  [24] bouton « Avancer la partie » (désactivé)
+  [25] bouton « Reculer la partie »
+  [26] bouton « Retirer la partie »
+  [27] champ « Résumé de la partie 1 » (« - Faire la liste de tout ce que vous pos… »)
+  [28] champ « Titre de la partie 2 » (« Semaine 2 — trier et préparer ») (plus bas, faire défiler)
+  [29] bouton « Avancer la partie » (plus bas, faire défiler)
+  [30] bouton « Reculer la partie » (plus bas, faire défiler)
+  [31] bouton « Retirer la partie » (plus bas, faire défiler)
+  [32] champ « Résumé de la partie 2 » (« - Vider la cuisine, le bureau et la cham… ») (plus bas, faire défiler)
+  [33] champ « Titre de la partie 3 » (« Semaine 3 — emballer et organiser ») (plus bas, faire défiler)
+  [34] bouton « Avancer la partie » (plus bas, faire défiler)
+  [35] bouton « Reculer la partie » (plus bas, faire défiler)
+  [36] bouton « Retirer la partie » (plus bas, faire défiler)
+  [37] champ « Résumé de la partie 3 » (« - Emballer la cuisine, la salle de bains… ») (plus bas, faire défiler)
+  [38] champ « Titre de la partie 4 » (« Semaine 4 — transport et installation ») (plus bas, faire défiler)
+  [39] bouton « Avancer la partie » (plus bas, faire défiler)
+  [40] bouton « Reculer la partie » (désactivé) (plus bas, faire défiler)
+  [41] bouton « Retirer la partie » (plus bas, faire défiler)
+  [42] champ « Résumé de la partie 4 » (« - Émbarquer le jour du transport, matiné… ») (plus bas, faire défiler)
+FIL (fin) : « arcours Éditer le plan MAGIC MODE (recommandé) EXPERT MODE Générer les images ? Générer les images ? Avec images (recommandé) Sans images Annuler Passer Envoyer »
+  [43] bouton « Lire la réponse »
+  [44] bouton « Éditer »
+  [45] bouton « Annoter »
+  [46] bouton « Copier la réponse (Markdown) »
+  [47] bouton « Écouter »
+ONGLETS
+  [48] onglet « Paramètres »
+  [49] onglet « Ma bibliothèque »
+  [50] onglet « La Une »
+  [51] onglet « Contexte projet »
+  [52] onglet « Notes »
+  [53] onglet « Plan » (ouvert)
+  [54] onglet « Carte »
+  [55] onglet « Documenter »
+  [56] onglet « Sommaire »
+  [57] onglet « Produire »
+  [58] onglet « Illustrer »
+BANDEAU
+  [59] bouton « Crédits : 2 274 / 5 500 »
+  [60] bouton « plan déménagement sur quatre semaines »
+  [61] case « Mode clair ou sombre »
+  [62] bouton « Menu utilisateur — compte connecté »
+  [63] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 18 043 jetons Jetons de cette conversation : entrée, sortie — Conver »
+  [64] bouton « Azoth · MAESTRO_A »
+  [65] bouton « Inconnu »
+  [66] bouton « 18 043 jetons »
+  [67] case « Modèle local ou API » (ouvert)
+  [68] case « Pseudonymisation »
+AUTRE
+  [69] bouton « Afficher le menu »
+  [70] bouton « Fils et projets »
+  [71] bouton « Outils »

@@ -1,0 +1,60 @@
+{
+ "v": [
+  {
+   "meta": {
+    "mode": "document",
+    "updated_at": 1796964790450,
+    "persona_id": "nabu",
+    "search_mode": "standard",
+    "project_id": "1796964813046-5szxae4",
+    "retrieval_scope": null,
+    "id": "1796964790166-wijrgut",
+    "chat_web": true,
+    "context_servers": null,
+    "title": "Réviser la Révolution française",
+    "message_count": 2,
+    "created_at": 1796964790166
+   },
+   "messages": [
+    {
+     "kara_debit": null,
+     "completion_tokens": null,
+     "safo_like": null,
+     "role": "user",
+     "tool_calls_json": null,
+     "intent": "chat",
+     "model": null,
+     "sent_to_plan": null,
+     "content": "Fais-moi une fiche de révision d'une page sur la Révolution française, avec les dates clés et trois notions à retenir.",
+     "id": "1796964790659-h0ujev6",
+     "provider_id": null,
+     "followups_json": null,
+     "prompt_tokens": null,
+     "session_id": "1796964790166-wijrgut",
+     "timestamp": 1796964790450,
+     "sources_json": null,
+     "layout_id": null
+    },
+    {
+     "kara_debit": 2,
+     "completion_tokens": 1974,
+     "safo_like": null,
+     "role": "assistant",
+     "tool_calls_json": null,
+     "intent": "chat",
+     "model": "orchestrateur/SAFO",
+     "sent_to_plan": null,
+     "content": "---\n**# Fiche de révision : La Révolution française**\n\n### **Dates clés**\n- **1789** : Début de la Révolution avec la convocation des États généraux par Louis XVI, la prise de la Bastille le 14 juillet, et la Déclaration des droits de l’homme et du citoyen le 26 août.\n- **1792** : Proclamation de la République française après la chute de la monarchie, lors de la insurrection du 10 août et du jugement de Louis XVI.\n- **1793–1794** : Période de la Terreur, marquée par l’exécution de milliers de personnes, dont Louis XVI en 1793 et Robespierre en juillet 1794.\n- **1799** : Fin de la Révolution avec le coup d’État de Napoléon Bonaparte (le 18 brumaire), qui met en place le Consulat et stabilise le régime.\n\n### **Trois notions à retenir**\n1. **Les causes profondes** de la Révolution française : une société inégalitaire structurée en trois ordres (clergé, noblesse, tiers état), une crise financière aiguë due aux dépenses excessives de la cour et aux dettes de l’État, et enfin, l’influence des idées des Lumières (Voltaire, Rousseau, Montesquieu) qui remettent en question l’absolutisme et les privilèges.\n\n2. **Les grands principes** issus de 1789 : la proclamation de la liberté individuelle, l’égalité devant la loi, la fraternité comme valeur commune, et la souveraineté nationale, qui transfère le pouvoir du roi au peuple et aux représentants élus.\n\n3. **Les symboles et héritages** : la création de *la Marseillaise* comme hymne national, la Déclaration des droits de l’homme et du citoyen qui inspire les constitutions modernes, et enfin, une transition politique d’un régime monarchique vers un système républicain.",
+     "id": "1796964790659-lfebs4n",
+     "provider_id": "karayan_cloud",
+     "followups_json": null,
+     "prompt_tokens": 12503,
+     "session_id": "1796964790166-wijrgut",
+     "timestamp": 1796964790450,
+     "sources_json": null,
+     "layout_id": null
+    }
+   ]
+  }
+ ]
+}

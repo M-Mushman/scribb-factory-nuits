@@ -1,0 +1,38 @@
+ONGLET : Paramètres
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Choisis un projet ou crée-en un Choisis un projet ou crée-en un »
+ERREUR : aucune
+ONGLETS
+  [1] onglet « Paramètres » (ouvert)
+  [2] onglet « Ma bibliothèque »
+  [3] onglet « La Une »
+  [4] onglet « Notes »
+  [5] onglet « Plan »
+  [6] onglet « Documenter »
+  [7] onglet « Produire »
+  [8] onglet « Illustrer »
+BANDEAU
+  [9] bouton « Fils et projets »
+  [10] case « Mode clair ou sombre » (ouvert)
+  [11] bouton « Nouveau »
+  [12] bouton « Projets » (ouvert)
+  [13] bouton « Menu utilisateur — compte connecté »
+PIED : « SAFO Choisir le modèle — Hébergé en Suisse | CH | Crédits — Solde de crédits du compte, relu après chaque réponse Pack suisse : modèles hébergés en Suisse | Web »
+  [14] bouton « SAFO »
+  [15] bouton « CH »
+  [16] bouton « Crédits — »
+  [17] bouton « Web » (ouvert)
+  [18] case « Modèle local ou API » (ouvert)
+  [19] case « Pseudonymisation »
+AUTRE
+  [20] bouton « Replier le menu »
+  [21] menu « Édition »
+  [22] menu « Affichage »
+  [23] menu « Réglages »
+  [24] menu « Aide »
+  [25] bouton « Replier le menu » (ouvert)
+  [26] bouton « Fermer »
+  [27] bouton « Nouveau projet »
+  [28] bouton « Nouveau dossier »
+  [29] champ « Rechercher un projet ou un dossier » (vide)

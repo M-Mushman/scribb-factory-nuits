@@ -1,0 +1,76 @@
+ONGLET : Produire
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « La poignée du haut : les outils de cet onglet Choisis un style à droite, puis exporte depuis Outils »
+ERREUR : aucune
+FICHE « Précisions »
+  question « Choisir le format »
+  [1] choix « PDF (recommandé) » (choisi)
+  [2] choix « PDF imprimeur »
+  [3] choix « PNG »
+  [4] choix « JPEG »
+  [5] bouton « Envoyer » (recommandé)
+  [6] bouton « Annuler »
+  [7] bouton « Passer »
+SAISIE
+  [8] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [9] bouton « Plus d'actions »
+  [10] bouton « Écouter »
+  [11] bouton « Dicter »
+PAGE
+  [12] bouton « Maximiser : mode concentration »
+  [13] bouton « Texte »
+  [14] bouton « Image »
+  [15] bouton « Monter le bloc »
+  [16] bouton « Descendre le bloc »
+  [17] bouton « Monter le paragraphe »
+  [18] bouton « Descendre le paragraphe »
+  [19] bouton « Grille des faces »
+  [20] bouton « Bébé doux »
+  [21] champ « Retoucher la face 1 : une phrase » (vide)
+  [22] bouton « Retoucher » (désactivé)
+FIL (fin) : « er cette illustration — dis « Go » pour y aller. 1 Précisions Choisir le format Choisir le format PDF (recommandé) PDF imprimeur PNG JPEG Annuler Passer Envoyer »
+  [23] bouton « Éditer » (plus haut, faire défiler)
+  [24] bouton « Annoter » (plus haut, faire défiler)
+  [25] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [26] bouton « Écouter » (plus haut, faire défiler)
+  [27] bouton « Éditer »
+  [28] bouton « Annoter »
+  [29] bouton « Copier la réponse (Markdown) »
+  [30] bouton « Écouter »
+  [31] bouton « 1 source »
+ONGLETS
+  [32] onglet « Paramètres »
+  [33] onglet « Ma bibliothèque »
+  [34] onglet « La Une »
+  [35] onglet « Contexte projet »
+  [36] onglet « Notes »
+  [37] onglet « Plan »
+  [38] onglet « Carte »
+  [39] onglet « Documenter »
+  [40] onglet « Sommaire »
+  [41] onglet « Produire » (ouvert)
+  [42] onglet « Format »
+  [43] onglet « Illustrer »
+BANDEAU
+  [44] bouton « Crédits : 2 274 / 5 500 »
+  [45] bouton « PROJET SANS TITRE »
+  [46] case « Mode clair ou sombre » (ouvert)
+  [47] bouton « Menu utilisateur — compte connecté »
+  [48] bouton « Aide du mode Produire »
+  [49] bouton « Faire-part de naissance de Léa »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 126 331 jetons Jetons de cette conversation : entrée, sortie — Conve »
+  [50] bouton « Azoth · MAESTRO_A »
+  [51] bouton « Inconnu »
+  [52] bouton « 126 331 jetons »
+  [53] case « Modèle local ou API » (ouvert)
+  [54] case « Pseudonymisation »
+AUTRE
+  [55] bouton « Afficher le menu »
+  [56] bouton « Fils et projets »
+  [57] bouton « Outils »
+  [58] bouton « Fais-moi une page de faire-part de naissance de Léa, née le 3 mai, avec une ill… »
+  [59] bouton « Pour la mise en page et l'export, je propose d'aller dans l'onglet Produire pou… »
+  [60] bouton « Produire · Faire-part — Faire-part de naissance de Léa — Description : Léa, née… »
+  [61] bouton « Créer une illustration douFais une illustration douce aquarelle de Léa, un bébé… »
+  [62] bouton « Je t'ai proposé le passage dans l'onglet Illustrer pour créer cette illustratio… » (ouvert)

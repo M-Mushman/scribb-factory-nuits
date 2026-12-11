@@ -1,0 +1,42 @@
+{
+ "id": "n20261210-05",
+ "graine": 374370535,
+ "intention": "maison-liste-demenagement",
+ "texte": "Je déménage dans un mois : je veux la liste de ce que je dois faire, semaine par semaine sur quatre semaines, dans une note que je garde et que j'exporte en fichier texte.",
+ "persona": "distrait",
+ "matiere": "input:aucune",
+ "profil": "neuf",
+ "reglages": [
+  "setting:theme=dark",
+  "setting:pseudo=off",
+  "setting:web=off"
+ ],
+ "detours": [
+  "changer-format"
+ ],
+ "detour_pas": [
+  38
+ ],
+ "couverture": [
+  "tool:footnote",
+  "tool:stow"
+ ],
+ "jalons": [
+  {
+   "note": {
+    "mots_min": 100
+   }
+  },
+  {
+   "export": {
+    "ext": "md"
+   }
+  }
+ ],
+ "publics": [],
+ "budgets": {
+  "gestes": 80,
+  "minutes": 15,
+  "credits": 40
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "v": [
+  {
+   "meta": {
+    "mode": "document",
+    "updated_at": 1796964851875,
+    "persona_id": "nabu",
+    "search_mode": "standard",
+    "project_id": "1796964867686-uhwl55b",
+    "retrieval_scope": null,
+    "id": "1796964851771-rd9k53h",
+    "chat_web": true,
+    "context_servers": null,
+    "title": "Fiche révision sur la Révolution française",
+    "message_count": 2,
+    "created_at": 1796964851771
+   },
+   "messages": [
+    {
+     "kara_debit": null,
+     "completion_tokens": null,
+     "safo_like": null,
+     "role": "user",
+     "tool_calls_json": null,
+     "intent": "chat",
+     "model": null,
+     "sent_to_plan": null,
+     "content": "Fais-moi une fiche de révision d'une page sur la Révolution française, avec les dates clés et trois notions à retenir.",
+     "id": "1796964852050-o6047zh",
+     "provider_id": null,
+     "followups_json": null,
+     "prompt_tokens": null,
+     "session_id": "1796964851771-rd9k53h",
+     "timestamp": 1796964851875,
+     "sources_json": null,
+     "layout_id": null
+    },
+    {
+     "kara_debit": 1,
+     "completion_tokens": 1193,
+     "safo_like": null,
+     "role": "assistant",
+     "tool_calls_json": null,
+     "intent": "chat",
+     "model": "orchestrateur/SAFO",
+     "sent_to_plan": null,
+     "content": "Voici une fiche de révision sur la Révolution française :\n\n---\n\n### **Dates clés**\n\n| **Événement**                     | **Année**       |\n|-----------------------------------|-----------------|\n| Convocation des États généraux      | 5 mai 1789     |\n| Serment du Jeu de Paume            | 20 juin 1789   |\n| Prise de la Bastille               | 14 juillet 1789 |\n| Abolition des privilèges et de la féodalité | 4 août 1789 |\n| Déclaration des droits de l’homme et du citoyen | 26 août 1789 |\n| Constitution civile du clergé      | 12 juillet 1790 |\n| Fuite de Louis XVI à Varennes       | 20 juin 1791  |\n| Prise des Tuileries et chute de la monarchie | 10 août 1792 |\n| Proclamation de la République        | 21 septembre 1792 |\n| Exécution de Louis XVI                | 21 janvier 1793 |\n| Terreur (création du Comité de salut public) | 6 avril 1793 |\n| Exécution de Robespierre              | 28 juillet 1794 (9 Thermidor an II) |\n| Coup d’État du 18 Brumaire (fin de la Révolution) | 9 novembre 1799 |\n\n---\n\n### **Trois notions à retenir**\n\n**1. Les causes profondes**\nLa Révolution française est le résultat de tensions sociales, économiques et politiques accumulées depuis des décennies. Elle est déclenchée par la crise financière de l’État, exacerbée par les dépenses de la guerre d’Indépendance américaine et les privilèges de la noblesse et du clergé. Le tiers état, représentant la majorité de la population, exige une réforme fiscale et une égalité juridique, ce qui mène à l’éclatement des États généraux et à la transformation des structures traditionnelles.\n\n**2. La radicalisation progressive**\nInitialement libérale et modérée en 1789, la Révolution bascule dans la violence à partir de 1792-1793. La proclamation de la République en 1792, puis la période de la Terreur (1793-1794), illustrent cette radicalisation, où l’égalité jusqu’à son paroxysme fut recherchée, entrainant des mesures extrêmes comme la Terreur pour briser les résistances internes.\n\n**3. L’héritage durable**\nLa Révolution française a profondément transformé la France et le monde. Elle a inspiré les révolutions et les mouvements démocratiques futurs. Elle a également posé les bases du citoyenneté moderne et séparé l’Église et l’État, entérinant la fin des privilèges. Son influence se retrouve dans les idéaux républicains encore célébrés aujourd’hui.",
+     "id": "1796964852050-ecok5j2",
+     "provider_id": "karayan_cloud",
+     "followups_json": null,
+     "prompt_tokens": 13477,
+     "session_id": "1796964851771-rd9k53h",
+     "timestamp": 1796964851875,
+     "sources_json": null,
+     "layout_id": null
+    }
+   ]
+  }
+ ]
+}

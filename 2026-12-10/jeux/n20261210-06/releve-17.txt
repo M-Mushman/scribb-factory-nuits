@@ -1,0 +1,65 @@
+ONGLET : Produire
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Dis le sujet et le ton, puis PRODUIRE Dis le sujet et le ton, puis PRODUIRE »
+ERREUR : aucune
+FICHE « Production »
+  question « Sujet »
+  [1] champ « Sujet » (« Faire-part de naissance de Léa — Descrip… ») (plus haut, faire défiler)
+  question « Source »
+  [2] choix « Ce fil (recommandé) » (choisi)
+  [3] choix « La Bibliothèque »
+  [4] choix « Une consigne seulement »
+  question « Ton »
+  [5] choix « Professionnel (recommandé) »
+  [6] choix « Pédagogique »
+  [7] choix « Enthousiaste » (choisi)
+  [8] choix « Sobre »
+  question « Images »
+  [9] choix « Générer les images · coût lu après la première image (recommandé) » (choisi)
+  [10] choix « Sans images »
+  [11] bouton « Annuler »
+  [12] bouton « Passer »
+  [13] bouton « PRODUIRE » (recommandé)
+SAISIE
+  [14] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (« Créer une illustration douce et aquarell… »)
+  [15] bouton « Plus d'actions »
+  [16] bouton « Écouter »
+  [17] bouton « Dicter »
+  [18] bouton « Envoyer »
+PAGE
+  [19] bouton « Maximiser : mode concentration »
+FIL (fin) : «  (recommandé) Pédagogique Enthousiaste Sobre Images Images Générer les images · coût lu après la première image (recommandé) Sans images Annuler Passer PRODUIRE »
+  [20] bouton « Éditer » (plus haut, faire défiler)
+  [21] bouton « Annoter » (plus haut, faire défiler)
+  [22] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [23] bouton « Écouter » (plus haut, faire défiler)
+ONGLETS
+  [24] onglet « Paramètres »
+  [25] onglet « Ma bibliothèque »
+  [26] onglet « La Une »
+  [27] onglet « Contexte projet »
+  [28] onglet « Notes »
+  [29] onglet « Plan »
+  [30] onglet « Carte »
+  [31] onglet « Documenter »
+  [32] onglet « Format »
+  [33] onglet « Produire » (ouvert)
+  [34] onglet « Illustrer »
+BANDEAU
+  [35] bouton « Crédits : 2 274 / 5 500 »
+  [36] bouton « PROJET SANS TITRE »
+  [37] case « Mode clair ou sombre » (ouvert)
+  [38] bouton « Menu utilisateur — compte connecté »
+  [39] bouton « Aide du mode Produire »
+  [40] bouton « Faire-part de naissance de Léa »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 67 611 jetons Jetons de cette conversation : entrée, sortie — Conver »
+  [41] bouton « Azoth · MAESTRO_A »
+  [42] bouton « Inconnu »
+  [43] bouton « 67 611 jetons »
+  [44] case « Modèle local ou API » (ouvert)
+  [45] case « Pseudonymisation »
+AUTRE
+  [46] bouton « Afficher le menu »
+  [47] bouton « Fils et projets »
+  [48] bouton « Outils »

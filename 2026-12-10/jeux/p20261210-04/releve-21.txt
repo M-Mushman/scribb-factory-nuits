@@ -1,0 +1,97 @@
+ONGLET : Notes
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « La poignée du haut : les outils de cet onglet Réponds pour affiner ton document »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Aa à empattements » (ouvert) (plus haut, faire défiler)
+  [6] bouton « Aa sans empattements » (plus haut, faire défiler)
+  [7] champ « Titre de la note » (« Erreurs au jardin selon le carnet »)
+  [8] bouton « Maximiser : mode concentration »
+  [9] bouton « Titre 2 »
+  [10] bouton « Gras »
+  [11] bouton « Italique »
+  [12] bouton « Souligné »
+  [13] bouton « Aligner à gauche » (ouvert)
+  [14] bouton « Centrer »
+  [15] bouton « Aligner à droite »
+  [16] bouton « Justifier »
+  [17] bouton « Citation »
+  [18] bouton « Lien » (désactivé)
+  [19] bouton « Annuler la frappe » (désactivé)
+  [20] bouton « Rétablir la frappe » (désactivé)
+  [21] bouton « Ajouter une photo »
+  [22] bouton « Source Markdown »
+  [23] bouton « Enregistrer »
+  [24] bouton « Écouter »
+  [25] bouton « Voix »
+  [26] champ « Texte de la note » (« J'ai relu ton brain. Je ne vois pas de c… »)
+FIL (fin) : « hacune, à partir du carnet que je viens de déposer ? Un texte : Je viens relire tout ton coffre. Il ne contient aucun carnet de jardin : seulem… Lire la réponse »
+  [27] bouton « Précisions · répondues » (ouvert) (plus haut, faire défiler)
+  [28] bouton « Éditer » (plus haut, faire défiler)
+  [29] bouton « Annoter » (plus haut, faire défiler)
+  [30] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [31] bouton « Écouter » (plus haut, faire défiler)
+  [32] bouton « Précisions · répondues » (plus haut, faire défiler)
+  [33] bouton « Éditer » (plus haut, faire défiler)
+  [34] bouton « Annoter » (plus haut, faire défiler)
+  [35] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [36] bouton « Écouter » (plus haut, faire défiler)
+  [37] bouton « Éditer » (plus haut, faire défiler)
+  [38] bouton « Annoter » (plus haut, faire défiler)
+  [39] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [40] bouton « Écouter » (plus haut, faire défiler)
+  [41] bouton « Lire la réponse »
+  [42] bouton « Éditer »
+  [43] bouton « Annoter »
+  [44] bouton « Copier la réponse (Markdown) »
+  [45] bouton « Écouter »
+  [46] bouton « Lire la réponse »
+  [47] bouton « Éditer »
+  [48] bouton « Annoter »
+  [49] bouton « Copier la réponse (Markdown) »
+  [50] bouton « Écouter »
+ONGLETS
+  [51] onglet « Paramètres »
+  [52] onglet « Ma bibliothèque »
+  [53] onglet « La Une »
+  [54] onglet « Contexte projet »
+  [55] onglet « Notes » (ouvert)
+  [56] onglet « Plan »
+  [57] onglet « Carte »
+  [58] onglet « Documenter »
+  [59] onglet « Produire »
+  [60] onglet « Illustrer »
+BANDEAU
+  [61] bouton « Crédits : 2 274 / 5 500 »
+  [62] bouton « ERREURS AU JARDIN SELON LE CARNET »
+  [63] case « Mode clair ou sombre » (ouvert)
+  [64] bouton « Menu utilisateur — compte connecté »
+  [65] bouton « Aide du mode Notes »
+  [66] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 237 mots | 283 380 jetons Jetons de cette conversation : entrée, sor »
+  [67] bouton « Azoth · MAESTRO_A »
+  [68] bouton « Inconnu »
+  [69] bouton « 237 mots »
+  [70] bouton « 283 380 jetons »
+  [71] case « Modèle local ou API » (ouvert)
+  [72] case « Pseudonymisation »
+AUTRE
+  [73] bouton « Afficher le menu »
+  [74] bouton « Fils et projets »
+  [75] bouton « Outils »
+  [76] bouton « Qu'est-ce que mon carnet de jardin dit de mes erreurs au jardin cette année ? »
+  [77] bouton « Je suis prête. Colle le carnet dans la conversation — toutes les pages, ou seul… »
+  [78] bouton « Peux-tu résumer en 3 points les erreurs principales et la leçon de chacune ? »
+  [79] bouton « J'ai fait une recherche dans ton brain et je n'y ai trouvé aucun carnet de jard… »
+  [80] bouton « Qu'est-ce que mon carnet de jardin dit concrètement de mes erreurs cette saison… »
+  [81] bouton « J'ai cherché dans ton brain : il ne contient aucun carnet de jardin, seulement … »
+  [82] bouton « Mon carnet de jardin a été déposé. Peux-tu maintenant résumer ce qu'il dit de m… »
+  [83] bouton « J'ai relu ton brain. Je ne vois pas de carnet de jardin parmi les documents dép… »
+  [84] bouton « Peux-tu résumer en 3 points les erreurs principales au jardin et la leçon de ch… »
+  [85] bouton « Je viens relire tout ton coffre. Il ne contient **aucun carnet de jardin** : se… » (ouvert)

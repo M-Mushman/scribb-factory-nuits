@@ -1,0 +1,71 @@
+ONGLET : Notes
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Écris ici, puis Entrée pour envoyer Ta demande va mieux dans un autre onglet »
+ERREUR : aucune
+FICHE « Précisions »
+  question « On passe dans Illustrer. On y va ? »
+  [1] choix « Go (recommandé) » (choisi)
+  [2] choix « Rester dans Notes »
+  [3] bouton « Envoyer » (recommandé)
+SAISIE
+  [4] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [5] bouton « Plus d'actions »
+  [6] bouton « Écouter »
+  [7] bouton « Dicter »
+PAGE
+  [8] bouton « Maximiser : mode concentration »
+  [9] bouton « Titre 2 »
+  [10] bouton « Gras »
+  [11] bouton « Italique »
+  [12] bouton « Souligné »
+  [13] bouton « Aligner à gauche » (ouvert)
+  [14] bouton « Centrer »
+  [15] bouton « Aligner à droite »
+  [16] bouton « Justifier »
+  [17] bouton « Citation »
+  [18] bouton « Lien » (désactivé)
+  [19] bouton « Annuler la frappe » (désactivé)
+  [20] bouton « Rétablir la frappe » (désactivé)
+  [21] bouton « Ajouter une photo »
+  [22] bouton « Source Markdown »
+  [23] bouton « Aa à empattements » (ouvert)
+  [24] bouton « Aa sans empattements »
+  [25] champ « Titre de la note » (« Page de faire-part de naissance de Léa »)
+  [26] bouton « Écouter »
+  [27] bouton « Voix »
+  [28] champ « Texte de la note » (vide)
+FIL (fin) : «  — SCRIBB te demandera « On y va ? ». Précisions On passe dans Illustrer. On y va ? On passe dans Illustrer. On y va ? Go (recommandé) Rester dans Notes Envoyer »
+  [29] bouton « Éditer »
+  [30] bouton « Annoter »
+  [31] bouton « Copier la réponse (Markdown) »
+  [32] bouton « Écouter »
+ONGLETS
+  [33] onglet « Paramètres »
+  [34] onglet « Ma bibliothèque »
+  [35] onglet « La Une »
+  [36] onglet « Contexte projet »
+  [37] onglet « Notes » (ouvert)
+  [38] onglet « Plan »
+  [39] onglet « Carte »
+  [40] onglet « Documenter »
+  [41] onglet « Produire »
+  [42] onglet « Illustrer »
+BANDEAU
+  [43] bouton « Crédits : 2 274 / 5 500 »
+  [44] bouton « PROJET SANS TITRE »
+  [45] case « Mode clair ou sombre » (ouvert)
+  [46] bouton « Menu utilisateur — compte connecté »
+  [47] bouton « Aide du mode Notes »
+  [48] bouton « Fais-moi une page de faire-part de naiss… »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 0 mot | 67 611 jetons Jetons de cette conversation : entrée, sortie  »
+  [49] bouton « Azoth · MAESTRO_A »
+  [50] bouton « Inconnu »
+  [51] bouton « 0 mot »
+  [52] bouton « 67 611 jetons »
+  [53] case « Modèle local ou API » (ouvert)
+  [54] case « Pseudonymisation »
+AUTRE
+  [55] bouton « Afficher le menu »
+  [56] bouton « Fils et projets »
+  [57] bouton « Outils »

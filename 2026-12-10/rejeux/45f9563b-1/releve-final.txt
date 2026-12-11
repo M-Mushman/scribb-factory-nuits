@@ -1,0 +1,56 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Attends la fin, ou ARRÊTER pour couper Attends la fin, ou ARRÊTER pour couper »
+ERREUR : aucune
+FICHE « Précisions »
+  [1] bouton « Réduire » (plus haut, faire défiler)
+  question « Quel type de potager souhaitez-vous représenter ? »
+  [2] choix « un potager en milieu urbain »
+  [3] choix « un potager païen traditionnel »
+  [4] choix « un potager potager avec une vue dégagée sur des collines ou田 »
+  [5] choix « Autre »
+  question « À quel public s'adresse cette bannière LinkedIn ? »
+  [6] choix « les adhérents et bénévoles de l'association »
+  [7] choix « le grand public intéressé par la permaculture »
+  [8] choix « les professionnels du maraîchage urbain ou périurbain »
+  [9] choix « Autre »
+  [10] bouton « Annuler »
+  [11] bouton « Passer »
+  [12] bouton « Envoyer » (désactivé) (recommandé)
+SAISIE
+  [13] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (désactivé)
+  [14] bouton « Plus d'actions » (désactivé)
+  [15] bouton « Arrêter »
+PAGE
+  [16] bouton « Je veux une bannière pour la page Linked… »
+FIL (fin) : « s et bénévoles de l'association le grand public intéressé par la permaculture les professionnels du maraîchage urbain ou périurbain Autre Annuler Passer Envoyer »
+  [17] bouton « Précisions · en attente » (plus haut, faire défiler)
+ONGLETS
+  [18] onglet « Paramètres » (désactivé)
+  [19] onglet « Ma bibliothèque »
+  [20] onglet « La Une » (désactivé)
+  [21] onglet « Contexte projet »
+  [22] onglet « Notes » (désactivé)
+  [23] onglet « Plan » (désactivé)
+  [24] onglet « Carte »
+  [25] onglet « Documenter » (désactivé)
+  [26] onglet « Produire » (désactivé)
+  [27] onglet « Illustrer » (désactivé)
+BANDEAU
+  [28] bouton « Crédits : 2 236 / 5 500 »
+  [29] bouton « Je veux une bannière pour la page Linked… »
+  [30] case « Mode clair ou sombre » (ouvert)
+  [31] bouton « Menu utilisateur — compte connecté »
+  [32] bouton « Aide du mode La Une »
+PIED : « SAFO Choisir le modèle — Hébergé en Suisse | CH | Crédits 2 236 Solde de crédits du compte, relu après chaque réponse Pack suisse : modèles hébergés en Suisse | »
+  [33] bouton « SAFO »
+  [34] bouton « CH »
+  [35] bouton « Crédits 2 236 »
+  [36] bouton « Web » (ouvert)
+  [37] case « Modèle local ou API » (désactivé)
+  [38] case « Pseudonymisation »
+AUTRE
+  [39] bouton « Afficher le menu »
+  [40] bouton « Fils et projets »
+  [41] bouton « Outils » (désactivé)

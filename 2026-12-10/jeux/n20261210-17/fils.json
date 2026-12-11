@@ -1,0 +1,41 @@
+{
+ "v": [
+  {
+   "meta": {
+    "mode": "document",
+    "updated_at": 1796962635149,
+    "persona_id": "nabu",
+    "search_mode": "standard",
+    "project_id": null,
+    "retrieval_scope": null,
+    "id": "1796962626457-lk5zwoh",
+    "chat_web": true,
+    "context_servers": null,
+    "title": "Voici un texte à commenter, je vais le f…",
+    "message_count": 1,
+    "created_at": 1796962626457
+   },
+   "messages": [
+    {
+     "kara_debit": null,
+     "completion_tokens": null,
+     "safo_like": null,
+     "role": "user",
+     "tool_calls_json": null,
+     "intent": "document",
+     "model": null,
+     "sent_to_plan": null,
+     "content": "Voici un texte à commenter, je vais le fournir dans le document. Je veux d'abord un plan de commentaire en trois parties, puis le commentaire rédigé complet. À la fin, j'aimerais avoir ça exporté en fichier Word. Dépose ce document et travaille sur lui : compte-rendu-du-conseil.docx. Fais-le en document Word au final.",
+     "id": "1796962635181-nva1tqy",
+     "provider_id": null,
+     "followups_json": null,
+     "prompt_tokens": null,
+     "session_id": "1796962626457-lk5zwoh",
+     "timestamp": 1796962635149,
+     "sources_json": null,
+     "layout_id": null
+    }
+   ]
+  }
+ ]
+}

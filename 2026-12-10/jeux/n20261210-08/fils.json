@@ -1,0 +1,132 @@
+{
+ "v": [
+  {
+   "meta": {
+    "mode": "chat",
+    "updated_at": 1796958554757,
+    "persona_id": "nabu",
+    "search_mode": "standard",
+    "project_id": null,
+    "retrieval_scope": null,
+    "id": "1796958300760-oibjmpn",
+    "chat_web": true,
+    "context_servers": null,
+    "title": "Retranscription recette pain d'épices",
+    "message_count": 4,
+    "created_at": 1796958300760
+   },
+   "messages": [
+    {
+     "kara_debit": null,
+     "completion_tokens": null,
+     "safo_like": null,
+     "role": "user",
+     "tool_calls_json": null,
+     "intent": "chat",
+     "model": null,
+     "sent_to_plan": null,
+     "content": "J'ai une photo de la recettJe te demande de retranscrire la photo de la recette du pain d'épices en une note propre, avec les ingrédients puis les étapes.Je te demande de transformer la photo de la recette que je t'ai envoyée en une note de recette propre : une liste d'ingrédients, puis les étapes, dans l'ordre du manuscrit.Retranscris la photo que je viens de joindre en une note propre : les ingrédients puis les étapes.e manuscrite du pain d'épices de ma grand-mère. Je veux que tu la retranscrives dans une note propre : d'abord les ingrédients, ensuite les étapes, en restant fidèle à ce que dit le texte.",
+     "id": "1796958489465-w3x66g7",
+     "provider_id": null,
+     "followups_json": null,
+     "prompt_tokens": null,
+     "session_id": "1796958300760-oibjmpn",
+     "timestamp": 1796958489354,
+     "sources_json": null,
+     "layout_id": null
+    },
+    {
+     "kara_debit": null,
+     "completion_tokens": 91,
+     "safo_like": "",
+     "role": "assistant",
+     "tool_calls_json": null,
+     "intent": "chat",
+     "model": "orchestrateur/MAESTRO_A",
+     "sent_to_plan": null,
+     "content": "Je ne vois aucune photo jointe à ce message : il n'y a aucun fichier, aucune image ni aucun texte que je puisse retranscrire. Joins la photo du manuscrit dans la conversation (ou propose de passer dans l'onglet Illustrer si tu veux qu'elle soit d'abord traitée), et je te redonnerai aussitôt la recette en une note propre, fidélité au texte comprise.",
+     "id": "1796958489465-f69a9gq",
+     "provider_id": "custom_azoth",
+     "followups_json": null,
+     "prompt_tokens": 6136,
+     "session_id": "1796958300760-oibjmpn",
+     "timestamp": 1796958489354,
+     "sources_json": null,
+     "layout_id": null
+    },
+    {
+     "kara_debit": null,
+     "completion_tokens": null,
+     "safo_like": null,
+     "role": "user",
+     "tool_calls_json": null,
+     "intent": "chat",
+     "model": null,
+     "sent_to_plan": null,
+     "content": "Peux-tu lire la photo du manuscrit du pain d'épices et me rédiger une note propre : d'abord les ingrédients, ensuite les étapes, en restant fidèle au texte.",
+     "id": "1796958554763-hu61hro",
+     "provider_id": null,
+     "followups_json": null,
+     "prompt_tokens": null,
+     "session_id": "1796958300760-oibjmpn",
+     "timestamp": 1796958554757,
+     "sources_json": null,
+     "layout_id": null
+    },
+    {
+     "kara_debit": null,
+     "completion_tokens": 1405,
+     "safo_like": null,
+     "role": "assistant",
+     "tool_calls_json": null,
+     "intent": "chat",
+     "model": "orchestrateur/MAESTRO_A",
+     "sent_to_plan": null,
+     "content": "Je n'ai pas d'image dans ce fil : rien n'est joint au message, je ne peux donc rien lire ni résumer de recette. Voici le moyen le plus direct pour que j'y accède : dépose la photo ici, elle sera lue ensuite.\n\nLien de dépôt (validé 15 minutes, jusqu'à 20 fichiers, 50 Mo, PNG ou JPEG) :\nhttps://azoth.tailaae476.ts.net:8443/brain/depot/bd1.d456000c26724ed3ad9f1d24be7fe6eb.1796959456.0uzoyelQSshJOMU0eBV2pDoaypKy_ZmM5tw0AHJIJ24\n\nReviens ensuite dans cette conversation : je vérifierai quel fichier a bien été reçu et je rédigerai la note, d'abord les ingrédients, ensuite les étapes, en restant fidèle au texte du manuscrit.",
+     "id": "1796958554763-c2d0v2q",
+     "provider_id": "custom_azoth",
+     "followups_json": null,
+     "prompt_tokens": 17743,
+     "session_id": "1796958300760-oibjmpn",
+     "timestamp": 1796958554757,
+     "sources_json": null,
+     "layout_id": null
+    }
+   ]
+  },
+  {
+   "meta": {
+    "mode": "document",
+    "updated_at": 1796853119580,
+    "persona_id": "nabu",
+    "search_mode": "standard",
+    "project_id": "1796853111794-35si8s4",
+    "retrieval_scope": null,
+    "id": "1796853119580-md303z8",
+    "chat_web": true,
+    "context_servers": null,
+    "title": "Nouvelle conversation",
+    "message_count": 0,
+    "created_at": 1796853119580
+   },
+   "messages": []
+  },
+  {
+   "meta": {
+    "mode": "document",
+    "updated_at": 1796853107604,
+    "persona_id": "nabu",
+    "search_mode": "standard",
+    "project_id": "1796853107687-m58qpbi",
+    "retrieval_scope": null,
+    "id": "1796853107604-9o6hkcw",
+    "chat_web": true,
+    "context_servers": null,
+    "title": "Nouvelle conversation",
+    "message_count": 0,
+    "created_at": 1796853107604
+   },
+   "messages": []
+  }
+ ]
+}

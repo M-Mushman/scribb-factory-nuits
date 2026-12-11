@@ -1,0 +1,94 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « C'est-à-dire...? Attends la fin, ou ARRÊTER pour couper »
+ERREUR : aucune
+FICHE « Précisions »
+  [1] bouton « Réduire »
+  question « Je n'ai pas le texte du « Carnet de jardin » devant moi dans ce fil. Peux-tu le copier-coler ici afi »
+  [2] choix « Je colle le texte du Carnet de jardin dans la conversation (recommandé) » (choisi)
+  [3] choix « Travailler sans le document »
+  [4] choix « Autre »
+  [5] bouton « Annuler »
+  [6] bouton « Passer »
+  [7] bouton « Envoyer » (recommandé)
+SAISIE
+  [8] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (désactivé)
+  [9] bouton « Plus d'actions » (désactivé)
+  [10] bouton « Arrêter »
+PAGE
+  [11] bouton « Notes sans mention sur les tomates »
+  [12] bouton « Notes sans mention sur les tomates »
+  [13] bouton « Gardée dans la Bibliothèque » (désactivé)
+  [14] bouton « Écouter »
+  [15] bouton « Voix »
+  [16] bouton « Référence »
+  [17] bouton « Questions ouvertes » (ouvert)
+  [18] bouton « Mots »
+  [19] bouton « Citations »
+  [20] bouton « Positions »
+  [21] bouton « Sujets annexes »
+  [22] bouton « Questions ouvertes » (ouvert)
+  [23] bouton « Référence » (ouvert)
+  [24] bouton « Quelles notes ai-je déposées sur le mobilier ? »
+  [25] bouton « W fr.wikipedia.org Tomate La tomate est une espèce de plantes herbacées du genre »
+  [26] bouton « Peux-tu résumer le projet Turrini ? »
+  [27] bouton « Quels coloris sont mentionnés dans mes documents ? »
+  [28] bouton « Mots » (ouvert)
+  [29] bouton « tomates »
+  [30] bouton « disent »
+  [31] bouton « Au contexte »
+  [32] bouton « Approfondir en Documenter »
+  [33] bouton « aucune »
+  [34] bouton « source »
+  [35] bouton « Citations » (ouvert)
+  [36] bouton « Positions » (ouvert)
+  [37] bouton « « Aucune mention de tomates dans tes documents : la recherche a renvoyé des extr »
+  [38] bouton « chercher dans tous les documents »
+  [39] bouton « vérifier les documents un par un »
+  [40] bouton « dépôt manquant possible »
+  [41] bouton « Sujets annexes » (ouvert) (plus bas, faire défiler)
+  [42] bouton « mobilier et projets Turrini » (plus bas, faire défiler)
+  [43] bouton « coloris et références » (plus bas, faire défiler)
+  [44] bouton « dépôt de nouveaux documents » (plus bas, faire défiler)
+  [45] bouton « recherche dans le brain » (plus bas, faire défiler)
+  [46] bouton « facturation de mobilier » (plus bas, faire défiler)
+FIL (fin) : « e contenu relatif aux tomates ? Je colle le texte du Carnet de jardin dans la conversation (recommandé) Travailler sans le document Autre Annuler Passer Envoyer »
+  [47] bouton « Éditer » (désactivé) (plus haut, faire défiler)
+  [48] bouton « Annoter » (désactivé) (plus haut, faire défiler)
+  [49] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [50] bouton « Écouter » (désactivé) (plus haut, faire défiler)
+  [51] bouton « Précisions · en attente »
+ONGLETS
+  [52] onglet « Paramètres » (désactivé)
+  [53] onglet « Ma bibliothèque »
+  [54] onglet « La Une » (désactivé)
+  [55] onglet « Contexte projet »
+  [56] onglet « Notes » (désactivé)
+  [57] onglet « Plan » (désactivé)
+  [58] onglet « Carte »
+  [59] onglet « Documenter » (désactivé)
+  [60] onglet « Sommaire »
+  [61] onglet « Produire » (désactivé)
+  [62] onglet « Illustrer » (désactivé)
+BANDEAU
+  [63] bouton « Crédits : 2 274 / 5 500 »
+  [64] bouton « Notes sans mention sur les tomates »
+  [65] case « Mode clair ou sombre » (ouvert)
+  [66] bouton « Menu utilisateur — compte connecté »
+  [67] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 37 722 jetons Jetons de cette conversation : entrée, sortie —  »
+  [68] bouton « Azoth · MAESTRO_A »
+  [69] bouton « Inconnu »
+  [70] bouton « Web » (ouvert)
+  [71] bouton « 37 722 jetons »
+  [72] case « Modèle local ou API » (désactivé)
+  [73] case « Pseudonymisation »
+AUTRE
+  [74] bouton « Afficher le menu »
+  [75] bouton « Fils et projets »
+  [76] bouton « Outils » (désactivé)
+  [77] bouton « Qu'est-ce que mes notes disent sur les tomates ? »
+  [78] bouton « Aucune mention de tomates dans tes documents : la recherche a renvoyé des extra… »
+  [79] bouton « J'ai déposé mon « Carnet de jardin » : relis-le directement et dis-moi ce qu'il… »
+  [80] bouton « sans nom » (ouvert)

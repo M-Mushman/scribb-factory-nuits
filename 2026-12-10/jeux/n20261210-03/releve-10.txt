@@ -1,0 +1,70 @@
+ONGLET : Produire
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Dis le sujet et le ton, puis PRODUIRE Dis le sujet et le ton, puis PRODUIRE »
+ERREUR : aucune
+FICHE « Production »
+  question « Sujet »
+  [1] champ « Sujet » (« Fiche de révision Révolution française —… »)
+  question « Source »
+  [2] choix « Cette réponse (recommandé) » (choisi)
+  [3] choix « Ce fil »
+  [4] choix « La Bibliothèque »
+  [5] choix « Une consigne seulement »
+  question « Ton »
+  [6] choix « Professionnel (recommandé) » (choisi)
+  [7] choix « Pédagogique »
+  [8] choix « Enthousiaste »
+  [9] choix « Sobre »
+  question « Images »
+  [10] choix « Générer les images · coût lu après la première image (recommandé) » (choisi) (plus bas, faire défiler)
+  [11] choix « Sans images » (plus bas, faire défiler)
+  [12] bouton « Annuler » (plus bas, faire défiler)
+  [13] bouton « Passer » (plus bas, faire défiler)
+  [14] bouton « PRODUIRE » (recommandé) (plus bas, faire défiler)
+SAISIE
+  [15] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [16] bouton « Plus d'actions »
+  [17] bouton « Écouter »
+  [18] bouton « Dicter »
+PAGE
+  [19] bouton « Maximiser : mode concentration »
+FIL (fin) : «  (recommandé) Pédagogique Enthousiaste Sobre Images Images Générer les images · coût lu après la première image (recommandé) Sans images Annuler Passer PRODUIRE »
+  [20] bouton « Précisions · répondues » (plus haut, faire défiler)
+  [21] bouton « Éditer » (plus haut, faire défiler)
+  [22] bouton « Annoter » (plus haut, faire défiler)
+  [23] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [24] bouton « Écouter » (plus haut, faire défiler)
+  [25] bouton « 1 source » (plus haut, faire défiler)
+ONGLETS
+  [26] onglet « Paramètres »
+  [27] onglet « Ma bibliothèque »
+  [28] onglet « La Une »
+  [29] onglet « Contexte projet »
+  [30] onglet « Notes »
+  [31] onglet « Plan »
+  [32] onglet « Carte »
+  [33] onglet « Documenter »
+  [34] onglet « Format »
+  [35] onglet « Produire » (ouvert)
+  [36] onglet « Illustrer »
+BANDEAU
+  [37] bouton « Crédits : 2 274 / 5 500 »
+  [38] bouton « FICHE DE RÉVISION RÉVOLUTION FRANÇAISE »
+  [39] case « Mode clair ou sombre »
+  [40] bouton « Menu utilisateur — compte connecté »
+  [41] bouton « Aide du mode Produire »
+  [42] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 77 028 jetons Jetons de cette conversation : entrée, sortie — Conver »
+  [43] bouton « Azoth · MAESTRO_A »
+  [44] bouton « Inconnu »
+  [45] bouton « 77 028 jetons »
+  [46] case « Modèle local ou API » (ouvert)
+  [47] case « Pseudonymisation »
+AUTRE
+  [48] bouton « Afficher le menu »
+  [49] bouton « Fils et projets »
+  [50] bouton « Outils »
+  [51] bouton « Fais-moi une fiche de révision d'une page sur la Révolution française, avec les… »
+  [52] bouton « Pour finir, exporte cette fiche en PDF, une seule page, je dois pouvoir y lire … »
+  [53] bouton « C'est noté : A4 portrait, une seule page, 1789 bien lisible. Je t'envoie vers l… » (ouvert)

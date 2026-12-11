@@ -1,0 +1,63 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta réponse est prête Continue, ou édite la réponse »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « bannière · association · Jardins »
+  [6] bouton « Garder la Une »
+  [7] bouton « Écouter »
+  [8] bouton « Voix »
+  [9] bouton « Mots » (ouvert)
+  [10] bouton « Référence » (ouvert)
+  [11] bouton « W fr.wikipedia.org Le Jardin des délices Le Jardin des délices est une peinture  »
+  [12] bouton « bannière »
+  [13] bouton « association »
+  [14] bouton « Jardins »
+  [15] bouton « potager »
+  [16] bouton « LinkedIn »
+  [17] bouton « page »
+  [18] bouton « jardiniers »
+  [19] bouton « Au contexte »
+  [20] bouton « Approfondir en Documenter »
+FIL (fin) : « r l’artisanat et la nature. » Je vais créer l’image correspondante dans l’onglet Illustrer pour que vous puissiez l’utiliser directement. Précisions · répondues »
+  [21] bouton « Précisions · répondues »
+  [22] bouton « Éditer »
+  [23] bouton « Annoter »
+  [24] bouton « Copier la réponse (Markdown) »
+  [25] bouton « Écouter »
+ONGLETS
+  [26] onglet « Paramètres »
+  [27] onglet « Ma bibliothèque »
+  [28] onglet « La Une » (ouvert)
+  [29] onglet « Contexte projet »
+  [30] onglet « Notes »
+  [31] onglet « Plan »
+  [32] onglet « Carte »
+  [33] onglet « Documenter »
+  [34] onglet « Sommaire »
+  [35] onglet « Produire »
+  [36] onglet « Illustrer »
+BANDEAU
+  [37] bouton « Crédits : 2 242 / 5 500 »
+  [38] bouton « Je veux une bannière pour la page Linked… »
+  [39] case « Mode clair ou sombre » (ouvert)
+  [40] bouton « Menu utilisateur — compte connecté »
+  [41] bouton « Aide du mode La Une »
+PIED : « SAFO Choisir le modèle — Hébergé en Suisse | CH | Crédits 2 242 −2 Solde de crédits du compte, relu après chaque réponse Pack suisse : modèles hébergés en Suiss »
+  [42] bouton « SAFO »
+  [43] bouton « CH »
+  [44] bouton « Crédits 2 242 −2 »
+  [45] bouton « Web » (ouvert)
+  [46] bouton « 27 284 jetons »
+  [47] case « Modèle local ou API » (ouvert)
+  [48] case « Pseudonymisation »
+AUTRE
+  [49] bouton « Afficher le menu »
+  [50] bouton « Fils et projets »
+  [51] bouton « Outils »

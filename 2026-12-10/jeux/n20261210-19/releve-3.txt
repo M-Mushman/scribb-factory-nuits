@@ -1,0 +1,80 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ton plan est prêt Choisis MAGIC MODE ou EXPERT MODE pour continuer »
+ERREUR : aucune
+FICHE « Précisions »
+  question « Choisir le parcours »
+  [1] choix « Éditer le plan »
+  [2] choix « MAGIC MODE (recommandé) » (choisi)
+  [3] choix « EXPERT MODE »
+  question « Générer les images ? »
+  [4] choix « Avec images (recommandé) » (choisi)
+  [5] choix « Sans images »
+  [6] bouton « Annuler »
+  [7] bouton « Passer »
+  [8] bouton « Envoyer » (recommandé)
+SAISIE
+  [9] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [10] bouton « Plus d'actions »
+  [11] bouton « Écouter »
+  [12] bouton « Dicter »
+PAGE
+  [13] bouton « Maximiser : mode concentration »
+  [14] bouton « Texte » (ouvert)
+  [15] bouton « Map »
+  [16] bouton « Nodes »
+  [17] bouton « Ajouter »
+  [18] bouton « Écouter »
+  [19] bouton « Voix »
+  [20] bouton « Aa à empattements » (ouvert)
+  [21] bouton « Aa sans empattements »
+  [22] champ « Titre du plan » (« Le télétravail dans les petites entrepri… »)
+  [23] champ « Titre de la partie 1 » (« Pourquoi le télétravail change le cap de… »)
+  [24] bouton « Avancer la partie » (désactivé)
+  [25] bouton « Reculer la partie »
+  [26] bouton « Retirer la partie »
+  [27] champ « Résumé de la partie 1 » (« - **Objectif :** Établir le contexte et … »)
+  [28] champ « Titre de la partie 2 » (« Les conditions qui rendent le télétravai… ») (plus bas, faire défiler)
+  [29] bouton « Avancer la partie » (plus bas, faire défiler)
+  [30] bouton « Reculer la partie » (plus bas, faire défiler)
+  [31] bouton « Retirer la partie » (plus bas, faire défiler)
+  [32] champ « Résumé de la partie 2 » (« - **Objectif :** Détailler, sans énumére… ») (plus bas, faire défiler)
+  [33] champ « Titre de la partie 3 » (« Mettre en œuvre le télétravail : démarch… ») (plus bas, faire défiler)
+  [34] bouton « Avancer la partie » (plus bas, faire défiler)
+  [35] bouton « Reculer la partie » (désactivé) (plus bas, faire défiler)
+  [36] bouton « Retirer la partie » (plus bas, faire défiler)
+  [37] champ « Résumé de la partie 3 » (« - **Objectif :** Proposer une démarche d… ») (plus bas, faire défiler)
+FIL (fin) : « arcours Éditer le plan MAGIC MODE (recommandé) EXPERT MODE Générer les images ? Générer les images ? Avec images (recommandé) Sans images Annuler Passer Envoyer »
+  [38] bouton « Éditer »
+  [39] bouton « Annoter »
+  [40] bouton « Copier la réponse (Markdown) »
+  [41] bouton « Écouter »
+ONGLETS
+  [42] onglet « Paramètres »
+  [43] onglet « Ma bibliothèque »
+  [44] onglet « La Une »
+  [45] onglet « Contexte projet »
+  [46] onglet « Notes »
+  [47] onglet « Plan » (ouvert)
+  [48] onglet « Carte »
+  [49] onglet « Documenter »
+  [50] onglet « Sommaire »
+  [51] onglet « Produire »
+  [52] onglet « Illustrer »
+BANDEAU
+  [53] bouton « Crédits : 2 274 / 5 500 »
+  [54] bouton « Fais-moi un plan de ma note de synthèse … »
+  [55] case « Mode clair ou sombre » (ouvert)
+  [56] bouton « Menu utilisateur — compte connecté »
+  [57] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 25 654 jetons Jetons de cette conversation : entrée, sortie — Conver »
+  [58] bouton « Azoth · MAESTRO_A »
+  [59] bouton « Inconnu »
+  [60] bouton « 25 654 jetons »
+  [61] case « Modèle local ou API » (ouvert)
+  [62] case « Pseudonymisation »
+AUTRE
+  [63] bouton « Afficher le menu »
+  [64] bouton « Fils et projets »
+  [65] bouton « Outils »

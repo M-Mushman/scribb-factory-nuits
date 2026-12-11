@@ -1,0 +1,89 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ton plan est prêt Choisis MAGIC MODE ou EXPERT MODE pour continuer »
+ERREUR : aucune
+FICHE « Précisions »
+  question « Choisir le parcours »
+  [1] choix « Éditer le plan »
+  [2] choix « MAGIC MODE (recommandé) » (choisi)
+  [3] bouton « Passer »
+  [4] bouton « Envoyer » (recommandé)
+MENU
+  [5] menu « Modèle »
+  [6] menu « Ajouter des fichiers »
+  [7] menu « Ajouter au projet » (désactivé)
+  [8] menu « Connecteurs (MCP) »
+  [9] choix « Recherche standard (chat) » (ouvert)
+  [10] bouton « Réflexion »
+  [11] choix « Recherche Web »
+SAISIE
+  [12] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [13] bouton « Plus d'actions » (ouvert)
+  [14] bouton « Écouter »
+  [15] bouton « Dicter »
+PAGE
+  [16] bouton « Maximiser : mode concentration »
+  [17] bouton « Texte » (ouvert)
+  [18] bouton « Map »
+  [19] bouton « Nodes »
+  [20] bouton « Ajouter »
+  [21] bouton « Écouter »
+  [22] bouton « Voix »
+  [23] bouton « Aa à empattements » (ouvert)
+  [24] bouton « Aa sans empattements »
+  [25] champ « Titre du plan » (« Dossier de demande de subvention – Jardi… »)
+  [26] champ « Titre de la partie 1 » (« Présentation du projet et de son context… »)
+  [27] bouton « Avancer la partie » (désactivé)
+  [28] bouton « Reculer la partie »
+  [29] bouton « Retirer la partie »
+  [30] champ « Résumé de la partie 1 » (« **Objectif.** Poser les fondements du do… ») (plus bas, faire défiler)
+  [31] champ « Titre de la partie 2 » (« Objectifs, activités et calendrier du pr… ») (plus bas, faire défiler)
+  [32] bouton « Avancer la partie » (plus bas, faire défiler)
+  [33] bouton « Reculer la partie » (plus bas, faire défiler)
+  [34] bouton « Retirer la partie » (plus bas, faire défiler)
+  [35] champ « Résumé de la partie 2 » (« **Objectif.** Montrer au comité ce que l… ») (plus bas, faire défiler)
+  [36] champ « Titre de la partie 3 » (« Budget et plan de financement ») (plus bas, faire défiler)
+  [37] bouton « Avancer la partie » (plus bas, faire défiler)
+  [38] bouton « Reculer la partie » (plus bas, faire défiler)
+  [39] bouton « Retirer la partie » (plus bas, faire défiler)
+  [40] champ « Résumé de la partie 3 » (« **Objectif.** Présenter de façon transpa… ») (plus bas, faire défiler)
+  [41] champ « Titre de la partie 4 » (« Pérennisation, impact et engagements ») (plus bas, faire défiler)
+  [42] bouton « Avancer la partie » (plus bas, faire défiler)
+  [43] bouton « Reculer la partie » (désactivé) (plus bas, faire défiler)
+  [44] bouton « Retirer la partie » (plus bas, faire défiler)
+  [45] champ « Résumé de la partie 4 » (« **Objectif.** Démontrer que le projet ne… ») (plus bas, faire défiler)
+FIL (fin) : « arcours Éditer le plan MAGIC MODE (recommandé) EXPERT MODE Générer les images ? Générer les images ? Avec images (recommandé) Sans images Annuler Passer Envoyer »
+  [46] bouton « Précisions · passées »
+  [47] bouton « Éditer »
+  [48] bouton « Annoter »
+  [49] bouton « Copier la réponse (Markdown) »
+  [50] bouton « Écouter »
+ONGLETS
+  [51] onglet « Paramètres »
+  [52] onglet « Ma bibliothèque »
+  [53] onglet « La Une »
+  [54] onglet « Contexte projet »
+  [55] onglet « Notes »
+  [56] onglet « Plan » (ouvert)
+  [57] onglet « Carte »
+  [58] onglet « Documenter »
+  [59] onglet « Sommaire »
+  [60] onglet « Produire »
+  [61] onglet « Illustrer »
+BANDEAU
+  [62] bouton « Crédits : 2 274 / 5 500 »
+  [63] bouton « Je prépare un dossier de demande de subv… »
+  [64] case « Mode clair ou sombre »
+  [65] bouton « Menu utilisateur — compte connecté »
+  [66] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 44 797 jetons Jetons de cette conversation : entrée, sortie — Conver »
+  [67] bouton « Azoth · MAESTRO_A »
+  [68] bouton « Inconnu »
+  [69] bouton « 44 797 jetons »
+  [70] case « Modèle local ou API » (ouvert)
+  [71] case « Pseudonymisation »
+AUTRE
+  [72] bouton « Afficher le menu »
+  [73] bouton « Fils et projets »
+  [74] bouton « Outils »

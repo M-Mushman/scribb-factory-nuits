@@ -1,0 +1,58 @@
+ONGLET : Produire
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Illustre une figure, ou exporte depuis Outils Illustre une figure, ou exporte depuis Outils »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (« Créer une illustration douce et aquarell… »)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+  [5] bouton « Envoyer »
+PAGE
+  [6] bouton « Maximiser : mode concentration »
+  [7] bouton « Texte »
+  [8] bouton « Image »
+  [9] bouton « Monter le bloc »
+  [10] bouton « Descendre le bloc »
+  [11] bouton « Monter le paragraphe »
+  [12] bouton « Descendre le paragraphe »
+  [13] bouton « Grille des faces »
+  [14] bouton « Bébé doux »
+  [15] champ « Retoucher la face 1 : une phrase » (vide)
+  [16] bouton « Retoucher » (désactivé)
+FIL (fin) : « e et l'illustration — SCRIBB te demandera « On y va ? ». Produire · Faire-part — Faire-part de naissance de Léa — Description : Léa, née le 3 mai, est le sujet… »
+  [17] bouton « Éditer »
+  [18] bouton « Annoter »
+  [19] bouton « Copier la réponse (Markdown) »
+  [20] bouton « Écouter »
+ONGLETS
+  [21] onglet « Paramètres »
+  [22] onglet « Ma bibliothèque »
+  [23] onglet « La Une »
+  [24] onglet « Contexte projet »
+  [25] onglet « Notes »
+  [26] onglet « Plan »
+  [27] onglet « Carte »
+  [28] onglet « Documenter »
+  [29] onglet « Sommaire »
+  [30] onglet « Produire » (ouvert)
+  [31] onglet « Format »
+  [32] onglet « Illustrer »
+BANDEAU
+  [33] bouton « Crédits : 2 274 / 5 500 »
+  [34] bouton « PROJET SANS TITRE »
+  [35] case « Mode clair ou sombre » (ouvert)
+  [36] bouton « Menu utilisateur — compte connecté »
+  [37] bouton « Aide du mode Produire »
+  [38] bouton « Faire-part de naissance de Léa »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 104 584 jetons Jetons de cette conversation : entrée, sortie — Conve »
+  [39] bouton « Azoth · MAESTRO_A »
+  [40] bouton « Inconnu »
+  [41] bouton « 104 584 jetons »
+  [42] case « Modèle local ou API » (ouvert)
+  [43] case « Pseudonymisation »
+AUTRE
+  [44] bouton « Afficher le menu »
+  [45] bouton « Fils et projets »
+  [46] bouton « Outils »

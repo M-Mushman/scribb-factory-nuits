@@ -1,0 +1,82 @@
+ONGLET : Illustrer
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Dis ce qu'il faut changer : je l'ajoute à la consigne Dis ce qu'il faut changer : je l'ajoute à la consigne »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (« Mettre en page ce guide de sécurité en l… »)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+  [5] bouton « Envoyer »
+PAGE
+  [6] bouton « Image seule » (ouvert)
+  [7] bouton « Images du document »
+  [8] bouton « Aa à empattements » (ouvert)
+  [9] bouton « Aa sans empattements »
+  [10] bouton « Ouvrir une image »
+  [11] bouton « ImgSampler : un style tiré d'une image »
+  [12] bouton « Zone » (désactivé)
+  [13] bouton « Pinceau » (désactivé)
+  [14] bouton « Gomme » (désactivé)
+  [15] bouton « Variante » (désactivé)
+  [16] bouton « Agrandir ×4 » (désactivé)
+  [17] bouton « Vectoriser en SVG » (désactivé)
+  [18] bouton « Exporter l'image » (désactivé)
+  [19] bouton « Chercher une image libre de droits »
+  [20] bouton « Annuler la frappe » (désactivé)
+  [21] bouton « Rétablir la frappe » (désactivé)
+  [22] champ « Consigne » (vide)
+  [23] bouton « Générer » (désactivé) (plus bas, faire défiler)
+  [24] bouton « Enregistré » (ouvert) (plus bas, faire défiler)
+FIL (fin) : « pour des débutants, avec des sources à citer. Le format livret à plier est prêt ; il suffit de valider pour que l'onglet Produire s'occupe de la mise en page. 2 »
+  [25] bouton « Lire la réponse » (plus haut, faire défiler)
+  [26] bouton « Éditer » (plus haut, faire défiler)
+  [27] bouton « Annoter » (plus haut, faire défiler)
+  [28] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [29] bouton « Écouter » (plus haut, faire défiler)
+  [30] bouton « Lire la réponse »
+  [31] bouton « Éditer »
+  [32] bouton « Annoter »
+  [33] bouton « Copier la réponse (Markdown) »
+  [34] bouton « Écouter »
+  [35] bouton « 23 sources »
+  [36] bouton « Éditer »
+  [37] bouton « Annoter »
+  [38] bouton « Copier la réponse (Markdown) »
+  [39] bouton « Écouter »
+  [40] bouton « 2 sources »
+ONGLETS
+  [41] onglet « Paramètres »
+  [42] onglet « Ma bibliothèque »
+  [43] onglet « La Une »
+  [44] onglet « Contexte projet »
+  [45] onglet « Notes »
+  [46] onglet « Plan »
+  [47] onglet « Carte »
+  [48] onglet « Documenter »
+  [49] onglet « Style d'image »
+  [50] onglet « Produire »
+  [51] onglet « Illustrer » (ouvert)
+BANDEAU
+  [52] bouton « Crédits : 2 274 / 5 500 »
+  [53] bouton « Guide randonnée débutants montagne »
+  [54] case « Mode clair ou sombre » (ouvert)
+  [55] bouton « Menu utilisateur — compte connecté »
+  [56] bouton « Aide du mode Illustrer »
+PIED : « Azoth · image/flux2-klein-4b Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 551 930 jetons Jetons de cette conversation : entrée, sor »
+  [57] bouton « Azoth · image/flux2-klein-4b »
+  [58] bouton « Inconnu »
+  [59] bouton « 551 930 jetons »
+  [60] case « Modèle local ou API » (ouvert)
+  [61] case « Pseudonymisation »
+AUTRE
+  [62] bouton « Afficher le menu »
+  [63] bouton « Fils et projets »
+  [64] bouton « Outils »
+  [65] bouton « Dis-moi ce qu'il faut mettre dans un bon guide de randonnée en montagne pour de… »
+  [66] bouton « # Ce qu'il faut mettre dans un bon guide de randonnée en montagne pour débutant… »
+  [67] bouton « Donne-moi des conseils de sécurité en montagne pour des débutants, avec des sou… »
+  [68] bouton « Voici les conseils de sécurité essentiels pour un débutant, regroupés par thème… »
+  [69] bouton « Donne-moi des conseils Mon guide doit être un livret à plier. Le plan doit être… »
+  [70] bouton « Le format livret à plier est prêt ; il suffit de valider pour que l'onglet Prod… » (ouvert)

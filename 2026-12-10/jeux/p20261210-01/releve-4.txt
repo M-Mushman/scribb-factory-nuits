@@ -1,0 +1,80 @@
+ONGLET : Documenter
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta réponse est prête Écris /discute pour discuter de ta recherche »
+ERREUR : aucune
+FICHE « Précisions »
+  question « Et ensuite ? »
+  [1] choix « Lancer la recherche (recommandé) » (choisi)
+  [2] choix « Plus tard »
+  [3] bouton « Envoyer » (recommandé)
+SAISIE
+  [4] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [5] bouton « Plus d'actions »
+  [6] bouton « Écouter »
+  [7] bouton « Dicter »
+PAGE
+  [8] bouton « Maximiser : mode concentration »
+  [9] bouton « Sérieuses sur l'histoire des moulins à eau et garde les deux meilleures » (ouvert)
+  [10] bouton « Brief »
+  [11] bouton « Avancement »
+  [12] bouton « Synthèse »
+  [13] bouton « Écouter »
+  [14] bouton « Voix »
+  [15] bouton « Aa à empattements » (ouvert)
+  [16] bouton « Aa sans empattements »
+  [17] bouton « Points à vérifier »
+  [18] bouton « Pistes »
+  [19] bouton « Objectif »
+  [20] champ « Objectif » (« Identifier les deux meilleures sources s… »)
+  [21] bouton « Contraintes »
+  [22] champ « Contraintes » (« aucune »)
+  [23] bouton « Hypothèses »
+  [24] champ « Hypothèses » (« Le fil aborde l'histoire générale des mo… »)
+  [25] bouton « Période : Toute période · Sites : tout le web »
+  [26] bouton « Vérifier » (plus bas, faire défiler)
+  [27] bouton « Vérifier » (plus bas, faire défiler)
+  [28] bouton « Vérifier » (plus bas, faire défiler)
+  [29] bouton « Approfondir » (plus bas, faire défiler)
+FIL (fin) : « ures. Deux sources se démarquent par leur rigueur et leur portée : 1. 17 Précisions Et ensuite ? Et ensuite ? Lancer la recherche (recommandé) Plus tard Envoyer »
+  [30] bouton « Éditer »
+  [31] bouton « Annoter »
+  [32] bouton « Copier la réponse (Markdown) »
+  [33] bouton « Écouter »
+  [34] bouton « Faire de cette réponse un plan »
+  [35] bouton « Copier la réponse (Markdown) »
+  [36] bouton « Écouter »
+  [37] bouton « 17 sources »
+ONGLETS
+  [38] onglet « Paramètres »
+  [39] onglet « Ma bibliothèque »
+  [40] onglet « La Une »
+  [41] onglet « Contexte projet »
+  [42] onglet « Notes »
+  [43] onglet « Plan »
+  [44] onglet « Carte »
+  [45] onglet « Documenter » (ouvert)
+  [46] onglet « Sommaire »
+  [47] onglet « Produire »
+  [48] onglet « Illustrer »
+BANDEAU
+  [49] bouton « Crédits : 2 274 / 5 500 »
+  [50] bouton « Histoire des moulins à eau villageois »
+  [51] case « Mode clair ou sombre »
+  [52] bouton « Menu utilisateur — compte connecté »
+  [53] bouton « Aide du mode Documenter »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 297 922 jetons Jetons de cette conversation : entrée, sortie — »
+  [54] bouton « Azoth · MAESTRO_A »
+  [55] bouton « Inconnu »
+  [56] bouton « Web »
+  [57] bouton « 297 922 jetons »
+  [58] case « Modèle local ou API » (ouvert)
+  [59] case « Pseudonymisation »
+AUTRE
+  [60] bouton « Afficher le menu »
+  [61] bouton « Fils et projets »
+  [62] bouton « Outils »
+  [63] bouton « Qu'est-ce que l'on sait en général de l'histoire des moulins à eau dans les vil… »
+  [64] bouton « Le moulin à eau a structuré la vie des villages durant des siècles, de l'Antiqu… »
+  [65] bouton « Cherche-moi des sources sérieuses sur l'histoire des moulins à eau et garde les… »
+  [66] bouton « ## Brief Objectif : Identifier les deux meilleures sources sérieuses sur l'hist… » (ouvert)

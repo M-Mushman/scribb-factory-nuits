@@ -1,0 +1,23 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Continue, ou édite la réponse Continue, ou édite la réponse »
+ERREUR : aucune
+PAGE
+  [1] bouton « premier » (plus bas, faire défiler)
+  [2] bouton « vidéo » (plus bas, faire défiler)
+  [3] bouton « carrés » (plus bas, faire défiler)
+  [4] bouton « Sujets annexes » (ouvert) (plus bas, faire défiler)
+  [5] bouton « Cohérence identité chaîne » (plus bas, faire défiler)
+  [6] bouton « Format vignette YouTube » (plus bas, faire défiler)
+  [7] bouton « Éditeur d'image » (plus bas, faire défiler)
+  [8] bouton « Thématique jardinage » (plus bas, faire défiler)
+  [9] bouton « Positions » (ouvert) (plus bas, faire défiler)
+  [10] bouton « Style minimaliste » (plus bas, faire défiler)
+  [11] bouton « Style nature » (plus bas, faire défiler)
+  [12] bouton « Style ludique » (plus bas, faire défiler)
+FIL (fin) : « tager en carrés ». Met une image et le titre bien lisible. Je propose de passer dans l'onglet Illustrer pour créer la vignette avec l'image et le titre lisible. »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 18 013 jetons Jetons de cette conversation : entrée, sortie —  »
+AUTRE
+  [13] bouton « Se connecter pour créer des images »
+  [14] bouton « Annuler »

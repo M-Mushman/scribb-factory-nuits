@@ -1,0 +1,81 @@
+ONGLET : Documenter
+FENÊTRE : aucune
+OCCUPÉ : oui
+BULLE DE SAFO : « Attends la fin, ou ARRÊTER pour couper Attends la fin, ou ARRÊTER pour couper »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (désactivé)
+  [2] bouton « Plus d'actions » (désactivé)
+  [3] bouton « Arrêter »
+PAGE
+  [4] bouton « Maximiser : mode concentration »
+  [5] bouton « Je fais une recherche sur l'histoire des canaux de navigation en France au XIXe… » (ouvert)
+  [6] bouton « Brief »
+  [7] bouton « Avancement »
+  [8] bouton « Synthèse »
+  [9] bouton « Écouter »
+  [10] bouton « Voix »
+  [11] bouton « Aa à empattements » (ouvert)
+  [12] bouton « Aa sans empattements »
+  [13] bouton « Le contexte : une navigation fluviale à régulariser »
+  [14] bouton « Le plan Becquey : une vision d'ensemble (années 1820) »
+  [15] bouton « Les canaux parisiens »
+  [16] bouton « Le canal du Midi et les grands axes »
+  [17] bouton « L'extension du réseau : 3 000 km de voies navigables »
+  [18] bouton « La concurrence du ferroviaire »
+  [19] bouton « Données »
+  [20] bouton « Points à vérifier »
+  [21] bouton « Pistes »
+  [22] bouton « Objectif »
+  [23] champ « Objectif » (désactivé)
+  [24] bouton « Contraintes »
+  [25] champ « Contraintes » (désactivé)
+  [26] bouton « Hypothèses »
+  [27] champ « Hypothèses » (désactivé)
+  [28] bouton « Période : Toute période · Sites : tout le web »
+  [29] bouton « Exporter les données » (plus bas, faire défiler)
+  [30] bouton « Copier » (plus bas, faire défiler)
+  [31] bouton « CSV » (plus bas, faire défiler)
+  [32] bouton « Vérifier » (désactivé) (plus bas, faire défiler)
+  [33] bouton « Vérifier » (désactivé) (plus bas, faire défiler)
+  [34] bouton « Vérifier » (désactivé) (plus bas, faire défiler)
+  [35] bouton « Vérifier » (désactivé) (plus bas, faire défiler)
+  [36] bouton « Approfondir » (désactivé) (plus bas, faire défiler)
+FIL (fin) : «  1818–1876 pour les détails du système des canaux parisiens. Je prépare ma réponse… clarifier · fait intention · fait texte · en cours · 7/8 · Réflexion · moyen »
+  [37] bouton « Faire de cette réponse un plan » (désactivé)
+  [38] bouton « Copier la réponse (Markdown) »
+  [39] bouton « Écouter » (désactivé)
+  [40] bouton « 20 sources »
+ONGLETS
+  [41] onglet « Paramètres » (désactivé)
+  [42] onglet « Ma bibliothèque »
+  [43] onglet « La Une » (désactivé)
+  [44] onglet « Contexte projet »
+  [45] onglet « Notes » (désactivé)
+  [46] onglet « Plan » (désactivé)
+  [47] onglet « Carte »
+  [48] onglet « Documenter » (désactivé)
+  [49] onglet « Sommaire »
+  [50] onglet « Produire » (désactivé)
+  [51] onglet « Illustrer » (désactivé)
+BANDEAU
+  [52] bouton « Crédits : 2 274 / 5 500 »
+  [53] bouton « Recherche canaux de navigation XIXe »
+  [54] case « Mode clair ou sombre » (ouvert)
+  [55] bouton « Menu utilisateur — compte connecté »
+  [56] bouton « Aide du mode Documenter »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 200 129 jetons Jetons de cette conversation : entrée, sortie — »
+  [57] bouton « Azoth · MAESTRO_A »
+  [58] bouton « Inconnu »
+  [59] bouton « Web »
+  [60] bouton « 200 129 jetons »
+  [61] case « Modèle local ou API » (désactivé)
+  [62] case « Pseudonymisation »
+AUTRE
+  [63] bouton « Afficher le menu »
+  [64] bouton « Fils et projets »
+  [65] bouton « Outils » (désactivé)
+  [66] bouton « Je fais une recherche sur l'histoire des canaux de navigation en France au XIXe… »
+  [67] bouton « ## Brief - **Objectif** : fiche de synthèse de deux pages sur l'histoire des ca… » (ouvert)
+  [68] bouton « Approfondis cette piste, en gardant ce qui est déjà établi : « plan Becquey can… »
+  [69] bouton « sans nom »

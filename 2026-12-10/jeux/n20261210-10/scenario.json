@@ -1,0 +1,50 @@
+{
+ "id": "n20261210-10",
+ "graine": 888419087,
+ "intention": "travail-lettre",
+ "texte": "Je veux écrire une lettre à ma mairie pour demander un emplacement de compost collectif dans ma rue, prête à imprimer.",
+ "persona": "novice",
+ "matiere": "input:aucune",
+ "profil": "neuf",
+ "reglages": [
+  "setting:theme=light",
+  "setting:pseudo=off",
+  "setting:web=on"
+ ],
+ "detours": [
+  "renommer"
+ ],
+ "detour_pas": [
+  54
+ ],
+ "couverture": [
+  "tool:rewrite",
+  "tool:summarize"
+ ],
+ "jalons": [
+  {
+   "reponse": {
+    "mots_min": 100
+   }
+  },
+  {
+   "production": {
+    "formats": [
+     "format:letter"
+    ]
+   }
+  },
+  {
+   "export": {
+    "ext": "pdf",
+    "pages_min": 1
+   }
+  }
+ ],
+ "publics": [],
+ "budgets": {
+  "gestes": 80,
+  "minutes": 15,
+  "credits": 40
+ }
+}

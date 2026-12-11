@@ -1,0 +1,67 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « /rapport, dans les outils, en fait un document /rapport, dans les outils, en fait un document »
+ERREUR : aucune
+FICHE « Précisions »
+  question « C'est un plan. On va le voir dans l'atelier de Plan ? »
+  [1] choix « Go (recommandé) » (choisi)
+  [2] choix « On continue à discuter »
+  [3] bouton « Envoyer » (recommandé)
+SAISIE
+  [4] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [5] bouton « Plus d'actions »
+  [6] bouton « Écouter » (désactivé)
+  [7] bouton « Dicter »
+PAGE
+  [8] bouton « jardin partagé · demande de subvention · dossier de demande »
+  [9] bouton « Garder la Une »
+  [10] bouton « Écouter » (désactivé)
+  [11] bouton « Mots » (ouvert)
+  [12] bouton « jardin partagé »
+  [13] bouton « demande de subvention »
+  [14] bouton « dossier de demande »
+  [15] bouton « plan du dossier »
+  [16] bouton « abord »
+  [17] bouton « parties »
+  [18] bouton « lieu »
+  [19] bouton « projet »
+  [20] bouton « résultats »
+  [21] bouton « plan »
+  [22] bouton « animations »
+  [23] bouton « attendus »
+FIL (fin) : « sions C'est un plan. On va le voir dans l'atelier de Plan ? C'est un plan. On va le voir dans l'atelier de Plan ? Go (recommandé) On continue à discuter Envoyer »
+  [24] bouton « Lire la réponse »
+  [25] bouton « Éditer »
+  [26] bouton « Annoter »
+  [27] bouton « Faire de cette réponse un plan »
+  [28] bouton « Copier la réponse (Markdown) »
+ONGLETS
+  [29] onglet « Paramètres »
+  [30] onglet « Ma bibliothèque »
+  [31] onglet « La Une » (ouvert)
+  [32] onglet « Contexte projet »
+  [33] onglet « Notes » (désactivé)
+  [34] onglet « Plan » (désactivé)
+  [35] onglet « Carte »
+  [36] onglet « Documenter »
+  [37] onglet « Sommaire »
+  [38] onglet « Produire » (désactivé)
+  [39] onglet « Illustrer » (désactivé)
+BANDEAU
+  [40] bouton « Une conversation qui cherche, cite ses sources et garde le fil de votre projet. »
+  [41] bouton « Je prépare un dossier de demande de subv… »
+  [42] case « Mode clair ou sombre »
+  [43] bouton « Menu utilisateur »
+  [44] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 6 121 jetons Jetons de cette conversation : entrée, sortie — C »
+  [45] bouton « Azoth · MAESTRO_A »
+  [46] bouton « Inconnu »
+  [47] bouton « Web » (ouvert)
+  [48] bouton « 6 121 jetons »
+  [49] case « Modèle local ou API » (ouvert)
+  [50] case « Pseudonymisation »
+AUTRE
+  [51] bouton « Afficher le menu »
+  [52] bouton « Fils et projets »
+  [53] bouton « Outils »

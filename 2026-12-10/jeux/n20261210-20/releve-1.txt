@@ -1,0 +1,59 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta demande va mieux dans un autre onglet Ta demande va mieux dans un autre onglet »
+ERREUR : aucune
+FICHE « Précisions »
+  question « On passe dans Illustrer. On y va ? »
+  [1] choix « Go (recommandé) » (choisi)
+  [2] choix « Rester dans La Une »
+  [3] bouton « Envoyer » (recommandé)
+SAISIE
+  [4] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [5] bouton « Plus d'actions »
+  [6] bouton « Écouter » (désactivé)
+  [7] bouton « Dicter »
+PAGE
+  [8] bouton « titre · vignette · lisible »
+  [9] bouton « Garder la Une »
+  [10] bouton « Écouter » (désactivé)
+  [11] bouton « Mots » (ouvert)
+  [12] bouton « titre »
+  [13] bouton « vignette »
+  [14] bouton « lisible »
+  [15] bouton « premier »
+  [16] bouton « vidéo »
+  [17] bouton « carrés »
+FIL (fin) : « te avec l'image et le titre lisible. Précisions On passe dans Illustrer. On y va ? On passe dans Illustrer. On y va ? Go (recommandé) Rester dans La Une Envoyer »
+  [18] bouton « Éditer »
+  [19] bouton « Annoter »
+  [20] bouton « Copier la réponse (Markdown) »
+ONGLETS
+  [21] onglet « Paramètres »
+  [22] onglet « Ma bibliothèque »
+  [23] onglet « La Une » (ouvert)
+  [24] onglet « Contexte projet »
+  [25] onglet « Notes » (désactivé)
+  [26] onglet « Plan » (désactivé)
+  [27] onglet « Carte »
+  [28] onglet « Documenter »
+  [29] onglet « Sommaire »
+  [30] onglet « Produire » (désactivé)
+  [31] onglet « Illustrer » (désactivé)
+BANDEAU
+  [32] bouton « UPGRADE SCRIBB »
+  [33] bouton « Fais-moi la vignette de ma vidéo « Mon p… »
+  [34] case « Mode clair ou sombre » (ouvert)
+  [35] bouton « Menu utilisateur »
+  [36] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 18 013 jetons Jetons de cette conversation : entrée, sortie —  »
+  [37] bouton « Azoth · MAESTRO_A »
+  [38] bouton « Inconnu »
+  [39] bouton « Web » (ouvert)
+  [40] bouton « 18 013 jetons »
+  [41] case « Modèle local ou API » (ouvert)
+  [42] case « Pseudonymisation »
+AUTRE
+  [43] bouton « Afficher le menu »
+  [44] bouton « Fils et projets »
+  [45] bouton « Outils »

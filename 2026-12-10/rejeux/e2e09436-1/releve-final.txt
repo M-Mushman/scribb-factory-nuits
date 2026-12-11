@@ -1,0 +1,76 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ton plan est prêt Réponds pour affiner ton document »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Texte » (ouvert)
+  [7] bouton « Map »
+  [8] bouton « Nodes »
+  [9] bouton « Ajouter »
+  [10] bouton « Écouter »
+  [11] bouton « Voix »
+  [12] bouton « Aa à empattements » (ouvert)
+  [13] bouton « Aa sans empattements »
+  [14] champ « Titre du plan » (vide)
+  [15] champ « Titre de la partie 1 » (« Dates clés »)
+  [16] bouton « Avancer la partie » (désactivé)
+  [17] bouton « Reculer la partie »
+  [18] bouton « Retirer la partie »
+  [19] champ « Résumé de la partie 1 » (« - **1789** : Début de la Révolution fran… »)
+  [20] champ « Titre de la partie 2 » (« Notions à retenir »)
+  [21] bouton « Avancer la partie »
+  [22] bouton « Reculer la partie » (désactivé)
+  [23] bouton « Retirer la partie »
+  [24] champ « Résumé de la partie 2 » (« - **La rupture avec l’Ancien Régime** : … ») (plus bas, faire défiler)
+FIL (fin) : « vel export si tu le souhaites, avec un excédent de 1 page maximum, directement depuis l’interface. Tu pourras la consulter ou l’exporter à nouveau à ta guise. 1 »
+  [25] bouton « Lire la réponse »
+  [26] bouton « Éditer »
+  [27] bouton « Annoter »
+  [28] bouton « Copier la réponse (Markdown) »
+  [29] bouton « Écouter »
+  [30] bouton « Éditer »
+  [31] bouton « Annoter »
+  [32] bouton « Copier la réponse (Markdown) »
+  [33] bouton « Écouter »
+  [34] bouton « 1 source »
+ONGLETS
+  [35] onglet « Paramètres »
+  [36] onglet « Ma bibliothèque »
+  [37] onglet « La Une »
+  [38] onglet « Contexte projet »
+  [39] onglet « Notes »
+  [40] onglet « Plan » (ouvert)
+  [41] onglet « Carte »
+  [42] onglet « Documenter »
+  [43] onglet « Sommaire »
+  [44] onglet « Produire »
+  [45] onglet « Illustrer »
+BANDEAU
+  [46] bouton « Crédits : 2 218 / 5 500 »
+  [47] bouton « RÉVISION SUR LA RÉVOLUTION FRANÇAISE »
+  [48] case « Mode clair ou sombre » (ouvert)
+  [49] bouton « Menu utilisateur — compte connecté »
+  [50] bouton « Aide du mode Plan »
+  [51] bouton « Ce fil »
+PIED : « SAFO Choisir le modèle — Hébergé en Suisse | CH | Crédits 2 218 −2 Solde de crédits du compte, relu après chaque réponse Pack suisse : modèles hébergés en Suiss »
+  [52] bouton « SAFO »
+  [53] bouton « CH »
+  [54] bouton « Crédits 2 218 −2 »
+  [55] bouton « 42 416 jetons »
+  [56] case « Modèle local ou API » (ouvert)
+  [57] case « Pseudonymisation »
+AUTRE
+  [58] bouton « Afficher le menu »
+  [59] bouton « Fils et projets »
+  [60] bouton « Outils »
+  [61] bouton « Fais-moi une fiche de révision d'une page sur la Révolution française, avec les… »
+  [62] bouton « Voici une fiche concise pour t'aider à réviser : --- **# Fiche de révision : La… »
+  [63] bouton « Pour finir, exporte cette fiche en PDF, une seule page, je dois pouvoir y lire … »
+  [64] bouton « Voici ta fiche exportée en PDF sur une seule page, avec l’année 1789 bien visib… » (ouvert)

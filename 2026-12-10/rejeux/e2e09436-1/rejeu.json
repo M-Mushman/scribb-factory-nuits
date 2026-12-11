@@ -1,0 +1,379 @@
+{
+ "journal": "/home/lea/factory-scripts/factory/nuits/2026-12-10/jeux/n20261210-03/journal.jsonl",
+ "pas": [
+  {
+   "n": 1,
+   "action": "ecrire",
+   "label": "Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne)",
+   "empreinte": "0cfe4fa2d32e53dbb8825b174871d4b64447a8e0",
+   "signaux": []
+  },
+  {
+   "n": 2,
+   "action": "cliquer",
+   "label": "Envoyer",
+   "empreinte": "a7d43fed526e450de27b98395557bfbbf429224a",
+   "signaux": [
+    "chevauchement",
+    "chevauchement",
+    "chevauchement",
+    "chevauchement",
+    "chevauchement",
+    "chevauchement",
+    "chevauchement",
+    "chevauchement",
+    "chevauchement",
+    "chevauchement",
+    "chevauchement",
+    "chevauchement",
+    "chevauchement",
+    "chevauchement"
+   ]
+  },
+  {
+   "n": 3,
+   "action": "cliquer",
+   "label": "Non",
+   "empreinte": "f67f6000d1c7c54b4569706397a7784a1a659ce0",
+   "signaux": [
+    "chevauchement",
+    "chevauchement",
+    "chevauchement",
+    "chevauchement",
+    "chevauchement",
+    "chevauchement",
+    "chevauchement",
+    "chevauchement",
+    "chevauchement",
+    "chevauchement",
+    "chevauchement",
+    "chevauchement",
+    "chevauchement",
+    "chevauchement"
+   ]
+  },
+  {
+   "n": 4,
+   "action": "cliquer",
+   "label": "RÉVISION SUR LA RÉVOLUTION FRANÇAISE",
+   "empreinte": "6480b2804724a578b0bc07d4143803e14788aa04",
+   "signaux": [
+    "chevauchement",
+    "chevauchement",
+    "chevauchement",
+    "chevauchement",
+    "chevauchement",
+    "chevauchement",
+    "chevauchement",
+    "chevauchement",
+    "chevauchement",
+    "chevauchement",
+    "chevauchement",
+    "chevauchement",
+    "chevauchement",
+    "chevauchement"
+   ]
+  },
+  {
+   "n": 5,
+   "action": "cliquer",
+   "label": "Plan",
+   "empreinte": "7ebad2847caf57da1022a0c90990228f9603e1d5",
+   "signaux": []
+  },
+  {
+   "n": 6,
+   "action": "cliquer",
+   "label": "Faire de cette réponse un plan",
+   "empreinte": "06b4062f73629130662ceb4e4f3d927ff0879c44",
+   "signaux": []
+  },
+  {
+   "n": 7,
+   "action": "ecrire",
+   "label": "Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne)",
+   "empreinte": "4d729845f84bc02ec5648424e22a61db24fdddfb",
+   "signaux": [
+    "chevauchement"
+   ]
+  }
+ ],
+ "signaux": [
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Titre 2 »",
+   "pas": 2
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Gras »",
+   "pas": 2
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Italique »",
+   "pas": 2
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Souligné »",
+   "pas": 2
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Aligner à gauche »",
+   "pas": 2
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Centrer »",
+   "pas": 2
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Aligner à droite »",
+   "pas": 2
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Justifier »",
+   "pas": 2
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Citation »",
+   "pas": 2
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Lien »",
+   "pas": 2
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Annuler la frappe »",
+   "pas": 2
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Rétablir la frappe »",
+   "pas": 2
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Ajouter une photo »",
+   "pas": 2
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Source Markdown »",
+   "pas": 2
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Titre 2 »",
+   "pas": 3
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Gras »",
+   "pas": 3
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Italique »",
+   "pas": 3
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Souligné »",
+   "pas": 3
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Aligner à gauche »",
+   "pas": 3
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Centrer »",
+   "pas": 3
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Aligner à droite »",
+   "pas": 3
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Justifier »",
+   "pas": 3
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Citation »",
+   "pas": 3
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Lien »",
+   "pas": 3
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Annuler la frappe »",
+   "pas": 3
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Rétablir la frappe »",
+   "pas": 3
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Ajouter une photo »",
+   "pas": 3
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Source Markdown »",
+   "pas": 3
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Titre 2 »",
+   "pas": 4
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Gras »",
+   "pas": 4
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Italique »",
+   "pas": 4
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Souligné »",
+   "pas": 4
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Aligner à gauche »",
+   "pas": 4
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Centrer »",
+   "pas": 4
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Aligner à droite »",
+   "pas": 4
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Justifier »",
+   "pas": 4
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Citation »",
+   "pas": 4
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Lien »",
+   "pas": 4
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Annuler la frappe »",
+   "pas": 4
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Rétablir la frappe »",
+   "pas": 4
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Ajouter une photo »",
+   "pas": 4
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Source Markdown »",
+   "pas": 4
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une fiche de révision d'une page sur la Révolution française, avec les… »",
+   "pas": 7
+  },
+  {
+   "detecteur": "rejeu_diverge",
+   "gravite": "mineur",
+   "detail": "« A4 portrait » introuvable",
+   "pas": 8
+  }
+ ],
+ "empreinte_finale": "4d729845f84bc02ec5648424e22a61db24fdddfb",
+ "diverge": {
+  "pas": 8,
+  "cible": {
+   "role": "choix",
+   "label": "A4 portrait",
+   "zone": "fiche",
+   "testid": "clarify-option-format_pdf-1",
+   "chemin": "[data-testid='clarify-option-format_pdf-1']"
+  }
+ },
+ "forme_finale": "da6d44bc8173746b89f3c3938e70a25090f24c1f"
+}

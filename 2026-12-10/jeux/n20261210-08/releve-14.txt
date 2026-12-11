@@ -1,0 +1,68 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Continue, ou édite la réponse Continue, ou édite la réponse »
+ERREUR : aucune
+FICHE « Précisions »
+  question « Et ensuite ? »
+  [1] choix « Chercher des sources → Documenter (recommandé) » (choisi)
+  [2] choix « Faire le plan → Plan »
+  [3] choix « On continue à discuter »
+  [4] bouton « Envoyer » (recommandé)
+SAISIE
+  [5] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [6] bouton « Plus d'actions »
+  [7] bouton « Écouter » (désactivé)
+  [8] bouton « Dicter »
+PAGE
+  [9] bouton « étapes · ingrédients · recette »
+  [10] bouton « Garder la Une »
+  [11] bouton « Écouter » (désactivé)
+  [12] bouton « Mots » (ouvert)
+  [13] bouton « étapes »
+  [14] bouton « ingrédients »
+  [15] bouton « recette »
+  [16] bouton « pain »
+  [17] bouton « demande »
+  [18] bouton « épices »
+  [19] bouton « manuscrit »
+  [20] bouton « abord »
+  [21] bouton « grand-mère »
+  [22] bouton « liste »
+  [23] bouton « ordre »
+  [24] bouton « recettJe »
+  [25] bouton « retranscrives »
+  [26] bouton « envoyée »
+FIL (fin) : « élité au texte comprise. Précisions Et ensuite ? Et ensuite ? Chercher des sources → Documenter (recommandé) Faire le plan → Plan On continue à discuter Envoyer »
+  [27] bouton « Éditer »
+  [28] bouton « Annoter »
+  [29] bouton « Copier la réponse (Markdown) »
+ONGLETS
+  [30] onglet « Paramètres »
+  [31] onglet « Ma bibliothèque »
+  [32] onglet « La Une » (ouvert)
+  [33] onglet « Contexte projet »
+  [34] onglet « Notes » (désactivé)
+  [35] onglet « Plan » (désactivé)
+  [36] onglet « Carte »
+  [37] onglet « Documenter »
+  [38] onglet « Sommaire »
+  [39] onglet « Produire » (désactivé)
+  [40] onglet « Illustrer » (désactivé)
+BANDEAU
+  [41] bouton « UPGRADE SCRIBB »
+  [42] bouton « J'ai une photo de la recettJe te demande… »
+  [43] case « Mode clair ou sombre »
+  [44] bouton « Menu utilisateur »
+  [45] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 6 227 jetons Jetons de cette conversation : entrée, sortie — C »
+  [46] bouton « Azoth · MAESTRO_A »
+  [47] bouton « Inconnu »
+  [48] bouton « Web » (ouvert)
+  [49] bouton « 6 227 jetons »
+  [50] case « Modèle local ou API » (ouvert)
+  [51] case « Pseudonymisation »
+AUTRE
+  [52] bouton « Afficher le menu »
+  [53] bouton « Fils et projets »
+  [54] bouton « Outils »

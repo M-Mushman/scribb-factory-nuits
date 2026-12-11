@@ -1,0 +1,98 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « /rapport, dans les outils, en fait un document /rapport, dans les outils, en fait un document »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Guide randonnée débutants montagne »
+  [6] bouton « Guide randonnée débutants montagne »
+  [7] bouton « Garder la Une »
+  [8] bouton « Écouter »
+  [9] bouton « Voix »
+  [10] bouton « Référence »
+  [11] bouton « Questions ouvertes » (ouvert)
+  [12] bouton « Où en est-on ? »
+  [13] bouton « Citations »
+  [14] bouton « Mots »
+  [15] bouton « Sujets annexes »
+  [16] bouton « Positions »
+  [17] bouton « Images du sujet »
+  [18] bouton « Questions ouvertes » (ouvert)
+  [19] bouton « Référence » (ouvert)
+  [20] bouton « Quelles difficultés physiques prévoir ? »
+  [21] bouton « W fr.wikipedia.org Randonnée pédestre La randonnée pédestre est une activité phy »
+  [22] bouton « Comment expliquer la lecture de la carte ? »
+  [23] bouton « Quel budget prévoir pour l'équipement ? »
+  [24] bouton « Citations » (ouvert)
+  [25] bouton « « Dis-moi ce qu'il faut mettre dans un bon guide de randonnée en montagne pour d »
+  [26] bouton « Au contexte »
+  [27] bouton « Approfondir en Documenter »
+  [28] bouton « Où en est-on ? » (ouvert)
+  [29] bouton « Complétude »
+  [30] bouton « Prochaine étape »
+  [31] bouton « Plan · 1/7 parties »
+  [32] bouton « Rédiger 6 parties → Plan »
+  [33] bouton « La Une »
+  [34] bouton « Documenter »
+  [35] bouton « Notes »
+  [36] bouton « Plan »
+  [37] bouton « Illustrer »
+  [38] bouton « Format · Rapport A4 »
+  [39] bouton « Produire » (plus bas, faire défiler)
+  [40] bouton « Positions » (ouvert) (plus bas, faire défiler)
+  [41] bouton « Mots » (ouvert) (plus bas, faire défiler)
+  [42] bouton « Guide papier » (plus bas, faire défiler)
+  [43] bouton « débutants » (plus bas, faire défiler)
+  [44] bouton « Guide en ligne » (plus bas, faire défiler)
+  [45] bouton « guide de randonnée » (plus bas, faire défiler)
+  [46] bouton « Version imprimable et digitale » (plus bas, faire défiler)
+  [47] bouton « montagne » (plus bas, faire défiler)
+  [48] bouton « terrain » (plus bas, faire défiler)
+  [49] bouton « randonnée » (plus bas, faire défiler)
+  [50] bouton « Sujets annexes » (ouvert) (plus bas, faire défiler)
+  [51] bouton « météo montagne » (plus bas, faire défiler)
+  [52] bouton « travail physique randonnée » (plus bas, faire défiler)
+  [53] bouton « travail sécurité alpine » (plus bas, faire défiler)
+  [54] bouton « travail itinéraire » (plus bas, faire défiler)
+  [55] bouton « travail équipement » (plus bas, faire défiler)
+  [56] bouton « Images du sujet » (ouvert) (plus bas, faire défiler)
+FIL (fin) : «  bon guide de randonnée en montagne pour des débutants. Un plan : Ce qu'il faut mettre dans un bon guide de randonnée en montagne pour débutants Lire la réponse »
+  [57] bouton « Lire la réponse »
+  [58] bouton « Éditer »
+  [59] bouton « Annoter »
+  [60] bouton « Copier la réponse (Markdown) »
+  [61] bouton « Écouter »
+ONGLETS
+  [62] onglet « Paramètres »
+  [63] onglet « Ma bibliothèque »
+  [64] onglet « La Une » (ouvert)
+  [65] onglet « Contexte projet »
+  [66] onglet « Notes »
+  [67] onglet « Plan »
+  [68] onglet « Carte »
+  [69] onglet « Documenter »
+  [70] onglet « Sommaire »
+  [71] onglet « Produire »
+  [72] onglet « Illustrer »
+BANDEAU
+  [73] bouton « Crédits : 2 274 / 5 500 »
+  [74] bouton « Guide randonnée débutants montagne »
+  [75] case « Mode clair ou sombre » (ouvert)
+  [76] bouton « Menu utilisateur — compte connecté »
+  [77] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 35 925 jetons Jetons de cette conversation : entrée, sortie —  »
+  [78] bouton « Azoth · MAESTRO_A »
+  [79] bouton « Inconnu »
+  [80] bouton « Web » (ouvert)
+  [81] bouton « 35 925 jetons »
+  [82] case « Modèle local ou API » (ouvert)
+  [83] case « Pseudonymisation »
+AUTRE
+  [84] bouton « Afficher le menu »
+  [85] bouton « Fils et projets »
+  [86] bouton « Outils »

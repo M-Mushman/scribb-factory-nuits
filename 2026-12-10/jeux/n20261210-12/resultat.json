@@ -1,0 +1,33 @@
+{
+ "id": "n20261210-12",
+ "intention": "asso-dossier-subvention",
+ "persona": "novice",
+ "meneur": "azoth",
+ "modele": "MAESTRO_A",
+ "abouti": false,
+ "fin": "meneur_invalide",
+ "gestes": 2,
+ "invalides": 2,
+ "credits_depenses": null,
+ "jalons_atteints": 0,
+ "jalons_total": 2,
+ "restants": [
+  {
+   "plan": {
+    "parties_min": 4
+   }
+  },
+  {
+   "redaction": {
+    "parties_min": 1
+   }
+  }
+ ],
+ "detours": {
+  "annonces": [],
+  "joues": []
+ },
+ "duree_s": 48,
+ "duree_sans_blocage_s": 48,
+ "signaux": []
+}

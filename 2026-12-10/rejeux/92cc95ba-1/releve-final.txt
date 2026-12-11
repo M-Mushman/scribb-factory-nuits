@@ -1,0 +1,73 @@
+ONGLET : Notes
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « La poignée du haut : les outils de cet onglet Réponds pour affiner ton document »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Fiche de révision : La Révolution française » (ouvert)
+  [7] bouton « Dates clés »
+  [8] bouton « Titre 2 »
+  [9] bouton « Gras »
+  [10] bouton « Italique »
+  [11] bouton « Souligné »
+  [12] bouton « Aligner à gauche » (ouvert)
+  [13] bouton « Centrer »
+  [14] bouton « Aligner à droite »
+  [15] bouton « Justifier »
+  [16] bouton « Citation »
+  [17] bouton « Lien » (désactivé)
+  [18] bouton « Annuler la frappe » (désactivé)
+  [19] bouton « Rétablir la frappe » (désactivé)
+  [20] bouton « Ajouter une photo »
+  [21] bouton « Source Markdown »
+  [22] bouton « Trois notions à retenir »
+  [23] bouton « Aa à empattements » (ouvert)
+  [24] bouton « Aa sans empattements »
+  [25] champ « Titre de la note » (« Fiche de révision : La Révolution frança… »)
+  [26] bouton « Enregistrer »
+  [27] bouton « Écouter »
+  [28] bouton « Voix »
+  [29] champ « Texte de la note » (« Fiche de révision : La Révolution frança… ») (plus bas, faire défiler)
+FIL (fin) : « n d'une page sur la Révolution française, avec les dates clés et trois notions à retenir. Un texte : Fiche de révision : La Révolution française Lire la réponse »
+  [30] bouton « Lire la réponse »
+  [31] bouton « Éditer »
+  [32] bouton « Annoter »
+  [33] bouton « Copier la réponse (Markdown) »
+  [34] bouton « Écouter »
+ONGLETS
+  [35] onglet « Paramètres »
+  [36] onglet « Ma bibliothèque »
+  [37] onglet « La Une »
+  [38] onglet « Contexte projet »
+  [39] onglet « Notes » (ouvert)
+  [40] onglet « Plan »
+  [41] onglet « Carte »
+  [42] onglet « Documenter »
+  [43] onglet « Sommaire »
+  [44] onglet « Produire »
+  [45] onglet « Illustrer »
+BANDEAU
+  [46] bouton « Crédits : 2 213 / 5 500 »
+  [47] bouton « RÉVISER LA RÉVOLUTION FRANÇAISE »
+  [48] case « Mode clair ou sombre » (ouvert)
+  [49] bouton « Menu utilisateur — compte connecté »
+  [50] bouton « Aide du mode Notes »
+  [51] bouton « Ce fil »
+PIED : « SAFO Choisir le modèle — Hébergé en Suisse | CH | 250 mots | Crédits 2 213 −1 Solde de crédits du compte, relu après chaque réponse Pack suisse : modèles héberg »
+  [52] bouton « SAFO »
+  [53] bouton « CH »
+  [54] bouton « 250 mots »
+  [55] bouton « Crédits 2 213 −1 »
+  [56] bouton « 14 477 jetons »
+  [57] case « Modèle local ou API » (ouvert)
+  [58] case « Pseudonymisation »
+AUTRE
+  [59] bouton « Afficher le menu »
+  [60] bouton « Fils et projets »
+  [61] bouton « Outils »

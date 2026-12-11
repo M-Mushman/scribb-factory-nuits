@@ -1,0 +1,108 @@
+ONGLET : Documenter
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « /rapport, dans les outils, en fait un document /rapport, dans les outils, en fait un document »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Sérieuses sur l'histoire des moulins à eau et garde les deux meilleures » (ouvert)
+  [7] bouton « Brief »
+  [8] bouton « Avancement »
+  [9] bouton « Synthèse »
+  [10] bouton « n° 1 »
+  [11] bouton « n° 2 »
+  [12] bouton « n° 3 »
+  [13] bouton « n° 4 » (ouvert)
+  [14] bouton « Écouter »
+  [15] bouton « Voix »
+  [16] bouton « Aa à empattements » (ouvert)
+  [17] bouton « Aa sans empattements »
+  [18] bouton « Points à vérifier »
+  [19] bouton « Pistes »
+  [20] bouton « Objectif »
+  [21] champ « Objectif » (« Identifier les deux meilleures sources s… »)
+  [22] bouton « Contraintes »
+  [23] champ « Contraintes » (« aucune »)
+  [24] bouton « Hypothèses »
+  [25] champ « Hypothèses » (« Le fil aborde l'histoire générale des mo… »)
+  [26] bouton « Période : Toute période · Sites : tout le web » (plus bas, faire défiler)
+  [27] bouton « Vérifier » (plus bas, faire défiler)
+  [28] bouton « Vérifier » (plus bas, faire défiler)
+  [29] bouton « Vérifier » (plus bas, faire défiler)
+  [30] bouton « Vérifier » (plus bas, faire défiler)
+  [31] bouton « Vérifier » (plus bas, faire défiler)
+  [32] bouton « Vérifier » (plus bas, faire défiler)
+  [33] bouton « Vérifier » (plus bas, faire défiler)
+  [34] bouton « Vérifier » (plus bas, faire défiler)
+  [35] bouton « Approfondir » (plus bas, faire défiler)
+FIL (fin) : « ériode médiévale, complémentaire de et du corpus de la Haute-Vilaine Deux sources se démarquent par leur rigueur, leur portée et leur ancrage villageois : 1. 14 »
+  [36] bouton « Éditer » (plus haut, faire défiler)
+  [37] bouton « Annoter » (plus haut, faire défiler)
+  [38] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [39] bouton « Écouter » (plus haut, faire défiler)
+  [40] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [41] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [42] bouton « Écouter » (plus haut, faire défiler)
+  [43] bouton « 17 sources » (plus haut, faire défiler)
+  [44] bouton « Éditer » (plus haut, faire défiler)
+  [45] bouton « Annoter » (plus haut, faire défiler)
+  [46] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [47] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [48] bouton « Écouter » (plus haut, faire défiler)
+  [49] bouton « 27 sources » (plus haut, faire défiler)
+  [50] bouton « Éditer »
+  [51] bouton « Annoter »
+  [52] bouton « Faire de cette réponse un plan »
+  [53] bouton « Copier la réponse (Markdown) »
+  [54] bouton « Écouter »
+  [55] bouton « 10 sources »
+  [56] bouton « 14 sources »
+  [57] bouton « Éditer »
+  [58] bouton « Annoter »
+  [59] bouton « Faire de cette réponse un plan »
+  [60] bouton « Copier la réponse (Markdown) »
+  [61] bouton « Écouter »
+ONGLETS
+  [62] onglet « Paramètres »
+  [63] onglet « Ma bibliothèque »
+  [64] onglet « La Une »
+  [65] onglet « Contexte projet »
+  [66] onglet « Notes »
+  [67] onglet « Plan »
+  [68] onglet « Carte »
+  [69] onglet « Documenter » (ouvert)
+  [70] onglet « Sommaire »
+  [71] onglet « Produire »
+  [72] onglet « Illustrer »
+BANDEAU
+  [73] bouton « Crédits : 2 274 / 5 500 »
+  [74] bouton « Histoire des moulins à eau villageois »
+  [75] case « Mode clair ou sombre »
+  [76] bouton « Menu utilisateur — compte connecté »
+  [77] bouton « Aide du mode Documenter »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 881 244 jetons Jetons de cette conversation : entrée, sortie — »
+  [78] bouton « Azoth · MAESTRO_A »
+  [79] bouton « Inconnu »
+  [80] bouton « Web »
+  [81] bouton « 881 244 jetons »
+  [82] case « Modèle local ou API » (ouvert)
+  [83] case « Pseudonymisation »
+AUTRE
+  [84] bouton « Afficher le menu »
+  [85] bouton « Fils et projets »
+  [86] bouton « Outils »
+  [87] bouton « Qu'est-ce que l'on sait en général de l'histoire des moulins à eau dans les vil… »
+  [88] bouton « Le moulin à eau a structuré la vie des villages durant des siècles, de l'Antiqu… »
+  [89] bouton « Cherche-moi des sources sérieuses sur l'histoire des moulins à eau et garde les… »
+  [90] bouton « ## Brief Objectif : Identifier les deux meilleures sources sérieuses sur l'hist… »
+  [91] bouton « Cherche-moi des sources sérieuses sur l'histoire des moulins à eau et garde les… »
+  [92] bouton « ## Brief - Objectif : Identifier les deux meilleures sources sérieuses sur l'hi… »
+  [93] bouton « Approfondis cette piste, en gardant ce qui est déjà établi : « Les moulins hydr… »
+  [94] bouton « ## Brief - Objectif : Identifier les deux meilleures sources sérieuses sur l'hi… »
+  [95] bouton « Approfondis cette piste, en gardant ce qui est déjà établi : « L'apport des sou… »
+  [96] bouton « ## Brief - Objectif : Identifier les deux meilleures sources sérieuses sur l'hi… » (ouvert)

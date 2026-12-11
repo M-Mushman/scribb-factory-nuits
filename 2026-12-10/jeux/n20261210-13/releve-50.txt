@@ -1,0 +1,23 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Corrige le texte ; SAFO te proposera ProduireCorrige le texte ; SAFO te proposera Produire »
+ERREUR : aucune
+PAGE
+  [1] bouton « 3 Rédaction » (ouvert)
+  [2] bouton « Réduire : quitter le mode concentration (Échap) »
+  [3] champ « Texte de la partie 1 » (« Semaine 1 — décider et trier Faire l'inv… »)
+  [4] bouton « Version précédente »
+  [5] champ « Texte de la partie 2 » (« Semaine 2 — préparer et réduire Ranger l… ») (plus bas, faire défiler)
+  [6] bouton « Version précédente » (plus bas, faire défiler)
+  [7] champ « Texte de la partie 3 » (« Semaine 3 — confirmer et simplifier Conf… ») (plus bas, faire défiler)
+  [8] bouton « Version précédente » (plus bas, faire défiler)
+  [9] champ « Texte de la partie 4 » (« Semaine 4 — déménager et installer Prépa… ») (plus bas, faire défiler)
+  [10] bouton « Version précédente » (plus bas, faire défiler)
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 393 mots | 70 242 jetons Jetons de cette conversation : entrée, sort »
+  [11] bouton « Azoth · MAESTRO_A »
+  [12] bouton « Inconnu »
+  [13] bouton « 393 mots »
+  [14] bouton « 70 242 jetons »
+  [15] case « Modèle local ou API » (ouvert)
+  [16] case « Pseudonymisation »

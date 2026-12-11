@@ -1,0 +1,59 @@
+ONGLET : Produire
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Illustre une figure, ou exporte depuis Outils Illustre une figure, ou exporte depuis Outils »
+ERREUR : aucune
+FICHE « Précisions »
+  question « Choisir le format »
+  [1] choix « PDF (recommandé) » (choisi)
+  [2] choix « PDF imprimeur »
+  [3] choix « Word »
+  [4] choix « OpenDocument »
+  [5] choix « Markdown »
+  [6] choix « PNG »
+  [7] choix « JPEG »
+  [8] bouton « Annuler »
+  [9] bouton « Passer »
+  [10] bouton « Envoyer » (recommandé)
+SAISIE
+  [11] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [12] bouton « Plus d'actions »
+  [13] bouton « Écouter »
+  [14] bouton « Dicter »
+PAGE
+  [15] bouton « Maximiser : mode concentration »
+  [16] bouton « Texte »
+  [17] bouton « Image »
+  [18] bouton « Monter le bloc »
+  [19] bouton « Descendre le bloc »
+  [20] bouton « Monter le paragraphe »
+  [21] bouton « Descendre le paragraphe »
+FIL (fin) : «  rue, prête à imprimer. Précisions Choisir le format Choisir le format PDF (recommandé) PDF imprimeur Word OpenDocument Markdown PNG JPEG Annuler Passer Envoyer »
+ONGLETS
+  [22] onglet « Paramètres »
+  [23] onglet « Ma bibliothèque »
+  [24] onglet « La Une »
+  [25] onglet « Contexte projet »
+  [26] onglet « Notes »
+  [27] onglet « Plan »
+  [28] onglet « Carte »
+  [29] onglet « Documenter »
+  [30] onglet « Format »
+  [31] onglet « Produire » (ouvert)
+  [32] onglet « Illustrer »
+BANDEAU
+  [33] bouton « Crédits : 2 274 / 5 500 »
+  [34] bouton « Lettre mairie compost collectif »
+  [35] case « Mode clair ou sombre »
+  [36] bouton « Menu utilisateur — compte connecté »
+  [37] bouton « Aide du mode Produire »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 25 691 jetons Jetons de cette conversation : entrée, sortie — Conver »
+  [38] bouton « Azoth · MAESTRO_A »
+  [39] bouton « Inconnu »
+  [40] bouton « 25 691 jetons »
+  [41] case « Modèle local ou API » (ouvert)
+  [42] case « Pseudonymisation »
+AUTRE
+  [43] bouton « Afficher le menu »
+  [44] bouton « Fils et projets »
+  [45] bouton « Outils »

@@ -1,0 +1,86 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Corrige le texte ; SAFO te proposera Produire Corrige le texte ; SAFO te proposera Produire »
+ERREUR : aucune
+PAGE
+  [1] bouton « Annuler la frappe » (plus haut, faire défiler)
+  [2] bouton « Rétablir la frappe » (plus haut, faire défiler)
+  [3] bouton « Tableau »
+  [4] bouton « Séparateur »
+  [5] bouton « Saut de page »
+  [6] bouton « Diagramme »
+  [7] bouton « Bloc »
+  [8] bouton « Figure »
+  [9] bouton « 3 Rédaction » (ouvert)
+  [10] bouton « Maximiser : mode concentration »
+  [11] champ « Texte de la partie 1 » (« Le coLe col de Ravenouille se franchit e… »)
+  [12] bouton « Version précédente »
+  [13] champ « Texte de la partie 2 » (« Gagner de l'altitude en cadence régulièr… ») (plus bas, faire défiler)
+  [14] bouton « Version précédente » (plus bas, faire défiler)
+  [15] champ « Texte de la partie 3 » (« Traverser le col de Ravenouille, le poin… ») (plus bas, faire défiler)
+  [16] bouton « Version précédente » (plus bas, faire défiler)
+  [17] champ « Texte de la partie 4 » (« Conseil 1 — Vérifier la météo et choisir… ») (plus bas, faire défiler)
+  [18] bouton « Version précédente » (plus bas, faire défiler)
+  [19] champ « Texte de la partie 5 » (vide) (plus bas, faire défiler)
+  [20] champ « Texte de la partie 6 » (vide) (plus bas, faire défiler)
+  [21] champ « Texte de la partie 7 » (vide) (plus bas, faire défiler)
+ONGLETS
+  [22] onglet « Paramètres »
+  [23] onglet « Ma bibliothèque »
+  [24] onglet « La Une »
+  [25] onglet « Contexte projet »
+  [26] onglet « Notes »
+  [27] onglet « Plan » (ouvert)
+  [28] onglet « Carte »
+  [29] onglet « Documenter »
+  [30] onglet « Sommaire »
+  [31] onglet « Produire »
+  [32] onglet « Illustrer »
+BANDEAU
+  [33] bouton « Crédits : 2 274 / 5 500 »
+  [34] bouton « Guide randonnée débutants montagne »
+  [35] case « Mode clair ou sombre » (ouvert)
+  [36] bouton « Menu utilisateur — compte connecté »
+  [37] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 419 mots | 167 192 jetons Jetons de cette conversation : entrée, sor »
+  [38] bouton « Azoth · MAESTRO_A »
+  [39] bouton « Inconnu »
+  [40] bouton « 419 mots »
+  [41] bouton « 167 192 jetons »
+  [42] case « Modèle local ou API » (ouvert)
+  [43] case « Pseudonymisation »
+AUTRE
+  [44] bouton « Afficher le menu »
+  [45] bouton « Fils et projets »
+  [46] bouton « Outils »
+  [47] bouton « Fermer »
+  [48] bouton « Gras »
+  [49] bouton « Italique »
+  [50] bouton « Souligné »
+  [51] bouton « Barré »
+  [52] bouton « Code »
+  [53] bouton « Exposant »
+  [54] bouton « Indice »
+  [55] bouton « Couleur du texte »
+  [56] bouton « Surlignage »
+  [57] bouton « Effacer la mise en forme » (désactivé)
+  [58] bouton « Lien » (désactivé)
+  [59] bouton « Titres »
+  [60] bouton « Listes »
+  [61] bouton « Paragraphe »
+  [62] bouton « Appliquer au bloc « Partie 1 » »
+  [63] bouton « Appliquer au bloc « Partie 2 » »
+  [64] bouton « Appliquer au bloc « Partie 3 » »
+  [65] bouton « Appliquer au bloc « Partie 4 » »
+  [66] bouton « Appliquer au bloc « Partie 5 » »
+  [67] bouton « Appliquer au bloc « Partie 6 » »
+  [68] bouton « Appliquer au bloc « Partie 7 » »
+  [69] bouton « Rétablir la version d'avant »
+  [70] bouton « Effacer »
+  [71] bouton « Écrit dans le document : Partie 1, Partie 2, Partie 3, Partie 4 »
+  [72] bouton « Rétablir la version d'avant »
+  [73] champ « Demander au modèle » (vide)
+  [74] bouton « Plus d'actions »
+  [75] bouton « Écouter »
+  [76] bouton « Envoyer » (désactivé)

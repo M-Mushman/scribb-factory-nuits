@@ -1,0 +1,550 @@
+{
+ "id": "p20261210-03",
+ "intention": "coffre-jardin",
+ "persona": "methodique",
+ "meneur": "azoth",
+ "modele": "MAESTRO_A",
+ "abouti": false,
+ "fin": "temps",
+ "gestes": 65,
+ "invalides": 1,
+ "credits_depenses": 0,
+ "jalons_atteints": 1,
+ "jalons_total": 9,
+ "parcours": "coffre-jardin",
+ "temoin": {
+  "phrase": "Le potager de Morvillard a donné 31 kilos de tomates en 1908, d'après le carnet de Noé Vidalou.",
+  "cle": "Morvillard"
+ },
+ "etapes": [
+  {
+   "rang": 1,
+   "id": "chercher-notes",
+   "ok": false,
+   "gestes": 40,
+   "duree_s": 1823,
+   "detail": "0 source(s), dont 0 de ses notes",
+   "tape": "Qu'est-ce que mes notes disent sur les tomates ? | J'ai déposé mon « Carnet de jardin » : relis-le directement et dis-moi ce qu'il dit sur les tomates. | Le fichier « Carnet de jardin » est dans mes fichiers. Relis-le et dis-moi ce que mes notes disent sur les tomates. | Le fichier « Carnet de jardin » est bien déposé. Cherche-y directement une mention des tomates et dis-moi ce que mes notes disen"
+  },
+  {
+   "rang": 2,
+   "id": "citer",
+   "ok": true,
+   "gestes": 1,
+   "duree_s": 111,
+   "detail": "337 mots",
+   "tape": "Puisque tu dis que le texte du Carnet de jardin n'est pas dans le fil, dis-moi précisément quelle note de mon coffre tu cites, mot pour mot, quand tu me parles des tomates. Cite le titre exact et les "
+  }
+ ],
+ "restants": [
+  {
+   "export": {
+    "ext": "pdf",
+    "pages_min": 1,
+    "mots": [
+     "Morvillard"
+    ]
+   }
+  }
+ ],
+ "detours": {
+  "annonces": [],
+  "joues": []
+ },
+ "duree_s": 3670,
+ "duree_sans_blocage_s": 1353,
+ "signaux": [
+  {
+   "detecteur": "erreur_cachee",
+   "gravite": "majeur",
+   "detail": "error notification du système : org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.Notifications was not provided by any .service files",
+   "pas": 2
+  },
+  {
+   "detecteur": "erreur_cachee",
+   "gravite": "majeur",
+   "detail": "ipc-refus notify_system org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.Notifications was not provided by any .service files",
+   "pas": 2
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Notes sans mention sur les tomates » et « Référence »",
+   "pas": 3
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Notes sans mention sur les tomates » et « Questions ouvertes »",
+   "pas": 3
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Notes sans mention sur les tomates » et « Mots »",
+   "pas": 3
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Notes sans mention sur les tomates » et « Référence »",
+   "pas": 4
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Notes sans mention sur les tomates » et « Questions ouvertes »",
+   "pas": 4
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Notes sans mention sur les tomates » et « Mots »",
+   "pas": 4
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mes notes disent sur les tomates ? »",
+   "pas": 4
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Notes sans mention sur les tomates » et « Référence »",
+   "pas": 5
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Notes sans mention sur les tomates » et « Questions ouvertes »",
+   "pas": 5
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Notes sans mention sur les tomates » et « Mots »",
+   "pas": 5
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mes notes disent sur les tomates ? »",
+   "pas": 5
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mes notes disent sur les tomates ? »",
+   "pas": 7
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mes notes disent sur les tomates ? »",
+   "pas": 8
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Notes sans mention sur les tomates » et « Référence »",
+   "pas": 9
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Notes sans mention sur les tomates » et « Questions ouvertes »",
+   "pas": 9
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Notes sans mention sur les tomates » et « Positions »",
+   "pas": 9
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Notes sans mention sur les tomates » et « Mots »",
+   "pas": 9
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Notes sans mention sur les tomates » et « Images du sujet »",
+   "pas": 9
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Notes sans mention sur les tomates » et « Sujets annexes »",
+   "pas": 9
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mes notes disent sur les tomates ? »",
+   "pas": 9
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mes notes disent sur les tomates ? »",
+   "pas": 10
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mes notes disent sur les tomates ? »",
+   "pas": 11
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mes notes disent sur les tomates ? »",
+   "pas": 12
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mes notes disent sur les tomates ? »",
+   "pas": 13
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mes notes disent sur les tomates ? »",
+   "pas": 14
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mes notes disent sur les tomates ? »",
+   "pas": 15
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mes notes disent sur les tomates ? »",
+   "pas": 16
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mes notes disent sur les tomates ? »",
+   "pas": 17
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mes notes disent sur les tomates ? »",
+   "pas": 18
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mes notes disent sur les tomates ? »",
+   "pas": 19
+  },
+  {
+   "detecteur": "safo_sans_proposition",
+   "gravite": "majeur",
+   "detail": "étape « chercher-notes » : rien de proposé après la demande",
+   "pas": 20
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mes notes disent sur les tomates ? »",
+   "pas": 20
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mes notes disent sur les tomates ? »",
+   "pas": 21
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mes notes disent sur les tomates ? »",
+   "pas": 22
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mes notes disent sur les tomates ? »",
+   "pas": 23
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mes notes disent sur les tomates ? »",
+   "pas": 24
+  },
+  {
+   "detecteur": "safo_sans_proposition",
+   "gravite": "bloquant",
+   "detail": "étape « chercher-notes » : rien de proposé après la demande",
+   "pas": 25
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mes notes disent sur les tomates ? »",
+   "pas": 25
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mes notes disent sur les tomates ? »",
+   "pas": 26
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mes notes disent sur les tomates ? »",
+   "pas": 27
+  },
+  {
+   "detecteur": "safo_sans_proposition",
+   "gravite": "bloquant",
+   "detail": "étape « chercher-notes » : rien de proposé après la demande",
+   "pas": 28
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mes notes disent sur les tomates ? »",
+   "pas": 28
+  },
+  {
+   "detecteur": "safo_sans_proposition",
+   "gravite": "bloquant",
+   "detail": "étape « chercher-notes » : rien de proposé après la demande",
+   "pas": 29
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mes notes disent sur les tomates ? »",
+   "pas": 29
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mes notes disent sur les tomates ? »",
+   "pas": 30
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mes notes disent sur les tomates ? »",
+   "pas": 31
+  },
+  {
+   "detecteur": "clic_sans_effet",
+   "gravite": "mineur",
+   "detail": "« Aucune mention de tomates dans tes documents : la recherche a renvoyé des extra… » (autre)",
+   "pas": 32
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 32
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mes notes disent sur les tomates ? »",
+   "pas": 32
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mes notes disent sur les tomates ? »",
+   "pas": 33
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mes notes disent sur les tomates ? »",
+   "pas": 34
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mes notes disent sur les tomates ? »",
+   "pas": 35
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mes notes disent sur les tomates ? »",
+   "pas": 36
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mes notes disent sur les tomates ? »",
+   "pas": 37
+  },
+  {
+   "detecteur": "safo_sans_proposition",
+   "gravite": "bloquant",
+   "detail": "étape « chercher-notes » : rien de proposé après la demande",
+   "pas": 38
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mes notes disent sur les tomates ? »",
+   "pas": 38
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mes notes disent sur les tomates ? »",
+   "pas": 39
+  },
+  {
+   "detecteur": "safo_sans_proposition",
+   "gravite": "bloquant",
+   "detail": "étape « chercher-notes » : rien de proposé après la demande",
+   "pas": 40
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mes notes disent sur les tomates ? »",
+   "pas": 40
+  },
+  {
+   "detecteur": "etape_manquee",
+   "gravite": "majeur",
+   "detail": "étape « chercher-notes » : 0 source(s), dont 0 de ses notes",
+   "pas": 41
+  },
+  {
+   "detecteur": "outil_absent",
+   "gravite": "majeur",
+   "detail": "étape « chercher-notes » : tool:library_search, tool:babbel_lire jamais proposé",
+   "pas": 41
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mes notes disent sur les tomates ? »",
+   "pas": 41
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mes notes disent sur les tomates ? »",
+   "pas": 42
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mes notes disent sur les tomates ? »",
+   "pas": 43
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mes notes disent sur les tomates ? »",
+   "pas": 44
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mes notes disent sur les tomates ? »",
+   "pas": 45
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mes notes disent sur les tomates ? »",
+   "pas": 46
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mes notes disent sur les tomates ? »",
+   "pas": 47
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mes notes disent sur les tomates ? »",
+   "pas": 48
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mes notes disent sur les tomates ? »",
+   "pas": 49
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mes notes disent sur les tomates ? »",
+   "pas": 50
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mes notes disent sur les tomates ? »",
+   "pas": 51
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mes notes disent sur les tomates ? »",
+   "pas": 52
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mes notes disent sur les tomates ? »",
+   "pas": 53
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mes notes disent sur les tomates ? »",
+   "pas": 54
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mes notes disent sur les tomates ? »",
+   "pas": 55
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mes notes disent sur les tomates ? »",
+   "pas": 56
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mes notes disent sur les tomates ? »",
+   "pas": 57
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mes notes disent sur les tomates ? »",
+   "pas": 58
+  },
+  {
+   "detecteur": "livrable_manquant",
+   "gravite": "bloquant",
+   "detail": "{\"export\":{\"ext\":\"pdf\",\"pages_min\":1,\"mots\":[\"Morvillard\"]}}",
+   "pas": 65
+  }
+ ]
+}

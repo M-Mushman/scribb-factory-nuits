@@ -1,0 +1,37 @@
+ONGLET : Notes
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Je suis SAFO, ta scribe. Que veux-tu faire ? Je suis SAFO, ta scribe. Que veux-tu faire ? »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Dicter »
+FIL (fin) : « Tu travailles tard, Léa. Je suis là. »
+ONGLETS
+  [4] onglet « Paramètres »
+  [5] onglet « Ma bibliothèque »
+  [6] onglet « La Une »
+  [7] onglet « Contexte projet »
+  [8] onglet « Notes » (ouvert)
+  [9] onglet « Plan »
+  [10] onglet « Carte »
+  [11] onglet « Documenter »
+  [12] onglet « Produire »
+  [13] onglet « Illustrer »
+BANDEAU
+  [14] bouton « Crédits : 2 274 / 5 500 »
+  [15] champ « Nom du projet » (vide)
+  [16] case « Mode clair ou sombre » (ouvert)
+  [17] bouton « Menu utilisateur — compte connecté »
+  [18] bouton « Aide du mode Notes »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 0 mot Local API Privé Public »
+  [19] bouton « Azoth · MAESTRO_A »
+  [20] bouton « Inconnu »
+  [21] bouton « 0 mot »
+  [22] case « Modèle local ou API » (ouvert)
+  [23] case « Pseudonymisation »
+AUTRE
+  [24] bouton « Afficher le menu »
+  [25] bouton « Fils et projets »
+  [26] bouton « Outils »

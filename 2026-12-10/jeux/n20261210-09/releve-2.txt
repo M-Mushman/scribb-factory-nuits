@@ -1,0 +1,49 @@
+ONGLET : Documenter
+FENÊTRE : aucune
+OCCUPÉ : oui
+BULLE DE SAFO : « Minute, minute, je réfléchis... Attends la fin, ou ARRÊTER pour couper »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (désactivé)
+  [2] bouton « Plus d'actions » (désactivé)
+  [3] bouton « Arrêter »
+PAGE
+  [4] bouton « Maximiser : mode concentration »
+  [5] bouton « Aa à empattements » (ouvert)
+  [6] bouton « Aa sans empattements »
+  [7] bouton « Objectif »
+  [8] champ « Objectif » (désactivé)
+  [9] bouton « Contraintes »
+  [10] champ « Contraintes » (désactivé)
+  [11] bouton « Hypothèses »
+  [12] champ « Hypothèses » (désactivé)
+  [13] bouton « Période : Toute période · Sites : tout le web »
+FIL (fin) : « fiche de synthèse de deux pages avec ses sources numérotées. Je prépare ma réponse… clarifier · fait intention · fait texte · en cours · 5/8 · Réflexion · moyen »
+ONGLETS
+  [14] onglet « Paramètres » (désactivé)
+  [15] onglet « Ma bibliothèque »
+  [16] onglet « La Une » (désactivé)
+  [17] onglet « Contexte projet »
+  [18] onglet « Notes » (désactivé)
+  [19] onglet « Plan » (désactivé)
+  [20] onglet « Carte »
+  [21] onglet « Documenter » (désactivé)
+  [22] onglet « Sommaire »
+  [23] onglet « Produire » (désactivé)
+  [24] onglet « Illustrer » (désactivé)
+BANDEAU
+  [25] bouton « Crédits : 2 274 / 5 500 »
+  [26] bouton « Je fais une recherche sur l'histoire des… »
+  [27] case « Mode clair ou sombre » (ouvert)
+  [28] bouton « Menu utilisateur — compte connecté »
+  [29] bouton « Aide du mode Documenter »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web Local API Privé Public »
+  [30] bouton « Azoth · MAESTRO_A »
+  [31] bouton « Inconnu »
+  [32] bouton « Web »
+  [33] case « Modèle local ou API » (désactivé)
+  [34] case « Pseudonymisation »
+AUTRE
+  [35] bouton « Afficher le menu »
+  [36] bouton « Fils et projets »
+  [37] bouton « Outils » (désactivé)

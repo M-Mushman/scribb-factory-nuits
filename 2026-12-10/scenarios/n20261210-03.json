@@ -1,0 +1,50 @@
+{
+ "id": "n20261210-03",
+ "graine": 117074549,
+ "intention": "etudes-fiche-revision",
+ "texte": "Je révise la Révolution française : je veux une fiche de révision d'une page, avec les dates clés et trois notions à retenir.",
+ "persona": "distrait",
+ "matiere": "input:aucune",
+ "profil": "neuf",
+ "reglages": [
+  "setting:theme=light",
+  "setting:pseudo=on",
+  "setting:web=on"
+ ],
+ "detours": [
+  "fermer-rouvrir",
+  "nouveau-fil"
+ ],
+ "detour_pas": [
+  48,
+  45
+ ],
+ "couverture": [
+  "tool:report",
+  "tool:apply"
+ ],
+ "jalons": [
+  {
+   "reponse": {
+    "mots_min": 120
+   }
+  },
+  {
+   "export": {
+    "ext": "pdf",
+    "pages_min": 1,
+    "mots": [
+     "1789"
+    ]
+   }
+  }
+ ],
+ "publics": [
+  "etudiant"
+ ],
+ "budgets": {
+  "gestes": 80,
+  "minutes": 15,
+  "credits": 40
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "id": "n20261210-09",
+ "graine": 171741575,
+ "intention": "histoire-fiche-synthese",
+ "texte": "Je fais une recherche sur l'histoire des canaux de navigation en France au XIXe siècle : je veux une fiche de synthèse de deux pages avec ses sources numérotées.",
+ "persona": "suit-safo",
+ "matiere": "input:aucune",
+ "profil": "neuf",
+ "reglages": [
+  "setting:theme=dark",
+  "setting:pseudo=off",
+  "setting:web=on"
+ ],
+ "detours": [],
+ "detour_pas": [],
+ "couverture": [
+  "pass:notes>search",
+  "pass:layout>notes"
+ ],
+ "jalons": [
+  {
+   "sources": {
+    "min": 3
+   }
+  },
+  {
+   "plan": {
+    "parties_min": 3
+   }
+  },
+  {
+   "export": {
+    "ext": "pdf",
+    "pages_min": 2,
+    "sources": true
+   }
+  }
+ ],
+ "publics": [],
+ "budgets": {
+  "gestes": 80,
+  "minutes": 15,
+  "credits": 40
+ }
+}

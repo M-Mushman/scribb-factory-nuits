@@ -1,0 +1,22 @@
+{
+ "id": "n20261210-01",
+ "intention": "travail-reponse-reclamation",
+ "persona": "novice",
+ "meneur": "azoth",
+ "modele": "SAFO",
+ "abouti": true,
+ "fin": "abouti",
+ "gestes": 2,
+ "invalides": 0,
+ "credits_depenses": 1,
+ "jalons_atteints": 1,
+ "jalons_total": 1,
+ "restants": [],
+ "detours": {
+  "annonces": [],
+  "joues": []
+ },
+ "duree_s": 48,
+ "duree_sans_blocage_s": 48,
+ "signaux": []
+}

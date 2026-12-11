@@ -1,0 +1,55 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta réponse est prête Continue, ou édite la réponse »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « jardin · année · carnet »
+  [6] bouton « Garder la Une »
+  [7] bouton « Écouter »
+  [8] bouton « Voix »
+  [9] bouton « Mots » (ouvert)
+  [10] bouton « jardin »
+  [11] bouton « année »
+  [12] bouton « carnet »
+  [13] bouton « erreurs »
+FIL (fin) : « de tes erreurs, sans rien inventer : ce qui a échoué, ce qui a été omis, et la leçon concrète à en tirer. Envoie-le moi quand c'est prêt. Précisions · répondues »
+  [14] bouton « Précisions · répondues »
+  [15] bouton « Éditer »
+  [16] bouton « Annoter »
+  [17] bouton « Copier la réponse (Markdown) »
+  [18] bouton « Écouter »
+ONGLETS
+  [19] onglet « Paramètres »
+  [20] onglet « Ma bibliothèque »
+  [21] onglet « La Une » (ouvert)
+  [22] onglet « Contexte projet »
+  [23] onglet « Notes »
+  [24] onglet « Plan »
+  [25] onglet « Carte »
+  [26] onglet « Documenter »
+  [27] onglet « Sommaire »
+  [28] onglet « Produire »
+  [29] onglet « Illustrer »
+BANDEAU
+  [30] bouton « Crédits : 2 274 / 5 500 »
+  [31] bouton « Qu'est-ce que mon carnet de jardin dit d… »
+  [32] case « Mode clair ou sombre » (ouvert)
+  [33] bouton « Menu utilisateur — compte connecté »
+  [34] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 32 936 jetons Jetons de cette conversation : entrée, sortie —  »
+  [35] bouton « Azoth · MAESTRO_A »
+  [36] bouton « Inconnu »
+  [37] bouton « Web » (ouvert)
+  [38] bouton « 32 936 jetons »
+  [39] case « Modèle local ou API » (ouvert)
+  [40] case « Pseudonymisation »
+AUTRE
+  [41] bouton « Afficher le menu »
+  [42] bouton « Fils et projets »
+  [43] bouton « Outils »

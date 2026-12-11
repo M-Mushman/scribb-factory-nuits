@@ -1,0 +1,75 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ton plan est prêt Choisis MAGIC MODE ou EXPERT MODE pour continuer »
+ERREUR : aucune
+FICHE « Précisions »
+  question « Choisir le parcours »
+  [1] choix « Éditer le plan »
+  [2] choix « MAGIC MODE (recommandé) » (choisi)
+  [3] choix « EXPERT MODE »
+  question « Générer les images ? »
+  [4] choix « Avec images (recommandé) » (choisi)
+  [5] choix « Sans images »
+  [6] bouton « Annuler »
+  [7] bouton « Passer »
+  [8] bouton « Envoyer » (recommandé)
+SAISIE
+  [9] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [10] bouton « Plus d'actions »
+  [11] bouton « Écouter »
+  [12] bouton « Dicter »
+PAGE
+  [13] bouton « Maximiser : mode concentration »
+  [14] bouton « Texte » (ouvert)
+  [15] bouton « Map »
+  [16] bouton « Nodes »
+  [17] bouton « Ajouter »
+  [18] bouton « Écouter »
+  [19] bouton « Voix »
+  [20] bouton « Aa à empattements » (ouvert)
+  [21] bouton « Aa sans empattements »
+  [22] champ « Titre du plan » (« Faire-part de naissance de Léa »)
+  [23] champ « Titre de la partie 1 » (« L'annonce »)
+  [24] bouton « Avancer la partie » (désactivé)
+  [25] bouton « Reculer la partie »
+  [26] bouton « Retirer la partie »
+  [27] champ « Résumé de la partie 1 » (« Objectif : présenter la naissance avec u… »)
+  [28] champ « Titre de la partie 2 » (« Les informations »)
+  [29] bouton « Avancer la partie »
+  [30] bouton « Reculer la partie » (désactivé)
+  [31] bouton « Retirer la partie »
+  [32] champ « Résumé de la partie 2 » (« Objectif : donner les dates et, si la de… ») (plus bas, faire défiler)
+FIL (fin) : « arcours Éditer le plan MAGIC MODE (recommandé) EXPERT MODE Générer les images ? Générer les images ? Avec images (recommandé) Sans images Annuler Passer Envoyer »
+  [33] bouton « Éditer »
+  [34] bouton « Annoter »
+  [35] bouton « Copier la réponse (Markdown) »
+  [36] bouton « Écouter »
+ONGLETS
+  [37] onglet « Paramètres »
+  [38] onglet « Ma bibliothèque »
+  [39] onglet « La Une »
+  [40] onglet « Contexte projet »
+  [41] onglet « Notes »
+  [42] onglet « Plan » (ouvert)
+  [43] onglet « Carte »
+  [44] onglet « Documenter »
+  [45] onglet « Sommaire »
+  [46] onglet « Produire »
+  [47] onglet « Illustrer »
+BANDEAU
+  [48] bouton « Crédits : 2 274 / 5 500 »
+  [49] bouton « Fais-moi un faire-part de naissance pour… »
+  [50] case « Mode clair ou sombre » (ouvert)
+  [51] bouton « Menu utilisateur — compte connecté »
+  [52] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 25 933 jetons Jetons de cette conversation : entrée, sortie — Conver »
+  [53] bouton « Azoth · MAESTRO_A »
+  [54] bouton « Inconnu »
+  [55] bouton « 25 933 jetons »
+  [56] case « Modèle local ou API » (ouvert)
+  [57] case « Pseudonymisation »
+AUTRE
+  [58] bouton « Afficher le menu »
+  [59] bouton « Fils et projets »
+  [60] bouton « Outils »

@@ -1,0 +1,51 @@
+{
+ "id": "n20261210-02",
+ "graine": 775898034,
+ "intention": "reseaux-banniere",
+ "texte": "Je veux une bannière pour la page LinkedIn de mon association de jardiniers, avec son nom « Les Jardins de Léa » et une image de potager.",
+ "persona": "suit-safo",
+ "matiere": "input:aucune",
+ "profil": "neuf",
+ "reglages": [
+  "setting:theme=light",
+  "setting:pseudo=off",
+  "setting:web=on"
+ ],
+ "detours": [
+  "renommer",
+  "nouveau-fil"
+ ],
+ "detour_pas": [
+  55,
+  37
+ ],
+ "couverture": [
+  "tool:reference",
+  "tool:verify"
+ ],
+ "jalons": [
+  {
+   "image": {
+    "min": 1
+   }
+  },
+  {
+   "production": {
+    "formats": [
+     "format:linkedin-banner"
+    ]
+   }
+  },
+  {
+   "export": {
+    "ext": "png"
+   }
+  }
+ ],
+ "publics": [],
+ "budgets": {
+  "gestes": 80,
+  "minutes": 15,
+  "credits": 40
+ }
+}

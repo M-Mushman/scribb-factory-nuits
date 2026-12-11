@@ -1,0 +1,78 @@
+ONGLET : Produire
+FENÊTRE : Format
+OCCUPÉ : non
+BULLE DE SAFO : « Illustre une figure, ou exporte depuis Outils Illustre une figure, ou exporte depuis Outils »
+ERREUR : aucune
+FENÊTRE
+  [1] bouton « Épingler »
+  [2] bouton « Fermer »
+  [3] bouton « Imprimé » (ouvert)
+  [4] bouton « Diapositives »
+  [5] bouton « Web »
+  [6] bouton « A4 » (ouvert)
+  [7] bouton « A5 »
+  [8] bouton « A3 »
+  [9] bouton « Carré 21 cm »
+  [10] bouton « Lettre US »
+  [11] bouton « A6 »
+  [12] bouton « A6 paysage »
+  [13] bouton « Modèle Word »
+  [14] choix « Rapport A4 · Rapport »
+  [15] choix « Rapport A4 · Éditorial » (ouvert)
+  [16] choix « Rapport A4 · Modulaire »
+  [17] bouton « Format » (ouvert)
+  [18] bouton « Rapport A4 · 210 × 297 mm » (ouvert)
+  [19] bouton « Décliner »
+  [20] bouton « Style Éditorial »
+  [21] bouton « Mise en page » (ouvert)
+  [22] champ « Titre » (« Lettre à la mairie demandant un emplacem… »)
+  [23] bouton « Orientation : Portrait » (plus bas, faire défiler)
+  [24] champ « Marges (mm) » (« 20 ») (plus bas, faire défiler)
+  [25] bouton « Bordure des blocs : Aucune » (plus bas, faire défiler)
+  [26] case « Page de garde » (plus bas, faire défiler)
+  [27] bouton « Informations » (ouvert) (plus bas, faire défiler)
+  [28] champ « Surtitre » (vide) (plus bas, faire défiler)
+  [29] champ « Auteur » (vide) (plus bas, faire défiler)
+  [30] champ « Date » (vide) (plus bas, faire défiler)
+  [31] bouton « Style d'image du document : Sans style » (plus bas, faire défiler)
+PAGE
+  [32] bouton « Maximiser : mode concentration »
+  [33] bouton « Texte »
+  [34] bouton « Image »
+  [35] bouton « Monter le bloc »
+  [36] bouton « Descendre le bloc »
+  [37] bouton « Monter le paragraphe »
+  [38] bouton « Descendre le paragraphe »
+  [39] lien « Nouvelle face »
+FIL (fin) : « 'attente d'une réponse de votre part, nous vous prions d'agréer, Madame la Maire, Monsieur le Maire, l'expression de nos salutations respectueuses. Prénom NOM 1 »
+ONGLETS
+  [40] onglet « Paramètres »
+  [41] onglet « Ma bibliothèque »
+  [42] onglet « La Une »
+  [43] onglet « Contexte projet »
+  [44] onglet « Notes »
+  [45] onglet « Plan »
+  [46] onglet « Carte »
+  [47] onglet « Documenter »
+  [48] onglet « Sommaire »
+  [49] onglet « Produire » (ouvert)
+  [50] onglet « Format » (ouvert)
+  [51] onglet « Illustrer »
+BANDEAU
+  [52] bouton « Crédits : 2 274 / 5 500 »
+  [53] bouton « Lettre mairie compost collectif »
+  [54] case « Mode clair ou sombre »
+  [55] bouton « Menu utilisateur — compte connecté »
+  [56] bouton « Aide du mode Produire »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 33 248 jetons Jetons de cette conversation : entrée, sortie — Conver »
+  [57] bouton « Azoth · MAESTRO_A »
+  [58] bouton « Inconnu »
+  [59] bouton « 33 248 jetons »
+  [60] case « Modèle local ou API » (ouvert)
+  [61] case « Pseudonymisation »
+AUTRE
+  [62] bouton « Afficher le menu »
+  [63] bouton « Fils et projets »
+  [64] bouton « Outils »
+  [65] bouton « Fais-moi une lettre formelle à ma mairie pour demander l'installation d'un empl… »
+  [66] bouton « Prénom NOM 12 rue des Lilas 75003 Paris Tél. : [numéro de téléphone] Mairie du … » (ouvert)

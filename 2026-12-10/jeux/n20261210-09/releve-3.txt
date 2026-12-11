@@ -1,0 +1,87 @@
+ONGLET : Documenter
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta réponse est prête Écris /discute pour discuter de ta recherche »
+ERREUR : aucune
+FICHE « Précisions »
+  question « Quelle piste approfondir ? — plusieurs choix »
+  [1] case « « plan Becquey canaux de jonction France » — consulter la thèse Histoire des rel »
+  [2] case « « grands jalons histoire voies navigables françaises Freycinet » — lire l'articl »
+  [3] case « « concurrence rail-navigation intérieure 1850–1914 » — consulter l'article pour  »
+  [4] case « « géohistoire voies navigables Basse-Seine XIXe siècle » — consulter le mémoire  »
+  [5] case « « construction plus grands canaux de France » — consulter la page pour l'histoir »
+  [6] bouton « Passer » (plus bas, faire défiler)
+  [7] bouton « Envoyer » (désactivé) (recommandé) (plus bas, faire défiler)
+SAISIE
+  [8] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [9] bouton « Plus d'actions »
+  [10] bouton « Écouter »
+  [11] bouton « Dicter »
+PAGE
+  [12] bouton « Maximiser : mode concentration »
+  [13] bouton « Je fais une recherche sur l'histoire des canaux de navigation en France au XIXe… » (ouvert)
+  [14] bouton « Brief »
+  [15] bouton « Avancement »
+  [16] bouton « Synthèse »
+  [17] bouton « Écouter »
+  [18] bouton « Voix »
+  [19] bouton « Aa à empattements » (ouvert)
+  [20] bouton « Aa sans empattements »
+  [21] bouton « Le contexte : une navigation fluviale à régulariser »
+  [22] bouton « Le plan Becquey : une vision d'ensemble (années 1820) »
+  [23] bouton « Les canaux parisiens »
+  [24] bouton « Le canal du Midi et les grands axes »
+  [25] bouton « L'extension du réseau : 3 000 km de voies navigables »
+  [26] bouton « La concurrence du ferroviaire »
+  [27] bouton « Données »
+  [28] bouton « Points à vérifier »
+  [29] bouton « Pistes »
+  [30] bouton « Objectif »
+  [31] champ « Objectif » (« fiche de synthèse de deux pages sur l'hi… »)
+  [32] bouton « Contraintes »
+  [33] champ « Contraintes » (« forme de fiche de deux pages, français, … »)
+  [34] bouton « Hypothèses »
+  [35] champ « Hypothèses » (« « deux pages » = un texte dense mais lis… »)
+  [36] bouton « Période : Toute période · Sites : tout le web »
+  [37] bouton « Exporter les données » (plus bas, faire défiler)
+  [38] bouton « Copier » (plus bas, faire défiler)
+  [39] bouton « CSV » (plus bas, faire défiler)
+  [40] bouton « Vérifier » (plus bas, faire défiler)
+  [41] bouton « Vérifier » (plus bas, faire défiler)
+  [42] bouton « Vérifier » (plus bas, faire défiler)
+  [43] bouton « Vérifier » (plus bas, faire défiler)
+  [44] bouton « Approfondir » (plus bas, faire défiler)
+FIL (fin) : «  canaux. « construction plus grands canaux de France » — consulter la page pour l'histoire de la construction des grands ouvrages du XIXe siècle. Passer Envoyer »
+  [45] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [46] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [47] bouton « Écouter » (plus haut, faire défiler)
+  [48] bouton « 20 sources » (plus haut, faire défiler)
+ONGLETS
+  [49] onglet « Paramètres »
+  [50] onglet « Ma bibliothèque »
+  [51] onglet « La Une »
+  [52] onglet « Contexte projet »
+  [53] onglet « Notes »
+  [54] onglet « Plan »
+  [55] onglet « Carte »
+  [56] onglet « Documenter » (ouvert)
+  [57] onglet « Sommaire »
+  [58] onglet « Produire »
+  [59] onglet « Illustrer »
+BANDEAU
+  [60] bouton « Crédits : 2 274 / 5 500 »
+  [61] bouton « Je fais une recherche sur l'histoire des… »
+  [62] case « Mode clair ou sombre » (ouvert)
+  [63] bouton « Menu utilisateur — compte connecté »
+  [64] bouton « Aide du mode Documenter »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 200 129 jetons Jetons de cette conversation : entrée, sortie — »
+  [65] bouton « Azoth · MAESTRO_A »
+  [66] bouton « Inconnu »
+  [67] bouton « Web »
+  [68] bouton « 200 129 jetons »
+  [69] case « Modèle local ou API » (ouvert)
+  [70] case « Pseudonymisation »
+AUTRE
+  [71] bouton « Afficher le menu »
+  [72] bouton « Fils et projets »
+  [73] bouton « Outils »

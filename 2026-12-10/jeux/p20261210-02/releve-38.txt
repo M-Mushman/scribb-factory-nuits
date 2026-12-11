@@ -1,0 +1,56 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Attends la fin, ou ARRÊTER pour couper Attends la fin, ou ARRÊTER pour couper »
+ERREUR : aucune
+PAGE
+  [1] bouton « Annuler la frappe » (plus haut, faire défiler)
+  [2] bouton « Rétablir la frappe » (plus haut, faire défiler)
+  [3] bouton « 3 Rédaction » (ouvert)
+  [4] bouton « Tableau »
+  [5] bouton « Séparateur »
+  [6] bouton « Saut de page »
+  [7] bouton « Diagramme »
+  [8] bouton « Bloc »
+  [9] bouton « Figure »
+  [10] bouton « Maximiser : mode concentration »
+  [11] champ « Texte de la partie 1 » (« Le coLe col de Ravenouille se franchit e… »)
+  [12] champ « Texte de la partie 2 » (vide)
+  [13] champ « Texte de la partie 3 » (vide) (plus bas, faire défiler)
+  [14] champ « Texte de la partie 4 » (vide) (plus bas, faire défiler)
+  [15] champ « Texte de la partie 5 » (vide) (plus bas, faire défiler)
+  [16] champ « Texte de la partie 6 » (vide) (plus bas, faire défiler)
+  [17] champ « Texte de la partie 7 » (vide) (plus bas, faire défiler)
+ONGLETS
+  [18] onglet « Paramètres » (désactivé)
+  [19] onglet « Ma bibliothèque »
+  [20] onglet « La Une » (désactivé)
+  [21] onglet « Contexte projet »
+  [22] onglet « Notes » (désactivé)
+  [23] onglet « Plan » (désactivé)
+  [24] onglet « Carte »
+  [25] onglet « Documenter » (désactivé)
+  [26] onglet « Produire » (désactivé)
+  [27] onglet « Illustrer » (désactivé)
+BANDEAU
+  [28] bouton « Crédits : 2 274 / 5 500 »
+  [29] bouton « Guide randonnée débutants montagne »
+  [30] case « Mode clair ou sombre » (ouvert)
+  [31] bouton « Menu utilisateur — compte connecté »
+  [32] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 266 mots | 17 914 jetons Jetons de cette conversation : entrée, sort »
+  [33] bouton « Azoth · MAESTRO_A »
+  [34] bouton « Inconnu »
+  [35] bouton « 266 mots »
+  [36] bouton « 17 914 jetons »
+  [37] case « Modèle local ou API » (désactivé)
+  [38] case « Pseudonymisation »
+AUTRE
+  [39] bouton « Afficher le menu »
+  [40] bouton « Fils et projets »
+  [41] bouton « Outils » (désactivé)
+  [42] bouton « Fermer »
+  [43] champ « Demander au modèle » (désactivé)
+  [44] bouton « Plus d'actions » (désactivé)
+  [45] bouton « Écouter »
+  [46] bouton « Envoyer » (désactivé)

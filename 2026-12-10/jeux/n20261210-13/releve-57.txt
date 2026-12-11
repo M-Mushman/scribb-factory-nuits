@@ -1,0 +1,54 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « ... ça chauffe... Attends la fin, ou ARRÊTER pour couper »
+ERREUR : aucune
+PAGE
+  [1] bouton « 3 Rédaction » (ouvert)
+  [2] bouton « Maximiser : mode concentration »
+  [3] champ « Texte de la partie 1 » (« Semaine 1 — décider et trier Faire l'inv… »)
+  [4] bouton « Version précédente » (désactivé)
+  [5] champ « Texte de la partie 2 » (« Semaine 2 — préparer et réduire Ranger l… ») (plus bas, faire défiler)
+  [6] bouton « Version précédente » (désactivé) (plus bas, faire défiler)
+  [7] champ « Texte de la partie 3 » (« Semaine 3 — confirmer et simplifier Conf… ») (plus bas, faire défiler)
+  [8] bouton « Version précédente » (désactivé) (plus bas, faire défiler)
+  [9] champ « Texte de la partie 4 » (« Semaine 4 — déménager et installer Prépa… ») (plus bas, faire défiler)
+  [10] bouton « Version précédente » (désactivé) (plus bas, faire défiler)
+ONGLETS
+  [11] onglet « Paramètres » (désactivé)
+  [12] onglet « Ma bibliothèque »
+  [13] onglet « La Une » (désactivé)
+  [14] onglet « Contexte projet »
+  [15] onglet « Notes » (désactivé)
+  [16] onglet « Plan » (désactivé)
+  [17] onglet « Carte »
+  [18] onglet « Documenter » (désactivé)
+  [19] onglet « Sommaire »
+  [20] onglet « Produire » (désactivé)
+  [21] onglet « Illustrer » (désactivé)
+BANDEAU
+  [22] bouton « Crédits : 2 274 / 5 500 »
+  [23] bouton « plan déménagement sur quatre semaines »
+  [24] case « Mode clair ou sombre »
+  [25] bouton « Menu utilisateur — compte connecté »
+  [26] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 393 mots | 70 242 jetons Jetons de cette conversation : entrée, sort »
+  [27] bouton « Azoth · MAESTRO_A »
+  [28] bouton « Inconnu »
+  [29] bouton « 393 mots »
+  [30] bouton « 70 242 jetons »
+  [31] case « Modèle local ou API » (désactivé)
+  [32] case « Pseudonymisation »
+AUTRE
+  [33] bouton « Afficher le menu »
+  [34] bouton « Fils et projets »
+  [35] bouton « Outils » (désactivé)
+  [36] bouton « Fermer »
+  [37] bouton « Écrit dans le document : Semaine 1 — décider et trier, Partie 2, Partie 3, Parti »
+  [38] bouton « Rétablir la version d'avant » (désactivé)
+  [39] bouton « Écrit dans le document : Semaine 1 — décider et trier, Semaine 2 — préparer et r »
+  [40] bouton « Rétablir la version d'avant » (désactivé)
+  [41] champ « Demander au modèle » (désactivé)
+  [42] bouton « Plus d'actions » (désactivé)
+  [43] bouton « Écouter »
+  [44] bouton « Envoyer » (désactivé)

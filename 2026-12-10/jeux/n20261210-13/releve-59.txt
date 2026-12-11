@@ -1,0 +1,64 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Corrige le texte ; SAFO te proposera Produire Corrige le texte ; SAFO te proposera Produire »
+ERREUR : aucune
+MENU
+  [1] menu « 1 Plan »
+  [2] menu « 2 Séquence »
+  [3] menu « 3 Rédaction »
+  [4] menu « 4 Produire »
+PAGE
+  [5] bouton « 3 Rédaction » (ouvert)
+  [6] bouton « Maximiser : mode concentration »
+  [7] champ « Texte de la partie 1 » (« Semaine 1 — décider et trier Faire l'inv… »)
+  [8] bouton « Version précédente »
+  [9] champ « Texte de la partie 2 » (« Semaine 2 — préparer et réduire Ranger l… ») (plus bas, faire défiler)
+  [10] bouton « Version précédente » (plus bas, faire défiler)
+  [11] champ « Texte de la partie 3 » (« Semaine 3 — confirmer et simplifier Conf… ») (plus bas, faire défiler)
+  [12] bouton « Version précédente » (plus bas, faire défiler)
+  [13] champ « Texte de la partie 4 » (« Semaine 4 — déménager et installer Prépa… ») (plus bas, faire défiler)
+  [14] bouton « Version précédente » (plus bas, faire défiler)
+ONGLETS
+  [15] onglet « Paramètres »
+  [16] onglet « Ma bibliothèque »
+  [17] onglet « La Une »
+  [18] onglet « Contexte projet »
+  [19] onglet « Notes »
+  [20] onglet « Plan » (ouvert)
+  [21] onglet « Carte »
+  [22] onglet « Documenter »
+  [23] onglet « Sommaire »
+  [24] onglet « Produire »
+  [25] onglet « Illustrer »
+BANDEAU
+  [26] bouton « Crédits : 2 274 / 5 500 »
+  [27] bouton « plan déménagement sur quatre semaines »
+  [28] case « Mode clair ou sombre »
+  [29] bouton « Menu utilisateur — compte connecté »
+  [30] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 393 mots | 90 119 jetons Jetons de cette conversation : entrée, sort »
+  [31] bouton « Azoth · MAESTRO_A »
+  [32] bouton « Inconnu »
+  [33] bouton « 393 mots »
+  [34] bouton « 90 119 jetons »
+  [35] case « Modèle local ou API » (ouvert)
+  [36] case « Pseudonymisation »
+AUTRE
+  [37] bouton « Écrit dans le document : Semaine 1 — décider et trier, Partie 2, Partie 3, Parti » (plus haut, faire défiler)
+  [38] bouton « Rétablir la version d'avant » (plus haut, faire défiler)
+  [39] bouton « Écrit dans le document : Semaine 1 — décider et trier, Semaine 2 — préparer et r » (plus haut, faire défiler)
+  [40] bouton « Rétablir la version d'avant » (plus haut, faire défiler)
+  [41] bouton « Afficher le menu »
+  [42] bouton « Fils et projets »
+  [43] bouton « Outils »
+  [44] bouton « Fermer »
+  [45] bouton « Appliquer au bloc « Semaine 1 — décider et trier » »
+  [46] bouton « Appliquer au bloc « Semaine 2 — préparer et réduire » »
+  [47] bouton « Appliquer au bloc « Semaine 3 — confirmer et simplifier » »
+  [48] bouton « Appliquer au bloc « Semaine 4 — déménager et installer » »
+  [49] bouton « Effacer »
+  [50] champ « Demander au modèle » (vide)
+  [51] bouton « Plus d'actions »
+  [52] bouton « Écouter »
+  [53] bouton « Envoyer » (désactivé)

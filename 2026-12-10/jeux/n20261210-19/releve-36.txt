@@ -1,0 +1,75 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Corrige le texte ; SAFO te proposera Produire Corrige le texte ; SAFO te proposera Produire »
+ERREUR : aucune
+PAGE
+  [1] bouton « 3 Rédaction » (ouvert)
+  [2] bouton « Maximiser : mode concentration »
+  [3] bouton « Annuler la frappe »
+  [4] bouton « Rétablir la frappe »
+  [5] bouton « Tableau »
+  [6] bouton « Séparateur »
+  [7] bouton « Saut de page »
+  [8] bouton « Diagramme »
+  [9] bouton « Bloc »
+  [10] bouton « Figure »
+  [11] champ « Texte de la partie 1 » (« Le télétravail ne se réduit pas à laisse… »)
+  [12] bouton « Version précédente » (plus bas, faire défiler)
+  [13] champ « Texte de la partie 2 » (« Les bénéfices du télétravail, dans une p… ») (plus bas, faire défiler)
+  [14] bouton « Version précédente » (plus bas, faire défiler)
+  [15] champ « Texte de la partie 3 » (« Pour que le télétravail reste un levier … ») (plus bas, faire défiler)
+  [16] bouton « Version précédente » (plus bas, faire défiler)
+ONGLETS
+  [17] onglet « Paramètres »
+  [18] onglet « Ma bibliothèque »
+  [19] onglet « La Une »
+  [20] onglet « Contexte projet »
+  [21] onglet « Notes »
+  [22] onglet « Plan » (ouvert)
+  [23] onglet « Carte »
+  [24] onglet « Documenter »
+  [25] onglet « Produire »
+  [26] onglet « Illustrer »
+BANDEAU
+  [27] bouton « Crédits : 2 274 / 5 500 »
+  [28] bouton « Plan synthèse télétravail petites entreprises »
+  [29] case « Mode clair ou sombre » (ouvert)
+  [30] bouton « Menu utilisateur — compte connecté »
+  [31] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 640 mots | 72 483 jetons Jetons de cette conversation : entrée, sort »
+  [32] bouton « Azoth · MAESTRO_A »
+  [33] bouton « Inconnu »
+  [34] bouton « 640 mots »
+  [35] bouton « 72 483 jetons »
+  [36] case « Modèle local ou API » (ouvert)
+  [37] case « Pseudonymisation »
+AUTRE
+  [38] bouton « Écrit dans le document : Partie 1, Partie 2, Partie 3 » (plus haut, faire défiler)
+  [39] bouton « Rétablir la version d'avant » (plus haut, faire défiler)
+  [40] bouton « Afficher le menu »
+  [41] bouton « Fils et projets »
+  [42] bouton « Outils »
+  [43] bouton « Fermer »
+  [44] bouton « Gras »
+  [45] bouton « Italique »
+  [46] bouton « Souligné »
+  [47] bouton « Barré »
+  [48] bouton « Code »
+  [49] bouton « Exposant »
+  [50] bouton « Indice »
+  [51] bouton « Couleur du texte »
+  [52] bouton « Surlignage »
+  [53] bouton « Effacer la mise en forme » (désactivé)
+  [54] bouton « Lien » (désactivé)
+  [55] bouton « Titres »
+  [56] bouton « Listes »
+  [57] bouton « Paragraphe »
+  [58] bouton « Appliquer au bloc « Partie 1 » »
+  [59] bouton « Appliquer au bloc « Partie 2 » »
+  [60] bouton « Appliquer au bloc « Partie 3 » »
+  [61] bouton « Effacer »
+  [62] champ « Demander au modèle » (vide)
+  [63] bouton « Plus d'actions »
+  [64] bouton « Écouter »
+  [65] bouton « Envoyer » (désactivé)

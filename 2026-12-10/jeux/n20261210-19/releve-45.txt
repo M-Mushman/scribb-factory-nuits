@@ -1,0 +1,55 @@
+ONGLET : Documenter
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « /rapport, dans les outils, en fait un document /rapport, dans les outils, en fait un document »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Aa à empattements » (ouvert)
+  [7] bouton « Aa sans empattements »
+  [8] bouton « Objectif »
+  [9] champ « Objectif » (« Fais-moi un plan de ma note de synthèse … »)
+  [10] bouton « Contraintes »
+  [11] champ « Contraintes » (« La note doit avoir trois parties distinc… »)
+  [12] bouton « Hypothèses »
+  [13] champ « Hypothèses » (« L'utilisateur demande un plan de note de… »)
+  [14] bouton « Période : Toute période · Sites : tout le web » (plus bas, faire défiler)
+FIL (fin) : « e à un public de dirigeants et managers de petites entreprises (moins de 50 salariés) qui souhaitent évaluer l'intégration du télétravail dans leurs structures. »
+  [15] bouton « Éditer »
+  [16] bouton « Annoter »
+  [17] bouton « Copier la réponse (Markdown) »
+  [18] bouton « Écouter »
+ONGLETS
+  [19] onglet « Paramètres »
+  [20] onglet « Ma bibliothèque »
+  [21] onglet « La Une »
+  [22] onglet « Contexte projet »
+  [23] onglet « Notes »
+  [24] onglet « Plan »
+  [25] onglet « Carte »
+  [26] onglet « Documenter » (ouvert)
+  [27] onglet « Sommaire »
+  [28] onglet « Produire »
+  [29] onglet « Illustrer »
+BANDEAU
+  [30] bouton « Crédits : 2 274 / 5 500 »
+  [31] bouton « Plan synthèse télétravail petites entreprises »
+  [32] case « Mode clair ou sombre » (ouvert)
+  [33] bouton « Menu utilisateur — compte connecté »
+  [34] bouton « Aide du mode Documenter »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 72 483 jetons Jetons de cette conversation : entrée, sortie —  »
+  [35] bouton « Azoth · MAESTRO_A »
+  [36] bouton « Inconnu »
+  [37] bouton « Web »
+  [38] bouton « 72 483 jetons »
+  [39] case « Modèle local ou API » (ouvert)
+  [40] case « Pseudonymisation »
+AUTRE
+  [41] bouton « Afficher le menu »
+  [42] bouton « Fils et projets »
+  [43] bouton « Outils »

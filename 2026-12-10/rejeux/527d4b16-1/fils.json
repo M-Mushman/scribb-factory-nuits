@@ -1,0 +1,60 @@
+{
+ "v": [
+  {
+   "meta": {
+    "mode": "chat",
+    "updated_at": 1796964186388,
+    "persona_id": "nabu",
+    "search_mode": "standard",
+    "project_id": null,
+    "retrieval_scope": null,
+    "id": "1796964186173-a80kxzc",
+    "chat_web": true,
+    "context_servers": null,
+    "title": "Je veux une bannière pour la page Linked…",
+    "message_count": 2,
+    "created_at": 1796964186173
+   },
+   "messages": [
+    {
+     "kara_debit": null,
+     "completion_tokens": null,
+     "safo_like": null,
+     "role": "user",
+     "tool_calls_json": null,
+     "intent": "chat",
+     "model": null,
+     "sent_to_plan": null,
+     "content": "Je veux une bannière pour la page LinkedIn de mon association de jardiniers, avec son nom « Les Jardins de Léa » et une image de potager.",
+     "id": "1796964186467-aoynhtb",
+     "provider_id": null,
+     "followups_json": null,
+     "prompt_tokens": null,
+     "session_id": "1796964186173-a80kxzc",
+     "timestamp": 1796964186388,
+     "sources_json": null,
+     "layout_id": null
+    },
+    {
+     "kara_debit": 1,
+     "completion_tokens": 2335,
+     "safo_like": null,
+     "role": "assistant",
+     "tool_calls_json": "[{\"call_id\":\"1796964186388-lp9369d:c1\",\"server_name\":\"orchestrateur/SAFO\",\"tool_name\":\"ask_user\",\"arguments\":null,\"risk\":\"read_only_declared\",\"decision\":\"auto\",\"clarification\":{\"pivot\":{\"v\":1,\"request_id\":\"1796964186388-lp9369d:c1\",\"kind\":\"questions\",\"source\":{\"kind\":\"orchestrator\",\"name\":\"orchestrateur/SAFO\",\"provider_id\":\"karayan_cloud\",\"server_id\":null,\"pseudonymized\":false},\"message\":\"\",\"plan\":{\"title\":\"\",\"summary\":\"propositions LinkedIn\",\"steps\":[]},\"questions\":[{\"id\":\"public_cible\",\"header\":\"\",\"question\":\"Pour quel public cette bannière est-elle conçue ?\",\"select\":\"single\",\"required\":true,\"options\":[{\"value\":\"1\",\"label\":\"Jardiniers amateurs du grand public\",\"description\":\"\",\"recommended\":false},{\"value\":\"2\",\"label\":\"Professionnels urbains\",\"description\":\"\",\"recommended\":false},{\"value\":\"3\",\"label\":\"Agriculteurs locaux ou en reconversion\",\"description\":\"\",\"recommended\":false},{\"value\":\"4\",\"label\":\"Autre\",\"description\":\"\",\"recommended\":true}],\"allow_other\":true,\"text\":null,\"min_items\":null,\"max_items\":null},{\"id\":\"objectif\",\"header\":\"\",\"question\":\"Quel est l'objectif principal de cette bannière ?\",\"select\":\"single\",\"required\":true,\"options\":[{\"value\":\"1\",\"label\":\"Promouvoir une activité ou un événement\",\"description\":\"\",\"recommended\":true},{\"value\":\"2\",\"label\":\"Raconter une histoire ou un projet\",\"description\":\"\",\"recommended\":false},{\"value\":\"3\",\"label\":\"Inciter à rejoindre l'association ou acheter un service\",\"description\":\"\",\"recommended\":false},{\"value\":\"4\",\"label\":\"Autre\",\"description\":\"\",\"recommended\":false}],\"allow_other\":true,\"text\":null,\"min_items\":null,\"max_items\":null},{\"id\":\"dimensions\",\"header\":\"\",\"question\":\"Souhaitez-vous un format standard LinkedIn (1584 × 396 pixels) ou une autre dimension ?\",\"select\":\"single\",\"required\":true,\"options\":[{\"value\":\"1\",\"label\":\"Standard LinkedIn (1584 × 396 pixels)\",\"description\":\"\",\"recommended\":true},{\"value\":\"2\",\"label\":\"Autres dimensions personnalisées\",\"description\":\"\",\"recommended\":false}],\"allow_other\":true,\"text\":null,\"min_items\":null,\"max_items\":null},{\"id\":\"style_ou_ambiance\",\"header\":\"\",\"question\":\"Un style réaliste et détaillé pour le potager, ou un style plus cartoon/un autre choix ?\",\"select\":\"single\",\"required\":true,\"options\":[{\"value\":\"1\",\"label\":\"Esthétique réaliste et détaillée\",\"description\":\"\",\"recommended\":true},{\"value\":\"2\",\"label\":\"Style cartoon ou simplifié\",\"description\":\"\",\"recommended\":false},{\"value\":\"3\",\"label\":\"Fresque ou tableau artistique\",\"description\":\"\",\"recommended\":false}],\"allow_other\":true,\"text\":null,\"min_items\":null,\"max_items\":null}],\"warning\":null,\"round\":1},\"asked_at\":1796964194059,\"answer\":{\"outcome\":\"accept\",\"answers\":{\"public_cible\":\"4\",\"objectif\":\"1\",\"dimensions\":\"1\",\"style_ou_ambiance\":\"1\"},\"other\":{},\"note\":\"\"},\"outcome\":\"accept\",\"line\":\"Précisions de l'utilisateur : Pour quel public cette bannière est-elle conçue ? — Autre ; Quel est l'objectif principal de cette bannière ? — Promouvoir une activité ou un événement ; Souhaitez-vous un format standard LinkedIn (1584 × 396 pixels) ou une autre dimension ? — Standard LinkedIn (1584 × 396 pixels) ; Un style réaliste et détaillé pour le potager, ou un style plus cartoon/un autre choix ? — Esthétique réaliste et détaillée.\",\"closed_at\":1796964196481},\"mode\":\"chat\",\"step\":null}]",
+     "intent": "chat",
+     "model": "orchestrateur/SAFO",
+     "sent_to_plan": null,
+     "content": "---\n[[bannière-realiste]]\n---\n# « Les Jardins de Léa » — L’art de cultiver ensemble\n\n*(Image : potager généreux et détaillé, avec des légumes mûrs, des herbes aromatiques et des outils de jardinage, baigné d’une lumière dorée et réaliste)*\n\nLa bannière représente un potager en pleine floraison, où chaque plante — tomates juteuses, carottes croquantes, basilic parfumé, courgettes généreuses — symbolise la vitalité et la diversité des Jardins de Léa. Les mains habiles des jardiniers, les outils soigneusement posés et le terreau fertile donnent une impression de travail collectif, de passion partagée et de respect de la nature. En arrière-plan, des bacs de culture alignés à perte de vue et des silhouettes s’activant sous les rayons d’un soleil couchant renforcent l’idée d’une communauté engagée, d’un cycle qui se perpétue, et d’une récolte promise à tous. L’esthétique réaliste, presque à portée de main, reflète le sérieux de l’association : pas de miettes de légumes à la va-vite, mais une scène vivante, ordonnée et prometteuse, qui incite à rejoindre l’aventure — à planter, à partager, et à récolter.\n\n---\ngo_to_tab(\"Illustrer\", \"Créer une image réaliste et détaillée d'un potager en pleine floraison, avec des légumes mûrs, des herbes aromatiques et des outils de jardinage, dans un cadre qui évoque la communauté « Les Jardins de Léa » et une lumière dorée, sur le format standard LinkedIn (1584 × 396 pixels).\", \"draw\")",
+     "id": "1796964186467-qbhrd6o",
+     "provider_id": "karayan_cloud",
+     "followups_json": null,
+     "prompt_tokens": 26787,
+     "session_id": "1796964186173-a80kxzc",
+     "timestamp": 1796964186388,
+     "sources_json": null,
+     "layout_id": null
+    }
+   ]
+  }
+ ]
+}

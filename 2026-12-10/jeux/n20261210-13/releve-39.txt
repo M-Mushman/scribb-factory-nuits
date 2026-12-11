@@ -1,0 +1,53 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Attends la fin, ou ARRÊTER pour couper Attends la fin, ou ARRÊTER pour couper »
+ERREUR : aucune
+PAGE
+  [1] lien « Semaine 1 — décider et trier » (plus haut, faire défiler)
+  [2] lien « Semaine 2 — préparer et réduire » (plus haut, faire défiler)
+  [3] lien « Semaine 3 — confirmer et simplifier » (plus haut, faire défiler)
+  [4] lien « Semaine 4 — déménager et installer » (plus haut, faire défiler)
+  [5] bouton « 3 Rédaction » (ouvert)
+  [6] bouton « Maximiser : mode concentration »
+ONGLETS
+  [7] onglet « Paramètres » (désactivé)
+  [8] onglet « Ma bibliothèque »
+  [9] onglet « La Une » (désactivé)
+  [10] onglet « Contexte projet »
+  [11] onglet « Notes » (désactivé)
+  [12] onglet « Plan » (désactivé)
+  [13] onglet « Carte »
+  [14] onglet « Documenter » (désactivé)
+  [15] onglet « Sommaire »
+  [16] onglet « Produire » (désactivé)
+  [17] onglet « Illustrer » (désactivé)
+BANDEAU
+  [18] bouton « Crédits : 2 274 / 5 500 »
+  [19] bouton « plan déménagement sur quatre semaines »
+  [20] case « Mode clair ou sombre »
+  [21] bouton « Menu utilisateur — compte connecté »
+  [22] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 454 mots | 50 056 jetons Jetons de cette conversation : entrée, sort »
+  [23] bouton « Azoth · MAESTRO_A »
+  [24] bouton « Inconnu »
+  [25] bouton « 454 mots »
+  [26] bouton « 50 056 jetons »
+  [27] case « Modèle local ou API » (désactivé)
+  [28] case « Pseudonymisation »
+AUTRE
+  [29] bouton « Replier le menu »
+  [30] menu « Édition »
+  [31] menu « Affichage »
+  [32] menu « Réglages »
+  [33] menu « Aide »
+  [34] bouton « Replier le menu » (ouvert)
+  [35] bouton « Fils et projets »
+  [36] bouton « Outils » (désactivé)
+  [37] bouton « Fermer »
+  [38] bouton « Écrit dans le document : Semaine 1 — décider et trier, Partie 2, Partie 3, Parti »
+  [39] bouton « Rétablir la version d'avant » (désactivé)
+  [40] champ « Demander au modèle » (désactivé)
+  [41] bouton « Plus d'actions » (désactivé)
+  [42] bouton « Écouter »
+  [43] bouton « Envoyer » (désactivé)

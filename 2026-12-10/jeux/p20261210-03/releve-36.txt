@@ -1,0 +1,113 @@
+ONGLET : Documenter
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta réponse est prête Affine ta recherche, ou passe-la à un autre mode »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Écouter » (plus haut, faire défiler)
+  [6] bouton « Voix » (plus haut, faire défiler)
+  [7] bouton « Aa à empattements » (ouvert) (plus haut, faire défiler)
+  [8] bouton « Aa sans empattements » (plus haut, faire défiler)
+  [9] bouton « Maximiser : mode concentration »
+  [10] bouton « Vérifier le nom exact du fiLe fichier « Carnet de jardin » est bien déposé »
+  [11] bouton « Brief » (ouvert)
+  [12] bouton « Synthèse »
+  [13] bouton « Objectif »
+  [14] champ « Objectif » (« Vérifier le nom exact du fiLe fichier « … »)
+  [15] bouton « Contraintes »
+  [16] champ « Contraintes » (vide)
+  [17] bouton « Hypothèses »
+  [18] champ « Hypothèses » (vide)
+  [19] bouton « Période : Toute période · Sites : tout le web »
+FIL (fin) : «  », « saison ». Qu'est-ce que mes notes disent sur les tomates ? Le texte du « Carnet de jardin » n'est pas encore apparu dans notre fil. Précisions · répondues »
+  [20] bouton « Éditer » (plus haut, faire défiler)
+  [21] bouton « Annoter » (plus haut, faire défiler)
+  [22] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [23] bouton « Écouter » (plus haut, faire défiler)
+  [24] bouton « Précisions · répondues » (plus haut, faire défiler)
+  [25] bouton « Éditer » (plus haut, faire défiler)
+  [26] bouton « Annoter » (plus haut, faire défiler)
+  [27] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [28] bouton « Écouter » (plus haut, faire défiler)
+  [29] bouton « Éditer » (plus haut, faire défiler)
+  [30] bouton « Annoter » (plus haut, faire défiler)
+  [31] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [32] bouton « Écouter » (plus haut, faire défiler)
+  [33] bouton « Éditer » (plus haut, faire défiler)
+  [34] bouton « Annoter » (plus haut, faire défiler)
+  [35] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [36] bouton « Écouter » (plus haut, faire défiler)
+  [37] bouton « Éditer » (plus haut, faire défiler)
+  [38] bouton « Annoter » (plus haut, faire défiler)
+  [39] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [40] bouton « Écouter » (plus haut, faire défiler)
+  [41] bouton « Précisions · répondues » (plus haut, faire défiler)
+  [42] bouton « Éditer » (plus haut, faire défiler)
+  [43] bouton « Annoter » (plus haut, faire défiler)
+  [44] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [45] bouton « Écouter » (plus haut, faire défiler)
+  [46] bouton « Éditer »
+  [47] bouton « Annoter »
+  [48] bouton « Copier la réponse (Markdown) »
+  [49] bouton « Écouter »
+  [50] bouton « Éditer »
+  [51] bouton « Annoter »
+  [52] bouton « Copier la réponse (Markdown) »
+  [53] bouton « Écouter »
+  [54] bouton « Précisions · répondues »
+  [55] bouton « Éditer » (plus bas, faire défiler)
+  [56] bouton « Annoter » (plus bas, faire défiler)
+  [57] bouton « Copier la réponse (Markdown) » (plus bas, faire défiler)
+  [58] bouton « Écouter » (plus bas, faire défiler)
+ONGLETS
+  [59] onglet « Paramètres »
+  [60] onglet « Ma bibliothèque »
+  [61] onglet « La Une »
+  [62] onglet « Contexte projet »
+  [63] onglet « Notes »
+  [64] onglet « Plan »
+  [65] onglet « Carte »
+  [66] onglet « Documenter » (ouvert)
+  [67] onglet « Sommaire »
+  [68] onglet « Produire »
+  [69] onglet « Illustrer »
+BANDEAU
+  [70] bouton « Crédits : 2 274 / 5 500 »
+  [71] bouton « Notes sans mention sur les tomates »
+  [72] case « Mode clair ou sombre » (ouvert)
+  [73] bouton « Menu utilisateur — compte connecté »
+  [74] bouton « Aide du mode Documenter »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 489 007 jetons Jetons de cette conversation : entrée, sortie — »
+  [75] bouton « Azoth · MAESTRO_A »
+  [76] bouton « Inconnu »
+  [77] bouton « Web »
+  [78] bouton « 489 007 jetons »
+  [79] case « Modèle local ou API » (ouvert)
+  [80] case « Pseudonymisation »
+AUTRE
+  [81] bouton « Afficher le menu »
+  [82] bouton « Fils et projets »
+  [83] bouton « Outils »
+  [84] bouton « Qu'est-ce que mes notes disent sur les tomates ? »
+  [85] bouton « Aucune mention de tomates dans tes documents : la recherche a renvoyé des extra… »
+  [86] bouton « J'ai déposé mon « Carnet de jardin » : relis-le directement et dis-moi ce qu'il… »
+  [87] bouton « Je relis le contenu de ton coffre tel que m'est rendu. Il compte quatorze docum… »
+  [88] bouton « Comment vérifier le nom exact du fichier « Carnet de jardin » ? »
+  [89] bouton « Le nom exact « Carnet de jardin » n'apparaît pas dans la liste des documents de… »
+  [90] bouton « Vérifier le nom exact du fiLe fichier « Carnet de jardin » est dans mes fichier… »
+  [91] bouton « Dans la liste des documents de ton coffre qui m'est rendue, je ne trouve pas de… »
+  [92] bouton « Vérifier le nom exact du fiLe fichier « Carnet de jardin » est bien déposé. Che… »
+  [93] bouton « Je viens de relire l'ensemble de votre coffre, 14 documents. Je vous le dis sim… »
+  [94] bouton « Merci de vérifier. Puisque je veux une fiche de synthèse de ma saison au potage… »
+  [95] bouton « Le texte du « Carnet de jardin » n'est pas encore dans le fil : seule la phrase… »
+  [96] bouton « Le texte du « Carnet de jardin » n'est pas dans le fil, donc je te demande de l… »
+  [97] bouton « Je viens de relire l'entireté de votre coffre : 14 documents, 4 convertis en no… »
+  [98] bouton « Merci de vérifier. Puisque je veux une fiche de synthèse de ma saison au potage… » (ouvert)
+  [99] bouton « Je viens de relire l'intégralité de votre coffre, et d'y chercher « tomates », … »
+  [100] bouton « Qu'est-ce que mes notes disent sur les tomates ? »
+  [101] bouton « Le texte du « Carnet de jardin » n'est pas encore apparu dans notre fil. Vous a… »

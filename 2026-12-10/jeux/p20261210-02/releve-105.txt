@@ -1,0 +1,70 @@
+ONGLET : Produire
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Illustre une figure, ou exporte depuis Outils Illustre une figure, ou exporte depuis Outils »
+ERREUR : aucune
+FICHE « Précisions »
+  question « Et ensuite ? »
+  [1] choix « Rédiger 3 parties → Plan (recommandé) » (choisi)
+  [2] choix « Rester dans Produire »
+  [3] bouton « Envoyer » (recommandé)
+SAISIE
+  [4] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (« Mettre en page ce guide de sécurité en l… »)
+  [5] bouton « Plus d'actions »
+  [6] bouton « Écouter »
+  [7] bouton « Dicter »
+  [8] bouton « Envoyer »
+PAGE
+  [9] bouton « Maximiser : mode concentration »
+  [10] bouton « Texte »
+  [11] bouton « Image »
+  [12] bouton « Monter le bloc »
+  [13] bouton « Descendre le bloc »
+  [14] bouton « Monter le paragraphe »
+  [15] bouton « Descendre le paragraphe »
+FIL (fin) : « our que l'onglet Produire s'occupe de la mise en page. 2 Précisions Et ensuite ? Et ensuite ? Rédiger 3 parties → Plan (recommandé) Rester dans Produire Envoyer »
+  [16] bouton « Lire la réponse » (plus haut, faire défiler)
+  [17] bouton « Éditer » (plus haut, faire défiler)
+  [18] bouton « Annoter » (plus haut, faire défiler)
+  [19] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [20] bouton « Écouter » (plus haut, faire défiler)
+  [21] bouton « 23 sources » (plus haut, faire défiler)
+  [22] bouton « Éditer »
+  [23] bouton « Annoter »
+  [24] bouton « Copier la réponse (Markdown) »
+  [25] bouton « Écouter »
+  [26] bouton « 2 sources »
+ONGLETS
+  [27] onglet « Paramètres »
+  [28] onglet « Ma bibliothèque »
+  [29] onglet « La Une »
+  [30] onglet « Contexte projet »
+  [31] onglet « Notes »
+  [32] onglet « Plan »
+  [33] onglet « Carte »
+  [34] onglet « Documenter »
+  [35] onglet « Sommaire »
+  [36] onglet « Produire » (ouvert)
+  [37] onglet « Format »
+  [38] onglet « Illustrer »
+BANDEAU
+  [39] bouton « Crédits : 2 274 / 5 500 »
+  [40] bouton « Guide randonnée débutants montagne »
+  [41] case « Mode clair ou sombre » (ouvert)
+  [42] bouton « Menu utilisateur — compte connecté »
+  [43] bouton « Aide du mode Produire »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 238 880 jetons Jetons de cette conversation : entrée, sortie — Conve »
+  [44] bouton « Azoth · MAESTRO_A »
+  [45] bouton « Inconnu »
+  [46] bouton « 238 880 jetons »
+  [47] case « Modèle local ou API » (ouvert)
+  [48] case « Pseudonymisation »
+AUTRE
+  [49] bouton « Afficher le menu »
+  [50] bouton « Fils et projets »
+  [51] bouton « Outils »
+  [52] bouton « Dis-moi ce qu'il faut mettre dans un bon guide de randonnée en montagne pour de… »
+  [53] bouton « Donne-moi des conseils de sécurité en montagne pour des débutants, avec des sou… »
+  [54] bouton « Voici les conseils de sécurité essentiels pour un débutant, regroupés par thème… »
+  [55] bouton « Donne-moi des conseils Mon guide doit être un livret à plier. Le plan doit être… »
+  [56] bouton « Le format livret à plier est prêt ; il suffit de valider pour que l'onglet Prod… » (ouvert)

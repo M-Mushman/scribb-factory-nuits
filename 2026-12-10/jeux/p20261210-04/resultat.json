@@ -1,0 +1,578 @@
+{
+ "id": "p20261210-04",
+ "intention": "coffre-blog",
+ "persona": "methodique",
+ "meneur": "azoth",
+ "modele": "MAESTRO_A",
+ "abouti": false,
+ "fin": "temps",
+ "gestes": 39,
+ "invalides": 1,
+ "credits_depenses": 0,
+ "jalons_atteints": 0,
+ "jalons_total": 10,
+ "parcours": "coffre-blog",
+ "temoin": {
+  "phrase": "Au jardin partagé de Corbenoue, Jean Dupont a planté 19 rangs de haricots au printemps 1781.",
+  "cle": "Corbenoue"
+ },
+ "etapes": [],
+ "restants": [
+  {
+   "export": {
+    "ext": "docx",
+    "mots": [
+     "Corbenoue"
+    ]
+   }
+  }
+ ],
+ "detours": {
+  "annonces": [],
+  "joues": []
+ },
+ "duree_s": 3724,
+ "duree_sans_blocage_s": 720,
+ "signaux": [
+  {
+   "detecteur": "erreur_cachee",
+   "gravite": "majeur",
+   "detail": "error notification du système : org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.Notifications was not provided by any .service files",
+   "pas": 3
+  },
+  {
+   "detecteur": "erreur_cachee",
+   "gravite": "majeur",
+   "detail": "ipc-refus notify_system org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.Notifications was not provided by any .service files",
+   "pas": 3
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Erreurs au jardin selon le carnet » et « Référence »",
+   "pas": 4
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Erreurs au jardin selon le carnet » et « Questions ouvertes »",
+   "pas": 4
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Erreurs au jardin selon le carnet » et « Mots »",
+   "pas": 4
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Erreurs au jardin selon le carnet » et « Erreurs au jardin selon le carnet »",
+   "pas": 5
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Erreurs au jardin selon le carnet » et « Référence »",
+   "pas": 5
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Erreurs au jardin selon le carnet » et « Questions ouvertes »",
+   "pas": 5
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mon carnet de jardin dit de mes erreurs au jardin cette année ? »",
+   "pas": 8
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mon carnet de jardin dit de mes erreurs au jardin cette année ? »",
+   "pas": 9
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Erreurs au jardin selon le carnet » et « Référence »",
+   "pas": 10
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Erreurs au jardin selon le carnet » et « Questions ouvertes »",
+   "pas": 10
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Erreurs au jardin selon le carnet » et « Mots »",
+   "pas": 10
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mon carnet de jardin dit de mes erreurs au jardin cette année ? »",
+   "pas": 10
+  },
+  {
+   "detecteur": "erreur_cachee",
+   "gravite": "majeur",
+   "detail": "error notification du système : org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.Notifications was not provided by any .service files",
+   "pas": 11
+  },
+  {
+   "detecteur": "erreur_cachee",
+   "gravite": "majeur",
+   "detail": "ipc-refus notify_system org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.Notifications was not provided by any .service files",
+   "pas": 11
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Erreurs au jardin selon le carnet » et « Référence »",
+   "pas": 11
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Erreurs au jardin selon le carnet » et « Questions ouvertes »",
+   "pas": 11
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Erreurs au jardin selon le carnet » et « Mots »",
+   "pas": 11
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mon carnet de jardin dit de mes erreurs au jardin cette année ? »",
+   "pas": 11
+  },
+  {
+   "detecteur": "safo_sans_proposition",
+   "gravite": "majeur",
+   "detail": "étape « chercher-notes » : rien de proposé après la demande",
+   "pas": 12
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Erreurs au jardin selon le carnet » et « Référence »",
+   "pas": 12
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Erreurs au jardin selon le carnet » et « Questions ouvertes »",
+   "pas": 12
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Erreurs au jardin selon le carnet » et « Mots »",
+   "pas": 12
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mon carnet de jardin dit de mes erreurs au jardin cette année ? »",
+   "pas": 12
+  },
+  {
+   "detecteur": "erreur_cachee",
+   "gravite": "majeur",
+   "detail": "error notification du système : org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.Notifications was not provided by any .service files",
+   "pas": 13
+  },
+  {
+   "detecteur": "erreur_cachee",
+   "gravite": "majeur",
+   "detail": "ipc-refus notify_system org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.Notifications was not provided by any .service files",
+   "pas": 13
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Erreurs au jardin selon le carnet » et « Référence »",
+   "pas": 13
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Erreurs au jardin selon le carnet » et « Questions ouvertes »",
+   "pas": 13
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Erreurs au jardin selon le carnet » et « Mots »",
+   "pas": 13
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mon carnet de jardin dit de mes erreurs au jardin cette année ? »",
+   "pas": 13
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mon carnet de jardin dit de mes erreurs au jardin cette année ? »",
+   "pas": 14
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mon carnet de jardin dit de mes erreurs au jardin cette année ? »",
+   "pas": 15
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mon carnet de jardin dit de mes erreurs au jardin cette année ? »",
+   "pas": 16
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mon carnet de jardin dit de mes erreurs au jardin cette année ? »",
+   "pas": 17
+  },
+  {
+   "detecteur": "clic_sans_effet",
+   "gravite": "bloquant",
+   "detail": "« Qu'est-ce que mon carnet de jardin dit de mes erreurs au jardin cette année ? » (autre)",
+   "pas": 18
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mon carnet de jardin dit de mes erreurs au jardin cette année ? »",
+   "pas": 18
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 19
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mon carnet de jardin dit de mes erreurs au jardin cette année ? »",
+   "pas": 19
+  },
+  {
+   "detecteur": "erreur_cachee",
+   "gravite": "majeur",
+   "detail": "error notification du système : org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.Notifications was not provided by any .service files",
+   "pas": 20
+  },
+  {
+   "detecteur": "erreur_cachee",
+   "gravite": "majeur",
+   "detail": "ipc-refus notify_system org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.Notifications was not provided by any .service files",
+   "pas": 20
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mon carnet de jardin dit de mes erreurs au jardin cette année ? »",
+   "pas": 20
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Titre de la note » et « Titre 2 »",
+   "pas": 21
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Titre de la note » et « Gras »",
+   "pas": 21
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Titre de la note » et « Italique »",
+   "pas": 21
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Titre de la note » et « Souligné »",
+   "pas": 21
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Titre de la note » et « Aligner à gauche »",
+   "pas": 21
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Titre de la note » et « Centrer »",
+   "pas": 21
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Titre de la note » et « Aligner à droite »",
+   "pas": 21
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Titre de la note » et « Justifier »",
+   "pas": 21
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Titre de la note » et « Citation »",
+   "pas": 21
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Titre de la note » et « Lien »",
+   "pas": 21
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Titre de la note » et « Annuler la frappe »",
+   "pas": 21
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Titre de la note » et « Rétablir la frappe »",
+   "pas": 21
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Titre de la note » et « Ajouter une photo »",
+   "pas": 21
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Titre de la note » et « Source Markdown »",
+   "pas": 21
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mon carnet de jardin dit de mes erreurs au jardin cette année ? »",
+   "pas": 21
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mon carnet de jardin dit de mes erreurs au jardin cette année ? »",
+   "pas": 22
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mon carnet de jardin dit de mes erreurs au jardin cette année ? »",
+   "pas": 23
+  },
+  {
+   "detecteur": "safo_sans_proposition",
+   "gravite": "bloquant",
+   "detail": "étape « chercher-notes » : rien de proposé après la demande",
+   "pas": 24
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mon carnet de jardin dit de mes erreurs au jardin cette année ? »",
+   "pas": 24
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mon carnet de jardin dit de mes erreurs au jardin cette année ? »",
+   "pas": 25
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mon carnet de jardin dit de mes erreurs au jardin cette année ? »",
+   "pas": 26
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mon carnet de jardin dit de mes erreurs au jardin cette année ? »",
+   "pas": 27
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mon carnet de jardin dit de mes erreurs au jardin cette année ? »",
+   "pas": 28
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mon carnet de jardin dit de mes erreurs au jardin cette année ? »",
+   "pas": 30
+  },
+  {
+   "detecteur": "safo_sans_proposition",
+   "gravite": "bloquant",
+   "detail": "étape « chercher-notes » : rien de proposé après la demande",
+   "pas": 31
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mon carnet de jardin dit de mes erreurs au jardin cette année ? »",
+   "pas": 31
+  },
+  {
+   "detecteur": "erreur_cachee",
+   "gravite": "majeur",
+   "detail": "error notification du système : org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.Notifications was not provided by any .service files",
+   "pas": 32
+  },
+  {
+   "detecteur": "erreur_cachee",
+   "gravite": "majeur",
+   "detail": "ipc-refus notify_system org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.Notifications was not provided by any .service files",
+   "pas": 32
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mon carnet de jardin dit de mes erreurs au jardin cette année ? »",
+   "pas": 32
+  },
+  {
+   "detecteur": "safo_sans_proposition",
+   "gravite": "bloquant",
+   "detail": "étape « chercher-notes » : rien de proposé après la demande",
+   "pas": 33
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mon carnet de jardin dit de mes erreurs au jardin cette année ? »",
+   "pas": 33
+  },
+  {
+   "detecteur": "attente_sans_fin",
+   "gravite": "majeur",
+   "detail": "occupé plus de 180 s",
+   "pas": 34
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mon carnet de jardin dit de mes erreurs au jardin cette année ? »",
+   "pas": 34
+  },
+  {
+   "detecteur": "attente_sans_fin",
+   "gravite": "majeur",
+   "detail": "occupé plus de 180 s",
+   "pas": 35
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mon carnet de jardin dit de mes erreurs au jardin cette année ? »",
+   "pas": 35
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 36
+  },
+  {
+   "detecteur": "attente_sans_fin",
+   "gravite": "majeur",
+   "detail": "occupé plus de 180 s",
+   "pas": 36
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mon carnet de jardin dit de mes erreurs au jardin cette année ? »",
+   "pas": 36
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 37
+  },
+  {
+   "detecteur": "attente_sans_fin",
+   "gravite": "majeur",
+   "detail": "occupé plus de 180 s",
+   "pas": 37
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mon carnet de jardin dit de mes erreurs au jardin cette année ? »",
+   "pas": 37
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 38
+  },
+  {
+   "detecteur": "attente_sans_fin",
+   "gravite": "majeur",
+   "detail": "occupé plus de 180 s",
+   "pas": 38
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mon carnet de jardin dit de mes erreurs au jardin cette année ? »",
+   "pas": 38
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 39
+  },
+  {
+   "detecteur": "attente_sans_fin",
+   "gravite": "majeur",
+   "detail": "occupé plus de 180 s",
+   "pas": 39
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que mon carnet de jardin dit de mes erreurs au jardin cette année ? »",
+   "pas": 39
+  },
+  {
+   "detecteur": "livrable_manquant",
+   "gravite": "bloquant",
+   "detail": "{\"export\":{\"ext\":\"docx\",\"mots\":[\"Corbenoue\"]}}",
+   "pas": 39
+  }
+ ]
+}

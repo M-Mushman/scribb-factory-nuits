@@ -1,0 +1,60 @@
+{
+ "v": [
+  {
+   "meta": {
+    "mode": "chat",
+    "updated_at": 1796964341755,
+    "persona_id": "nabu",
+    "search_mode": "standard",
+    "project_id": null,
+    "retrieval_scope": null,
+    "id": "1796964341481-8ket2m4",
+    "chat_web": true,
+    "context_servers": null,
+    "title": "Je veux une bannière pour la page Linked…",
+    "message_count": 2,
+    "created_at": 1796964341481
+   },
+   "messages": [
+    {
+     "kara_debit": null,
+     "completion_tokens": null,
+     "safo_like": null,
+     "role": "user",
+     "tool_calls_json": null,
+     "intent": "chat",
+     "model": null,
+     "sent_to_plan": null,
+     "content": "Je veux une bannière pour la page LinkedIn de mon association de jardiniers, avec son nom « Les Jardins de Léa » et une image de potager.",
+     "id": "1796964341866-cc2u4ll",
+     "provider_id": null,
+     "followups_json": null,
+     "prompt_tokens": null,
+     "session_id": "1796964341481-8ket2m4",
+     "timestamp": 1796964341755,
+     "sources_json": null,
+     "layout_id": null
+    },
+    {
+     "kara_debit": 2,
+     "completion_tokens": 1393,
+     "safo_like": "",
+     "role": "assistant",
+     "tool_calls_json": "[{\"call_id\":\"1796964341755-4t3tff0:c1\",\"server_name\":\"orchestrateur/SAFO\",\"tool_name\":\"ask_user\",\"arguments\":null,\"risk\":\"read_only_declared\",\"decision\":\"auto\",\"clarification\":{\"pivot\":{\"v\":1,\"request_id\":\"1796964341755-4t3tff0:c1\",\"kind\":\"questions\",\"source\":{\"kind\":\"orchestrator\",\"name\":\"orchestrateur/SAFO\",\"provider_id\":\"karayan_cloud\",\"server_id\":null,\"pseudonymized\":false},\"message\":\"\",\"plan\":{\"title\":\"\",\"summary\":\"pas_plan\",\"steps\":[]},\"questions\":[{\"id\":\"public\",\"header\":\"besoin\",\"question\":\"Quel style ou thème privilégies-tu pour cette bannière ?\",\"select\":\"single\",\"required\":true,\"options\":[{\"value\":\"1\",\"label\":\"potager_communautaire\",\"description\":\"Un potager communautaire ou un jardin associatif classique.\",\"recommended\":true},{\"value\":\"2\",\"label\":\"style_moderne\",\"description\":\"Un style moderne et épuré.\",\"recommended\":false},{\"value\":\"3\",\"label\":\"style_rustique\",\"description\":\"Un style rustique et naturaliste.\",\"recommended\":false},{\"value\":\"4\",\"label\":\"ambiance_artistique\",\"description\":\"Une ambiance artistique ou colorée.\",\"recommended\":false}],\"allow_other\":true,\"text\":null,\"min_items\":null,\"max_items\":null}],\"warning\":null,\"round\":1},\"asked_at\":1796964345955,\"answer\":{\"outcome\":\"accept\",\"answers\":{\"public\":\"1\"},\"other\":{},\"note\":\"\"},\"outcome\":\"accept\",\"line\":\"Précisions de l'utilisateur : besoin — potager_communautaire.\",\"closed_at\":1796964347458},\"mode\":\"chat\",\"step\":null}]",
+     "intent": "chat",
+     "model": "orchestrateur/SAFO",
+     "sent_to_plan": null,
+     "content": "Voici le prompt pour l'image, à adapter selon les outils disponibles :\n\n---\n**Prompt pour l'illustration :**\n« Crée une image au format bannière LinkedIn (1200 × 627 pixels) pour « Les Jardins de Léa », une association dédiée au jardinage. Illustre un potager généreux et harmonieux : légumes bien alignés dans des rangées, outils de jardinage (râteau, arrosoir, gants) posés avec naturel, lumière dorée du coucher de soleil, teintes vertes et chaudes pour évoquer la biodiversité et la convivialité. Style photographique réaliste, légèrement dynamique, sans texte ni logo. »",
+     "id": "1796964341866-6nr0p54",
+     "provider_id": "karayan_cloud",
+     "followups_json": null,
+     "prompt_tokens": 25328,
+     "session_id": "1796964341481-8ket2m4",
+     "timestamp": 1796964341755,
+     "sources_json": null,
+     "layout_id": null
+    }
+   ]
+  }
+ ]
+}

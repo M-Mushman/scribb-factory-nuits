@@ -1,0 +1,104 @@
+ONGLET : Documenter
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Garde ce résultat dans le contexte du fil /rapport, dans les outils, en fait un document »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (« Donne-moi des conseils de sécurité en mo… »)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+  [5] bouton « Envoyer »
+PAGE
+  [6] bouton « Maximiser : mode concentration »
+  [7] bouton « Retour au contexte du fil »
+  [8] bouton « Aa à empattements » (ouvert)
+  [9] bouton « Aa sans empattements »
+  [10] bouton « Conseils débutant rando : bien débuter la randonnée - Wilsa Outdoor »
+  [11] bouton « 5 conseils pour débuter le trekking en montagne »
+  [12] case « S+ » (ouvert)
+  [13] case « S+ » (ouvert)
+  [14] case « S+ »
+  [15] bouton « Comment bien débuter la randonnée en montagne - Avoriaz »
+  [16] bouton « Bien préparer sa randonnée »
+  [17] case « S+ »
+  [18] bouton « Randonnée en montagne : trucs et astuces pour bien débuter - C&A »
+  [19] bouton « Randonnée pédestre : 10 conseils pour bien débuter cette activité »
+  [20] case « S+ »
+  [21] case « S+ »
+  [22] bouton « Orage en montagne : adoptez les bons réflexes - N'PY » (plus bas, faire défiler)
+  [23] bouton « Orage en randonnée : se préparer et se protéger » (plus bas, faire défiler)
+  [24] case « S+ » (plus bas, faire défiler)
+  [25] case « S+ » (plus bas, faire défiler)
+  [26] bouton « Orages de montagne : signes avant-coureurs et sécurité en cas de ... » (plus bas, faire défiler)
+  [27] bouton « Les consignes de sécurité en montagne essentielles - Wilsa Outdoor » (plus bas, faire défiler)
+  [28] case « S+ » (plus bas, faire défiler)
+  [29] case « S+ » (plus bas, faire défiler)
+  [30] bouton « [Autre] Que faire concrètement dans le cas d'une prévision d'orage » (plus bas, faire défiler)
+  [31] bouton « Météo en Montagne : Le Guide Complet pour Randonner en Sécurité » (plus bas, faire défiler)
+  [32] case « S+ » (plus bas, faire défiler)
+  [33] case « S+ » (plus bas, faire défiler)
+  [34] bouton « La trousse de secours de randonnée : l'indispensable - Mon GR® » (plus bas, faire défiler)
+  [35] bouton « Sécurité en randonnée | Club Alpin Suisse CAS » (plus bas, faire défiler)
+  [36] case « S+ » (plus bas, faire défiler)
+  [37] case « S+ » (plus bas, faire défiler)
+  [38] bouton « Situation d'urgence en montagne: premiers secours | LAB ROCK » (plus bas, faire défiler)
+  [39] bouton « Liste d'équipement de base | Club Alpin Suisse CAS » (plus bas, faire défiler)
+  [40] case « S+ » (plus bas, faire défiler)
+  [41] case « S+ » (plus bas, faire défiler)
+  [42] bouton « Préparer son kit de survie / dépannage en rando » (plus bas, faire défiler)
+  [43] bouton « Randonner en milieu enneigé » (plus bas, faire défiler)
+  [44] case « S+ » (plus bas, faire défiler)
+  [45] case « S+ » (plus bas, faire défiler)
+  [46] bouton « Recommandations pour la randonnée en montagne l'été » (plus bas, faire défiler)
+  [47] case « S+ » (plus bas, faire défiler)
+  [48] bouton « Organiser sa randonnée » (plus bas, faire défiler)
+  [49] case « S+ » (plus bas, faire défiler)
+  [50] bouton « La trousse de secours du randonneur » (plus bas, faire défiler)
+  [51] bouton « CONSEIL : Bien préparer un trekking » (plus bas, faire défiler)
+  [52] case « S+ » (plus bas, faire défiler)
+  [53] case « S+ » (plus bas, faire défiler)
+  [54] bouton « Randonner dans des conditions plus difficiles » (plus bas, faire défiler)
+  [55] case « S+ » (plus bas, faire défiler)
+FIL (fin) : « oupés par thème : Avant de partir - Évaluer honnêtement ses capacités physiques en fonction du type de terrain, ne jamais surestimer ses compétences, et cho… 23 »
+  [56] bouton « Éditer »
+  [57] bouton « Annoter »
+  [58] bouton « Copier la réponse (Markdown) »
+  [59] bouton « Écouter »
+  [60] bouton « Éditer »
+  [61] bouton « Annoter »
+  [62] bouton « Copier la réponse (Markdown) »
+  [63] bouton « Écouter »
+  [64] bouton « 23 sources »
+ONGLETS
+  [65] onglet « Paramètres »
+  [66] onglet « Ma bibliothèque »
+  [67] onglet « La Une »
+  [68] onglet « Contexte projet »
+  [69] onglet « Notes »
+  [70] onglet « Plan »
+  [71] onglet « Carte »
+  [72] onglet « Documenter » (ouvert)
+  [73] onglet « Produire »
+  [74] onglet « Illustrer »
+BANDEAU
+  [75] bouton « Crédits : 2 274 / 5 500 »
+  [76] bouton « Guide randonnée débutants montagne »
+  [77] case « Mode clair ou sombre » (ouvert)
+  [78] bouton « Menu utilisateur — compte connecté »
+  [79] bouton « Aide du mode Documenter »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 129 240 jetons Jetons de cette conversation : entrée, sortie — »
+  [80] bouton « Azoth · MAESTRO_A »
+  [81] bouton « Inconnu »
+  [82] bouton « Web »
+  [83] bouton « 129 240 jetons »
+  [84] case « Modèle local ou API » (ouvert)
+  [85] case « Pseudonymisation »
+AUTRE
+  [86] bouton « Afficher le menu »
+  [87] bouton « Fils et projets »
+  [88] bouton « Outils »
+  [89] bouton « Dis-moi ce qu'il faut mettre dans un bon guide de randonnée en montagne pour de… »
+  [90] bouton « # Ce qu'il faut mettre dans un bon guide de randonnée en montagne pour débutant… »
+  [91] bouton « Donne-moi des conseils de sécurité en montagne pour des débutants, avec des sou… »
+  [92] bouton « Voici les conseils de sécurité essentiels pour un débutant, regroupés par thème… » (ouvert)

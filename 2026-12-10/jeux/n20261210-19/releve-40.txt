@@ -1,0 +1,23 @@
+ONGLET : Documenter
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « /rapport, dans les outils, en fait un document /rapport, dans les outils, en fait un document »
+ERREUR : aucune
+MENU
+  [1] menu « cadrer »
+  [2] menu « résume »
+  [3] menu « vérifie »
+  [4] menu « extrais »
+  [5] menu « compare »
+  [6] menu « élargis »
+  [7] menu « précise »
+  [8] menu « approfondis » (désactivé)
+  [9] menu « bibliographie » (désactivé)
+  [10] menu « plan »
+  [11] menu « rapport »
+  [12] menu « illustre »
+  [13] menu « +3 »
+PAGE
+  [14] bouton « Période : Toute période · Sites : tout le web » (plus bas, faire défiler)
+FIL (fin) : « e à un public de dirigeants et managers de petites entreprises (moins de 50 salariés) qui souhaitent évaluer l'intégration du télétravail dans leurs structures. »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 72 483 jetons Jetons de cette conversation : entrée, sortie —  »

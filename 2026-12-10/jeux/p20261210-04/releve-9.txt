@@ -1,0 +1,79 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta réponse est prête Continue, ou édite la réponse »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Erreurs au jardin selon le carnet »
+  [6] bouton « erreurs »
+  [7] bouton « Garder la Une »
+  [8] bouton « Écouter »
+  [9] bouton « Voix »
+  [10] bouton « Mots » (ouvert)
+  [11] bouton « Référence » (ouvert)
+  [12] bouton « W fr.wikipedia.org Les Carnets de l'Apothicaire Les Carnets de l'Apothicaire (薬屋 »
+  [13] bouton « erreurs » (ouvert)
+  [14] bouton « leçon »
+  [15] bouton « année »
+  [16] bouton « carnet de jardin »
+  [17] bouton « jardin »
+  [18] bouton « points »
+  [19] bouton « carnet »
+  [20] bouton « chacune »
+  [21] bouton « principales »
+  [22] bouton « conversation »
+  [23] bouton « ratés »
+  [24] bouton « yeux »
+  [25] bouton « colle »
+  [26] bouton « source »
+  [27] bouton « Au contexte »
+  [28] bouton « Approfondir en Documenter »
+FIL (fin) : « s qu'il sera sous mes yeux, je t'écris directement la synthèse, sans rien inventer. Sources Aucune source n'est citée dans cette réponse. Précisions · répondues »
+  [29] bouton « Précisions · répondues » (ouvert) (plus haut, faire défiler)
+  [30] bouton « Éditer » (plus haut, faire défiler)
+  [31] bouton « Annoter » (plus haut, faire défiler)
+  [32] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [33] bouton « Écouter » (plus haut, faire défiler)
+  [34] bouton « Précisions · répondues »
+  [35] bouton « Éditer »
+  [36] bouton « Annoter »
+  [37] bouton « Copier la réponse (Markdown) »
+  [38] bouton « Écouter »
+ONGLETS
+  [39] onglet « Paramètres »
+  [40] onglet « Ma bibliothèque »
+  [41] onglet « La Une » (ouvert)
+  [42] onglet « Contexte projet »
+  [43] onglet « Notes »
+  [44] onglet « Plan »
+  [45] onglet « Carte »
+  [46] onglet « Documenter »
+  [47] onglet « Sommaire »
+  [48] onglet « Produire »
+  [49] onglet « Illustrer »
+BANDEAU
+  [50] bouton « Crédits : 2 274 / 5 500 »
+  [51] bouton « Erreurs au jardin selon le carnet »
+  [52] case « Mode clair ou sombre » (ouvert)
+  [53] bouton « Menu utilisateur — compte connecté »
+  [54] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 97 281 jetons Jetons de cette conversation : entrée, sortie —  »
+  [55] bouton « Azoth · MAESTRO_A »
+  [56] bouton « Inconnu »
+  [57] bouton « Web » (ouvert)
+  [58] bouton « 97 281 jetons »
+  [59] case « Modèle local ou API » (ouvert)
+  [60] case « Pseudonymisation »
+AUTRE
+  [61] bouton « Afficher le menu »
+  [62] bouton « Fils et projets »
+  [63] bouton « Outils »
+  [64] bouton « Qu'est-ce que mon carnet de jardin dit de mes erreurs au jardin cette année ? »
+  [65] bouton « Je suis prête. Colle le carnet dans la conversation — toutes les pages, ou seul… »
+  [66] bouton « Peux-tu résumer en 3 points les erreurs principales et la leçon de chacune ? »
+  [67] bouton « J'ai fait une recherche dans ton brain et je n'y ai trouvé aucun carnet de jard… » (ouvert)

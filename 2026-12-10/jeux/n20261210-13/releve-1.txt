@@ -1,0 +1,71 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta réponse est prête /rapport, dans les outils, en fait un document »
+ERREUR : aucune
+FICHE « Précisions »
+  question « C'est un plan. On va le voir dans l'atelier de Plan ? »
+  [1] choix « Go (recommandé) » (choisi)
+  [2] choix « On continue à discuter »
+  [3] bouton « Envoyer » (recommandé)
+SAISIE
+  [4] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [5] bouton « Plus d'actions »
+  [6] bouton « Écouter »
+  [7] bouton « Dicter »
+PAGE
+  [8] bouton « semaine · objets · carton »
+  [9] bouton « Garder la Une »
+  [10] bouton « Écouter »
+  [11] bouton « Voix »
+  [12] bouton « Mots » (ouvert)
+  [13] bouton « semaine »
+  [14] bouton « objets »
+  [15] bouton « carton »
+  [16] bouton « liste »
+  [17] bouton « pièce »
+  [18] bouton « adresses »
+  [19] bouton « transporteurs »
+  [20] bouton « jour »
+  [21] bouton « fragile »
+  [22] bouton « boîte »
+  [23] bouton « papiers »
+  [24] bouton « vaisselle »
+  [25] bouton « état des lieux »
+  [26] bouton « chargeur »
+FIL (fin) : « sions C'est un plan. On va le voir dans l'atelier de Plan ? C'est un plan. On va le voir dans l'atelier de Plan ? Go (recommandé) On continue à discuter Envoyer »
+  [27] bouton « Lire la réponse »
+  [28] bouton « Éditer »
+  [29] bouton « Annoter »
+  [30] bouton « Faire de cette réponse un plan »
+  [31] bouton « Copier la réponse (Markdown) »
+  [32] bouton « Écouter »
+ONGLETS
+  [33] onglet « Paramètres »
+  [34] onglet « Ma bibliothèque »
+  [35] onglet « La Une » (ouvert)
+  [36] onglet « Contexte projet »
+  [37] onglet « Notes »
+  [38] onglet « Plan »
+  [39] onglet « Carte »
+  [40] onglet « Documenter »
+  [41] onglet « Sommaire »
+  [42] onglet « Produire »
+  [43] onglet « Illustrer »
+BANDEAU
+  [44] bouton « Crédits : 2 274 / 5 500 »
+  [45] bouton « Fais-moi une note : ma liste de ce que j… »
+  [46] case « Mode clair ou sombre »
+  [47] bouton « Menu utilisateur — compte connecté »
+  [48] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 18 043 jetons Jetons de cette conversation : entrée, sortie —  »
+  [49] bouton « Azoth · MAESTRO_A »
+  [50] bouton « Inconnu »
+  [51] bouton « Web » (ouvert)
+  [52] bouton « 18 043 jetons »
+  [53] case « Modèle local ou API » (ouvert)
+  [54] case « Pseudonymisation »
+AUTRE
+  [55] bouton « Afficher le menu »
+  [56] bouton « Fils et projets »
+  [57] bouton « Outils »

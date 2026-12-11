@@ -1,0 +1,67 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta réponse est prête Continue, ou édite la réponse »
+ERREUR : aucune
+FICHE « Précisions »
+  question « J'ai un texte. Je le mets dans tes Notes ? »
+  [1] choix « Go (recommandé) » (choisi)
+  [2] choix « On continue à discuter »
+  [3] bouton « Envoyer » (recommandé)
+SAISIE
+  [4] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [5] bouton « Plus d'actions »
+  [6] bouton « Écouter »
+  [7] bouton « Dicter »
+PAGE
+  [8] bouton « moulins · villages · histoire »
+  [9] bouton « Garder la Une »
+  [10] bouton « Écouter »
+  [11] bouton « Voix »
+  [12] bouton « Mots » (ouvert)
+  [13] bouton « moulins »
+  [14] bouton « villages »
+  [15] bouton « histoire »
+  [16] bouton « général »
+  [17] bouton « bois »
+  [18] bouton « droits »
+  [19] bouton « habitations »
+  [20] bouton « meunier »
+  [21] bouton « roue »
+  [22] bouton « XIXe siècle »
+  [23] bouton « locale »
+FIL (fin) : «  Lire la réponse Précisions J'ai un texte. Je le mets dans tes Notes ? J'ai un texte. Je le mets dans tes Notes ? Go (recommandé) On continue à discuter Envoyer »
+  [24] bouton « Lire la réponse »
+  [25] bouton « Éditer »
+  [26] bouton « Annoter »
+  [27] bouton « Copier la réponse (Markdown) »
+  [28] bouton « Écouter »
+ONGLETS
+  [29] onglet « Paramètres »
+  [30] onglet « Ma bibliothèque »
+  [31] onglet « La Une » (ouvert)
+  [32] onglet « Contexte projet »
+  [33] onglet « Notes »
+  [34] onglet « Plan »
+  [35] onglet « Carte »
+  [36] onglet « Documenter »
+  [37] onglet « Sommaire »
+  [38] onglet « Produire »
+  [39] onglet « Illustrer »
+BANDEAU
+  [40] bouton « Crédits : 2 274 / 5 500 »
+  [41] bouton « Qu'est-ce que l'on sait en général de l'… »
+  [42] case « Mode clair ou sombre »
+  [43] bouton « Menu utilisateur — compte connecté »
+  [44] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 17 279 jetons Jetons de cette conversation : entrée, sortie —  »
+  [45] bouton « Azoth · MAESTRO_A »
+  [46] bouton « Inconnu »
+  [47] bouton « Web » (ouvert)
+  [48] bouton « 17 279 jetons »
+  [49] case « Modèle local ou API » (ouvert)
+  [50] case « Pseudonymisation »
+AUTRE
+  [51] bouton « Afficher le menu »
+  [52] bouton « Fils et projets »
+  [53] bouton « Outils »

@@ -1,0 +1,87 @@
+ONGLET : Illustrer
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Dis ce qu'il faut changer : je l'ajoute à la consigne Dis ce qu'il faut changer : je l'ajoute à la consigne »
+ERREUR : Dictée impossible : micro indisponible : The requested audio device is not available. It may have been disconnected.
+SAISIE
+  [1] bouton « Dictée impossible : micro indisponible : The requested audio device is not avail »
+  [2] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Image seule » (plus haut, faire défiler)
+  [6] bouton « Images du document » (ouvert) (plus haut, faire défiler)
+  [7] bouton « Figure 1 · Bébé doux » (plus haut, faire défiler)
+  [8] bouton « Aa à empattements » (ouvert) (plus haut, faire défiler)
+  [9] bouton « Aa sans empattements » (plus haut, faire défiler)
+  [10] bouton « Variante » (désactivé)
+  [11] bouton « Annuler la frappe » (désactivé)
+  [12] bouton « Rétablir la frappe » (désactivé)
+  [13] bouton « Agrandir ×4 » (désactivé)
+  [14] bouton « Vectoriser en SVG » (désactivé)
+  [15] champ « Consigne » (« Illustration de « Bébé doux » : Léa est … »)
+  [16] bouton « Générer » (désactivé)
+  [17] bouton « Enregistré » (ouvert)
+FIL (fin) : « êt. Lance l'export en PDF maintenant, en une seule page, pour l'impression. Export PDF du fait-part — une seule page, prêt à imprimer — est prêt à s'exécuter. 1 »
+  [18] bouton « Éditer » (plus haut, faire défiler)
+  [19] bouton « Annoter » (plus haut, faire défiler)
+  [20] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [21] bouton « Écouter » (plus haut, faire défiler)
+  [22] bouton « Éditer » (plus haut, faire défiler)
+  [23] bouton « Annoter » (plus haut, faire défiler)
+  [24] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [25] bouton « Écouter » (plus haut, faire défiler)
+  [26] bouton « Éditer »
+  [27] bouton « Annoter »
+  [28] bouton « Copier la réponse (Markdown) »
+  [29] bouton « Écouter »
+  [30] bouton « 1 source »
+  [31] bouton « Éditer » (plus bas, faire défiler)
+  [32] bouton « Annoter » (plus bas, faire défiler)
+  [33] bouton « Copier la réponse (Markdown) » (plus bas, faire défiler)
+  [34] bouton « Écouter » (plus bas, faire défiler)
+  [35] bouton « 1 source » (plus bas, faire défiler)
+  [36] bouton « Éditer » (plus bas, faire défiler)
+  [37] bouton « Annoter » (plus bas, faire défiler)
+  [38] bouton « Copier la réponse (Markdown) » (plus bas, faire défiler)
+  [39] bouton « Écouter » (plus bas, faire défiler)
+  [40] bouton « 1 source » (plus bas, faire défiler)
+ONGLETS
+  [41] onglet « Paramètres »
+  [42] onglet « Ma bibliothèque »
+  [43] onglet « La Une »
+  [44] onglet « Contexte projet »
+  [45] onglet « Notes »
+  [46] onglet « Plan »
+  [47] onglet « Carte »
+  [48] onglet « Documenter »
+  [49] onglet « Style d'image »
+  [50] onglet « Produire »
+  [51] onglet « Illustrer » (ouvert)
+BANDEAU
+  [52] bouton « Crédits : 2 274 / 5 500 »
+  [53] bouton « PROJET SANS TITRE »
+  [54] case « Mode clair ou sombre » (ouvert)
+  [55] bouton « Menu utilisateur — compte connecté »
+  [56] bouton « Aide du mode Illustrer »
+  [57] bouton « Faire-part de naissance de Léa »
+PIED : « Azoth · image/flux2-klein-4b Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 168 695 jetons Jetons de cette conversation : entrée, sor »
+  [58] bouton « Azoth · image/flux2-klein-4b »
+  [59] bouton « Inconnu »
+  [60] bouton « 168 695 jetons »
+  [61] case « Modèle local ou API » (ouvert)
+  [62] case « Pseudonymisation »
+AUTRE
+  [63] bouton « Afficher le menu »
+  [64] bouton « Fils et projets »
+  [65] bouton « Outils »
+  [66] bouton « Fais-moi une page de faire-part de naissance de Léa, née le 3 mai, avec une ill… »
+  [67] bouton « Pour la mise en page et l'export, je propose d'aller dans l'onglet Produire pou… »
+  [68] bouton « Produire · Faire-part — Faire-part de naissance de Léa — Description : Léa, née… »
+  [69] bouton « # Faire-part de naissance de Léa ## Cadre Rôle : rédiger le texte d'un faire-pa… »
+  [70] bouton « Créer une illustration douFais une illustration douce aquarelle de Léa, un bébé… »
+  [71] bouton « Je t'ai proposé le passage dans l'onglet Illustrer pour créer cette illustratio… » (ouvert)
+  [72] bouton « Dis-moi comment ajouter l'illustration de Léa dans le fait-part et l'exporter e… »
+  [73] bouton « Voici les étapes dans SCRIBB, dans l'onglet **Produire** : 1. **Ajouter l'image… »
+  [74] bouton « Le fait-part est prêt. Lance l'export en PDF maintenant, en une seule page, pou… »
+  [75] bouton « Export PDF du fait-part — une seule page, prêt à imprimer — est prêt à s'exécut… »

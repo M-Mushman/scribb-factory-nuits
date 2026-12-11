@@ -1,0 +1,78 @@
+ONGLET : Notes
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Écris ici, puis Entrée pour envoyer Attends la fin, ou ARRÊTER pour couper »
+ERREUR : aucune
+FICHE « Précisions »
+  [1] bouton « Réduire »
+  question « Pour lire ce que tu as écrit sur le verger, j'ai besoin du texte. Peux-tu le me coller ici, ou me co »
+  [2] choix « Je colle le texte du carnet (recommandé) Tu copies le passage (ou l'extrait) de  » (choisi)
+  [3] choix « Chercher dans la bibliothèque Tu me dis le nom exact du document importé ; je vé »
+  [4] choix « Autre »
+  [5] bouton « Annuler »
+  [6] bouton « Passer »
+  [7] bouton « Envoyer » (recommandé)
+SAISIE
+  [8] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (désactivé)
+  [9] bouton « Plus d'actions » (désactivé)
+  [10] bouton « Arrêter »
+PAGE
+  [11] bouton « Maximiser : mode concentration »
+  [12] bouton « Titre 2 »
+  [13] bouton « Gras »
+  [14] bouton « Italique »
+  [15] bouton « Souligné »
+  [16] bouton « Aligner à gauche » (ouvert)
+  [17] bouton « Centrer »
+  [18] bouton « Aligner à droite »
+  [19] bouton « Justifier »
+  [20] bouton « Citation »
+  [21] bouton « Lien » (désactivé)
+  [22] bouton « Annuler la frappe » (désactivé)
+  [23] bouton « Rétablir la frappe » (désactivé)
+  [24] bouton « Ajouter une photo »
+  [25] bouton « Source Markdown »
+  [26] bouton « Aa à empattements » (ouvert)
+  [27] bouton « Aa sans empattements »
+  [28] champ « Titre de la note » (« Résumé des notes verger »)
+  [29] bouton « Écouter »
+  [30] bouton « Voix »
+  [31] champ « Texte de la note » (vide)
+FIL (fin) : « 60 mots dans cette note. Chercher dans la bibliothèque Tu me dis le nom exact du document importé ; je vérifie s'il est accessible. Autre Annuler Passer Envoyer »
+  [32] bouton « Éditer » (désactivé) (plus haut, faire défiler)
+  [33] bouton « Annoter » (désactivé) (plus haut, faire défiler)
+  [34] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [35] bouton « Écouter » (désactivé) (plus haut, faire défiler)
+  [36] bouton « Précisions · en attente »
+ONGLETS
+  [37] onglet « Paramètres » (désactivé)
+  [38] onglet « Ma bibliothèque »
+  [39] onglet « La Une » (désactivé)
+  [40] onglet « Contexte projet »
+  [41] onglet « Notes » (désactivé)
+  [42] onglet « Plan » (désactivé)
+  [43] onglet « Carte »
+  [44] onglet « Documenter » (désactivé)
+  [45] onglet « Produire » (désactivé)
+  [46] onglet « Illustrer » (désactivé)
+BANDEAU
+  [47] bouton « Crédits : 2 274 / 5 500 »
+  [48] bouton « Résumé des notes verger »
+  [49] case « Mode clair ou sombre » (ouvert)
+  [50] bouton « Menu utilisateur — compte connecté »
+  [51] bouton « Aide du mode Notes »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 0 mot | 57 919 jetons Jetons de cette conversation : entrée, sortie  »
+  [52] bouton « Azoth · MAESTRO_A »
+  [53] bouton « Inconnu »
+  [54] bouton « 0 mot »
+  [55] bouton « 57 919 jetons »
+  [56] case « Modèle local ou API » (désactivé)
+  [57] case « Pseudonymisation »
+AUTRE
+  [58] bouton « Afficher le menu »
+  [59] bouton « Fils et projets »
+  [60] bouton « Outils » (désactivé)
+  [61] bouton « Que sais-tu faire avec : nTu as importé « Carnet de jardin » dans la bibliothèq… »
+  [62] bouton « Je cherche dans la bibliothèque et le fichier « Carnet de jardin » n'y est pas … »
+  [63] bouton « J'ai importé mon carnet de jardin. Cherche ce que j'y ai écrit sur le verger, p… »
+  [64] bouton « sans nom » (ouvert)

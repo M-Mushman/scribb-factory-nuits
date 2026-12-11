@@ -1,0 +1,135 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta réponse est prête /rapport, dans les outils, en fait un document »
+ERREUR : aucune
+FICHE « Précisions »
+  question « On approfondit dans Documenter ? »
+  [1] choix « Go (recommandé) » (choisi)
+  [2] choix « On continue à discuter »
+  [3] bouton « Envoyer » (recommandé)
+SAISIE
+  [4] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [5] bouton « Plus d'actions »
+  [6] bouton « Écouter »
+  [7] bouton « Dicter »
+PAGE
+  [8] bouton « Guide randonnée débutants montagne »
+  [9] bouton « Guide randonnée débutants montagne »
+  [10] bouton « Garder la Une »
+  [11] bouton « Écouter »
+  [12] bouton « Voix »
+  [13] bouton « Référence »
+  [14] bouton « Questions ouvertes » (ouvert)
+  [15] bouton « Où en est-on ? »
+  [16] bouton « Citations »
+  [17] bouton « 5 sources »
+  [18] bouton « Mots »
+  [19] bouton « Positions »
+  [20] bouton « Liens »
+  [21] bouton « Sources du fil · 5 »
+  [22] bouton « Questions ouvertes » (ouvert)
+  [23] bouton « Référence » (ouvert)
+  [24] bouton « Quelles difficultés physiques prévoir ? »
+  [25] bouton « W fr.wikipedia.org Randonnée pédestre La randonnée pédestre est une activité phy »
+  [26] bouton « Comment expliquer la lecture de la carte ? »
+  [27] bouton « Quel budget prévoir pour l'équipement ? »
+  [28] bouton « Citations » (ouvert)
+  [29] bouton « « Dis-moi ce qu'il faut mettre dans un bon guide de randonnée en montagne pour d »
+  [30] bouton « Au contexte »
+  [31] bouton « Approfondir en Documenter »
+  [32] bouton « Où en est-on ? » (ouvert)
+  [33] bouton « Complétude »
+  [34] bouton « Prochaine étape »
+  [35] bouton « Plan · 1/7 parties »
+  [36] bouton « Rédiger 6 parties → Plan »
+  [37] bouton « La Une »
+  [38] bouton « Documenter »
+  [39] bouton « Notes »
+  [40] bouton « Plan »
+  [41] bouton « Illustrer »
+  [42] bouton « Format · Rapport A4 »
+  [43] bouton « Produire » (plus bas, faire défiler)
+  [44] bouton « Positions » (ouvert) (plus bas, faire défiler)
+  [45] bouton « Mots » (ouvert) (plus bas, faire défiler)
+  [46] bouton « Guide papier » (plus bas, faire défiler)
+  [47] bouton « randonnée » (plus bas, faire défiler)
+  [48] bouton « montagne » (plus bas, faire défiler)
+  [49] bouton « Guide en ligne » (plus bas, faire défiler)
+  [50] bouton « orage » (plus bas, faire défiler)
+  [51] bouton « conseils » (plus bas, faire défiler)
+  [52] bouton « sécurité » (plus bas, faire défiler)
+  [53] bouton « Version imprimable et digitale » (plus bas, faire défiler)
+  [54] bouton « trousse de secours » (plus bas, faire défiler)
+  [55] bouton « équipement » (plus bas, faire défiler)
+  [56] bouton « Alpin Suisse » (plus bas, faire défiler)
+  [57] bouton « Club Alpin » (plus bas, faire défiler)
+  [58] bouton « Wilsa Outdoor » (plus bas, faire défiler)
+  [59] bouton « météo » (plus bas, faire défiler)
+  [60] bouton « randonneur » (plus bas, faire défiler)
+  [61] bouton « trekking » (plus bas, faire défiler)
+  [62] bouton « itinéraire » (plus bas, faire défiler)
+  [63] bouton « Liens » (ouvert) (plus bas, faire défiler)
+  [64] bouton « Conseils débutant rando : bien débuter la randonnée - Wilsa Outdoor [1] · wilsa- » (plus bas, faire défiler)
+  [65] bouton « Garder la page au contexte du fil » (plus bas, faire défiler)
+  [66] bouton « 5 conseils pour débuter le trekking en montagne [2] · espritmontagne.com » (plus bas, faire défiler)
+  [67] bouton « Garder la page au contexte du fil » (plus bas, faire défiler)
+  [68] bouton « Bien préparer sa randonnée [3] · ffrandonnee.fr » (plus bas, faire défiler)
+  [69] bouton « Garder la page au contexte du fil » (plus bas, faire défiler)
+  [70] bouton « Comment bien débuter la randonnée en montagne - Avoriaz [4] · avoriaz.com » (plus bas, faire défiler)
+  [71] bouton « Garder la page au contexte du fil » (plus bas, faire défiler)
+  [72] bouton « Randonnée en montagne : trucs et astuces pour bien débuter - C&A [5] · c-and-a.c » (plus bas, faire défiler)
+  [73] bouton « Garder la page au contexte du fil » (plus bas, faire défiler)
+  [74] bouton « Document du fil · 1 » (plus bas, faire défiler)
+  [75] bouton « Sources du fil · 5 » (ouvert) (plus bas, faire défiler)
+  [76] bouton « W wilsa-outdoor.com [1] Conseils débutant rando : bien débuter la randonnée - Wi » (plus bas, faire défiler)
+  [77] bouton « Garder la page au contexte du fil » (plus bas, faire défiler)
+  [78] bouton « E espritmontagne.com [2] 5 conseils pour débuter le trekking en montagne Les bât » (plus bas, faire défiler)
+  [79] bouton « Garder la page au contexte du fil » (plus bas, faire défiler)
+  [80] bouton « F ffrandonnee.fr [3] Bien préparer sa randonnée 23 juin 2022 ... La randonnée en » (plus bas, faire défiler)
+  … (5 autres éléments dans la page)
+FIL (fin) : « rdive ou précoce. Lire la réponse 23 Précisions On approfondit dans Documenter ? On approfondit dans Documenter ? Go (recommandé) On continue à discuter Envoyer »
+  [81] bouton « Lire la réponse » (plus haut, faire défiler)
+  [82] bouton « Éditer » (plus haut, faire défiler)
+  [83] bouton « Annoter » (plus haut, faire défiler)
+  [84] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [85] bouton « Écouter » (plus haut, faire défiler)
+  [86] bouton « Lire la réponse »
+  [87] bouton « Éditer »
+  [88] bouton « Annoter »
+  [89] bouton « Copier la réponse (Markdown) »
+  [90] bouton « Écouter »
+  [91] bouton « 23 sources »
+ONGLETS
+  [92] onglet « Paramètres »
+  [93] onglet « Ma bibliothèque »
+  [94] onglet « La Une » (ouvert)
+  [95] onglet « Contexte projet »
+  [96] onglet « Notes »
+  [97] onglet « Plan »
+  [98] onglet « Carte »
+  [99] onglet « Documenter »
+  [100] onglet « Sommaire »
+  [101] onglet « Produire »
+  [102] onglet « Illustrer »
+BANDEAU
+  [103] bouton « Crédits : 2 274 / 5 500 »
+  [104] bouton « Guide randonnée débutants montagne »
+  [105] case « Mode clair ou sombre » (ouvert)
+  [106] bouton « Menu utilisateur — compte connecté »
+  [107] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 129 240 jetons Jetons de cette conversation : entrée, sortie — »
+  [108] bouton « Azoth · MAESTRO_A »
+  [109] bouton « Inconnu »
+  [110] bouton « Web » (ouvert)
+  [111] bouton « 129 240 jetons »
+  [112] case « Modèle local ou API » (ouvert)
+  [113] case « Pseudonymisation »
+AUTRE
+  [114] bouton « Afficher le menu »
+  [115] bouton « Fils et projets »
+  [116] bouton « Outils »
+  [117] bouton « Dis-moi ce qu'il faut mettre dans un bon guide de randonnée en montagne pour de… »
+  [118] bouton « # Ce qu'il faut mettre dans un bon guide de randonnée en montagne pour débutant… »
+  [119] bouton « Donne-moi des conseils de sécurité en montagne pour des débutants, avec des sou… »
+  [120] bouton « Voici les conseils de sécurité essentiels pour un débutant, regroupés par thème… » (ouvert)

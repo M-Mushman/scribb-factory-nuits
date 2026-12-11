@@ -1,0 +1,93 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Continue, ou édite la réponse Continue, ou édite la réponse »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Histoire des moulins à eau villageois »
+  [6] bouton « Histoire des moulins à eau villageois »
+  [7] bouton « Garder la Une »
+  [8] bouton « Écouter »
+  [9] bouton « Voix »
+  [10] bouton « Référence »
+  [11] bouton « Questions ouvertes » (ouvert)
+  [12] bouton « Mots »
+  [13] bouton « Images du sujet »
+  [14] bouton « Positions »
+  [15] bouton « Sujets annexes »
+  [16] bouton « Citations »
+  [17] bouton « Questions ouvertes » (ouvert)
+  [18] bouton « Référence » (ouvert)
+  [19] bouton « Comment fonctionnait un moulin à eau traditionnel ? »
+  [20] bouton « W fr.wikipedia.org Moulins (Allier) Moulins, parfois dénommée Moulins-sur-Allier »
+  [21] bouton « Quelles étaient les obligations juridiques du bannage ? »
+  [22] bouton « Quels moulins sont encore en activité en France ? »
+  [23] bouton « Comment les moulins ont-ils influencé les toponymes villageois ? »
+  [24] bouton « Mots » (ouvert)
+  [25] bouton « moulins »
+  [26] bouton « villages »
+  [27] bouton « histoire »
+  [28] bouton « général »
+  [29] bouton « bois »
+  [30] bouton « droits »
+  [31] bouton « habitations »
+  [32] bouton « meunier »
+  [33] bouton « roue »
+  [34] bouton « XIXe siècle »
+  [35] bouton « Au contexte »
+  [36] bouton « Approfondir en Documenter »
+  [37] bouton « locale »
+  [38] bouton « Images du sujet » (ouvert)
+  [39] bouton « Positions » (ouvert)
+  [40] bouton « moulin unique villageois » (plus bas, faire défiler)
+  [41] bouton « plusieurs moulins par vallée » (plus bas, faire défiler)
+  [42] bouton « moulin féodal seigneurial » (plus bas, faire défiler)
+  [43] bouton « moulin communal libre » (plus bas, faire défiler)
+  [44] bouton « Sujets annexes » (ouvert) (plus bas, faire défiler)
+  [45] bouton « bannage et justice seigneuriale » (plus bas, faire défiler)
+  [46] bouton « toponymie des moulins en France » (plus bas, faire défiler)
+  [47] bouton « patrimoine industriel moulinier » (plus bas, faire défiler)
+  [48] bouton « meunier et vie sociale » (plus bas, faire défiler)
+  [49] bouton « hydroélectricité rurale » (plus bas, faire défiler)
+  [50] bouton « Citations » (ouvert) (plus bas, faire défiler)
+  [51] bouton « « il ne moulait plus seulement le blé, mais servait aussi à fuller la laine, à s » (plus bas, faire défiler)
+FIL (fin) : «  de l'histoire des moulins à eau dans les villages ? Un texte : Le moulin à eau a structuré la vie des villages durant des siècles, de l'Antiqu… Lire la réponse »
+  [52] bouton « Lire la réponse »
+  [53] bouton « Éditer »
+  [54] bouton « Annoter »
+  [55] bouton « Copier la réponse (Markdown) »
+  [56] bouton « Écouter »
+ONGLETS
+  [57] onglet « Paramètres »
+  [58] onglet « Ma bibliothèque »
+  [59] onglet « La Une » (ouvert)
+  [60] onglet « Contexte projet »
+  [61] onglet « Notes »
+  [62] onglet « Plan »
+  [63] onglet « Carte »
+  [64] onglet « Documenter »
+  [65] onglet « Sommaire »
+  [66] onglet « Produire »
+  [67] onglet « Illustrer »
+BANDEAU
+  [68] bouton « Crédits : 2 274 / 5 500 »
+  [69] bouton « Histoire des moulins à eau villageois »
+  [70] case « Mode clair ou sombre »
+  [71] bouton « Menu utilisateur — compte connecté »
+  [72] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 17 279 jetons Jetons de cette conversation : entrée, sortie —  »
+  [73] bouton « Azoth · MAESTRO_A »
+  [74] bouton « Inconnu »
+  [75] bouton « Web » (ouvert)
+  [76] bouton « 17 279 jetons »
+  [77] case « Modèle local ou API » (ouvert)
+  [78] case « Pseudonymisation »
+AUTRE
+  [79] bouton « Afficher le menu »
+  [80] bouton « Fils et projets »
+  [81] bouton « Outils »

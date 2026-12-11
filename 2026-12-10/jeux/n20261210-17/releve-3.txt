@@ -1,0 +1,50 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Attends, attends, je ne suis pas sûre... Attends la fin, ou ARRÊTER pour couper »
+ERREUR : aucune
+FICHE « Précisions »
+  [1] bouton « Réduire »
+  question « Pouvez-vous coller ici le texte intégral du compte rendu du conseil (compte-rendu-du-conseil.docx) p »
+  [2] choix « Je les colle en réponse (recommandé) » (choisi)
+  [3] choix « Travailler sans eux »
+  [4] choix « Autre »
+  [5] bouton « Annuler »
+  [6] bouton « Passer »
+  [7] bouton « Envoyer » (recommandé)
+SAISIE
+  [8] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (désactivé)
+  [9] bouton « Plus d'actions » (désactivé)
+  [10] bouton « Arrêter »
+PAGE
+  [11] bouton « Maximiser : mode concentration »
+  [12] bouton « Aa à empattements » (ouvert)
+  [13] bouton « Aa sans empattements »
+FIL (fin) : « r que je puisse en faire le plan de commentaire et le commentaire rédigé ? Je les colle en réponse (recommandé) Travailler sans eux Autre Annuler Passer Envoyer »
+  [14] bouton « Précisions · en attente »
+ONGLETS
+  [15] onglet « Paramètres » (désactivé)
+  [16] onglet « Ma bibliothèque »
+  [17] onglet « La Une » (désactivé)
+  [18] onglet « Contexte projet »
+  [19] onglet « Notes » (désactivé)
+  [20] onglet « Plan » (désactivé)
+  [21] onglet « Carte »
+  [22] onglet « Documenter » (désactivé)
+  [23] onglet « Produire » (désactivé)
+  [24] onglet « Illustrer » (désactivé)
+BANDEAU
+  [25] bouton « Crédits : 2 274 / 5 500 »
+  [26] bouton « Voici un texte à commenter, je vais le f… »
+  [27] case « Mode clair ou sombre »
+  [28] bouton « Menu utilisateur — compte connecté »
+  [29] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu Local API Privé Public »
+  [30] bouton « Azoth · MAESTRO_A »
+  [31] bouton « Inconnu »
+  [32] case « Modèle local ou API » (désactivé)
+  [33] case « Pseudonymisation »
+AUTRE
+  [34] bouton « Afficher le menu »
+  [35] bouton « Fils et projets »
+  [36] bouton « Outils » (désactivé)

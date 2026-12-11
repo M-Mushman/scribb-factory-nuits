@@ -1,0 +1,70 @@
+ONGLET : Produire
+FENÊTRE : Contexte projet
+OCCUPÉ : non
+BULLE DE SAFO : « Illustre une figure, ou exporte depuis Outils Illustre une figure, ou exporte depuis Outils »
+ERREUR : aucune
+FENÊTRE
+  [1] bouton « Épingler »
+  [2] bouton « Fermer »
+  [3] bouton « FICHE DE RÉVISION RÉVOLUTION FRANÇAISE »
+  [4] bouton « Description »
+  [5] bouton « Joindre un document »
+  [6] bouton « Depuis ma bibliothèque »
+  [7] bouton « Contexte du fil · 1 » (ouvert)
+  [8] bouton « Documents · 1 »
+  [9] bouton « Reprendre la main »
+  [10] bouton « Rendre la main »
+SAISIE
+  [11] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [12] bouton « Plus d'actions »
+  [13] bouton « Écouter »
+  [14] bouton « Dicter »
+PAGE
+  [15] bouton « Maximiser : mode concentration »
+  [16] bouton « Texte »
+  [17] bouton « Image »
+  [18] bouton « Monter le bloc »
+  [19] bouton « Descendre le bloc »
+  [20] bouton « Monter le paragraphe »
+  [21] bouton « Descendre le paragraphe »
+  [22] bouton « Dates clés »
+  [23] bouton « Trois notions à retenir »
+FIL (fin) : « sera la fiche exactement sur une page. Précisions · répondues 1 Produire · Fiche — Fiche de révision Révolution française — Description : L'utilisateur demande… »
+  [24] bouton « Éditer »
+  [25] bouton « Annoter »
+  [26] bouton « Copier la réponse (Markdown) »
+  [27] bouton « Écouter »
+  [28] bouton « 1 source »
+ONGLETS
+  [29] onglet « Paramètres »
+  [30] onglet « Ma bibliothèque »
+  [31] onglet « La Une »
+  [32] onglet « Contexte projet » (ouvert)
+  [33] onglet « Notes »
+  [34] onglet « Plan »
+  [35] onglet « Carte »
+  [36] onglet « Documenter »
+  [37] onglet « Sommaire »
+  [38] onglet « Produire » (ouvert)
+  [39] onglet « Format »
+  [40] onglet « Illustrer »
+BANDEAU
+  [41] bouton « Crédits : 2 274 / 5 500 »
+  [42] bouton « FICHE DE RÉVISION RÉVOLUTION FRANÇAISE »
+  [43] case « Mode clair ou sombre »
+  [44] bouton « Menu utilisateur — compte connecté »
+  [45] bouton « Aide du mode Produire »
+  [46] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 130 697 jetons Jetons de cette conversation : entrée, sortie — Conve »
+  [47] bouton « Azoth · MAESTRO_A »
+  [48] bouton « Inconnu »
+  [49] bouton « 130 697 jetons »
+  [50] case « Modèle local ou API » (ouvert)
+  [51] case « Pseudonymisation »
+AUTRE
+  [52] bouton « Afficher le menu »
+  [53] bouton « Fils et projets »
+  [54] bouton « Outils »
+  [55] bouton « Pour finir, exporte cette fiche en PDF, une seule page, je dois pouvoir y lire … »
+  [56] bouton « C'est noté : A4 portrait, une seule page, 1789 bien lisible. Je t'envoie vers l… »
+  [57] bouton « Produire · Fiche — Fiche de révision Révolution française — Description : L'uti… » (ouvert)

@@ -1,0 +1,84 @@
+ONGLET : La Une
+FENÊTRE : Contexte projet
+OCCUPÉ : non
+BULLE DE SAFO : « Clique un mot du nuage : ses cartes s'allument Continue, ou édite la réponse »
+ERREUR : aucune
+FENÊTRE
+  [1] bouton « Épingler »
+  [2] bouton « Fermer »
+  [3] bouton « But : Qu'est-ce que mon carnet de jardin dit de mes erreurs au jardin cette anné »
+SAISIE
+  [4] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [5] bouton « Plus d'actions »
+  [6] bouton « Écouter »
+  [7] bouton « Dicter »
+PAGE
+  [8] bouton « Erreurs au jardin selon le carnet » (plus haut, faire défiler)
+  [9] bouton « Garder la Une » (plus haut, faire défiler)
+  [10] bouton « Écouter » (plus haut, faire défiler)
+  [11] bouton « Voix » (plus haut, faire défiler)
+  [12] bouton « Questions ouvertes » (ouvert) (plus haut, faire défiler)
+  [13] bouton « Référence » (ouvert) (plus haut, faire défiler)
+  [14] bouton « Quelles erreurs le carnet mentionne-t-il ? » (plus haut, faire défiler)
+  [15] bouton « W fr.wikipedia.org Les Carnets de l'Apothicaire Les Carnets de l'Apothicaire (薬屋 »
+  [16] bouton « Quelle leçon tirer de chaque raté ? » (plus haut, faire défiler)
+  [17] bouton « Quels passages concernent les omissions ? »
+  [18] bouton « Erreurs au jardin selon le carnet »
+  [19] bouton « Référence »
+  [20] bouton « Questions ouvertes »
+  [21] bouton « Comment résumer le bilan de l'année ? »
+  [22] bouton « Mots » (ouvert)
+  [23] bouton « Images du sujet »
+  [24] bouton « Positions »
+  [25] bouton « Sujets annexes »
+  [26] bouton « Mots » (ouvert)
+  [27] bouton « jardin »
+  [28] bouton « année »
+  [29] bouton « carnet »
+  [30] bouton « erreurs »
+  [31] bouton « Au contexte »
+  [32] bouton « Approfondir en Documenter »
+  [33] bouton « Images du sujet » (ouvert)
+  [34] bouton « Positions » (ouvert)
+  [35] bouton « Lire les ratés »
+  [36] bouton « Lire les omissions »
+  [37] bouton « Lire la leçon »
+  [38] bouton « Sujets annexes » (ouvert)
+  [39] bouton « bilan jardiner annuel »
+  [40] bouton « ratés jardinier saisonnier »
+  [41] bouton « conseils jardinier amélioration »
+  [42] bouton « calendrier jardinier saisonnier »
+FIL (fin) : « r : ce qui a échoué, ce qui a été omis, et la leçon concrète à en tirer. Envoie-le moi quand c'est prêt. Précisions · répondues Carnet — Je les colle en réponse »
+  [43] bouton « Éditer »
+  [44] bouton « Annoter »
+  [45] bouton « Copier la réponse (Markdown) »
+  [46] bouton « Écouter »
+ONGLETS
+  [47] onglet « Paramètres »
+  [48] onglet « Ma bibliothèque »
+  [49] onglet « La Une » (ouvert)
+  [50] onglet « Contexte projet » (ouvert)
+  [51] onglet « Notes »
+  [52] onglet « Plan »
+  [53] onglet « Carte »
+  [54] onglet « Documenter »
+  [55] onglet « Sommaire »
+  [56] onglet « Produire »
+  [57] onglet « Illustrer »
+BANDEAU
+  [58] bouton « Crédits : 2 274 / 5 500 »
+  [59] bouton « Erreurs au jardin selon le carnet »
+  [60] case « Mode clair ou sombre » (ouvert)
+  [61] bouton « Menu utilisateur — compte connecté »
+  [62] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 32 936 jetons Jetons de cette conversation : entrée, sortie —  »
+  [63] bouton « Azoth · MAESTRO_A »
+  [64] bouton « Inconnu »
+  [65] bouton « Web » (ouvert)
+  [66] bouton « 32 936 jetons »
+  [67] case « Modèle local ou API » (ouvert)
+  [68] case « Pseudonymisation »
+AUTRE
+  [69] bouton « Afficher le menu »
+  [70] bouton « Fils et projets »
+  [71] bouton « Outils »

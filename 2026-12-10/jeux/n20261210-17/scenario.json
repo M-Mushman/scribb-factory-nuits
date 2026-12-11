@@ -1,0 +1,49 @@
+{
+ "id": "n20261210-17",
+ "graine": 344460385,
+ "intention": "etudes-commentaire-texte",
+ "texte": "J'ai un texte à commenter (je le fournis). Je veux un plan de commentaire en trois parties, puis le commentaire rédigé, en document Word.",
+ "persona": "presse",
+ "matiere": "input:docx",
+ "profil": "neuf",
+ "reglages": [
+  "setting:theme=light",
+  "setting:pseudo=on",
+  "setting:web=on"
+ ],
+ "detours": [
+  "revenir-onglet"
+ ],
+ "detour_pas": [
+  43
+ ],
+ "couverture": [
+  "tool:websearch",
+  "tool:rephrase"
+ ],
+ "jalons": [
+  {
+   "plan": {
+    "parties_min": 3
+   }
+  },
+  {
+   "redaction": {
+    "parties_min": 3
+   }
+  },
+  {
+   "export": {
+    "ext": "docx"
+   }
+  }
+ ],
+ "publics": [
+  "etudiant"
+ ],
+ "budgets": {
+  "gestes": 80,
+  "minutes": 15,
+  "credits": 40
+ }
+}

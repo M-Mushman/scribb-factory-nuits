@@ -1,0 +1,57 @@
+ONGLET : Produire
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Joins un fichier ou change de modèle Illustre une figure, ou exporte depuis Outils »
+ERREUR : aucune
+MENU
+  [1] menu « Modèle »
+  [2] menu « Ajouter des fichiers »
+  [3] menu « Ajouter au projet » (désactivé)
+  [4] menu « Connecteurs (MCP) »
+  [5] choix « Recherche standard (chat) » (ouvert)
+  [6] bouton « Réflexion »
+  [7] choix « Recherche Web »
+SAISIE
+  [8] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [9] bouton « Plus d'actions » (ouvert)
+  [10] bouton « Écouter »
+  [11] bouton « Dicter »
+PAGE
+  [12] bouton « Maximiser : mode concentration »
+  [13] bouton « Texte »
+  [14] bouton « Image »
+  [15] bouton « Monter le bloc »
+  [16] bouton « Descendre le bloc »
+  [17] bouton « Monter le paragraphe »
+  [18] bouton « Descendre le paragraphe »
+  [19] lien « Nouvelle face »
+FIL (fin) : « Aide-moi à rédiger une lettre à ma mairie pour demander un emplacement de compost collectif dans ma rue, prête à imprimer. »
+ONGLETS
+  [20] onglet « Paramètres »
+  [21] onglet « Ma bibliothèque »
+  [22] onglet « La Une »
+  [23] onglet « Contexte projet »
+  [24] onglet « Notes »
+  [25] onglet « Plan »
+  [26] onglet « Carte »
+  [27] onglet « Documenter »
+  [28] onglet « Sommaire »
+  [29] onglet « Produire » (ouvert)
+  [30] onglet « Format »
+  [31] onglet « Illustrer »
+BANDEAU
+  [32] bouton « Crédits : 2 274 / 5 500 »
+  [33] bouton « Lettre mairie compost collectif »
+  [34] case « Mode clair ou sombre »
+  [35] bouton « Menu utilisateur — compte connecté »
+  [36] bouton « Aide du mode Produire »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 25 691 jetons Jetons de cette conversation : entrée, sortie — Conver »
+  [37] bouton « Azoth · MAESTRO_A »
+  [38] bouton « Inconnu »
+  [39] bouton « 25 691 jetons »
+  [40] case « Modèle local ou API » (ouvert)
+  [41] case « Pseudonymisation »
+AUTRE
+  [42] bouton « Afficher le menu »
+  [43] bouton « Fils et projets »
+  [44] bouton « Outils »

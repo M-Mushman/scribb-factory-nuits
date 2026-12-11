@@ -1,0 +1,74 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Continue, ou édite la réponse Continue, ou édite la réponse »
+ERREUR : aucune
+FICHE « Précisions »
+  question « J'ai un texte. Je le mets dans tes Notes ? »
+  [1] choix « Go (recommandé) » (choisi)
+  [2] choix « On continue à discuter »
+  [3] bouton « Envoyer » (recommandé)
+SAISIE
+  [4] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [5] bouton « Plus d'actions »
+  [6] bouton « Montrer les documents joints (1) »
+  [7] bouton « Écouter »
+  [8] bouton « Dicter »
+PAGE
+  [9] bouton « bibliothèque · copier · réclamation »
+  [10] bouton « Garder la Une »
+  [11] bouton « Écouter »
+  [12] bouton « Voix »
+  [13] bouton « Mots » (ouvert)
+  [14] bouton « bibliothèque »
+  [15] bouton « copier »
+  [16] bouton « réclamation »
+  [17] bouton « solutions »
+  [18] bouton « réponse polie »
+  [19] bouton « client »
+  [20] bouton « environ »
+  [21] bouton « lignes »
+  [22] bouton « propose »
+  [23] bouton « reçu »
+  [24] bouton « simple »
+  [25] bouton « bâtiment »
+  [26] bouton « priorités »
+  [27] bouton « rénovation »
+FIL (fin) : « ire la réponse 1 Précisions J'ai un texte. Je le mets dans tes Notes ? J'ai un texte. Je le mets dans tes Notes ? Go (recommandé) On continue à discuter Envoyer »
+  [28] bouton « Lire la réponse »
+  [29] bouton « Éditer »
+  [30] bouton « Annoter »
+  [31] bouton « Copier la réponse (Markdown) »
+  [32] bouton « Écouter »
+  [33] bouton « 1 source »
+ONGLETS
+  [34] onglet « Paramètres »
+  [35] onglet « Ma bibliothèque »
+  [36] onglet « La Une » (ouvert)
+  [37] onglet « Contexte projet »
+  [38] onglet « Notes »
+  [39] onglet « Plan »
+  [40] onglet « Carte »
+  [41] onglet « Documenter »
+  [42] onglet « Sommaire »
+  [43] onglet « Produire »
+  [44] onglet « Illustrer »
+BANDEAU
+  [45] bouton « Crédits : 2 274 / 5 500 »
+  [46] bouton « J'ai reçu cette réclamation d'un client.… »
+  [47] case « Mode clair ou sombre » (ouvert)
+  [48] bouton « Menu utilisateur — compte connecté »
+  [49] bouton « Aide du mode La Une »
+PIED : « SAFO Choisir le modèle — Hébergé en Suisse | CH | Crédits 2 274 −1 Solde de crédits du compte, relu après chaque réponse Pack suisse : modèles hébergés en Suiss »
+  [50] bouton « SAFO »
+  [51] bouton « CH »
+  [52] bouton « Crédits 2 274 −1 »
+  [53] bouton « Web »
+  [54] bouton « 1 doc. · 907 / 200 000 car. »
+  [55] bouton « 15 160 jetons »
+  [56] case « Modèle local ou API » (ouvert)
+  [57] case « Pseudonymisation »
+AUTRE
+  [58] bouton « Afficher le menu »
+  [59] bouton « Fils et projets »
+  [60] bouton « Outils »

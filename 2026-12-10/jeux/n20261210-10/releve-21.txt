@@ -1,0 +1,64 @@
+ONGLET : Produire
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta réponse est prête Choisis un style à droite, puis exporte depuis Outils »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Texte »
+  [7] bouton « Image »
+  [8] bouton « Monter le bloc »
+  [9] bouton « Descendre le bloc »
+  [10] bouton « Monter le paragraphe »
+  [11] bouton « Descendre le paragraphe »
+  [12] lien « Nouvelle face »
+FIL (fin) : «  part, nous vous prions d'agréer, Madame la Maire, Monsieur le Maire, l'expression de nos salutations respectueuses. [Prénom NOM] 12 rue des Lilas 75003 Paris 1 »
+  [13] bouton « Éditer » (plus haut, faire défiler)
+  [14] bouton « Annoter » (plus haut, faire défiler)
+  [15] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [16] bouton « Écouter » (plus haut, faire défiler)
+  [17] bouton « 1 source » (plus haut, faire défiler)
+  [18] bouton « Éditer »
+  [19] bouton « Annoter »
+  [20] bouton « Copier la réponse (Markdown) »
+  [21] bouton « Écouter »
+  [22] bouton « 1 source »
+ONGLETS
+  [23] onglet « Paramètres »
+  [24] onglet « Ma bibliothèque »
+  [25] onglet « La Une »
+  [26] onglet « Contexte projet »
+  [27] onglet « Notes »
+  [28] onglet « Plan »
+  [29] onglet « Carte »
+  [30] onglet « Documenter »
+  [31] onglet « Sommaire »
+  [32] onglet « Produire » (ouvert)
+  [33] onglet « Format »
+  [34] onglet « Illustrer »
+BANDEAU
+  [35] bouton « Crédits : 2 274 / 5 500 »
+  [36] bouton « Lettre mairie compost collectif »
+  [37] case « Mode clair ou sombre »
+  [38] bouton « Menu utilisateur — compte connecté »
+  [39] bouton « Aide du mode Produire »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 41 235 jetons Jetons de cette conversation : entrée, sortie — Conver »
+  [40] bouton « Azoth · MAESTRO_A »
+  [41] bouton « Inconnu »
+  [42] bouton « 41 235 jetons »
+  [43] case « Modèle local ou API » (ouvert)
+  [44] case « Pseudonymisation »
+AUTRE
+  [45] bouton « Afficher le menu »
+  [46] bouton « Fils et projets »
+  [47] bouton « Outils »
+  [48] bouton « Aide-moi à rédiger une lettre à ma mairie pour demander un emplacement de compo… »
+  [49] bouton « Fais-moi une lettre formelle à ma mairie pour demander l'installation d'un empl… »
+  [50] bouton « Prénom NOM 12 rue des Lilas 75003 Paris Tél. : [numéro de téléphone] Mairie du … »
+  [51] bouton « Objet : Demande d'emplacement d'un compost collectif dans ma rueMadame la Maire… »
+  [52] bouton « Objet : Demande d'emplacement d'un compost collectif dans ma rue Madame la Mair… » (ouvert)

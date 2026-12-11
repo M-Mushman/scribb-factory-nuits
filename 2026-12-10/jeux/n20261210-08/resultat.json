@@ -1,0 +1,337 @@
+{
+ "id": "n20261210-08",
+ "intention": "maison-notice-manuscrite",
+ "persona": "distrait",
+ "meneur": "azoth",
+ "modele": "MAESTRO_A",
+ "abouti": false,
+ "fin": "erreur : WebDriver POST /element/node-75FBDEA8-D9B6-4EE6-B77B-E495A8FE0165/value : stale element reference Node with identifier 'node-75FBDEA8-D9B6-4EE6-B77B-E495A8FE0165' was not found",
+ "gestes": 44,
+ "invalides": 1,
+ "credits_depenses": null,
+ "jalons_atteints": 0,
+ "jalons_total": 1,
+ "restants": [
+  {
+   "note": {
+    "mots_min": 60
+   }
+  }
+ ],
+ "detours": {
+  "annonces": [
+   "fenetre-droite"
+  ],
+  "joues": []
+ },
+ "duree_s": 570,
+ "duree_sans_blocage_s": 427,
+ "signaux": [
+  {
+   "detecteur": "texte_interdit",
+   "gravite": "majeur",
+   "detail": "clé nue « recettJe » (page)",
+   "pas": 14
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Retranscription recette pain d'épices » et « Référence »",
+   "pas": 15
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Retranscription recette pain d'épices » et « Questions ouvertes »",
+   "pas": 15
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Retranscription recette pain d'épices » et « Mots »",
+   "pas": 15
+  },
+  {
+   "detecteur": "texte_interdit",
+   "gravite": "majeur",
+   "detail": "clé nue « recettJe » (page)",
+   "pas": 15
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Retranscription recette pain d'épices » et « Référence »",
+   "pas": 16
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Retranscription recette pain d'épices » et « Questions ouvertes »",
+   "pas": 16
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Retranscription recette pain d'épices » et « Mots »",
+   "pas": 16
+  },
+  {
+   "detecteur": "texte_interdit",
+   "gravite": "majeur",
+   "detail": "clé nue « recettJe » (page)",
+   "pas": 16
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Retranscription recette pain d'épices » et « Référence »",
+   "pas": 17
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Retranscription recette pain d'épices » et « Questions ouvertes »",
+   "pas": 17
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Retranscription recette pain d'épices » et « Mots »",
+   "pas": 17
+  },
+  {
+   "detecteur": "texte_interdit",
+   "gravite": "majeur",
+   "detail": "clé nue « recettJe » (page)",
+   "pas": 17
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Retranscription recette pain d'épices » et « Référence »",
+   "pas": 18
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Retranscription recette pain d'épices » et « Questions ouvertes »",
+   "pas": 18
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Retranscription recette pain d'épices » et « Citations »",
+   "pas": 18
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « J'ai une photo de la recettJe te demande de retranscrire la photo de la recette… »",
+   "pas": 18
+  },
+  {
+   "detecteur": "texte_interdit",
+   "gravite": "majeur",
+   "detail": "clé nue « recettJe » (page)",
+   "pas": 18
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Retranscription recette pain d'épices » et « Référence »",
+   "pas": 19
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Retranscription recette pain d'épices » et « Questions ouvertes »",
+   "pas": 19
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Retranscription recette pain d'épices » et « Mots »",
+   "pas": 19
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « J'ai une photo de la recettJe te demande de retranscrire la photo de la recette… »",
+   "pas": 19
+  },
+  {
+   "detecteur": "texte_interdit",
+   "gravite": "majeur",
+   "detail": "clé nue « recettJe » (page)",
+   "pas": 19
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Retranscription recette pain d'épices » et « Référence »",
+   "pas": 20
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Retranscription recette pain d'épices » et « Questions ouvertes »",
+   "pas": 20
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Retranscription recette pain d'épices » et « Mots »",
+   "pas": 20
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « J'ai une photo de la recettJe te demande de retranscrire la photo de la recette… »",
+   "pas": 20
+  },
+  {
+   "detecteur": "texte_interdit",
+   "gravite": "majeur",
+   "detail": "clé nue « recettJe » (page)",
+   "pas": 20
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Retranscription recette pain d'épices » et « Référence »",
+   "pas": 23
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Retranscription recette pain d'épices » et « Questions ouvertes »",
+   "pas": 23
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Retranscription recette pain d'épices » et « Mots »",
+   "pas": 23
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « J'ai une photo de la recettJe te demande de retranscrire la photo de la recette… »",
+   "pas": 23
+  },
+  {
+   "detecteur": "texte_interdit",
+   "gravite": "majeur",
+   "detail": "clé nue « recettJe » (page)",
+   "pas": 23
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « J'ai une photo de la recettJe te demande de retranscrire la photo de la recette… »",
+   "pas": 28
+  },
+  {
+   "detecteur": "texte_interdit",
+   "gravite": "majeur",
+   "detail": "clé nue « recettJe » (page)",
+   "pas": 28
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 31
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 32
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Retranscription recette pain d'épices » et « Référence »",
+   "pas": 33
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Retranscription recette pain d'épices » et « Questions ouvertes »",
+   "pas": 33
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Retranscription recette pain d'épices » et « Mots »",
+   "pas": 33
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « J'ai une photo de la recettJe te demande de retranscrire la photo de la recette… »",
+   "pas": 33
+  },
+  {
+   "detecteur": "texte_interdit",
+   "gravite": "majeur",
+   "detail": "clé nue « recettJe » (page)",
+   "pas": 33
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 36
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « J'ai une photo de la recettJe te demande de retranscrire la photo de la recette… »",
+   "pas": 37
+  },
+  {
+   "detecteur": "texte_interdit",
+   "gravite": "majeur",
+   "detail": "clé nue « recettJe » (page)",
+   "pas": 37
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 40
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « J'ai une photo de la recettJe te demande de retranscrire la photo de la recette… »",
+   "pas": 41
+  },
+  {
+   "detecteur": "texte_interdit",
+   "gravite": "majeur",
+   "detail": "clé nue « recettJe » (page)",
+   "pas": 41
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « J'ai une photo de la recettJe te demande de retranscrire la photo de la recette… »",
+   "pas": 42
+  },
+  {
+   "detecteur": "texte_interdit",
+   "gravite": "majeur",
+   "detail": "clé nue « recettJe » (page)",
+   "pas": 42
+  },
+  {
+   "detecteur": "livrable_manquant",
+   "gravite": "bloquant",
+   "detail": "{\"note\":{\"mots_min\":60}}",
+   "pas": 44
+  }
+ ]
+}

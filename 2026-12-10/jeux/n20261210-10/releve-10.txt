@@ -1,0 +1,16 @@
+ONGLET : Produire
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Illustre une figure, ou exporte depuis Outils Illustre une figure, ou exporte depuis Outils »
+ERREUR : aucune
+MENU
+  [1] menu « images » (désactivé)
+  [2] menu « réécrire »
+  [3] menu « remplace »
+  [4] menu « face »
+  [5] menu « décline »
+  [6] menu « export »
+  [7] menu « bibliographie » (désactivé)
+  [8] menu « version »
+FIL (fin) : « Aide-moi à rédiger une lettre à ma mairie pour demander un emplacement de compost collectif dans ma rue, prête à imprimer. »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 25 691 jetons Jetons de cette conversation : entrée, sortie — Conver »

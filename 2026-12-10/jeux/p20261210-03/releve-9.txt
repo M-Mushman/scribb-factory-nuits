@@ -1,0 +1,111 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Clique un mot du nuage : ses cartes s'allument Ta demande va mieux dans un autre onglet »
+ERREUR : aucune
+FICHE « Précisions »
+  question « On passe dans Plan. On y va ? »
+  [1] choix « Go (recommandé) » (choisi)
+  [2] choix « Rester dans La Une »
+  [3] bouton « Envoyer » (recommandé)
+SAISIE
+  [4] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [5] bouton « Plus d'actions »
+  [6] bouton « Écouter »
+  [7] bouton « Dicter »
+PAGE
+  [8] bouton « Notes sans mention sur les tomates »
+  [9] bouton « Notes sans mention sur les tomates »
+  [10] bouton « tomates »
+  [11] bouton « Garder la Une »
+  [12] bouton « Écouter »
+  [13] bouton « Voix »
+  [14] bouton « Référence »
+  [15] bouton « Questions ouvertes » (ouvert)
+  [16] bouton « Positions »
+  [17] bouton « Mots »
+  [18] bouton « Images du sujet »
+  [19] bouton « Sujets annexes »
+  [20] bouton « Questions ouvertes » (ouvert)
+  [21] bouton « Référence » (ouvert)
+  [22] bouton « Comment vérifier le nom exact du fichier « Carnet de jardin » ? »
+  [23] bouton « W fr.wikipedia.org Les Carnets de l'Apothicaire Les Carnets de l'Apothicaire (薬屋 »
+  [24] bouton « Le texte peut-il être collé directement dans la conversation ? »
+  [25] bouton « Quels documents du coffre sont-ils restés non convertis en texte ? »
+  [26] bouton « Positions » (ouvert)
+  [27] bouton « vérifier le nom exact du fichier »
+  [28] bouton « coller le texte dans la conversation »
+  [29] bouton « Au contexte »
+  [30] bouton « Approfondir en Documenter »
+  [31] bouton « dépôt manquant possible »
+  [32] bouton « Images du sujet » (ouvert)
+  [33] bouton « Mots » (ouvert)
+  [34] bouton « Carnet de jardin »
+  [35] bouton « tomates » (ouvert) (plus bas, faire défiler)
+  [36] bouton « gantt » (plus bas, faire défiler)
+  [37] bouton « déposé » (plus bas, faire défiler)
+  [38] bouton « coffre » (plus bas, faire défiler)
+  [39] bouton « exact » (plus bas, faire défiler)
+  [40] bouton « disent » (plus bas, faire défiler)
+  [41] bouton « docx » (plus bas, faire défiler)
+  [42] bouton « liste » (plus bas, faire défiler)
+  [43] bouton « quatorze » (plus bas, faire défiler)
+  [44] bouton « relis » (plus bas, faire défiler)
+  [45] bouton « réponse » (plus bas, faire défiler)
+  [46] bouton « Gantt Indus » (plus bas, faire défiler)
+  [47] bouton « Kwakiutl Indians » (plus bas, faire défiler)
+  [48] bouton « Sujets annexes » (ouvert) (plus bas, faire défiler)
+  [49] bouton « nommation du fichier déposé » (plus bas, faire défiler)
+  [50] bouton « état de conversion des documents » (plus bas, faire défiler)
+  [51] bouton « recherche dans le brain » (plus bas, faire défiler)
+  [52] bouton « reprise du fil » (plus bas, faire défiler)
+FIL (fin) : « ans la liste des documents de… Lire la réponse Précisions On passe dans Plan. On y va ? On passe dans Plan. On y va ? Go (recommandé) Rester dans La Une Envoyer »
+  [53] bouton « Éditer » (plus haut, faire défiler)
+  [54] bouton « Annoter » (plus haut, faire défiler)
+  [55] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [56] bouton « Écouter » (plus haut, faire défiler)
+  [57] bouton « Précisions · répondues » (plus haut, faire défiler)
+  [58] bouton « Éditer » (plus haut, faire défiler)
+  [59] bouton « Annoter » (plus haut, faire défiler)
+  [60] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [61] bouton « Écouter » (plus haut, faire défiler)
+  [62] bouton « Lire la réponse »
+  [63] bouton « Éditer »
+  [64] bouton « Annoter »
+  [65] bouton « Copier la réponse (Markdown) »
+  [66] bouton « Écouter »
+ONGLETS
+  [67] onglet « Paramètres »
+  [68] onglet « Ma bibliothèque »
+  [69] onglet « La Une » (ouvert)
+  [70] onglet « Contexte projet »
+  [71] onglet « Notes »
+  [72] onglet « Plan »
+  [73] onglet « Carte »
+  [74] onglet « Documenter »
+  [75] onglet « Sommaire »
+  [76] onglet « Produire »
+  [77] onglet « Illustrer »
+BANDEAU
+  [78] bouton « Crédits : 2 274 / 5 500 »
+  [79] bouton « Notes sans mention sur les tomates »
+  [80] case « Mode clair ou sombre » (ouvert)
+  [81] bouton « Menu utilisateur — compte connecté »
+  [82] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 170 030 jetons Jetons de cette conversation : entrée, sortie — »
+  [83] bouton « Azoth · MAESTRO_A »
+  [84] bouton « Inconnu »
+  [85] bouton « Web » (ouvert)
+  [86] bouton « 170 030 jetons »
+  [87] case « Modèle local ou API » (ouvert)
+  [88] case « Pseudonymisation »
+AUTRE
+  [89] bouton « Afficher le menu »
+  [90] bouton « Fils et projets »
+  [91] bouton « Outils »
+  [92] bouton « Qu'est-ce que mes notes disent sur les tomates ? »
+  [93] bouton « Aucune mention de tomates dans tes documents : la recherche a renvoyé des extra… »
+  [94] bouton « J'ai déposé mon « Carnet de jardin » : relis-le directement et dis-moi ce qu'il… »
+  [95] bouton « Je relis le contenu de ton coffre tel que m'est rendu. Il compte quatorze docum… »
+  [96] bouton « Comment vérifier le nom exact du fichier « Carnet de jardin » ? »
+  [97] bouton « Le nom exact « Carnet de jardin » n'apparaît pas dans la liste des documents de… » (ouvert)

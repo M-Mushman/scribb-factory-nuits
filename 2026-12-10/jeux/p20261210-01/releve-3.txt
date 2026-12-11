@@ -1,0 +1,99 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Écris ici, puis Entrée pour envoyer Ta demande va mieux dans un autre onglet »
+ERREUR : aucune
+FICHE « Précisions »
+  question « On passe dans Documenter. On y va ? »
+  [1] choix « Go (recommandé) » (choisi)
+  [2] choix « Rester dans La Une »
+  [3] bouton « Envoyer » (recommandé)
+SAISIE
+  [4] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (« Cherche-moi des sources sérieuses sur l'… »)
+  [5] bouton « Plus d'actions »
+  [6] bouton « Écouter »
+  [7] bouton « Dicter »
+  [8] bouton « Envoyer »
+PAGE
+  [9] bouton « Histoire des moulins à eau villageois »
+  [10] bouton « Histoire des moulins à eau villageois »
+  [11] bouton « Garder la Une »
+  [12] bouton « Écouter »
+  [13] bouton « Voix »
+  [14] bouton « Référence »
+  [15] bouton « Questions ouvertes » (ouvert)
+  [16] bouton « Mots »
+  [17] bouton « Images du sujet »
+  [18] bouton « Positions »
+  [19] bouton « Sujets annexes »
+  [20] bouton « Citations »
+  [21] bouton « Questions ouvertes » (ouvert)
+  [22] bouton « Référence » (ouvert)
+  [23] bouton « Comment fonctionnait un moulin à eau traditionnel ? »
+  [24] bouton « W fr.wikipedia.org Moulins (Allier) Moulins, parfois dénommée Moulins-sur-Allier »
+  [25] bouton « Quelles étaient les obligations juridiques du bannage ? »
+  [26] bouton « Quels moulins sont encore en activité en France ? »
+  [27] bouton « Comment les moulins ont-ils influencé les toponymes villageois ? »
+  [28] bouton « Mots » (ouvert)
+  [29] bouton « moulins »
+  [30] bouton « villages »
+  [31] bouton « histoire »
+  [32] bouton « général »
+  [33] bouton « bois »
+  [34] bouton « droits »
+  [35] bouton « habitations »
+  [36] bouton « meunier »
+  [37] bouton « roue »
+  [38] bouton « XIXe siècle »
+  [39] bouton « Au contexte »
+  [40] bouton « Approfondir en Documenter »
+  [41] bouton « locale »
+  [42] bouton « Images du sujet » (ouvert)
+  [43] bouton « Positions » (ouvert)
+  [44] bouton « moulin unique villageois » (plus bas, faire défiler)
+  [45] bouton « plusieurs moulins par vallée » (plus bas, faire défiler)
+  [46] bouton « moulin féodal seigneurial » (plus bas, faire défiler)
+  [47] bouton « moulin communal libre » (plus bas, faire défiler)
+  [48] bouton « Sujets annexes » (ouvert) (plus bas, faire défiler)
+  [49] bouton « bannage et justice seigneuriale » (plus bas, faire défiler)
+  [50] bouton « toponymie des moulins en France » (plus bas, faire défiler)
+  [51] bouton « patrimoine industriel moulinier » (plus bas, faire défiler)
+  [52] bouton « meunier et vie sociale » (plus bas, faire défiler)
+  [53] bouton « hydroélectricité rurale » (plus bas, faire défiler)
+  [54] bouton « Citations » (ouvert) (plus bas, faire défiler)
+  [55] bouton « « il ne moulait plus seulement le blé, mais servait aussi à fuller la laine, à s » (plus bas, faire défiler)
+FIL (fin) : « cles, de l'Antiqu… Lire la réponse Précisions On passe dans Documenter. On y va ? On passe dans Documenter. On y va ? Go (recommandé) Rester dans La Une Envoyer »
+  [56] bouton « Lire la réponse »
+  [57] bouton « Éditer »
+  [58] bouton « Annoter »
+  [59] bouton « Copier la réponse (Markdown) »
+  [60] bouton « Écouter »
+ONGLETS
+  [61] onglet « Paramètres »
+  [62] onglet « Ma bibliothèque »
+  [63] onglet « La Une » (ouvert)
+  [64] onglet « Contexte projet »
+  [65] onglet « Notes »
+  [66] onglet « Plan »
+  [67] onglet « Carte »
+  [68] onglet « Documenter »
+  [69] onglet « Sommaire »
+  [70] onglet « Produire »
+  [71] onglet « Illustrer »
+BANDEAU
+  [72] bouton « Crédits : 2 274 / 5 500 »
+  [73] bouton « Histoire des moulins à eau villageois »
+  [74] case « Mode clair ou sombre »
+  [75] bouton « Menu utilisateur — compte connecté »
+  [76] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 17 279 jetons Jetons de cette conversation : entrée, sortie —  »
+  [77] bouton « Azoth · MAESTRO_A »
+  [78] bouton « Inconnu »
+  [79] bouton « Web » (ouvert)
+  [80] bouton « 17 279 jetons »
+  [81] case « Modèle local ou API » (ouvert)
+  [82] case « Pseudonymisation »
+AUTRE
+  [83] bouton « Afficher le menu »
+  [84] bouton « Fils et projets »
+  [85] bouton « Outils »

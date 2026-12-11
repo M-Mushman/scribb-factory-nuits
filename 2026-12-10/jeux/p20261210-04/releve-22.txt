@@ -1,0 +1,79 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « La poignée du haut : les outils de cet onglet Continue, ou édite la réponse »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Revenir à la Une »
+  [7] bouton « Aa à empattements » (ouvert)
+  [8] bouton « Aa sans empattements »
+FIL (fin) : « hacune, à partir du carnet que je viens de déposer ? Un texte : Je viens relire tout ton coffre. Il ne contient aucun carnet de jardin : seulem… Lire la réponse »
+  [9] bouton « Précisions · répondues » (ouvert) (plus haut, faire défiler)
+  [10] bouton « Éditer » (plus haut, faire défiler)
+  [11] bouton « Annoter » (plus haut, faire défiler)
+  [12] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [13] bouton « Écouter » (plus haut, faire défiler)
+  [14] bouton « Précisions · répondues » (plus haut, faire défiler)
+  [15] bouton « Éditer » (plus haut, faire défiler)
+  [16] bouton « Annoter » (plus haut, faire défiler)
+  [17] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [18] bouton « Écouter » (plus haut, faire défiler)
+  [19] bouton « Éditer »
+  [20] bouton « Annoter »
+  [21] bouton « Copier la réponse (Markdown) »
+  [22] bouton « Écouter »
+  [23] bouton « Revenir à la Une » (ouvert)
+  [24] bouton « Éditer »
+  [25] bouton « Annoter »
+  [26] bouton « Copier la réponse (Markdown) »
+  [27] bouton « Écouter »
+  [28] bouton « Lire la réponse » (plus bas, faire défiler)
+  [29] bouton « Éditer » (plus bas, faire défiler)
+  [30] bouton « Annoter » (plus bas, faire défiler)
+  [31] bouton « Copier la réponse (Markdown) » (plus bas, faire défiler)
+  [32] bouton « Écouter » (plus bas, faire défiler)
+ONGLETS
+  [33] onglet « Paramètres »
+  [34] onglet « Ma bibliothèque »
+  [35] onglet « La Une » (ouvert)
+  [36] onglet « Contexte projet »
+  [37] onglet « Notes »
+  [38] onglet « Plan »
+  [39] onglet « Carte »
+  [40] onglet « Documenter »
+  [41] onglet « Produire »
+  [42] onglet « Illustrer »
+BANDEAU
+  [43] bouton « Crédits : 2 274 / 5 500 »
+  [44] bouton « ERREURS AU JARDIN SELON LE CARNET »
+  [45] case « Mode clair ou sombre » (ouvert)
+  [46] bouton « Menu utilisateur — compte connecté »
+  [47] bouton « Aide du mode La Une »
+  [48] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 283 380 jetons Jetons de cette conversation : entrée, sortie — »
+  [49] bouton « Azoth · MAESTRO_A »
+  [50] bouton « Inconnu »
+  [51] bouton « Web » (ouvert)
+  [52] bouton « 283 380 jetons »
+  [53] case « Modèle local ou API » (ouvert)
+  [54] case « Pseudonymisation »
+AUTRE
+  [55] bouton « Afficher le menu »
+  [56] bouton « Fils et projets »
+  [57] bouton « Outils »
+  [58] bouton « Qu'est-ce que mon carnet de jardin dit de mes erreurs au jardin cette année ? »
+  [59] bouton « Je suis prête. Colle le carnet dans la conversation — toutes les pages, ou seul… »
+  [60] bouton « Peux-tu résumer en 3 points les erreurs principales et la leçon de chacune ? »
+  [61] bouton « J'ai fait une recherche dans ton brain et je n'y ai trouvé aucun carnet de jard… »
+  [62] bouton « Qu'est-ce que mon carnet de jardin dit concrètement de mes erreurs cette saison… »
+  [63] bouton « J'ai cherché dans ton brain : il ne contient aucun carnet de jardin, seulement … »
+  [64] bouton « Mon carnet de jardin a été déposé. Peux-tu maintenant résumer ce qu'il dit de m… » (ouvert)
+  [65] bouton « J'ai relu ton brain. Je ne vois pas de carnet de jardin parmi les documents dép… »
+  [66] bouton « Peux-tu résumer en 3 points les erreurs principales au jardin et la leçon de ch… »
+  [67] bouton « Je viens relire tout ton coffre. Il ne contient **aucun carnet de jardin** : se… »

@@ -1,0 +1,94 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Continue, ou édite la réponse Continue, ou édite la réponse »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Notes sans mention sur les tomates » (plus haut, faire défiler)
+  [6] bouton « tomates » (plus haut, faire défiler)
+  [7] bouton « Garder la Une » (plus haut, faire défiler)
+  [8] bouton « Écouter » (plus haut, faire défiler)
+  [9] bouton « Voix » (plus haut, faire défiler)
+  [10] bouton « Notes sans mention sur les tomates »
+  [11] bouton « Référence »
+  [12] bouton « Questions ouvertes » (ouvert)
+  [13] bouton « Mots »
+  [14] bouton « Questions ouvertes » (ouvert)
+  [15] bouton « Images du sujet »
+  [16] bouton « Référence » (ouvert)
+  [17] bouton « Sujets annexes »
+  [18] bouton « Positions »
+  [19] bouton « Comment vérifier le nom exact du fichier « Carnet de jardin » ? »
+  [20] bouton « W fr.wikipedia.org Les Carnets de l'Apothicaire Les Carnets de l'Apothicaire (薬屋 »
+  [21] bouton « Le texte peut-il être collé directement dans la conversation ? »
+  [22] bouton « Quels documents du coffre sont-ils restés non convertis en texte ? »
+  [23] bouton « Mots » (ouvert)
+  [24] bouton « tomates » (ouvert)
+  [25] bouton « Carnet de jardin »
+  [26] bouton « déposé »
+  [27] bouton « disent »
+  [28] bouton « coffre »
+  [29] bouton « relis »
+  [30] bouton « aucune »
+  [31] bouton « source »
+  [32] bouton « Au contexte »
+  [33] bouton « Approfondir en Documenter »
+  [34] bouton « Turrini »
+  [35] bouton « Images du sujet » (ouvert)
+  [36] bouton « Sujets annexes » (ouvert)
+  [37] bouton « nommation du fichier déposé »
+  [38] bouton « état de conversion des documents »
+  [39] bouton « recherche dans le brain » (plus bas, faire défiler)
+  [40] bouton « reprise du fil » (plus bas, faire défiler)
+  [41] bouton « Positions » (ouvert) (plus bas, faire défiler)
+  [42] bouton « vérifier le nom exact du fichier » (plus bas, faire défiler)
+  [43] bouton « coller le texte dans la conversation » (plus bas, faire défiler)
+  [44] bouton « dépôt manquant possible » (plus bas, faire défiler)
+FIL (fin) : « nversion n'a pas abouti. Peux-tu vérifier le nom exact du fichier déposé, ou bien, si le texte est déjà prêt, le coller directement ici ? Précisions · répondues »
+  [45] bouton « Éditer » (plus haut, faire défiler)
+  [46] bouton « Annoter » (plus haut, faire défiler)
+  [47] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [48] bouton « Écouter » (plus haut, faire défiler)
+  [49] bouton « Précisions · répondues »
+  [50] bouton « Éditer »
+  [51] bouton « Annoter »
+  [52] bouton « Copier la réponse (Markdown) »
+  [53] bouton « Écouter »
+ONGLETS
+  [54] onglet « Paramètres »
+  [55] onglet « Ma bibliothèque »
+  [56] onglet « La Une » (ouvert)
+  [57] onglet « Contexte projet »
+  [58] onglet « Notes »
+  [59] onglet « Plan »
+  [60] onglet « Carte »
+  [61] onglet « Documenter »
+  [62] onglet « Sommaire »
+  [63] onglet « Produire »
+  [64] onglet « Illustrer »
+BANDEAU
+  [65] bouton « Crédits : 2 274 / 5 500 »
+  [66] bouton « Notes sans mention sur les tomates »
+  [67] case « Mode clair ou sombre » (ouvert)
+  [68] bouton « Menu utilisateur — compte connecté »
+  [69] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 90 437 jetons Jetons de cette conversation : entrée, sortie —  »
+  [70] bouton « Azoth · MAESTRO_A »
+  [71] bouton « Inconnu »
+  [72] bouton « Web » (ouvert)
+  [73] bouton « 90 437 jetons »
+  [74] case « Modèle local ou API » (ouvert)
+  [75] case « Pseudonymisation »
+AUTRE
+  [76] bouton « Afficher le menu »
+  [77] bouton « Fils et projets »
+  [78] bouton « Outils »
+  [79] bouton « Qu'est-ce que mes notes disent sur les tomates ? »
+  [80] bouton « Aucune mention de tomates dans tes documents : la recherche a renvoyé des extra… »
+  [81] bouton « J'ai déposé mon « Carnet de jardin » : relis-le directement et dis-moi ce qu'il… »
+  [82] bouton « Je relis le contenu de ton coffre tel que m'est rendu. Il compte quatorze docum… » (ouvert)

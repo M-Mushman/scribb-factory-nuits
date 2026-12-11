@@ -1,0 +1,60 @@
+{
+ "v": [
+  {
+   "meta": {
+    "mode": "chat",
+    "updated_at": 1796964132583,
+    "persona_id": "nabu",
+    "search_mode": "standard",
+    "project_id": null,
+    "retrieval_scope": null,
+    "id": "1796964132546-66iwqjb",
+    "chat_web": true,
+    "context_servers": null,
+    "title": "Je veux une bannière pour la page Linked…",
+    "message_count": 2,
+    "created_at": 1796964132546
+   },
+   "messages": [
+    {
+     "kara_debit": null,
+     "completion_tokens": null,
+     "safo_like": null,
+     "role": "user",
+     "tool_calls_json": null,
+     "intent": "chat",
+     "model": null,
+     "sent_to_plan": null,
+     "content": "Je veux une bannière pour la page LinkedIn de mon association de jardiniers, avec son nom « Les Jardins de Léa » et une image de potager.",
+     "id": "1796964132865-b1b4lf0",
+     "provider_id": null,
+     "followups_json": null,
+     "prompt_tokens": null,
+     "session_id": "1796964132546-66iwqjb",
+     "timestamp": 1796964132583,
+     "sources_json": null,
+     "layout_id": null
+    },
+    {
+     "kara_debit": 2,
+     "completion_tokens": 2217,
+     "safo_like": null,
+     "role": "assistant",
+     "tool_calls_json": "[{\"call_id\":\"1796964132583-6dechw8:c1\",\"server_name\":\"orchestrateur/SAFO\",\"tool_name\":\"ask_user\",\"arguments\":null,\"risk\":\"read_only_declared\",\"decision\":\"auto\",\"clarification\":{\"pivot\":{\"v\":1,\"request_id\":\"1796964132583-6dechw8:c1\",\"kind\":\"questions\",\"source\":{\"kind\":\"orchestrator\",\"name\":\"orchestrateur/SAFO\",\"provider_id\":\"karayan_cloud\",\"server_id\":null,\"pseudonymized\":false},\"message\":\"\",\"plan\":{\"title\":\"\",\"summary\":\"Quels éléments souhaites-tu inclure dans cette bannière pour LinkedIn afin qu’elle reflète au mieux l’identité de « Les Jardins de Léa » et attire l’attention de ton public ?\",\"steps\":[]},\"questions\":[{\"id\":\"public_cible\",\"header\":\"\",\"question\":\"Pour quel public principal cette bannière est-elle conçue ?\",\"select\":\"single\",\"required\":true,\"options\":[{\"value\":\"1\",\"label\":\"Jardiniers amateurs\",\"description\":\"\",\"recommended\":true},{\"value\":\"2\",\"label\":\"Jardiniers professionnels\",\"description\":\"\",\"recommended\":false},{\"value\":\"3\",\"label\":\"Grand public intéressé par le jardinage\",\"description\":\"\",\"recommended\":false},{\"value\":\"4\",\"label\":\"Communauté locale ou grand public général\",\"description\":\"\",\"recommended\":false}],\"allow_other\":true,\"text\":null,\"min_items\":null,\"max_items\":null},{\"id\":\"format_taille\",\"header\":\"\",\"question\":\"Quel format ou taille de bannière souhaites-tu ?\",\"select\":\"single\",\"required\":true,\"options\":[{\"value\":\"1\",\"label\":\"Bannière LinkedIn standard (1584 x 396 pixels)\",\"description\":\"\",\"recommended\":true},{\"value\":\"2\",\"label\":\"Bannière personnalisée selon une image existante\",\"description\":\"\",\"recommended\":false},{\"value\":\"3\",\"label\":\"Autre format ou taille\",\"description\":\"\",\"recommended\":false}],\"allow_other\":true,\"text\":null,\"min_items\":null,\"max_items\":null},{\"id\":\"style_atmosphere\",\"header\":\"\",\"question\":\"Quel style ou ambiance pour cette bannière ?\",\"select\":\"single\",\"required\":true,\"options\":[{\"value\":\"1\",\"label\":\"Réaliste et coloré (mise en avant d’un potager luxuriant)\",\"description\":\"\",\"recommended\":true},{\"value\":\"2\",\"label\":\"Artistique et minimaliste\",\"description\":\"\",\"recommended\":false},{\"value\":\"3\",\"label\":\"Ayant une touche humaine (personnes jardiniant)\",\"description\":\"\",\"recommended\":false},{\"value\":\"4\",\"label\":\"Autre style ou ambiance\",\"description\":\"\",\"recommended\":false}],\"allow_other\":true,\"text\":null,\"min_items\":null,\"max_items\":null}],\"warning\":null,\"round\":1},\"asked_at\":1796964138559,\"answer\":{\"outcome\":\"accept\",\"answers\":{\"public_cible\":\"1\",\"format_taille\":\"1\",\"style_atmosphere\":\"1\"},\"other\":{},\"note\":\"\"},\"outcome\":\"accept\",\"line\":\"Précisions de l'utilisateur : Pour quel public principal cette bannière est-elle conçue ? — Jardiniers amateurs ; Quel format ou taille de bannière souhaites-tu ? — Bannière LinkedIn standard (1584 x 396 pixels) ; Quel style ou ambiance pour cette bannière ? — Réaliste et coloré (mise en avant d’un potager luxuriant).\",\"closed_at\":1796964139978},\"mode\":\"chat\",\"step\":null}]",
+     "intent": "chat",
+     "model": "orchestrateur/SAFO",
+     "sent_to_plan": null,
+     "content": "# Les Jardins de Léa – Potager en fête\n\n## Texte de la bannière\n*« **Les Jardins de Léa** vous ouvre ses portes ! 🌱✨*\n\nVenez découvrir un potager vibrant de vie, où chaque plante raconte une histoire et chaque récolte devient une aventure partagée. Rejoignez-nous pour cultiver la nature, apprendre ensemble et célébrer les saveurs de saison.\n\n💚 Engagement éco-citoyen | 📅 Ateliers solidaires | 🍅 Partage des fruits de la terre\n\n*#JardiniersEngagés #LinkedIn #PotagerPartagé »*\n\n---\nVous souhaitez une version plus sobre, plus poétique ou adaptée à un public spécifique ? Précisez simplement vos préférences pour que je puisse ajuster.",
+     "id": "1796964132865-him8t55",
+     "provider_id": "karayan_cloud",
+     "followups_json": null,
+     "prompt_tokens": 25494,
+     "session_id": "1796964132546-66iwqjb",
+     "timestamp": 1796964132583,
+     "sources_json": null,
+     "layout_id": null
+    }
+   ]
+  }
+ ]
+}

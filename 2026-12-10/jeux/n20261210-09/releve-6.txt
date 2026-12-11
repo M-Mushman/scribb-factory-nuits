@@ -1,0 +1,87 @@
+ONGLET : Documenter
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « La tâche s'est arrêtée sans aboutir Renvoie ton message, ou change de modèle en bas »
+ERREUR : SAFO n'a pas pu répondre
+FICHE « Rapport de plantage »
+  question « Un mot (facultatif) »
+  [1] champ « Un mot (facultatif) » (vide)
+  [2] bouton « Envoyer » (recommandé)
+  [3] bouton « Ne pas envoyer »
+SAISIE
+  [4] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [5] bouton « Plus d'actions »
+  [6] bouton « Écouter »
+  [7] bouton « Dicter »
+PAGE
+  [8] bouton « Maximiser : mode concentration »
+  [9] bouton « Je fais une recherche sur l'histoire des canaux de navigation en France au XIXe… » (ouvert)
+  [10] bouton « Brief »
+  [11] bouton « Avancement »
+  [12] bouton « Synthèse »
+  [13] bouton « Écouter »
+  [14] bouton « Voix »
+  [15] bouton « Aa à empattements » (ouvert)
+  [16] bouton « Aa sans empattements »
+  [17] bouton « Le contexte : une navigation fluviale à régulariser »
+  [18] bouton « Le plan Becquey : une vision d'ensemble (années 1820) »
+  [19] bouton « Les canaux parisiens »
+  [20] bouton « Le canal du Midi et les grands axes »
+  [21] bouton « L'extension du réseau : 3 000 km de voies navigables »
+  [22] bouton « La concurrence du ferroviaire »
+  [23] bouton « Données »
+  [24] bouton « Points à vérifier »
+  [25] bouton « Pistes »
+  [26] bouton « Objectif »
+  [27] champ « Objectif » (« fiche de synthèse de deux pages sur l'hi… »)
+  [28] bouton « Contraintes »
+  [29] champ « Contraintes » (« forme de fiche de deux pages, français, … »)
+  [30] bouton « Hypothèses »
+  [31] champ « Hypothèses » (« « deux pages » = un texte dense mais lis… »)
+  [32] bouton « Période : Toute période · Sites : tout le web »
+  [33] bouton « Exporter les données » (plus bas, faire défiler)
+  [34] bouton « Copier » (plus bas, faire défiler)
+  [35] bouton « CSV » (plus bas, faire défiler)
+  [36] bouton « Vérifier » (plus bas, faire défiler)
+  [37] bouton « Vérifier » (plus bas, faire défiler)
+  [38] bouton « Vérifier » (plus bas, faire défiler)
+  [39] bouton « Vérifier » (plus bas, faire défiler)
+  [40] bouton « Approfondir » (plus bas, faire défiler)
+FIL (fin) : « e modèle n'a pas répondu. Rapport de plantage SCRIBB 0.1.37 system: Linux kind: reply code: error Un mot (facultatif) Un mot (facultatif) Ne pas envoyer Envoyer »
+  [41] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [42] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [43] bouton « Écouter » (plus haut, faire défiler)
+  [44] bouton « 20 sources » (plus haut, faire défiler)
+ONGLETS
+  [45] onglet « Paramètres »
+  [46] onglet « Ma bibliothèque »
+  [47] onglet « La Une »
+  [48] onglet « Contexte projet »
+  [49] onglet « Notes »
+  [50] onglet « Plan »
+  [51] onglet « Carte »
+  [52] onglet « Documenter » (ouvert)
+  [53] onglet « Sommaire »
+  [54] onglet « Produire »
+  [55] onglet « Illustrer »
+BANDEAU
+  [56] bouton « Crédits : 2 274 / 5 500 »
+  [57] bouton « Recherche canaux de navigation XIXe »
+  [58] case « Mode clair ou sombre » (ouvert)
+  [59] bouton « Menu utilisateur — compte connecté »
+  [60] bouton « Aide du mode Documenter »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 200 129 jetons Jetons de cette conversation : entrée, sortie — »
+  [61] bouton « Azoth · MAESTRO_A »
+  [62] bouton « Inconnu »
+  [63] bouton « Web »
+  [64] bouton « 200 129 jetons »
+  [65] case « Modèle local ou API » (ouvert)
+  [66] case « Pseudonymisation »
+AUTRE
+  [67] bouton « Afficher le menu »
+  [68] bouton « Fils et projets »
+  [69] bouton « Outils »
+  [70] bouton « Je fais une recherche sur l'histoire des canaux de navigation en France au XIXe… »
+  [71] bouton « ## Brief - **Objectif** : fiche de synthèse de deux pages sur l'histoire des ca… »
+  [72] bouton « Approfondis cette piste, en gardant ce qui est déjà établi : « plan Becquey can… »
+  [73] bouton « Erreur : SAFO n'a pas pu répondre à cette demande. Réessayez, ou reformulez vot… » (ouvert)

@@ -1,0 +1,121 @@
+{
+ "id": "n20261210-10",
+ "intention": "travail-lettre",
+ "persona": "novice",
+ "meneur": "azoth",
+ "modele": "MAESTRO_A",
+ "abouti": false,
+ "fin": "temps",
+ "gestes": 27,
+ "invalides": 0,
+ "credits_depenses": 0,
+ "jalons_atteints": 1,
+ "jalons_total": 3,
+ "restants": [
+  {
+   "production": {
+    "formats": [
+     "format:letter"
+    ]
+   }
+  },
+  {
+   "export": {
+    "ext": "pdf",
+    "pages_min": 1
+   }
+  }
+ ],
+ "detours": {
+  "annonces": [],
+  "joues": []
+ },
+ "duree_s": 945,
+ "duree_sans_blocage_s": 154,
+ "signaux": [
+  {
+   "detecteur": "clic_sans_effet",
+   "gravite": "mineur",
+   "detail": "« MAGIC MODE (recommandé) » (fiche)",
+   "pas": 4
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 7
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Aide-moi à rédiger une lettre à ma mairie pour demander un emplacement de compo… »",
+   "pas": 16
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Aide-moi à rédiger une lettre à ma mairie pour demander un emplacement de compo… »",
+   "pas": 18
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Aide-moi à rédiger une lettre à ma mairie pour demander un emplacement de compo… »",
+   "pas": 20
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Aide-moi à rédiger une lettre à ma mairie pour demander un emplacement de compo… »",
+   "pas": 21
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Aide-moi à rédiger une lettre à ma mairie pour demander un emplacement de compo… »",
+   "pas": 22
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Aide-moi à rédiger une lettre à ma mairie pour demander un emplacement de compo… »",
+   "pas": 23
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Aide-moi à rédiger une lettre à ma mairie pour demander un emplacement de compo… »",
+   "pas": 24
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Aide-moi à rédiger une lettre à ma mairie pour demander un emplacement de compo… »",
+   "pas": 25
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Aide-moi à rédiger une lettre à ma mairie pour demander un emplacement de compo… »",
+   "pas": 26
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Aide-moi à rédiger une lettre à ma mairie pour demander un emplacement de compo… »",
+   "pas": 27
+  },
+  {
+   "detecteur": "livrable_manquant",
+   "gravite": "bloquant",
+   "detail": "{\"production\":{\"formats\":[\"format:letter\"]}}",
+   "pas": 27
+  },
+  {
+   "detecteur": "livrable_manquant",
+   "gravite": "bloquant",
+   "detail": "{\"export\":{\"ext\":\"pdf\",\"pages_min\":1}}",
+   "pas": 27
+  }
+ ]
+}

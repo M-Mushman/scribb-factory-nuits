@@ -1,0 +1,80 @@
+ONGLET : Documenter
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Joins un fichier ou change de modèle Affine ta recherche, ou passe-la à un autre mode »
+ERREUR : aucune
+MENU
+  [1] menu « Modèle »
+  [2] menu « Ajouter des fichiers »
+  [3] menu « Ajouter au projet » (désactivé)
+  [4] menu « Connecteurs (MCP) »
+  [5] bouton « Réflexion »
+SAISIE
+  [6] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (« Vérifier le nom exact du fiLe fichier « … »)
+  [7] bouton « Plus d'actions » (ouvert)
+  [8] bouton « Écouter »
+  [9] bouton « Dicter »
+  [10] bouton « Envoyer »
+PAGE
+  [11] bouton « Maximiser : mode concentration »
+  [12] bouton « Aa à empattements » (ouvert)
+  [13] bouton « Aa sans empattements »
+  [14] bouton « Objectif »
+  [15] champ « Objectif » (« Vérifier le nom exact du fiLe fichier « … »)
+  [16] bouton « Contraintes »
+  [17] champ « Contraintes » (vide)
+  [18] bouton « Hypothèses »
+  [19] champ « Hypothèses » (« Description : L'utilisateur cherche le d… »)
+  [20] bouton « Période : Toute période · Sites : tout le web » (plus bas, faire défiler)
+FIL (fin) : «  puis relire le contenu relatif aux tomates. Dans la liste des documents de ton coffre qui m'est rendue, je ne trouve pas de fichier nommé « Carnet de jardin ». »
+  [21] bouton « Éditer » (plus haut, faire défiler)
+  [22] bouton « Annoter » (plus haut, faire défiler)
+  [23] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [24] bouton « Écouter » (plus haut, faire défiler)
+  [25] bouton « Précisions · répondues »
+  [26] bouton « Éditer »
+  [27] bouton « Annoter »
+  [28] bouton « Copier la réponse (Markdown) »
+  [29] bouton « Écouter »
+  [30] bouton « Éditer »
+  [31] bouton « Éditer » (plus bas, faire défiler)
+  [32] bouton « Annoter » (plus bas, faire défiler)
+  [33] bouton « Copier la réponse (Markdown) » (plus bas, faire défiler)
+  [34] bouton « Écouter » (plus bas, faire défiler)
+ONGLETS
+  [35] onglet « Paramètres »
+  [36] onglet « Ma bibliothèque »
+  [37] onglet « La Une »
+  [38] onglet « Contexte projet »
+  [39] onglet « Notes »
+  [40] onglet « Plan »
+  [41] onglet « Carte »
+  [42] onglet « Documenter » (ouvert)
+  [43] onglet « Sommaire »
+  [44] onglet « Produire »
+  [45] onglet « Illustrer »
+BANDEAU
+  [46] bouton « Crédits : 2 274 / 5 500 »
+  [47] bouton « Notes sans mention sur les tomates »
+  [48] case « Mode clair ou sombre » (ouvert)
+  [49] bouton « Menu utilisateur — compte connecté »
+  [50] bouton « Aide du mode Documenter »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 197 559 jetons Jetons de cette conversation : entrée, sortie — »
+  [51] bouton « Azoth · MAESTRO_A »
+  [52] bouton « Inconnu »
+  [53] bouton « Web »
+  [54] bouton « 197 559 jetons »
+  [55] case « Modèle local ou API » (ouvert)
+  [56] case « Pseudonymisation »
+AUTRE
+  [57] bouton « Afficher le menu »
+  [58] bouton « Fils et projets »
+  [59] bouton « Outils »
+  [60] bouton « Qu'est-ce que mes notes disent sur les tomates ? »
+  [61] bouton « Aucune mention de tomates dans tes documents : la recherche a renvoyé des extra… »
+  [62] bouton « J'ai déposé mon « Carnet de jardin » : relis-le directement et dis-moi ce qu'il… »
+  [63] bouton « Je relis le contenu de ton coffre tel que m'est rendu. Il compte quatorze docum… » (ouvert)
+  [64] bouton « Comment vérifier le nom exact du fichier « Carnet de jardin » ? »
+  [65] bouton « Le nom exact « Carnet de jardin » n'apparaît pas dans la liste des documents de… »
+  [66] bouton « Vérifier le nom exact du fiLe fichier « Carnet de jardin » est dans mes fichier… »
+  [67] bouton « Dans la liste des documents de ton coffre qui m'est rendue, je ne trouve pas de… »

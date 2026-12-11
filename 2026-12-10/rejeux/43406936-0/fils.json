@@ -1,0 +1,60 @@
+{
+ "v": [
+  {
+   "meta": {
+    "mode": "document",
+    "updated_at": 1796964433755,
+    "persona_id": "nabu",
+    "search_mode": "standard",
+    "project_id": "1796964470772-561ghf1",
+    "retrieval_scope": null,
+    "id": "1796964433654-e3g9i4t",
+    "chat_web": true,
+    "context_servers": null,
+    "title": "Fais-moi une fiche de révision d'une pag…",
+    "message_count": 2,
+    "created_at": 1796964433654
+   },
+   "messages": [
+    {
+     "kara_debit": null,
+     "completion_tokens": null,
+     "safo_like": null,
+     "role": "user",
+     "tool_calls_json": null,
+     "intent": "chat",
+     "model": null,
+     "sent_to_plan": null,
+     "content": "Fais-moi une fiche de révision d'une page sur la Révolution française, avec les dates clés et trois notions à retenir.",
+     "id": "1796964433961-fhm985r",
+     "provider_id": null,
+     "followups_json": null,
+     "prompt_tokens": null,
+     "session_id": "1796964433654-e3g9i4t",
+     "timestamp": 1796964433755,
+     "sources_json": null,
+     "layout_id": null
+    },
+    {
+     "kara_debit": 2,
+     "completion_tokens": 3565,
+     "safo_like": null,
+     "role": "assistant",
+     "tool_calls_json": null,
+     "intent": "chat",
+     "model": "orchestrateur/SAFO",
+     "sent_to_plan": null,
+     "content": "Voici une fiche de révision concise sur la Révolution française :\n\n---\n### **Fiche de révision : La Révolution française (1789-1799)**\n\n#### **Dates clés**\n- **5 mai 1789** : Ouverture des États généraux à Versailles, convoqués par Louis XVI pour résoudre la crise financière.\n- **20 juin 1789** : Serment du Jeu de Paume, où les députés du Tiers état s'engagent à donner une constitution à la France.\n- **14 juillet 1789** : Prise de la Bastille, symbole de l'arbitraire royal, marquant le début de la Révolution.\n- **26 août 1789** : Déclaration des droits de l'homme et du citoyen, fondement des principes révolutionnaires (liberté, égalité, fraternité).\n- **21 septembre 1792** : Proclamation de la République après la suspension de la monarchie.\n- **21 janvier 1793** : Exécution de Louis XVI, roi déchu, place de la Révolution à Paris.\n- **27 juillet 1794** (9 Thermidor) : Chute de Robespierre et fin de la Terreur, coup d'arrêt au gouvernement révolutionnaire.\n\n---\n#### **Trois notions à retenir**\n1. **La crise de la monarchie absolue** : La France, ruinée par les dépenses et les défaites, souffre d’une crise financière et sociale. Les impôts sont écrasants, les récoltes médiocres, et les classes privilégiées refusent de contribuer. Cette crise pousse Louis XVI à convoquer les États généraux, mais les divisions entre les ordres mènent à une crise politique.\n\n2. **La montée des idées révolutionnaires** : Inspiré par les Lumières, le peuple et les députés veulent des réformes : abolition des privilèges, justice et égalité. La convocation des États généraux, le serment du Jeu de Paume et la DDHC (1789) traduisent cette volonté, qui s'oppose à l'Ancien Régime.\n\n3. **La radicalisation et la Terreur** : À partir de 1792, la Révolution s'accélère : guerre contre l'Europe, insurrections intérieures, et tensions politiques. Pour sauver la Révolution, Robespierre instaure la Terreur, utilisant la violence pour écraser les opposants, mais menant à une crise politique et sociale.",
+     "id": "1796964433961-6fs1f0o",
+     "provider_id": "karayan_cloud",
+     "followups_json": null,
+     "prompt_tokens": 13477,
+     "session_id": "1796964433654-e3g9i4t",
+     "timestamp": 1796964433755,
+     "sources_json": null,
+     "layout_id": null
+    }
+   ]
+  }
+ ]
+}

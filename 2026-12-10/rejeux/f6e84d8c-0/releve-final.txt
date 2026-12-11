@@ -1,0 +1,66 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Continue, ou édite la réponse Continue, ou édite la réponse »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « association · bannière · Jardins »
+  [6] bouton « Garder la Une »
+  [7] bouton « Écouter »
+  [8] bouton « Voix »
+  [9] bouton « Mots » (ouvert)
+  [10] bouton « Référence » (ouvert)
+  [11] bouton « W fr.wikipedia.org Le Jardin des délices Le Jardin des délices est une peinture  »
+  [12] bouton « association »
+  [13] bouton « bannière »
+  [14] bouton « Jardins »
+  [15] bouton « potager »
+  [16] bouton « LinkedIn »
+  [17] bouton « page »
+  [18] bouton « jardiniers »
+  [19] bouton « jardinage »
+  [20] bouton « outils »
+  [21] bouton « prompt »
+  [22] bouton « Au contexte »
+  [23] bouton « Approfondir en Documenter »
+FIL (fin) : « es et chaudes pour évoquer la biodiversité et la convivialité. Style photographique réaliste, légèrement dynamique, sans texte ni logo. » Précisions · répondues »
+  [24] bouton « Précisions · répondues »
+  [25] bouton « Éditer »
+  [26] bouton « Annoter »
+  [27] bouton « Copier la réponse (Markdown) »
+  [28] bouton « Écouter »
+ONGLETS
+  [29] onglet « Paramètres »
+  [30] onglet « Ma bibliothèque »
+  [31] onglet « La Une » (ouvert)
+  [32] onglet « Contexte projet »
+  [33] onglet « Notes »
+  [34] onglet « Plan »
+  [35] onglet « Carte »
+  [36] onglet « Documenter »
+  [37] onglet « Sommaire »
+  [38] onglet « Produire »
+  [39] onglet « Illustrer »
+BANDEAU
+  [40] bouton « Crédits : 2 233 / 5 500 »
+  [41] bouton « Je veux une bannière pour la page Linked… »
+  [42] case « Mode clair ou sombre » (ouvert)
+  [43] bouton « Menu utilisateur — compte connecté »
+  [44] bouton « Aide du mode La Une »
+PIED : « SAFO Choisir le modèle — Hébergé en Suisse | CH | Crédits 2 233 −2 Solde de crédits du compte, relu après chaque réponse Pack suisse : modèles hébergés en Suiss »
+  [45] bouton « SAFO »
+  [46] bouton « CH »
+  [47] bouton « Crédits 2 233 −2 »
+  [48] bouton « Web » (ouvert)
+  [49] bouton « 26 721 jetons »
+  [50] case « Modèle local ou API » (ouvert)
+  [51] case « Pseudonymisation »
+AUTRE
+  [52] bouton « Afficher le menu »
+  [53] bouton « Fils et projets »
+  [54] bouton « Outils »

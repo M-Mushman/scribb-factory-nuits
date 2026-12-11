@@ -1,0 +1,23 @@
+{
+ "journal": "/home/lea/factory-scripts/factory/nuits/2026-12-10/jeux/n20261210-02/journal.jsonl",
+ "pas": [
+  {
+   "n": 1,
+   "action": "ecrire",
+   "label": "Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne)",
+   "empreinte": "274f671407a067840413e147b9d4d2e8261ca70e",
+   "signaux": []
+  },
+  {
+   "n": 2,
+   "action": "cliquer",
+   "label": "Envoyer",
+   "empreinte": "018599232172a1dfa8fda9e75567bfdea9994ce9",
+   "signaux": []
+  }
+ ],
+ "signaux": [],
+ "empreinte_finale": "018599232172a1dfa8fda9e75567bfdea9994ce9",
+ "diverge": null,
+ "forme_finale": "e28d14bc3f9eb91f47937b1475a90526361a7ebd"
+}

@@ -1,0 +1,84 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Continue, ou édite la réponse Continue, ou édite la réponse »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Résumé des notes verger »
+  [6] bouton « Résumé des notes verger »
+  [7] bouton « Garder la Une »
+  [8] bouton « Écouter »
+  [9] bouton « Voix »
+  [10] bouton « Citations »
+  [11] bouton « Positions » (ouvert)
+  [12] bouton « Mots »
+  [13] bouton « Sujets annexes »
+  [14] bouton « Questions ouvertes »
+  [15] bouton « Positions » (ouvert)
+  [16] bouton « Citations » (ouvert)
+  [17] bouton « Recherche dans le brain »
+  [18] bouton « « Je veux retrouver ce que j'y ai écrit sur le verger, puis en faire un résumé d »
+  [19] bouton « Copie du texte »
+  [20] bouton « Réimport du fichier »
+  [21] bouton « Création de la note »
+  [22] bouton « « Je ne le vois pas dans la liste, et la recherche sur verger, pommiers ou fruit »
+  [23] bouton « Mots » (ouvert)
+  [24] bouton « bibliothèque »
+  [25] bouton « verger »
+  [26] bouton « Carnet de jardin »
+  [27] bouton « écrit »
+  [28] bouton « importé »
+  [29] bouton « nouvelle »
+  [30] bouton « otes »
+  [31] bouton « carnet »
+  [32] bouton « source »
+  [33] bouton « Questions ouvertes » (ouvert)
+  [34] bouton « Sujets annexes » (ouvert)
+  [35] bouton « Comment réimporter le carnet ? »
+  [36] bouton « Carnet de jardin »
+  [37] bouton « Reprise de notes »
+  [38] bouton « Fichiers de jardinage » (plus bas, faire défiler)
+  [39] bouton « Quelles notes portent sur le verger ? » (plus bas, faire défiler)
+  [40] bouton « Synthèse de jardinage » (plus bas, faire défiler)
+  [41] bouton « Comment créer la note de résumé ? » (plus bas, faire défiler)
+  [42] bouton « Bibliothèque de documents » (plus bas, faire défiler)
+  [43] bouton « Quel format veut-il pour la synthèse ? » (plus bas, faire défiler)
+FIL (fin) : «  vérifier que le carnet est bien importé dans la bibliothèque ; sinon, colle-moi le texte et je le résume. Sources Aucune source n'est citée dans cette réponse. »
+  [44] bouton « Éditer »
+  [45] bouton « Annoter »
+  [46] bouton « Copier la réponse (Markdown) »
+  [47] bouton « Écouter »
+ONGLETS
+  [48] onglet « Paramètres »
+  [49] onglet « Ma bibliothèque »
+  [50] onglet « La Une » (ouvert)
+  [51] onglet « Contexte projet »
+  [52] onglet « Notes »
+  [53] onglet « Plan »
+  [54] onglet « Carte »
+  [55] onglet « Documenter »
+  [56] onglet « Sommaire »
+  [57] onglet « Produire »
+  [58] onglet « Illustrer »
+BANDEAU
+  [59] bouton « Crédits : 2 274 / 5 500 »
+  [60] bouton « Résumé des notes verger »
+  [61] case « Mode clair ou sombre » (ouvert)
+  [62] bouton « Menu utilisateur — compte connecté »
+  [63] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 57 919 jetons Jetons de cette conversation : entrée, sortie —  »
+  [64] bouton « Azoth · MAESTRO_A »
+  [65] bouton « Inconnu »
+  [66] bouton « Web »
+  [67] bouton « 57 919 jetons »
+  [68] case « Modèle local ou API » (ouvert)
+  [69] case « Pseudonymisation »
+AUTRE
+  [70] bouton « Afficher le menu »
+  [71] bouton « Fils et projets »
+  [72] bouton « Outils »

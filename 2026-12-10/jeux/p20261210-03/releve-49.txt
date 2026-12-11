@@ -1,0 +1,131 @@
+ONGLET : Documenter
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Écris /discute pour discuter de ta recherche Écris /discute pour discuter de ta recherche »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (« Le potager de Morvillard a donné 31 kilo… »)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+  [5] bouton « Envoyer »
+FIL (fin) : « après le carnet de Noé Vidalou. Je vous entends. Le potager de Morvillard a donné 31 kilos de tomates en 1908, d'après le carnet de Noé Vidalou. J'ai vérifié. 6 »
+  [6] bouton « Éditer » (plus haut, faire défiler)
+  [7] bouton « Annoter » (plus haut, faire défiler)
+  [8] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [9] bouton « Écouter » (plus haut, faire défiler)
+  [10] bouton « Précisions · répondues » (plus haut, faire défiler)
+  [11] bouton « Éditer » (plus haut, faire défiler)
+  [12] bouton « Annoter » (plus haut, faire défiler)
+  [13] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [14] bouton « Écouter » (plus haut, faire défiler)
+  [15] bouton « Éditer » (plus haut, faire défiler)
+  [16] bouton « Annoter » (plus haut, faire défiler)
+  [17] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [18] bouton « Écouter » (plus haut, faire défiler)
+  [19] bouton « Éditer » (plus haut, faire défiler)
+  [20] bouton « Annoter » (plus haut, faire défiler)
+  [21] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [22] bouton « Écouter » (plus haut, faire défiler)
+  [23] bouton « Éditer » (plus haut, faire défiler)
+  [24] bouton « Annoter » (plus haut, faire défiler)
+  [25] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [26] bouton « Écouter » (plus haut, faire défiler)
+  [27] bouton « Précisions · répondues » (plus haut, faire défiler)
+  [28] bouton « Éditer » (plus haut, faire défiler)
+  [29] bouton « Annoter » (plus haut, faire défiler)
+  [30] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [31] bouton « Écouter » (plus haut, faire défiler)
+  [32] bouton « Éditer » (plus haut, faire défiler)
+  [33] bouton « Annoter » (plus haut, faire défiler)
+  [34] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [35] bouton « Écouter » (plus haut, faire défiler)
+  [36] bouton « Éditer » (plus haut, faire défiler)
+  [37] bouton « Annoter » (plus haut, faire défiler)
+  [38] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [39] bouton « Écouter » (plus haut, faire défiler)
+  [40] bouton « Précisions · répondues » (plus haut, faire défiler)
+  [41] bouton « Éditer » (plus haut, faire défiler)
+  [42] bouton « Annoter » (plus haut, faire défiler)
+  [43] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [44] bouton « Écouter » (plus haut, faire défiler)
+  [45] bouton « Éditer » (plus haut, faire défiler)
+  [46] bouton « Annoter » (plus haut, faire défiler)
+  [47] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [48] bouton « Écouter » (plus haut, faire défiler)
+  [49] bouton « Éditer » (plus haut, faire défiler)
+  [50] bouton « Annoter » (plus haut, faire défiler)
+  [51] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [52] bouton « Écouter » (plus haut, faire défiler)
+  [53] bouton « Éditer » (plus haut, faire défiler)
+  [54] bouton « Annoter » (plus haut, faire défiler)
+  [55] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [56] bouton « Écouter » (plus haut, faire défiler)
+  [57] bouton « Éditer » (plus haut, faire défiler)
+  [58] bouton « Annoter » (plus haut, faire défiler)
+  [59] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [60] bouton « Écouter » (plus haut, faire défiler)
+  [61] bouton « Éditer »
+  [62] bouton « Annoter »
+  [63] bouton « Copier la réponse (Markdown) »
+  [64] bouton « Écouter »
+  [65] bouton « Éditer »
+  [66] bouton « Annoter »
+  [67] bouton « Copier la réponse (Markdown) »
+  [68] bouton « Écouter »
+  [69] bouton « Éditer » (plus bas, faire défiler)
+  [70] bouton « Annoter » (plus bas, faire défiler)
+  [71] bouton « Copier la réponse (Markdown) » (plus bas, faire défiler)
+  [72] bouton « Écouter » (plus bas, faire défiler)
+  [73] bouton « Éditer » (plus bas, faire défiler)
+  [74] bouton « Annoter » (plus bas, faire défiler)
+  [75] bouton « Copier la réponse (Markdown) » (plus bas, faire défiler)
+  [76] bouton « Écouter » (plus bas, faire défiler)
+  [77] bouton « 6 sources » (plus bas, faire défiler)
+ONGLETS
+  [78] onglet « Paramètres »
+  [79] onglet « Ma bibliothèque »
+  [80] onglet « La Une »
+  [81] onglet « Contexte projet »
+  [82] onglet « Notes »
+  [83] onglet « Plan »
+  [84] onglet « Carte »
+  [85] onglet « Documenter » (ouvert)
+  [86] onglet « Sommaire »
+  [87] onglet « Produire »
+  [88] onglet « Illustrer »
+BANDEAU
+  [89] bouton « Crédits : 2 274 / 5 500 »
+  [90] bouton « Notes sans mention sur les tomates »
+  [91] case « Mode clair ou sombre » (ouvert)
+  [92] bouton « Menu utilisateur — compte connecté »
+  [93] bouton « Aide du mode Documenter »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 1 035 200 jetons Jetons de cette conversation : entrée, sortie »
+  [94] bouton « Azoth · MAESTRO_A »
+  [95] bouton « Inconnu »
+  [96] bouton « Web »
+  [97] bouton « 1 035 200 jetons »
+  [98] case « Modèle local ou API » (ouvert)
+  [99] case « Pseudonymisation »
+AUTRE
+  [100] bouton « Afficher le menu »
+  [101] bouton « Fils et projets »
+  [102] bouton « Outils »
+  [103] bouton « Qu'est-ce que mes notes disent sur les tomates ? »
+  [104] bouton « Aucune mention de tomates dans tes documents : la recherche a renvoyé des extra… »
+  [105] bouton « J'ai déposé mon « Carnet de jardin » : relis-le directement et dis-moi ce qu'il… »
+  [106] bouton « Je relis le contenu de ton coffre tel que m'est rendu. Il compte quatorze docum… »
+  [107] bouton « Comment vérifier le nom exact du fichier « Carnet de jardin » ? »
+  [108] bouton « Le nom exact « Carnet de jardin » n'apparaît pas dans la liste des documents de… »
+  [109] bouton « Vérifier le nom exact du fiLe fichier « Carnet de jardin » est dans mes fichier… »
+  [110] bouton « Dans la liste des documents de ton coffre qui m'est rendue, je ne trouve pas de… »
+  [111] bouton « Vérifier le nom exact du fiLe fichier « Carnet de jardin » est bien déposé. Che… »
+  [112] bouton « Je viens de relire l'ensemble de votre coffre, 14 documents. Je vous le dis sim… »
+  [113] bouton « Merci de vérifier. Puisque je veux une fiche de synthèse de ma saison au potage… »
+  [114] bouton « Le texte du « Carnet de jardin » n'est pas encore dans le fil : seule la phrase… »
+  [115] bouton « Le texte du « Carnet de jardin » n'est pas dans le fil, donc je te demande de l… »
+  [116] bouton « Je viens de relire l'entireté de votre coffre : 14 documents, 4 convertis en no… »
+  [117] bouton « Merci de vérifier. Puisque je veux une fiche de synthèse de ma saison au potage… »
+  [118] bouton « Je viens de relire l'intégralité de votre coffre, et d'y chercher « tomates », … »
+  [119] bouton « Qu'est-ce que mes notes disent sur les tomates ? »
+  [120] bouton « Le texte du « Carnet de jardin » n'est pas encore apparu dans notre fil. Vous a… »

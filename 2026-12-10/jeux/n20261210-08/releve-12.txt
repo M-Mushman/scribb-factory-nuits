@@ -1,0 +1,101 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Pose ta question, ou écris « Retiens que… » Pose ta question, ou écris « Retiens que… » »
+ERREUR : aucune
+SAISIE
+  [1] bouton « Retirer l'image »
+  [2] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (« J'ai une photo de la recettJe te demande… »)
+  [3] bouton « Plus d'actions »
+  [4] bouton « Écouter » (désactivé)
+  [5] bouton « Dicter »
+  [6] bouton « Envoyer »
+PAGE
+  [7] bouton « Bienvenue dans SCRIBB »
+  [8] bouton « Du premier mot au document fini »
+  [9] bouton « Des images, dans 30 styles » (ouvert)
+  [10] bouton « De quoi parle sa documentation »
+  [11] bouton « Sa documentation, dans la Bibliothèque »
+  [12] bouton « Pseudonymisation : entités protégées »
+  [13] bouton « En chiffres »
+  [14] bouton « 26 formats mis en page »
+  [15] bouton « Pour commencer »
+  [16] bouton « Les onglets »
+  [17] bouton « Ses avantages »
+  [18] bouton « Des images, dans 30 styles »
+  [19] bouton « sans nom »
+  [20] bouton « Aquarelle lumineuse »
+  [21] bouton « Bande dessinée ligne claire »
+  [22] bouton « Risographie »
+  [23] bouton « Art déco »
+  [24] bouton « Gravure sur bois »
+  [25] bouton « De quoi parle sa documentation »
+  [26] bouton « Sa documentation, dans la Bibliothèque »
+  [27] bouton « modèles »
+  [28] bouton « projets »
+  [29] bouton « images »
+  [30] bouton « notes »
+  [31] bouton « SAFO » (plus bas, faire défiler)
+  [32] bouton « export » (plus bas, faire défiler)
+  [33] bouton « plan » (plus bas, faire défiler)
+  [34] bouton « sources » (plus bas, faire défiler)
+  [35] bouton « Bibliothèque » (plus bas, faire défiler)
+  [36] bouton « local » (plus bas, faire défiler)
+  [37] bouton « web » (plus bas, faire défiler)
+  [38] bouton « formats » (plus bas, faire défiler)
+  [39] bouton « PDF » (plus bas, faire défiler)
+  [40] bouton « pseudonymisation » (plus bas, faire défiler)
+  [41] bouton « connecteurs » (plus bas, faire défiler)
+  [42] bouton « confidentialité » (plus bas, faire défiler)
+  [43] bouton « Word » (plus bas, faire défiler)
+  [44] bouton « précisions » (plus bas, faire défiler)
+  [45] bouton « voix » (plus bas, faire défiler)
+  [46] bouton « mise en page » (plus bas, faire défiler)
+  [47] bouton « Pseudonymisation : entités protégées » (plus bas, faire défiler)
+  [48] bouton « Au départ 48 % » (plus bas, faire défiler)
+  [49] bouton « Corpus de réglage · 155 entités 96 % » (plus bas, faire défiler)
+  [50] bouton « Jeu de contrôle indépendant · 115 entités 84 % » (plus bas, faire défiler)
+  [51] bouton « En chiffres » (plus bas, faire défiler)
+  [52] bouton « 26 formats mis en page » (plus bas, faire défiler)
+  [53] bouton « sans nom » (plus bas, faire défiler)
+  [54] bouton « sans nom » (plus bas, faire défiler)
+  [55] bouton « sans nom » (plus bas, faire défiler)
+  [56] bouton « sans nom » (plus bas, faire défiler)
+  [57] bouton « Fais-moi une synthèse sourcée sur l'histoire des canaux en France. » (plus bas, faire défiler)
+  [58] bouton « Écris la recette de la tarte Tatin pour six, à imprimer sur une page A4. » (plus bas, faire défiler)
+  [59] bouton « Prépare huit diapositives pour présenter mon projet. » (plus bas, faire défiler)
+  [60] bouton « Résume le document joint et garde ses décisions. » (plus bas, faire défiler)
+  [61] bouton « La Une » (plus bas, faire défiler)
+  [62] bouton « Notes » (plus bas, faire défiler)
+  [63] bouton « Plan » (plus bas, faire défiler)
+  [64] bouton « Documenter » (plus bas, faire défiler)
+  [65] bouton « Produire » (plus bas, faire défiler)
+  [66] bouton « Illustrer » (plus bas, faire défiler)
+FIL (fin) : « Tu travailles tard. Je suis là. »
+ONGLETS
+  [67] onglet « Paramètres »
+  [68] onglet « Ma bibliothèque »
+  [69] onglet « La Une » (ouvert)
+  [70] onglet « Contexte projet »
+  [71] onglet « Notes » (désactivé)
+  [72] onglet « Plan » (désactivé)
+  [73] onglet « Carte »
+  [74] onglet « Documenter »
+  [75] onglet « Sommaire »
+  [76] onglet « Produire » (désactivé)
+  [77] onglet « Illustrer » (désactivé)
+BANDEAU
+  [78] bouton « UPGRADE SCRIBB »
+  [79] case « Mode clair ou sombre »
+  [80] bouton « Menu utilisateur »
+  [81] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web Local API Privé Public »
+  [82] bouton « Azoth · MAESTRO_A »
+  [83] bouton « Inconnu »
+  [84] bouton « Web » (ouvert)
+  [85] case « Modèle local ou API » (ouvert)
+  [86] case « Pseudonymisation »
+AUTRE
+  [87] bouton « Afficher le menu »
+  [88] bouton « Fils et projets »
+  [89] bouton « Outils »

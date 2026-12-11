@@ -1,0 +1,41 @@
+ONGLET : Notes
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Python : télécharge-le pour calculer, ou plus tard Python : télécharge-le pour calculer, ou plus tard »
+ERREUR : Le téléchargement a échoué (pyodide.mjs : aucune source n'a donné le fichier attendu, rien n'a été gardé (https://scribb.ch/modeles/1/python/pyodide.mjs : error sending request for url (https://scribb
+FIL (fin) : « or m in ["1949", "XVIIIe", "XIXe", "médiéval"] if m in doc]) 26 Précisions Et ensuite ? Et ensuite ? Faire le plan → Plan (recommandé) Rester dans Notes Envoyer »
+  [1] bouton « Lire la réponse » (plus haut, faire défiler)
+  [2] bouton « Éditer » (plus haut, faire défiler)
+  [3] bouton « Annoter » (plus haut, faire défiler)
+  [4] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [5] bouton « Écouter » (plus haut, faire défiler)
+  [6] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [7] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [8] bouton « Écouter » (plus haut, faire défiler)
+  [9] bouton « 17 sources » (plus haut, faire défiler)
+  [10] bouton « Éditer » (plus haut, faire défiler)
+  [11] bouton « Annoter » (plus haut, faire défiler)
+  [12] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [13] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [14] bouton « Écouter » (plus haut, faire défiler)
+  [15] bouton « 27 sources » (plus haut, faire défiler)
+  [16] bouton « Éditer » (plus haut, faire défiler)
+  [17] bouton « Annoter » (plus haut, faire défiler)
+  [18] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [19] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [20] bouton « Écouter » (plus haut, faire défiler)
+  [21] bouton « 10 sources » (plus haut, faire défiler)
+  [22] bouton « Éditer » (plus haut, faire défiler)
+  [23] bouton « Annoter » (plus haut, faire défiler)
+  [24] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [25] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [26] bouton « Écouter » (plus haut, faire défiler)
+  [27] bouton « 14 sources » (plus haut, faire défiler)
+  [28] lien « books.openedition.org » (plus haut, faire défiler)
+  [29] lien « books.openedition.org » (plus haut, faire défiler)
+  [30] lien « aouste-a-coeur.fr » (plus haut, faire défiler)
+  [31] lien « lecoledescereales.fr » (plus haut, faire défiler)
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 17 mots | Web | 1 313 156 jetons Jetons de cette conversation : entr »
+AUTRE
+  [32] bouton « Python · 66 Mo »
+  [33] bouton « Plus tard »

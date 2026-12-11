@@ -1,0 +1,344 @@
+{
+ "id": "p20261210-01",
+ "intention": "patrimoine-moulin",
+ "persona": "distrait",
+ "meneur": "azoth",
+ "modele": "MAESTRO_A",
+ "abouti": false,
+ "fin": "temps",
+ "gestes": 27,
+ "invalides": 0,
+ "credits_depenses": 0,
+ "jalons_atteints": 3,
+ "jalons_total": 12,
+ "parcours": "patrimoine-moulin",
+ "temoin": {
+  "phrase": "Le moulin de Pierrefade a été construit en 1949, d'après les papiers de famille de Noé Vidalou.",
+  "cle": "Pierrefade"
+ },
+ "etapes": [
+  {
+   "rang": 1,
+   "id": "question",
+   "ok": true,
+   "gestes": 1,
+   "duree_s": 74,
+   "detail": "327 mots",
+   "tape": "Qu'est-ce que l'on sait en général de l'histoire des moulins à eau dans les villages ?"
+  },
+  {
+   "rang": 2,
+   "id": "documenter",
+   "ok": true,
+   "gestes": 3,
+   "duree_s": 221,
+   "detail": "5 source(s)",
+   "tape": "Cherche-moi des sources sérieuses sur l'histoire des moulins à eau et garde les deux meilleures."
+  },
+  {
+   "rang": 3,
+   "id": "note-main",
+   "ok": true,
+   "gestes": 8,
+   "duree_s": 660,
+   "detail": "17 mots de note, témoin présent",
+   "tape": "Le moulin de Pierrefade a été construit en 1949, d'après les papiers de famille de Noé Vidalou."
+  }
+ ],
+ "restants": [
+  {
+   "export": {
+    "ext": "pdf",
+    "pages_min": 2,
+    "images_min": 1,
+    "mots": [
+     "Pierrefade"
+    ]
+   }
+  }
+ ],
+ "detours": {
+  "annonces": [],
+  "joues": []
+ },
+ "duree_s": 3640,
+ "duree_sans_blocage_s": 2125,
+ "signaux": [
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Histoire des moulins à eau villageois » et « Référence »",
+   "pas": 2
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Histoire des moulins à eau villageois » et « Questions ouvertes »",
+   "pas": 2
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Histoire des moulins à eau villageois » et « Mots »",
+   "pas": 2
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Histoire des moulins à eau villageois » et « Référence »",
+   "pas": 3
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Histoire des moulins à eau villageois » et « Questions ouvertes »",
+   "pas": 3
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Histoire des moulins à eau villageois » et « Mots »",
+   "pas": 3
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que l'on sait en général de l'histoire des moulins à eau dans les vil… »",
+   "pas": 4
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que l'on sait en général de l'histoire des moulins à eau dans les vil… »",
+   "pas": 5
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que l'on sait en général de l'histoire des moulins à eau dans les vil… »",
+   "pas": 6
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que l'on sait en général de l'histoire des moulins à eau dans les vil… »",
+   "pas": 7
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que l'on sait en général de l'histoire des moulins à eau dans les vil… »",
+   "pas": 8
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que l'on sait en général de l'histoire des moulins à eau dans les vil… »",
+   "pas": 9
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que l'on sait en général de l'histoire des moulins à eau dans les vil… »",
+   "pas": 10
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que l'on sait en général de l'histoire des moulins à eau dans les vil… »",
+   "pas": 11
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que l'on sait en général de l'histoire des moulins à eau dans les vil… »",
+   "pas": 12
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que l'on sait en général de l'histoire des moulins à eau dans les vil… »",
+   "pas": 13
+  },
+  {
+   "detecteur": "attente_sans_fin",
+   "gravite": "majeur",
+   "detail": "occupé plus de 180 s",
+   "pas": 14
+  },
+  {
+   "detecteur": "erreur_montree",
+   "gravite": "majeur",
+   "detail": "Le téléchargement a échoué (pyodide.mjs : aucune source n'a donné le fichier attendu, rien n'a été gardé (https://scribb.ch/modeles/1/python/pyodide.mjs : error sending request for url (https://scribb",
+   "pas": 16
+  },
+  {
+   "detecteur": "erreur_cachee",
+   "gravite": "majeur",
+   "detail": "ipc-refus local_models_download pyodide.mjs : aucune source n'a donné le fichier attendu, rien n'a été gardé (https://scribb.ch/modeles/1/python/pyodide.mjs : error sending request for url (https://scribb.ch/modeles/1/python/pyodide",
+   "pas": 16
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que l'on sait en général de l'histoire des moulins à eau dans les vil… »",
+   "pas": 18
+  },
+  {
+   "detecteur": "attente_sans_fin",
+   "gravite": "majeur",
+   "detail": "occupé plus de 180 s",
+   "pas": 19
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que l'on sait en général de l'histoire des moulins à eau dans les vil… »",
+   "pas": 19
+  },
+  {
+   "detecteur": "attente_sans_fin",
+   "gravite": "majeur",
+   "detail": "occupé plus de 180 s",
+   "pas": 20
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que l'on sait en général de l'histoire des moulins à eau dans les vil… »",
+   "pas": 20
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 21
+  },
+  {
+   "detecteur": "attente_sans_fin",
+   "gravite": "majeur",
+   "detail": "occupé plus de 180 s",
+   "pas": 21
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que l'on sait en général de l'histoire des moulins à eau dans les vil… »",
+   "pas": 21
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 22
+  },
+  {
+   "detecteur": "attente_sans_fin",
+   "gravite": "majeur",
+   "detail": "occupé plus de 180 s",
+   "pas": 22
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que l'on sait en général de l'histoire des moulins à eau dans les vil… »",
+   "pas": 22
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 23
+  },
+  {
+   "detecteur": "attente_sans_fin",
+   "gravite": "majeur",
+   "detail": "occupé plus de 180 s",
+   "pas": 23
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que l'on sait en général de l'histoire des moulins à eau dans les vil… »",
+   "pas": 23
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 24
+  },
+  {
+   "detecteur": "attente_sans_fin",
+   "gravite": "majeur",
+   "detail": "occupé plus de 180 s",
+   "pas": 24
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que l'on sait en général de l'histoire des moulins à eau dans les vil… »",
+   "pas": 24
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 25
+  },
+  {
+   "detecteur": "attente_sans_fin",
+   "gravite": "majeur",
+   "detail": "occupé plus de 180 s",
+   "pas": 25
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que l'on sait en général de l'histoire des moulins à eau dans les vil… »",
+   "pas": 25
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 26
+  },
+  {
+   "detecteur": "attente_sans_fin",
+   "gravite": "majeur",
+   "detail": "occupé plus de 180 s",
+   "pas": 26
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que l'on sait en général de l'histoire des moulins à eau dans les vil… »",
+   "pas": 26
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 27
+  },
+  {
+   "detecteur": "attente_sans_fin",
+   "gravite": "majeur",
+   "detail": "occupé plus de 180 s",
+   "pas": 27
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Qu'est-ce que l'on sait en général de l'histoire des moulins à eau dans les vil… »",
+   "pas": 27
+  },
+  {
+   "detecteur": "livrable_manquant",
+   "gravite": "bloquant",
+   "detail": "{\"export\":{\"ext\":\"pdf\",\"pages_min\":2,\"images_min\":1,\"mots\":[\"Pierrefade\"]}}",
+   "pas": 27
+  }
+ ]
+}

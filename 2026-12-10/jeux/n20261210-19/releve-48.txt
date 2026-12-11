@@ -1,0 +1,53 @@
+ONGLET : Produire
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Illustre une figure, ou exporte depuis Outils Illustre une figure, ou exporte depuis Outils »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (« Placer le plan à trois parties (bénéfice… »)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+  [5] bouton « Envoyer »
+PAGE
+  [6] bouton « Maximiser : mode concentration »
+  [7] bouton « Texte »
+  [8] bouton « Image »
+  [9] bouton « Monter le bloc »
+  [10] bouton « Descendre le bloc »
+  [11] bouton « Monter le paragraphe »
+  [12] bouton « Descendre le paragraphe »
+FIL (fin) : « n. Puis je le validerai et je demanderai la rédaction complète dans un document Word. Le plan est prêt : il attend ton « Go » pour être posé dans l'onglet Plan. »
+  [13] bouton « Éditer »
+  [14] bouton « Annoter »
+  [15] bouton « Copier la réponse (Markdown) »
+  [16] bouton « Écouter »
+ONGLETS
+  [17] onglet « Paramètres »
+  [18] onglet « Ma bibliothèque »
+  [19] onglet « La Une »
+  [20] onglet « Contexte projet »
+  [21] onglet « Notes »
+  [22] onglet « Plan »
+  [23] onglet « Carte »
+  [24] onglet « Documenter »
+  [25] onglet « Format »
+  [26] onglet « Produire » (ouvert)
+  [27] onglet « Illustrer »
+BANDEAU
+  [28] bouton « Crédits : 2 246 / 5 500 »
+  [29] bouton « Plan synthèse télétravail petites entreprises »
+  [30] case « Mode clair ou sombre » (ouvert)
+  [31] bouton « Menu utilisateur — compte connecté »
+  [32] bouton « Aide du mode Produire »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 168 916 jetons Jetons de cette conversation : entrée, sortie — »
+  [33] bouton « Azoth · MAESTRO_A »
+  [34] bouton « Inconnu »
+  [35] bouton « Web »
+  [36] bouton « 168 916 jetons »
+  [37] case « Modèle local ou API » (ouvert)
+  [38] case « Pseudonymisation »
+AUTRE
+  [39] bouton « Afficher le menu »
+  [40] bouton « Fils et projets »
+  [41] bouton « Outils »

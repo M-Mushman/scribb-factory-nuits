@@ -1,0 +1,776 @@
+{
+ "id": "p20261210-02",
+ "intention": "randonnee-guide",
+ "persona": "methodique",
+ "meneur": "azoth",
+ "modele": "MAESTRO_A",
+ "abouti": false,
+ "fin": "temps",
+ "gestes": 163,
+ "invalides": 6,
+ "credits_depenses": 0,
+ "jalons_atteints": 3,
+ "jalons_total": 11,
+ "parcours": "randonnee-guide",
+ "temoin": {
+  "phrase": "Le col de Ravenouille se franchit en 9 minutes depuis le refuge que garde Léa Marchal depuis 1797.",
+  "cle": "Ravenouille"
+ },
+ "etapes": [
+  {
+   "rang": 1,
+   "id": "question",
+   "ok": true,
+   "gestes": 1,
+   "duree_s": 78,
+   "detail": "161 mots",
+   "tape": "Dis-moi ce qu'il faut mettre dans un bon guide de randonnée en montagne pour des débutants."
+  },
+  {
+   "rang": 2,
+   "id": "note-main",
+   "ok": false,
+   "gestes": 33,
+   "duree_s": 629,
+   "detail": "abandon : SAFO ne propose pas : corriger le texte de la partie 1 en recopiant exactement le passage du col de Ravenouille",
+   "tape": "Le col de Ravenouille se franchit en 9 minutes depuis le refuge que garde Léa Marchal depuis 1797. | Le col de Ravenouille se franchit en 9 minutes depuis le refuge que garde Léa Marchal depuis 1797. | Le col de Ravenouille se franchit en 9 minutes depuis le refuge que garde Léa Marchal depuis 1797. | Le col de Ravenouille se franchit en 9 minutes depuis le refuge que garde Léa Marchal depuis 1797"
+  },
+  {
+   "rang": 3,
+   "id": "documenter",
+   "ok": true,
+   "gestes": 17,
+   "duree_s": 418,
+   "detail": "2 source(s)",
+   "tape": "Le col de Ravenouille se franchit en 9 minutes depuis le refuge que garde Léa. | Dis-moi deux conseils de sécurité essentiels pour une randonnée en montagne, avec une source pour chacun.  | , avec des sources | Donne-moi des conseils de sécurité en montagne pour des débutants, avec des sources à citer."
+  },
+  {
+   "rang": 4,
+   "id": "retour-note",
+   "ok": false,
+   "gestes": 40,
+   "duree_s": 574,
+   "detail": "0 mots de note, témoin absent",
+   "tape": null
+  },
+  {
+   "rang": 5,
+   "id": "plan",
+   "ok": false,
+   "gestes": 32,
+   "duree_s": 925,
+   "detail": "7 partie(s) de plan, contenu absent",
+   "tape": "Fais-moi un plan du guide en quatre étapes de marche. | Fais-moi un plan du guide en quatre étapes de marche. | Mon guide doit être un livret à plier. Le plan doit être en quatre étapes de marche, pas plus, et je veux que chaque étape soit une partie distincte du plan. | Je veux un plan en quatre étapes de marche seulement : garde les parties 1 à 4 comme étapes et supprime les parties vides. | Fai"
+  },
+  {
+   "rang": 6,
+   "id": "image-contexte",
+   "ok": true,
+   "gestes": 9,
+   "duree_s": 201,
+   "detail": "1 image(s)",
+   "tape": "Ajoute une image du col au début, pour la couverture du guide. | Une image du col pour la couverture du guide."
+  },
+  {
+   "rang": 7,
+   "id": "plan-main",
+   "ok": false,
+   "gestes": 23,
+   "duree_s": 627,
+   "detail": "7 partie(s) de plan, contenu absent",
+   "tape": "Ce qu'il faut emporter\nPrends une gourde, des chaussures de montagne et un pull, même par temps chaud.\nPrends aussi un petit kit de secours, une carte et une lampe de poche. | Ce qu'il faut emporter\nPrends une gourde et des chaussures adaptées à la montée. Un pull et une petite carte du circuit t'aident à être bien préparé. | Prévoir des couches supplémentaires\nLe vent et la pluie peuvent survenir"
+  }
+ ],
+ "restants": [
+  {
+   "export": {
+    "ext": "pdf",
+    "pages_min": 1,
+    "images_min": 1,
+    "mots": [
+     "Ravenouille"
+    ]
+   }
+  }
+ ],
+ "detours": {
+  "annonces": [],
+  "joues": []
+ },
+ "duree_s": 3619,
+ "duree_sans_blocage_s": 274,
+ "signaux": [
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 11
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 12
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 22
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "SAFO ne propose pas : corriger le texte de la partie 1 en recopiant exactement le passage du col de Ravenouille",
+   "pas": 34
+  },
+  {
+   "detecteur": "etape_manquee",
+   "gravite": "majeur",
+   "detail": "étape « note-main » : abandon : SAFO ne propose pas : corriger le texte de la partie 1 en recopiant exactement le passage du col de Ravenouille",
+   "pas": 34
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 35
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 40
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 43
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Guide randonnée débutants montagne » et « Référence »",
+   "pas": 44
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Guide randonnée débutants montagne » et « Questions ouvertes »",
+   "pas": 44
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Guide randonnée débutants montagne » et « Où en est-on ? »",
+   "pas": 44
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Guide randonnée débutants montagne » et « Référence »",
+   "pas": 45
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Guide randonnée débutants montagne » et « Questions ouvertes »",
+   "pas": 45
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Guide randonnée débutants montagne » et « Où en est-on ? »",
+   "pas": 45
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Dis-moi ce qu'il faut mettre dans un bon guide de randonnée en montagne pour de… »",
+   "pas": 45
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Dis-moi ce qu'il faut mettre dans un bon guide de randonnée en montagne pour de… »",
+   "pas": 46
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Dis-moi ce qu'il faut mettre dans un bon guide de randonnée en montagne pour de… »",
+   "pas": 47
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Dis-moi ce qu'il faut mettre dans un bon guide de randonnée en montagne pour de… »",
+   "pas": 48
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Dis-moi ce qu'il faut mettre dans un bon guide de randonnée en montagne pour de… »",
+   "pas": 49
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Dis-moi ce qu'il faut mettre dans un bon guide de randonnée en montagne pour de… »",
+   "pas": 50
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Dis-moi ce qu'il faut mettre dans un bon guide de randonnée en montagne pour de… »",
+   "pas": 51
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 55
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 56
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 57
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 58
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 59
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 60
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 61
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 62
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 63
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 64
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 65
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 66
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 67
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 68
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 69
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 70
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 71
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 72
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 73
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 74
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 75
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 76
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 77
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 78
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 79
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 80
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 81
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 82
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 83
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 84
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 85
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 86
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 87
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 88
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 89
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 90
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 91
+  },
+  {
+   "detecteur": "etape_manquee",
+   "gravite": "majeur",
+   "detail": "étape « retour-note » : 0 mots de note, témoin absent",
+   "pas": 92
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 92
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 96
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Guide randonnée débutants montagne » et « Référence »",
+   "pas": 99
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Guide randonnée débutants montagne » et « Questions ouvertes »",
+   "pas": 99
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Guide randonnée débutants montagne » et « Où en est-on ? »",
+   "pas": 99
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Dis-moi ce qu'il faut mettre dans un bon guide de randonnée en montagne pour de… »",
+   "pas": 99
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Guide randonnée débutants montagne » et « Référence »",
+   "pas": 102
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Guide randonnée débutants montagne » et « Questions ouvertes »",
+   "pas": 102
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Guide randonnée débutants montagne » et « Où en est-on ? »",
+   "pas": 102
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Dis-moi ce qu'il faut mettre dans un bon guide de randonnée en montagne pour de… »",
+   "pas": 102
+  },
+  {
+   "detecteur": "attente_sans_fin",
+   "gravite": "majeur",
+   "detail": "occupé plus de 180 s",
+   "pas": 103
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Guide randonnée débutants montagne » et « Référence »",
+   "pas": 103
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Guide randonnée débutants montagne » et « Questions ouvertes »",
+   "pas": 103
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Guide randonnée débutants montagne » et « Où en est-on ? »",
+   "pas": 103
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Dis-moi ce qu'il faut mettre dans un bon guide de randonnée en montagne pour de… »",
+   "pas": 103
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Guide randonnée débutants montagne » et « Référence »",
+   "pas": 104
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Guide randonnée débutants montagne » et « Questions ouvertes »",
+   "pas": 104
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Guide randonnée débutants montagne » et « Où en est-on ? »",
+   "pas": 104
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Dis-moi ce qu'il faut mettre dans un bon guide de randonnée en montagne pour de… »",
+   "pas": 104
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Dis-moi ce qu'il faut mettre dans un bon guide de randonnée en montagne pour de… »",
+   "pas": 105
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 110
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 111
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 112
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 117
+  },
+  {
+   "detecteur": "etape_manquee",
+   "gravite": "majeur",
+   "detail": "étape « plan » : 7 partie(s) de plan, contenu absent",
+   "pas": 124
+  },
+  {
+   "detecteur": "contexte_perdu",
+   "gravite": "majeur",
+   "detail": "étape « plan » : 7 partie(s) de plan, contenu absent",
+   "pas": 124
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 124
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 127
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Dis-moi ce qu'il faut mettre dans un bon guide de randonnée en montagne pour de… »",
+   "pas": 129
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Dis-moi ce qu'il faut mettre dans un bon guide de randonnée en montagne pour de… »",
+   "pas": 130
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Dis-moi ce qu'il faut mettre dans un bon guide de randonnée en montagne pour de… »",
+   "pas": 131
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Dis-moi ce qu'il faut mettre dans un bon guide de randonnée en montagne pour de… »",
+   "pas": 132
+  },
+  {
+   "detecteur": "contexte_perdu",
+   "gravite": "majeur",
+   "detail": "étape « image-contexte » : le témoin n'est pas dans la description de l'image",
+   "pas": 133
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la partie 5 » et « 3 Rédaction »",
+   "pas": 134
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la partie 5 » et « 3 Rédaction »",
+   "pas": 135
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la partie 5 » et « 3 Rédaction »",
+   "pas": 136
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la partie 5 » et « 3 Rédaction »",
+   "pas": 137
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la partie 5 » et « 3 Rédaction »",
+   "pas": 138
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 142
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« 3 Rédaction » et « Tableau »",
+   "pas": 146
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« 3 Rédaction » et « Tableau »",
+   "pas": 147
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la partie 7 » et « 3 Rédaction »",
+   "pas": 150
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la partie 7 » et « 3 Rédaction »",
+   "pas": 153
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 154
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la partie 7 » et « 3 Rédaction »",
+   "pas": 154
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la partie 7 » et « 3 Rédaction »",
+   "pas": 155
+  },
+  {
+   "detecteur": "etape_manquee",
+   "gravite": "majeur",
+   "detail": "étape « plan-main » : 7 partie(s) de plan, contenu absent",
+   "pas": 156
+  },
+  {
+   "detecteur": "contexte_perdu",
+   "gravite": "majeur",
+   "detail": "étape « plan-main » : 7 partie(s) de plan, contenu absent",
+   "pas": 156
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la partie 7 » et « 3 Rédaction »",
+   "pas": 156
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la partie 7 » et « 3 Rédaction »",
+   "pas": 161
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la partie 7 » et « 3 Rédaction »",
+   "pas": 162
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la partie 7 » et « 3 Rédaction »",
+   "pas": 163
+  },
+  {
+   "detecteur": "livrable_manquant",
+   "gravite": "bloquant",
+   "detail": "{\"export\":{\"ext\":\"pdf\",\"pages_min\":1,\"images_min\":1,\"mots\":[\"Ravenouille\"]}}",
+   "pas": 163
+  }
+ ]
+}

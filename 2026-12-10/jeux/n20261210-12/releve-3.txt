@@ -1,0 +1,42 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « /rapport, dans les outils, en fait un document /rapport, dans les outils, en fait un document »
+ERREUR : aucune
+PAGE
+  [1] bouton « La Une » (plus bas, faire défiler)
+  [2] bouton « Documenter » (plus bas, faire défiler)
+  [3] bouton « Notes » (plus bas, faire défiler)
+  [4] bouton « Plan » (plus bas, faire défiler)
+  [5] bouton « Illustrer » (plus bas, faire défiler)
+  [6] bouton « Format à choisir » (plus bas, faire défiler)
+  [7] bouton « Produire » (plus bas, faire défiler)
+  [8] bouton « Positions » (ouvert) (plus bas, faire défiler)
+  [9] bouton « Mots » (ouvert) (plus bas, faire défiler)
+  [10] bouton « plan de quatre parties » (plus bas, faire défiler)
+  [11] bouton « jardin partagé » (plus bas, faire défiler)
+  [12] bouton « budget détaillé » (plus bas, faire défiler)
+  [13] bouton « demande de subvention » (plus bas, faire défiler)
+  [14] bouton « cible du financeur » (plus bas, faire défiler)
+  [15] bouton « dossier de demande » (plus bas, faire défiler)
+  [16] bouton « durée du projet » (plus bas, faire défiler)
+  [17] bouton « plan du dossier » (plus bas, faire défiler)
+  [18] bouton « abord » (plus bas, faire défiler)
+  [19] bouton « parties » (plus bas, faire défiler)
+  [20] bouton « lieu » (plus bas, faire défiler)
+  [21] bouton « projet » (plus bas, faire défiler)
+  [22] bouton « résultats » (plus bas, faire défiler)
+  [23] bouton « plan » (plus bas, faire défiler)
+  [24] bouton « animations » (plus bas, faire défiler)
+  [25] bouton « attendus » (plus bas, faire défiler)
+  [26] bouton « Images du sujet » (ouvert) (plus bas, faire défiler)
+  [27] bouton « Sujets annexes » (ouvert) (plus bas, faire défiler)
+  [28] bouton « bénéficiaires et partenariats » (plus bas, faire défiler)
+  [29] bouton « budget et dépenses » (plus bas, faire défiler)
+  [30] bouton « durabilité du projet » (plus bas, faire défiler)
+  [31] bouton « échéances et suivi » (plus bas, faire défiler)
+FIL (fin) : « sions C'est un plan. On va le voir dans l'atelier de Plan ? C'est un plan. On va le voir dans l'atelier de Plan ? Go (recommandé) On continue à discuter Envoyer »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 6 121 jetons Jetons de cette conversation : entrée, sortie — C »
+AUTRE
+  [32] bouton « Se connecter pour créer un document »
+  [33] bouton « Annuler »

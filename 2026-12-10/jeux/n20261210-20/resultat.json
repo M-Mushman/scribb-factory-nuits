@@ -1,0 +1,40 @@
+{
+ "id": "n20261210-20",
+ "intention": "loisirs-vignette-video",
+ "persona": "novice",
+ "meneur": "azoth",
+ "modele": "MAESTRO_A",
+ "abouti": false,
+ "fin": "meneur_invalide",
+ "gestes": 2,
+ "invalides": 2,
+ "credits_depenses": null,
+ "jalons_atteints": 0,
+ "jalons_total": 3,
+ "restants": [
+  {
+   "image": {
+    "min": 1
+   }
+  },
+  {
+   "production": {
+    "formats": [
+     "format:youtube-thumbnail"
+    ]
+   }
+  },
+  {
+   "export": {
+    "ext": "png"
+   }
+  }
+ ],
+ "detours": {
+  "annonces": [],
+  "joues": []
+ },
+ "duree_s": 44,
+ "duree_sans_blocage_s": 44,
+ "signaux": []
+}

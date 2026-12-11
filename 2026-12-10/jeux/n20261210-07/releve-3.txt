@@ -1,0 +1,44 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « /rapport, dans les outils, en fait un document /rapport, dans les outils, en fait un document »
+ERREUR : aucune
+PAGE
+  [1] bouton « La Une » (plus bas, faire défiler)
+  [2] bouton « Documenter » (plus bas, faire défiler)
+  [3] bouton « Notes » (plus bas, faire défiler)
+  [4] bouton « Plan » (plus bas, faire défiler)
+  [5] bouton « Illustrer » (plus bas, faire défiler)
+  [6] bouton « Format à choisir » (plus bas, faire défiler)
+  [7] bouton « Produire » (plus bas, faire défiler)
+  [8] bouton « Images du sujet » (ouvert) (plus bas, faire défiler)
+  [9] bouton « Mots » (ouvert) (plus bas, faire défiler)
+  [10] bouton « bonheur » (plus bas, faire défiler)
+  [11] bouton « heureux » (plus bas, faire défiler)
+  [12] bouton « partie » (plus bas, faire défiler)
+  [13] bouton « conditions » (plus bas, faire défiler)
+  [14] bouton « apprentissage » (plus bas, faire défiler)
+  [15] bouton « dissertation » (plus bas, faire défiler)
+  [16] bouton « limites » (plus bas, faire défiler)
+  [17] bouton « plan » (plus bas, faire défiler)
+  [18] bouton « pratique » (plus bas, faire défiler)
+  [19] bouton « apprentissage du bonheur » (plus bas, faire défiler)
+  [20] bouton « détaillé » (plus bas, faire défiler)
+  [21] bouton « trois » (plus bas, faire défiler)
+  [22] bouton « bien-être » (plus bas, faire défiler)
+  [23] bouton « certaine » (plus bas, faire défiler)
+  [24] bouton « Positions » (ouvert) (plus bas, faire défiler)
+  [25] bouton « bonheur comme compétence » (plus bas, faire défiler)
+  [26] bouton « bonheur comme état passif » (plus bas, faire défiler)
+  [27] bouton « bonheur comme pratique » (plus bas, faire défiler)
+  [28] bouton « Sujets annexes » (ouvert) (plus bas, faire défiler)
+  [29] bouton « psychologie positive » (plus bas, faire défiler)
+  [30] bouton « philosophie stoïcienne » (plus bas, faire défiler)
+  [31] bouton « méditation » (plus bas, faire défiler)
+  [32] bouton « ethique du bien-être » (plus bas, faire défiler)
+  [33] bouton « soutien émotionnel » (plus bas, faire défiler)
+FIL (fin) : « sions C'est un plan. On va le voir dans l'atelier de Plan ? C'est un plan. On va le voir dans l'atelier de Plan ? Go (recommandé) On continue à discuter Envoyer »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 6 437 jetons Jetons de cette conversation : entrée, sortie — C »
+AUTRE
+  [34] bouton « Se connecter pour créer un document »
+  [35] bouton « Annuler »

@@ -1,0 +1,34 @@
+{
+ "id": "n20261210-11",
+ "intention": "travail-ordre-du-jour",
+ "persona": "presse",
+ "meneur": "azoth",
+ "modele": "MAESTRO_A",
+ "abouti": false,
+ "fin": "meneur_invalide",
+ "gestes": 2,
+ "invalides": 2,
+ "credits_depenses": null,
+ "jalons_atteints": 0,
+ "jalons_total": 2,
+ "restants": [
+  {
+   "reponse": {
+    "mots_min": 60
+   }
+  },
+  {
+   "export": {
+    "ext": "pdf",
+    "pages_min": 1
+   }
+  }
+ ],
+ "detours": {
+  "annonces": [],
+  "joues": []
+ },
+ "duree_s": 47,
+ "duree_sans_blocage_s": 47,
+ "signaux": []
+}

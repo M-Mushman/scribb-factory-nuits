@@ -1,0 +1,73 @@
+ONGLET : Produire
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Illustre une figure, ou exporte depuis Outils Illustre une figure, ou exporte depuis Outils »
+ERREUR : aucune
+FICHE « Précisions »
+  question « Choisir le format »
+  [1] choix « PDF (recommandé) » (choisi)
+  [2] choix « PDF imprimeur »
+  [3] choix « Word »
+  [4] choix « OpenDocument »
+  [5] choix « Markdown »
+  [6] choix « PNG »
+  [7] choix « JPEG »
+  [8] bouton « Annuler »
+  [9] bouton « Passer »
+  [10] bouton « Envoyer » (recommandé)
+SAISIE
+  [11] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [12] bouton « Plus d'actions »
+  [13] bouton « Écouter »
+  [14] bouton « Dicter »
+PAGE
+  [15] bouton « Maximiser : mode concentration »
+  [16] bouton « Texte »
+  [17] bouton « Image »
+  [18] bouton « Monter le bloc »
+  [19] bouton « Descendre le bloc »
+  [20] bouton « Monter le paragraphe »
+  [21] bouton « Descendre le paragraphe »
+  [22] bouton « Dates clés »
+  [23] bouton « Trois notions à retenir »
+FIL (fin) : «  L'utilisateur demande… Précisions Choisir le format Choisir le format PDF (recommandé) PDF imprimeur Word OpenDocument Markdown PNG JPEG Annuler Passer Envoyer »
+  [24] bouton « Précisions · répondues » (plus haut, faire défiler)
+  [25] bouton « Éditer » (plus haut, faire défiler)
+  [26] bouton « Annoter » (plus haut, faire défiler)
+  [27] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [28] bouton « Écouter » (plus haut, faire défiler)
+  [29] bouton « 1 source » (plus haut, faire défiler)
+ONGLETS
+  [30] onglet « Paramètres »
+  [31] onglet « Ma bibliothèque »
+  [32] onglet « La Une »
+  [33] onglet « Contexte projet »
+  [34] onglet « Notes »
+  [35] onglet « Plan »
+  [36] onglet « Carte »
+  [37] onglet « Documenter »
+  [38] onglet « Sommaire »
+  [39] onglet « Produire » (ouvert)
+  [40] onglet « Format »
+  [41] onglet « Illustrer »
+BANDEAU
+  [42] bouton « Crédits : 2 274 / 5 500 »
+  [43] bouton « FICHE DE RÉVISION RÉVOLUTION FRANÇAISE »
+  [44] case « Mode clair ou sombre »
+  [45] bouton « Menu utilisateur — compte connecté »
+  [46] bouton « Aide du mode Produire »
+  [47] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 130 697 jetons Jetons de cette conversation : entrée, sortie — Conve »
+  [48] bouton « Azoth · MAESTRO_A »
+  [49] bouton « Inconnu »
+  [50] bouton « 130 697 jetons »
+  [51] case « Modèle local ou API » (ouvert)
+  [52] case « Pseudonymisation »
+AUTRE
+  [53] bouton « Afficher le menu »
+  [54] bouton « Fils et projets »
+  [55] bouton « Outils »
+  [56] bouton « Fais-moi une fiche de révision d'une page sur la Révolution française, avec les… »
+  [57] bouton « Pour finir, exporte cette fiche en PDF, une seule page, je dois pouvoir y lire … »
+  [58] bouton « C'est noté : A4 portrait, une seule page, 1789 bien lisible. Je t'envoie vers l… »
+  [59] bouton « Produire · Fiche — Fiche de révision Révolution française — Description : L'uti… » (ouvert)

@@ -1,0 +1,33 @@
+{
+ "id": "n20261210-07",
+ "intention": "etudes-dissertation-plan",
+ "persona": "distrait",
+ "meneur": "azoth",
+ "modele": "MAESTRO_A",
+ "abouti": false,
+ "fin": "meneur_invalide",
+ "gestes": 2,
+ "invalides": 2,
+ "credits_depenses": null,
+ "jalons_atteints": 0,
+ "jalons_total": 2,
+ "restants": [
+  {
+   "plan": {
+    "parties_min": 3
+   }
+  },
+  {
+   "export": {
+    "ext": "odt"
+   }
+  }
+ ],
+ "detours": {
+  "annonces": [],
+  "joues": []
+ },
+ "duree_s": 53,
+ "duree_sans_blocage_s": 53,
+ "signaux": []
+}

@@ -1,0 +1,81 @@
+ONGLET : Produire
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ce travail attend un plan validé : je m'arrête. Choisis un style à droite, puis exporte depuis Outils »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Texte »
+  [7] bouton « Image »
+  [8] bouton « Monter le bloc »
+  [9] bouton « Descendre le bloc »
+  [10] bouton « Monter le paragraphe »
+  [11] bouton « Descendre le paragraphe »
+  [12] bouton « Grille des faces »
+  [13] bouton « Bébé doux »
+  [14] champ « Retoucher la face 1 : une phrase » (vide)
+  [15] bouton « Retoucher » (désactivé)
+FIL (fin) : « êt. Lance l'export en PDF maintenant, en une seule page, pour l'impression. Export PDF du fait-part — une seule page, prêt à imprimer — est prêt à s'exécuter. 1 »
+  [16] bouton « Éditer » (plus haut, faire défiler)
+  [17] bouton « Annoter » (plus haut, faire défiler)
+  [18] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [19] bouton « Écouter » (plus haut, faire défiler)
+  [20] bouton « Éditer » (plus haut, faire défiler)
+  [21] bouton « Annoter » (plus haut, faire défiler)
+  [22] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [23] bouton « Écouter » (plus haut, faire défiler)
+  [24] bouton « 1 source » (plus haut, faire défiler)
+  [25] bouton « Éditer »
+  [26] bouton « Annoter »
+  [27] bouton « Copier la réponse (Markdown) »
+  [28] bouton « Écouter »
+  [29] bouton « 1 source »
+  [30] bouton « Éditer »
+  [31] bouton « Annoter »
+  [32] bouton « Copier la réponse (Markdown) »
+  [33] bouton « Écouter »
+  [34] bouton « 1 source »
+ONGLETS
+  [35] onglet « Paramètres »
+  [36] onglet « Ma bibliothèque »
+  [37] onglet « La Une »
+  [38] onglet « Contexte projet »
+  [39] onglet « Notes »
+  [40] onglet « Plan »
+  [41] onglet « Carte »
+  [42] onglet « Documenter »
+  [43] onglet « Sommaire »
+  [44] onglet « Produire » (ouvert)
+  [45] onglet « Format »
+  [46] onglet « Illustrer »
+BANDEAU
+  [47] bouton « Crédits : 2 274 / 5 500 »
+  [48] bouton « PROJET SANS TITRE »
+  [49] case « Mode clair ou sombre » (ouvert)
+  [50] bouton « Menu utilisateur — compte connecté »
+  [51] bouton « Aide du mode Produire »
+  [52] bouton « Faire-part de naissance de Léa »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 168 695 jetons Jetons de cette conversation : entrée, sortie — Conve »
+  [53] bouton « Azoth · MAESTRO_A »
+  [54] bouton « Inconnu »
+  [55] bouton « 168 695 jetons »
+  [56] case « Modèle local ou API » (ouvert)
+  [57] case « Pseudonymisation »
+AUTRE
+  [58] bouton « Afficher le menu »
+  [59] bouton « Fils et projets »
+  [60] bouton « Outils »
+  [61] bouton « Fais-moi une page de faire-part de naissance de Léa, née le 3 mai, avec une ill… »
+  [62] bouton « Pour la mise en page et l'export, je propose d'aller dans l'onglet Produire pou… »
+  [63] bouton « Produire · Faire-part — Faire-part de naissance de Léa — Description : Léa, née… »
+  [64] bouton « Créer une illustration douFais une illustration douce aquarelle de Léa, un bébé… »
+  [65] bouton « Je t'ai proposé le passage dans l'onglet Illustrer pour créer cette illustratio… »
+  [66] bouton « Dis-moi comment ajouter l'illustration de Léa dans le fait-part et l'exporter e… »
+  [67] bouton « Voici les étapes dans SCRIBB, dans l'onglet **Produire** : 1. **Ajouter l'image… »
+  [68] bouton « Le fait-part est prêt. Lance l'export en PDF maintenant, en une seule page, pou… »
+  [69] bouton « Export PDF du fait-part — une seule page, prêt à imprimer — est prêt à s'exécut… » (ouvert)

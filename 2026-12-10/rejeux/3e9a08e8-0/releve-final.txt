@@ -1,0 +1,70 @@
+ONGLET : Notes
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Réponds pour affiner ton document Réponds pour affiner ton document »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Titre 2 »
+  [7] bouton « Gras »
+  [8] bouton « Italique »
+  [9] bouton « Souligné »
+  [10] bouton « Aligner à gauche » (ouvert)
+  [11] bouton « Centrer »
+  [12] bouton « Aligner à droite »
+  [13] bouton « Justifier »
+  [14] bouton « Citation »
+  [15] bouton « Lien » (désactivé)
+  [16] bouton « Annuler la frappe » (désactivé)
+  [17] bouton « Rétablir la frappe » (désactivé)
+  [18] bouton « Ajouter une photo »
+  [19] bouton « Source Markdown »
+  [20] bouton « Aa à empattements » (ouvert)
+  [21] bouton « Aa sans empattements »
+  [22] champ « Titre de la note » (« Fiche de révision sur la Révolution fran… »)
+  [23] bouton « Enregistrer »
+  [24] bouton « Écouter »
+  [25] bouton « Voix »
+  [26] champ « Texte de la note » (« Dates clés Événement Année Convocation d… ») (plus bas, faire défiler)
+FIL (fin) : « Fais-moi une fiche de révision d'une page sur la Révolution française, avec les dates clés et trois notions à retenir. Un texte : Dates clés Lire la réponse »
+  [27] bouton « Lire la réponse »
+  [28] bouton « Éditer »
+  [29] bouton « Annoter »
+  [30] bouton « Copier la réponse (Markdown) »
+  [31] bouton « Écouter »
+ONGLETS
+  [32] onglet « Paramètres »
+  [33] onglet « Ma bibliothèque »
+  [34] onglet « La Une »
+  [35] onglet « Contexte projet »
+  [36] onglet « Notes » (ouvert)
+  [37] onglet « Plan »
+  [38] onglet « Carte »
+  [39] onglet « Documenter »
+  [40] onglet « Sommaire »
+  [41] onglet « Produire »
+  [42] onglet « Illustrer »
+BANDEAU
+  [43] bouton « Crédits : 2 211 / 5 500 »
+  [44] bouton « FICHE RÉVISION SUR LA RÉVOLUTION FRANÇAISE »
+  [45] case « Mode clair ou sombre » (ouvert)
+  [46] bouton « Menu utilisateur — compte connecté »
+  [47] bouton « Aide du mode Notes »
+  [48] bouton « Ce fil »
+PIED : « SAFO Choisir le modèle — Hébergé en Suisse | CH | 313 mots | Crédits 2 211 −1 Solde de crédits du compte, relu après chaque réponse Pack suisse : modèles héberg »
+  [49] bouton « SAFO »
+  [50] bouton « CH »
+  [51] bouton « 313 mots »
+  [52] bouton « Crédits 2 211 −1 »
+  [53] bouton « 14 670 jetons »
+  [54] case « Modèle local ou API » (ouvert)
+  [55] case « Pseudonymisation »
+AUTRE
+  [56] bouton « Afficher le menu »
+  [57] bouton « Fils et projets »
+  [58] bouton « Outils »

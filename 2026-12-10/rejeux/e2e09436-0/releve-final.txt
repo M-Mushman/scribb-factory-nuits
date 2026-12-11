@@ -1,0 +1,74 @@
+ONGLET : Notes
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « La poignée du haut : les outils de cet onglet Réponds pour affiner ton document »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Révolution française (1789–1799) : Fiche de révision » (ouvert)
+  [7] bouton « 1789 : Les prémices et le début de la Révolution »
+  [8] bouton « Titre 2 »
+  [9] bouton « Gras »
+  [10] bouton « Italique »
+  [11] bouton « Souligné »
+  [12] bouton « Aligner à gauche » (ouvert)
+  [13] bouton « Centrer »
+  [14] bouton « Aligner à droite »
+  [15] bouton « Justifier »
+  [16] bouton « Citation »
+  [17] bouton « Lien » (désactivé)
+  [18] bouton « Annuler la frappe » (désactivé)
+  [19] bouton « Rétablir la frappe » (désactivé)
+  [20] bouton « Ajouter une photo »
+  [21] bouton « Source Markdown »
+  [22] bouton « Les notions à retenir »
+  [23] bouton « Aa à empattements » (ouvert)
+  [24] bouton « Aa sans empattements »
+  [25] champ « Titre de la note » (« Révolution française (1789–1799) : Fiche… »)
+  [26] bouton « Enregistrer »
+  [27] bouton « Écouter »
+  [28] bouton « Voix »
+  [29] champ « Texte de la note » (« Révolution française (1789–1799) : Fiche… ») (plus bas, faire défiler)
+FIL (fin) : « age sur la Révolution française, avec les dates clés et trois notions à retenir. Un texte : Révolution française (1789–1799) : Fiche de révision Lire la réponse »
+  [30] bouton « Lire la réponse »
+  [31] bouton « Éditer »
+  [32] bouton « Annoter »
+  [33] bouton « Faire de cette réponse un plan »
+  [34] bouton « Copier la réponse (Markdown) »
+  [35] bouton « Écouter »
+ONGLETS
+  [36] onglet « Paramètres »
+  [37] onglet « Ma bibliothèque »
+  [38] onglet « La Une »
+  [39] onglet « Contexte projet »
+  [40] onglet « Notes » (ouvert)
+  [41] onglet « Plan »
+  [42] onglet « Carte »
+  [43] onglet « Documenter »
+  [44] onglet « Sommaire »
+  [45] onglet « Produire »
+  [46] onglet « Illustrer »
+BANDEAU
+  [47] bouton « Crédits : 2 223 / 5 500 »
+  [48] bouton « LA RÉVOLUTION FRANÇAISE (1789–1799) : FICHE DE RÉVISION »
+  [49] case « Mode clair ou sombre » (ouvert)
+  [50] bouton « Menu utilisateur — compte connecté »
+  [51] bouton « Aide du mode Notes »
+  [52] bouton « Ce fil »
+PIED : « SAFO Choisir le modèle — Hébergé en Suisse | CH | 335 mots | Crédits 2 223 −1 Solde de crédits du compte, relu après chaque réponse Pack suisse : modèles héberg »
+  [53] bouton « SAFO »
+  [54] bouton « CH »
+  [55] bouton « 335 mots »
+  [56] bouton « Crédits 2 223 −1 »
+  [57] bouton « 13 743 jetons »
+  [58] case « Modèle local ou API » (ouvert)
+  [59] case « Pseudonymisation »
+AUTRE
+  [60] bouton « Afficher le menu »
+  [61] bouton « Fils et projets »
+  [62] bouton « Outils »

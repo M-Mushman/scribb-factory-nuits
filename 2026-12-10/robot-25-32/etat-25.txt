@@ -1,0 +1,15 @@
+ONGLET : Notes
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Décris ton document, ou écris sur la feuille Décris ton document, ou écris sur la feuille »
+ERREUR : aucune
+MENU
+  [1] menu « résume » (désactivé)
+  [2] menu « complète » (désactivé)
+  [3] menu « traduis » (désactivé)
+  [4] menu « export » (désactivé)
+  [5] menu « bibliographie » (désactivé)
+  [6] menu « ranger dans le plan » (désactivé)
+  [7] menu « en carte » (désactivé)
+FIL (fin) : « Bonsoir Léa. SAFO, à ton service. »
+PIED : « SAFO Choisir le modèle — Hébergé en Suisse | CH | 0 mot | Crédits 2 284 Solde de crédits du compte, relu après chaque réponse Pack suisse : modèles hébergés en  »

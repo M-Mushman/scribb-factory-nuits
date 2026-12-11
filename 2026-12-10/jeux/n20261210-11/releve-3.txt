@@ -1,0 +1,31 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Continue, ou édite la réponse Continue, ou édite la réponse »
+ERREUR : aucune
+PAGE
+  [1] bouton « Plan · 0/5 parties » (plus bas, faire défiler)
+  [2] bouton « Rédiger 5 parties → Plan » (plus bas, faire défiler)
+  [3] bouton « La Une » (plus bas, faire défiler)
+  [4] bouton « Documenter » (plus bas, faire défiler)
+  [5] bouton « Notes » (plus bas, faire défiler)
+  [6] bouton « Plan » (plus bas, faire défiler)
+  [7] bouton « Illustrer » (plus bas, faire défiler)
+  [8] bouton « Format à choisir » (plus bas, faire défiler)
+  [9] bouton « Produire » (plus bas, faire défiler)
+  [10] bouton « Questions ouvertes » (ouvert) (plus bas, faire défiler)
+  [11] bouton « Sujets annexes » (ouvert) (plus bas, faire défiler)
+  [12] bouton « Ajouter un point sur le budget » (plus bas, faire défiler)
+  [13] bouton « réunion d'équipe » (plus bas, faire défiler)
+  [14] bouton « gestion du temps » (plus bas, faire défiler)
+  [15] bouton « Remplacer la coordination par un point RH » (plus bas, faire défiler)
+  [16] bouton « planification hebdomadaire » (plus bas, faire défiler)
+  [17] bouton « communication d'équipe » (plus bas, faire défiler)
+  [18] bouton « agenda type » (plus bas, faire défiler)
+  [19] bouton « Faire plus court ou plus long » (plus bas, faire défiler)
+  [20] bouton « Ajouter une date précise au lundi » (plus bas, faire défiler)
+FIL (fin) : « sions C'est un plan. On va le voir dans l'atelier de Plan ? C'est un plan. On va le voir dans l'atelier de Plan ? Go (recommandé) On continue à discuter Envoyer »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 6 012 jetons Jetons de cette conversation : entrée, sortie — C »
+AUTRE
+  [21] bouton « Se connecter pour créer un document »
+  [22] bouton « Annuler »

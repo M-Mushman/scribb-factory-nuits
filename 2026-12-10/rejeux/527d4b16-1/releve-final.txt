@@ -1,0 +1,70 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Continue, ou édite la réponse Continue, ou édite la réponse »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Jardins · potager · association »
+  [6] bouton « Garder la Une »
+  [7] bouton « Écouter »
+  [8] bouton « Voix »
+  [9] bouton « Mots » (ouvert)
+  [10] bouton « Référence » (ouvert)
+  [11] bouton « Jardins »
+  [12] bouton « potager »
+  [13] bouton « W fr.wikipedia.org Jardin potager Un jardin potager ou un potager est un jardin  »
+  [14] bouton « association »
+  [15] bouton « bannière »
+  [16] bouton « jardiniers »
+  [17] bouton « LinkedIn »
+  [18] bouton « page »
+  [19] bouton « réaliste »
+  [20] bouton « communauté »
+  [21] bouton « mains »
+  [22] bouton « herbes aromatiques »
+  [23] bouton « légumes mûrs »
+  [24] bouton « lumière dorée »
+  [25] bouton « Au contexte »
+  [26] bouton « Approfondir en Documenter »
+  [27] bouton « outils de jardinage »
+FIL (fin) : « adre qui évoque la communauté « Les Jardins de Léa » et une lumière dorée, sur le format standard LinkedIn (1584 × 396 pixels).", "draw") Précisions · répondues »
+  [28] bouton « Précisions · répondues »
+  [29] bouton « Éditer »
+  [30] bouton « Annoter »
+  [31] bouton « Copier la réponse (Markdown) »
+  [32] bouton « Écouter »
+ONGLETS
+  [33] onglet « Paramètres »
+  [34] onglet « Ma bibliothèque »
+  [35] onglet « La Une » (ouvert)
+  [36] onglet « Contexte projet »
+  [37] onglet « Notes »
+  [38] onglet « Plan »
+  [39] onglet « Carte »
+  [40] onglet « Documenter »
+  [41] onglet « Sommaire »
+  [42] onglet « Produire »
+  [43] onglet « Illustrer »
+BANDEAU
+  [44] bouton « Crédits : 2 238 / 5 500 »
+  [45] bouton « Je veux une bannière pour la page Linked… »
+  [46] case « Mode clair ou sombre » (ouvert)
+  [47] bouton « Menu utilisateur — compte connecté »
+  [48] bouton « Aide du mode La Une »
+PIED : « SAFO Choisir le modèle — Hébergé en Suisse | CH | Crédits 2 238 −2 Solde de crédits du compte, relu après chaque réponse Pack suisse : modèles hébergés en Suiss »
+  [49] bouton « SAFO »
+  [50] bouton « CH »
+  [51] bouton « Crédits 2 238 −2 »
+  [52] bouton « Web » (ouvert)
+  [53] bouton « 29 122 jetons »
+  [54] case « Modèle local ou API » (ouvert)
+  [55] case « Pseudonymisation »
+AUTRE
+  [56] bouton « Afficher le menu »
+  [57] bouton « Fils et projets »
+  [58] bouton « Outils »

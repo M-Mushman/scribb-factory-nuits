@@ -1,0 +1,63 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Continue, ou édite la réponse Continue, ou édite la réponse »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « bannière · potager · association »
+  [6] bouton « Garder la Une »
+  [7] bouton « Écouter »
+  [8] bouton « Voix »
+  [9] bouton « Mots » (ouvert)
+  [10] bouton « Référence » (ouvert)
+  [11] bouton « bannière »
+  [12] bouton « W fr.wikipedia.org Huit Bannières Les « Huit Bannières » étaient des divisions a »
+  [13] bouton « potager »
+  [14] bouton « association »
+  [15] bouton « Jardins »
+  [16] bouton « LinkedIn »
+  [17] bouton « page »
+  [18] bouton « jardiniers »
+  [19] bouton « réaliste »
+  [20] bouton « Au contexte »
+  [21] bouton « Approfondir en Documenter »
+FIL (fin) : «  réaliste d'un potager ? Si tu veux une image réaliste, je peux proposer une ambiance visuelle (couleurs, composition, détails) ou corriger une image existante. »
+  [22] bouton « Éditer »
+  [23] bouton « Annoter »
+  [24] bouton « Copier la réponse (Markdown) »
+  [25] bouton « Écouter »
+ONGLETS
+  [26] onglet « Paramètres »
+  [27] onglet « Ma bibliothèque »
+  [28] onglet « La Une » (ouvert)
+  [29] onglet « Contexte projet »
+  [30] onglet « Notes »
+  [31] onglet « Plan »
+  [32] onglet « Carte »
+  [33] onglet « Documenter »
+  [34] onglet « Sommaire »
+  [35] onglet « Produire »
+  [36] onglet « Illustrer »
+BANDEAU
+  [37] bouton « Crédits : 2 232 / 5 500 »
+  [38] bouton « Je veux une bannière pour la page Linked… »
+  [39] case « Mode clair ou sombre » (ouvert)
+  [40] bouton « Menu utilisateur — compte connecté »
+  [41] bouton « Aide du mode La Une »
+PIED : « SAFO Choisir le modèle — Hébergé en Suisse | CH | Crédits 2 232 −1 Solde de crédits du compte, relu après chaque réponse Pack suisse : modèles hébergés en Suiss »
+  [42] bouton « SAFO »
+  [43] bouton « CH »
+  [44] bouton « Crédits 2 232 −1 »
+  [45] bouton « Web » (ouvert)
+  [46] bouton « 14 058 jetons »
+  [47] case « Modèle local ou API » (ouvert)
+  [48] case « Pseudonymisation »
+AUTRE
+  [49] bouton « Afficher le menu »
+  [50] bouton « Fils et projets »
+  [51] bouton « Outils »

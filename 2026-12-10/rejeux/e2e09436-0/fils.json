@@ -1,0 +1,60 @@
+{
+ "v": [
+  {
+   "meta": {
+    "mode": "document",
+    "updated_at": 1796964564083,
+    "persona_id": "nabu",
+    "search_mode": "standard",
+    "project_id": "1796964580895-p34i78s",
+    "retrieval_scope": null,
+    "id": "1796964563853-034h3d9",
+    "chat_web": true,
+    "context_servers": null,
+    "title": "La Révolution française (1789–1799) : Fiche de révision",
+    "message_count": 2,
+    "created_at": 1796964563853
+   },
+   "messages": [
+    {
+     "kara_debit": null,
+     "completion_tokens": null,
+     "safo_like": null,
+     "role": "user",
+     "tool_calls_json": null,
+     "intent": "chat",
+     "model": null,
+     "sent_to_plan": null,
+     "content": "Fais-moi une fiche de révision d'une page sur la Révolution française, avec les dates clés et trois notions à retenir.",
+     "id": "1796964564256-mm9ety9",
+     "provider_id": null,
+     "followups_json": null,
+     "prompt_tokens": null,
+     "session_id": "1796964563853-034h3d9",
+     "timestamp": 1796964564083,
+     "sources_json": null,
+     "layout_id": null
+    },
+    {
+     "kara_debit": 2,
+     "completion_tokens": 1240,
+     "safo_like": null,
+     "role": "assistant",
+     "tool_calls_json": null,
+     "intent": "chat",
+     "model": "orchestrateur/SAFO",
+     "sent_to_plan": null,
+     "content": "Voici une fiche de révision concise sur la **Révolution française** (1789–1799), pour t'aider à réviser les dates clés et les notions essentielles :\n\n---\n\n# **Révolution française (1789–1799) : Fiche de révision**\n\n---\n\n## **1789 : Les prémices et le début de la Révolution**\n\nEn **1789**, la France connaît une crise financière, sociale et politique profonde. Le roi **Louis XVI**, confronté à des dépenses excessives (notamment pour financer la guerre d'Indépendance américaine), convoque les **états généraux** en mai 1789 pour tenter de résoudre cette crise. Les **trois ordres** — clergé, noblesse et tiers état — sont représentés, mais le tiers état, composé de bourgeois, paysans et artisans, se sent lésé face aux privilèges des deux premiers ordres.\n\nLe **20 juin 1789**, les députés du tiers état, rejoints par quelques membres du clergé et de la noblesse, se proclament **Assemblée nationale** et prêtent le **serment du Jeu de Paume**, jurant de ne pas se séparer avant d'avoir donné une constitution à la France. Cette action marque le début de la **Révolution politique**.\n\nLe **14 juillet 1789**, la population parisienne s'empare de la **Bastille**, une forteresse symbole de l'arbitraire royal. Cet événement, déclenché par la recherche de munitions et la volonté de libérer les prisonniers politiques, devient un **symbole de la révolte populaire** contre l'absolutisme.\n\nEn **août 1789**, l'Assemblée nationale abolit les privilèges lors de la **nuit du 4 août** et adopte la **Déclaration des droits de l'homme et du citoyen** (26 août 1789). Ce texte proclame les principes d'**égalité, de liberté et de souveraineté nationale**, fondements des **Lumières** et de la Révolution.\n\n---\n\n## **Les notions à retenir**\n\n- **1789** : Contexte révolutionnaire (crise financière, tensions sociales) et convocation des états généraux.\n\n- **Serment du Jeu de Paume** : Engagement des députés à donner une constitution à la France, marquant leur unité face à l'absolutisme.\n\n- **Prise de la Bastille** : Acte symbolique de la révolte contre l'arbitraire royal, souvent considéré comme le vrai début de la Révolution\\rhoolitique}.\n\n- **Déclaration des droits de l'homme et du citoyen** : Texte fondateur inspiré des **Lumières**, promouvant **égalité, liberté et souveraineté nationale**, adopté en **août 1789**.\n\n---\nN'hésite pas à demander un **export** en **Word (DOCX), Markdown ou PDF** si tu souhaites l'utiliser dans un document ou l'imprimer.",
+     "id": "1796964564256-3vtcek8",
+     "provider_id": "karayan_cloud",
+     "followups_json": null,
+     "prompt_tokens": 12503,
+     "session_id": "1796964563853-034h3d9",
+     "timestamp": 1796964564083,
+     "sources_json": null,
+     "layout_id": null
+    }
+   ]
+  }
+ ]
+}

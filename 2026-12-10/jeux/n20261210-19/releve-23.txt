@@ -1,0 +1,48 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Clique un passage pour l'éditer Clique un passage pour l'éditer »
+ERREUR : aucune
+MENU
+  [1] menu « 1 Plan »
+  [2] menu « 2 Séquence »
+  [3] menu « 3 Rédaction »
+  [4] menu « 4 Produire »
+PAGE
+  [5] bouton « 3 Rédaction » (ouvert)
+  [6] bouton « Maximiser : mode concentration »
+ONGLETS
+  [7] onglet « Paramètres »
+  [8] onglet « Ma bibliothèque »
+  [9] onglet « La Une »
+  [10] onglet « Contexte projet »
+  [11] onglet « Notes »
+  [12] onglet « Plan » (ouvert)
+  [13] onglet « Carte »
+  [14] onglet « Documenter »
+  [15] onglet « Produire »
+  [16] onglet « Illustrer »
+BANDEAU
+  [17] bouton « Crédits : 2 274 / 5 500 »
+  [18] bouton « Plan synthèse télétravail petites entreprises »
+  [19] case « Mode clair ou sombre » (ouvert)
+  [20] bouton « Menu utilisateur — compte connecté »
+  [21] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 640 mots | 52 218 jetons Jetons de cette conversation : entrée, sort »
+  [22] bouton « Azoth · MAESTRO_A »
+  [23] bouton « Inconnu »
+  [24] bouton « 640 mots »
+  [25] bouton « 52 218 jetons »
+  [26] case « Modèle local ou API » (ouvert)
+  [27] case « Pseudonymisation »
+AUTRE
+  [28] bouton « Afficher le menu »
+  [29] bouton « Fils et projets »
+  [30] bouton « Outils »
+  [31] bouton « Fermer »
+  [32] bouton « Écrit dans le document : Partie 1, Partie 2, Partie 3 »
+  [33] bouton « Rétablir la version d'avant »
+  [34] champ « Demander au modèle » (vide)
+  [35] bouton « Plus d'actions »
+  [36] bouton « Écouter »
+  [37] bouton « Envoyer » (désactivé)

@@ -1,0 +1,97 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Attends la fin, ou ARRÊTER pour couper Attends la fin, ou ARRÊTER pour couper »
+ERREUR : aucune
+FICHE « Précisions »
+  [1] bouton « Réduire »
+  question « Le carnet de jardin n'apparaît toujours pas dans votre coffre (je viens de re-leserver). Pour que je »
+  [2] choix « Je colle le texte ici (recommandé) »
+  [3] choix « Travailler sans le texte » (choisi)
+  [4] choix « Autre »
+  [5] bouton « Annuler »
+  [6] bouton « Passer »
+  [7] bouton « Envoyer » (recommandé)
+SAISIE
+  [8] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (désactivé)
+  [9] bouton « Plus d'actions » (désactivé)
+  [10] bouton « Arrêter »
+PAGE
+  [11] bouton « Maximiser : mode concentration »
+  [12] bouton « Revenir à la Une »
+  [13] bouton « Aa à empattements » (ouvert)
+  [14] bouton « Aa sans empattements »
+FIL (fin) : « r). Pour que je puisse résumer ses erreurs, j'ai besoin de son contenu. Je colle le texte ici (recommandé) Travailler sans le texte Autre Annuler Passer Envoyer »
+  [15] bouton « Précisions · répondues » (ouvert) (plus haut, faire défiler)
+  [16] bouton « Éditer » (désactivé) (plus haut, faire défiler)
+  [17] bouton « Annoter » (désactivé) (plus haut, faire défiler)
+  [18] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [19] bouton « Écouter » (désactivé) (plus haut, faire défiler)
+  [20] bouton « Précisions · répondues » (plus haut, faire défiler)
+  [21] bouton « Éditer » (désactivé) (plus haut, faire défiler)
+  [22] bouton « Annoter » (désactivé) (plus haut, faire défiler)
+  [23] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [24] bouton « Écouter » (désactivé) (plus haut, faire défiler)
+  [25] bouton « Éditer » (désactivé) (plus haut, faire défiler)
+  [26] bouton « Annoter » (désactivé) (plus haut, faire défiler)
+  [27] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [28] bouton « Écouter » (désactivé) (plus haut, faire défiler)
+  [29] bouton « Lire la réponse » (plus haut, faire défiler)
+  [30] bouton « Éditer » (désactivé) (plus haut, faire défiler)
+  [31] bouton « Annoter » (désactivé) (plus haut, faire défiler)
+  [32] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [33] bouton « Écouter » (désactivé) (plus haut, faire défiler)
+  [34] bouton « Revenir à la Une » (ouvert) (plus haut, faire défiler)
+  [35] bouton « Éditer » (désactivé) (plus haut, faire défiler)
+  [36] bouton « Annoter » (désactivé) (plus haut, faire défiler)
+  [37] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [38] bouton « Écouter » (désactivé) (plus haut, faire défiler)
+  [39] lien « azoth.tailaae476.ts.net:8443 » (plus haut, faire défiler)
+  [40] bouton « Éditer » (désactivé) (plus haut, faire défiler)
+  [41] bouton « Annoter » (désactivé) (plus haut, faire défiler)
+  [42] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [43] bouton « Écouter » (désactivé) (plus haut, faire défiler)
+  [44] bouton « Précisions · en attente »
+ONGLETS
+  [45] onglet « Paramètres » (désactivé)
+  [46] onglet « Ma bibliothèque »
+  [47] onglet « La Une » (désactivé)
+  [48] onglet « Contexte projet »
+  [49] onglet « Notes » (désactivé)
+  [50] onglet « Plan » (désactivé)
+  [51] onglet « Carte »
+  [52] onglet « Documenter » (désactivé)
+  [53] onglet « Produire » (désactivé)
+  [54] onglet « Illustrer » (désactivé)
+BANDEAU
+  [55] bouton « Crédits : 2 274 / 5 500 »
+  [56] bouton « ERREURS AU JARDIN SELON LE CARNET »
+  [57] case « Mode clair ou sombre » (ouvert)
+  [58] bouton « Menu utilisateur — compte connecté »
+  [59] bouton « Aide du mode La Une »
+  [60] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 338 956 jetons Jetons de cette conversation : entrée, sortie — »
+  [61] bouton « Azoth · MAESTRO_A »
+  [62] bouton « Inconnu »
+  [63] bouton « Web » (ouvert)
+  [64] bouton « 338 956 jetons »
+  [65] case « Modèle local ou API » (désactivé)
+  [66] case « Pseudonymisation »
+AUTRE
+  [67] bouton « Afficher le menu »
+  [68] bouton « Fils et projets »
+  [69] bouton « Outils » (désactivé)
+  [70] bouton « Qu'est-ce que mon carnet de jardin dit de mes erreurs au jardin cette année ? »
+  [71] bouton « Je suis prête. Colle le carnet dans la conversation — toutes les pages, ou seul… »
+  [72] bouton « Peux-tu résumer en 3 points les erreurs principales et la leçon de chacune ? »
+  [73] bouton « J'ai fait une recherche dans ton brain et je n'y ai trouvé aucun carnet de jard… »
+  [74] bouton « Qu'est-ce que mon carnet de jardin dit concrètement de mes erreurs cette saison… »
+  [75] bouton « J'ai cherché dans ton brain : il ne contient aucun carnet de jardin, seulement … »
+  [76] bouton « Mon carnet de jardin a été déposé. Peux-tu maintenant résumer ce qu'il dit de m… »
+  [77] bouton « J'ai relu ton brain. Je ne vois pas de carnet de jardin parmi les documents dép… »
+  [78] bouton « Peux-tu résumer en 3 points les erreurs principales au jardin et la leçon de ch… »
+  [79] bouton « Je viens relire tout ton coffre. Il ne contient **aucun carnet de jardin** : se… »
+  [80] bouton « Peux-tu relire maintenant le carnet de jardin que j'ai déposé dans la conversat… »
+  [81] bouton « Le carnet n'est toujours pas dans ton coffre, et je viens de le relancer : je n… »
+  [82] bouton « Peux-tu maintenant me résumer ce que mon carnet dit des erreurs principales au … »
+  [83] bouton « sans nom » (ouvert)

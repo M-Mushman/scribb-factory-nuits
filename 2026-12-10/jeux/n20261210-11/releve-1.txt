@@ -1,0 +1,66 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Continue, ou édite la réponse Continue, ou édite la réponse »
+ERREUR : aucune
+FICHE « Précisions »
+  question « C'est un plan. On va le voir dans l'atelier de Plan ? »
+  [1] choix « Go (recommandé) » (choisi)
+  [2] choix « On continue à discuter »
+  [3] bouton « Envoyer » (recommandé)
+SAISIE
+  [4] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [5] bouton « Plus d'actions »
+  [6] bouton « Écouter » (désactivé)
+  [7] bouton « Dicter »
+PAGE
+  [8] bouton « points · réunion · ordre du jour »
+  [9] bouton « Garder la Une »
+  [10] bouton « Écouter » (désactivé)
+  [11] bouton « Mots » (ouvert)
+  [12] bouton « points »
+  [13] bouton « réunion »
+  [14] bouton « ordre du jour »
+  [15] bouton « équipe »
+  [16] bouton « lundi »
+  [17] bouton « durée »
+  [18] bouton « seule »
+  [19] bouton « chacun »
+  [20] bouton « cinq »
+  [21] bouton « page »
+  [22] bouton « prêt »
+FIL (fin) : « sions C'est un plan. On va le voir dans l'atelier de Plan ? C'est un plan. On va le voir dans l'atelier de Plan ? Go (recommandé) On continue à discuter Envoyer »
+  [23] bouton « Lire la réponse »
+  [24] bouton « Éditer »
+  [25] bouton « Annoter »
+  [26] bouton « Faire de cette réponse un plan »
+  [27] bouton « Copier la réponse (Markdown) »
+ONGLETS
+  [28] onglet « Paramètres »
+  [29] onglet « Ma bibliothèque »
+  [30] onglet « La Une » (ouvert)
+  [31] onglet « Contexte projet »
+  [32] onglet « Notes » (désactivé)
+  [33] onglet « Plan » (désactivé)
+  [34] onglet « Carte »
+  [35] onglet « Documenter »
+  [36] onglet « Sommaire »
+  [37] onglet « Produire » (désactivé)
+  [38] onglet « Illustrer » (désactivé)
+BANDEAU
+  [39] bouton « UPGRADE SCRIBB »
+  [40] bouton « Fais-moi un ordre du jour pour une réuni… »
+  [41] case « Mode clair ou sombre »
+  [42] bouton « Menu utilisateur »
+  [43] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 6 012 jetons Jetons de cette conversation : entrée, sortie — C »
+  [44] bouton « Azoth · MAESTRO_A »
+  [45] bouton « Inconnu »
+  [46] bouton « Web »
+  [47] bouton « 6 012 jetons »
+  [48] case « Modèle local ou API » (ouvert)
+  [49] case « Pseudonymisation »
+AUTRE
+  [50] bouton « Afficher le menu »
+  [51] bouton « Fils et projets »
+  [52] bouton « Outils »

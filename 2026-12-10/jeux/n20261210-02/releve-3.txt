@@ -1,0 +1,63 @@
+ONGLET : Illustrer
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Dis ce qu'il faut changer : je l'ajoute à la consigne Dis ce qu'il faut changer : je l'ajoute à la consigne »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Image seule » (ouvert)
+  [6] bouton « Images du document »
+  [7] bouton « Aa à empattements » (ouvert)
+  [8] bouton « Aa sans empattements »
+  [9] bouton « Ouvrir une image »
+  [10] bouton « ImgSampler : un style tiré d'une image »
+  [11] bouton « Zone » (désactivé)
+  [12] bouton « Pinceau » (désactivé)
+  [13] bouton « Gomme » (désactivé)
+  [14] bouton « Variante » (désactivé)
+  [15] bouton « Agrandir ×4 » (désactivé)
+  [16] bouton « Vectoriser en SVG » (désactivé)
+  [17] bouton « Exporter l'image » (désactivé)
+  [18] bouton « Chercher une image libre de droits »
+  [19] bouton « Annuler la frappe » (désactivé)
+  [20] bouton « Rétablir la frappe » (désactivé)
+  [21] champ « Consigne » (vide)
+  [22] bouton « Générer » (désactivé) (plus bas, faire défiler)
+  [23] bouton « Enregistré » (ouvert) (plus bas, faire défiler)
+FIL (fin) : « ciation de jardiniers, avec son nom « Les Jardins de Léa » et une image de potager. J'ai proposé le passage vers l'onglet Illustrer pour y créer cette bannière. »
+  [24] bouton « Éditer »
+  [25] bouton « Annoter »
+  [26] bouton « Copier la réponse (Markdown) »
+  [27] bouton « Écouter »
+ONGLETS
+  [28] onglet « Paramètres »
+  [29] onglet « Ma bibliothèque »
+  [30] onglet « La Une »
+  [31] onglet « Contexte projet »
+  [32] onglet « Notes »
+  [33] onglet « Plan »
+  [34] onglet « Carte »
+  [35] onglet « Documenter »
+  [36] onglet « Style d'image »
+  [37] onglet « Produire »
+  [38] onglet « Illustrer » (ouvert)
+BANDEAU
+  [39] bouton « Crédits : 2 274 / 5 500 »
+  [40] bouton « Je veux une bannière pour la page Linked… »
+  [41] case « Mode clair ou sombre »
+  [42] bouton « Menu utilisateur — compte connecté »
+  [43] bouton « Aide du mode Illustrer »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 40 572 jetons Jetons de cette conversation : entrée, sortie — Conver »
+  [44] bouton « Azoth · MAESTRO_A »
+  [45] bouton « Inconnu »
+  [46] bouton « 40 572 jetons »
+  [47] case « Modèle local ou API » (ouvert)
+  [48] case « Pseudonymisation »
+AUTRE
+  [49] bouton « Afficher le menu »
+  [50] bouton « Fils et projets »
+  [51] bouton « Outils »

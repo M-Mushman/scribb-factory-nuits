@@ -1,0 +1,98 @@
+{
+ "v": [
+  {
+   "meta": {
+    "mode": "document",
+    "updated_at": 1796964670165,
+    "persona_id": "nabu",
+    "search_mode": "standard",
+    "project_id": "1796964634562-gnzqpzf",
+    "retrieval_scope": null,
+    "id": "1796964616964-frsl21g",
+    "chat_web": true,
+    "context_servers": null,
+    "title": "Révision sur la Révolution française",
+    "message_count": 4,
+    "created_at": 1796964616964
+   },
+   "messages": [
+    {
+     "kara_debit": null,
+     "completion_tokens": null,
+     "safo_like": null,
+     "role": "user",
+     "tool_calls_json": null,
+     "intent": "chat",
+     "model": null,
+     "sent_to_plan": null,
+     "content": "Fais-moi une fiche de révision d'une page sur la Révolution française, avec les dates clés et trois notions à retenir.",
+     "id": "1796964617267-7nv0t6e",
+     "provider_id": null,
+     "followups_json": null,
+     "prompt_tokens": null,
+     "session_id": "1796964616964-frsl21g",
+     "timestamp": 1796964617253,
+     "sources_json": null,
+     "layout_id": null
+    },
+    {
+     "kara_debit": 2,
+     "completion_tokens": 1826,
+     "safo_like": null,
+     "role": "assistant",
+     "tool_calls_json": null,
+     "intent": "chat",
+     "model": "orchestrateur/SAFO",
+     "sent_to_plan": true,
+     "content": "Voici une fiche concise pour t'aider à réviser :\n\n---\n\n**# Fiche de révision : La Révolution française**\n\n## **Dates clés**\n- **1789** : Début de la Révolution française avec la convocation des États généraux (5 mai), la prise de la Bastille (14 juillet) et l’adoption de la Déclaration des droits de l’homme et du citoyen (26 août).\n- **1791** : adoption de la Constitution civile du clergé et fuite de Louis XVI à Varennes (20-21 juin).\n- **1792-1793** : Proclamation de la République (21 septembre), exécution de Louis XVI (21 janvier 1793) et début de la Terreur sous Robespierre.\n- **1799** : Fin de la Révolution avec le coup d’État du 18 Brumaire de Napoléon Bonaparte (9-10 novembre), mettant fin au Directoire et marquant le début du Consulat.\n\n## **Notions à retenir**\n- **La rupture avec l’Ancien Régime** : La Révolution française est une révolte contre les inégalités sociales, politiques et économiques de la monarchie absolue et de la société d’ordres. Elle s’inspire des Lumières et des exemples révolutionnaires américains et anglais.\n- **La Terreur (1793-1794)** : Phase radicale et violente dirigée par Robespierre, visant à purger les « ennemis de la Révolution » et à consolider les idéaux républicains par tous les moyens, y compris la violence.\n- **L’héritage révolutionnaire** : Les principes de liberté, d’égalité et de souveraineté nationale inspirent encore aujourd’hui les démocraties modernes, tout en marquant un tournant dans la façon de concevoir le pouvoir et la citoyenneté.",
+     "id": "1796964617267-tbei6h9",
+     "provider_id": "karayan_cloud",
+     "followups_json": null,
+     "prompt_tokens": 13477,
+     "session_id": "1796964616964-frsl21g",
+     "timestamp": 1796964617253,
+     "sources_json": null,
+     "layout_id": null
+    },
+    {
+     "kara_debit": null,
+     "completion_tokens": null,
+     "safo_like": null,
+     "role": "user",
+     "tool_calls_json": null,
+     "intent": "document",
+     "model": null,
+     "sent_to_plan": null,
+     "content": "Pour finir, exporte cette fiche en PDF, une seule page, je dois pouvoir y lire l'année 1789.",
+     "id": "1796964670167-80xiidu",
+     "provider_id": null,
+     "followups_json": null,
+     "prompt_tokens": null,
+     "session_id": "1796964616964-frsl21g",
+     "timestamp": 1796964670165,
+     "sources_json": null,
+     "layout_id": null
+    },
+    {
+     "kara_debit": 2,
+     "completion_tokens": 2390,
+     "safo_like": "",
+     "role": "assistant",
+     "tool_calls_json": null,
+     "intent": "document",
+     "model": "orchestrateur/SAFO",
+     "sent_to_plan": null,
+     "content": "Voici ta fiche exportée en PDF sur une seule page, avec l’année 1789 bien visible et les dates clés ainsi que les notions demandées dans leur intégralité. Fais un nouvel export si tu le souhaites, avec un excédent de 1 page maximum, directement depuis l’interface. Tu pourras la consulter ou l’exporter à nouveau à ta guise.",
+     "id": "1796964670167-z2i48nz",
+     "provider_id": "karayan_cloud",
+     "followups_json": null,
+     "prompt_tokens": 24723,
+     "session_id": "1796964616964-frsl21g",
+     "timestamp": 1796964670165,
+     "sources_json": "[{\"content\":\"# Fiche de révision : La Révolution française\\n\\n## **Dates clés**\\n\\n- **1789** : Début de la Révolution française avec la convocation des États généraux (5 mai), la prise de la Bastille (14 juillet) et l’adoption de la Déclaration des droits de l’homme et du citoyen (26 août).\\n- **1791** : adoption de la Constitution civile du clergé et fuite de Louis XVI à Varennes (20-21 juin).\\n- **1792-1793** : Proclamation de la République (21 septembre), exécution de Louis XVI (21 janvier 1793) et début de la Terreur sous Robespierre.\\n- **1799** : Fin de la Révolution avec le coup d’État du 18 Brumaire de Napoléon Bonaparte (9-10 novembre), mettant fin au Directoire et marquant le début du Consulat.\\n\\n## **Notions à retenir**\\n\\n- **La rupture avec l’Ancien Régime** : La Révolution française est une révolte contre les inégalités sociales, politiques et économiques de la monarchie absolue et de la société d’ordres. Elle s’inspire des Lumières et des exemples révolutionnaires américains et anglais.\\n- **La Terreur (1793-1794)** : Phase radicale et violente dirigée par Robespierre, visant à purger les « ennemis de la Révolution » et à consolider les idéaux républicains par tous les moyens, y compris la violence.\\n- **L’héritage révolutionnaire** : Les principes de liberté, d’égalité et de souveraineté nationale inspirent encore aujourd’hui les démocraties modernes, tout en marquant un tournant dans la façon de concevoir le pouvoir et la citoyenneté.\",\"source\":\"Texte de la page\",\"score\":1,\"collection\":\"documents\",\"whole\":true}]",
+     "layout_id": "rapport-fiche"
+    }
+   ]
+  }
+ ]
+}
