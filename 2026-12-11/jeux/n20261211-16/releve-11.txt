@@ -1,0 +1,77 @@
+ONGLET : Illustrer
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Écris /produis pour mettre ton image en page »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Image seule » (ouvert) (plus haut, faire défiler)
+  [6] bouton « Images du document » (plus haut, faire défiler)
+  [7] bouton « Aa à empattements » (ouvert) (plus haut, faire défiler)
+  [8] bouton « Aa sans empattements » (plus haut, faire défiler)
+  [9] bouton « Maximiser : mode concentration »
+  [10] bouton « Ouvrir une image »
+  [11] bouton « ImgSampler : un style tiré d'une image »
+  [12] bouton « Zone »
+  [13] bouton « Pinceau »
+  [14] bouton « Gomme » (désactivé)
+  [15] bouton « Variante »
+  [16] bouton « Agrandir ×4 »
+  [17] bouton « Vectoriser en SVG »
+  [18] bouton « Exporter l'image »
+  [19] bouton « Chercher une image libre de droits »
+  [20] bouton « Annuler la frappe » (désactivé)
+  [21] bouton « Rétablir la frappe » (désactivé)
+  [22] champ « Consigne » (« Illustration douce pour un faire-part de… ») (plus bas, faire défiler)
+  [23] bouton « Générer » (plus bas, faire défiler)
+  [24] bouton « Enregistré » (ouvert) (plus bas, faire défiler)
+FIL (fin) : « e naissance : Léa, petite fille née le 3 mai. Style pastel (rose poudré, bleu ciel), carte pliée, ton tendre et doux, sans texte dans l'image. Prête à imprimer. »
+  [25] bouton « Précisions · passées » (plus haut, faire défiler)
+  [26] bouton « Éditer » (plus haut, faire défiler)
+  [27] bouton « Annoter » (plus haut, faire défiler)
+  [28] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [29] bouton « Écouter » (plus haut, faire défiler)
+  [30] bouton « Précisions · passées »
+  [31] bouton « Éditer »
+  [32] bouton « Annoter »
+  [33] bouton « Copier la réponse (Markdown) »
+  [34] bouton « Écouter »
+  [35] bouton « Copier l'image »
+ONGLETS
+  [36] onglet « Paramètres »
+  [37] onglet « Ma bibliothèque »
+  [38] onglet « La Une »
+  [39] onglet « Contexte projet »
+  [40] onglet « Notes »
+  [41] onglet « Plan »
+  [42] onglet « Carte »
+  [43] onglet « Documenter »
+  [44] onglet « Style d'image »
+  [45] onglet « Produire »
+  [46] onglet « Illustrer » (ouvert)
+BANDEAU
+  [47] bouton « Crédits : 2 166 / 5 500 »
+  [48] bouton « Faire-part de naissance de Léa »
+  [49] case « Mode clair ou sombre » (ouvert)
+  [50] bouton « Menu utilisateur — compte connecté »
+  [51] bouton « Aide du mode Illustrer »
+PIED : « Azoth · image/flux2-klein-4b Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 113 414 jetons Jetons de cette conversation : entrée, sor »
+  [52] bouton « Azoth · image/flux2-klein-4b »
+  [53] bouton « Inconnu »
+  [54] bouton « 113 414 jetons »
+  [55] case « Modèle local ou API » (ouvert)
+  [56] case « Pseudonymisation »
+AUTRE
+  [57] bouton « Afficher le menu »
+  [58] bouton « Fils et projets »
+  [59] bouton « Outils »
+  [60] bouton « Fais-moi un faire-part de naissance pour ma fille Léa, née le 3 mai. Je veux qu… »
+  [61] bouton « *Hypothèses : carte pliée, illustration en pastels (rose poudré, bleu ciel), to… »
+  [62] bouton « Faire-part de naissance »
+  [63] bouton « *Hypothèses : aucun nom de famille, de lieu de naissance ou d'année n'a été com… »
+  [64] bouton « Génère l'image. »
+  [65] bouton « ![Illustration douce pour un faire-part de naissance : Léa, petite fille née le… » (ouvert)

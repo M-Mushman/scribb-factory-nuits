@@ -1,0 +1,40 @@
+{
+ "id": "n20261211-08",
+ "graine": 226041499,
+ "intention": "recherche-bibliographie",
+ "texte": "Je prépare un mémoire sur le compostage urbain : je veux cinq sources fiables, gardées dans mon projet, et la bibliographie dans une note.",
+ "persona": "novice",
+ "matiere": "input:pdf",
+ "profil": "neuf",
+ "reglages": [
+  "setting:theme=dark",
+  "setting:pseudo=off",
+  "setting:web=on"
+ ],
+ "detours": [],
+ "detour_pas": [],
+ "couverture": [
+  "tool:bibliography",
+  "tool:verify"
+ ],
+ "jalons": [
+  {
+   "sources": {
+    "min": 5
+   }
+  },
+  {
+   "note": {
+    "mots_min": 40
+   }
+  }
+ ],
+ "publics": [
+  "etudiant"
+ ],
+ "budgets": {
+  "gestes": 80,
+  "minutes": 15,
+  "credits": 40
+ }
+}

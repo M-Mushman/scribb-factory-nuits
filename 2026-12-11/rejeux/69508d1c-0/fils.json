@@ -1,0 +1,41 @@
+{
+ "v": [
+  {
+   "meta": {
+    "mode": "chat",
+    "updated_at": 1797047745429,
+    "persona_id": "nabu",
+    "search_mode": "standard",
+    "project_id": null,
+    "retrieval_scope": null,
+    "id": "1797047745327-dmoy5bm",
+    "chat_web": true,
+    "context_servers": null,
+    "title": "J'importe mon carnet de jardin : « Carne…",
+    "message_count": 1,
+    "created_at": 1797047745327
+   },
+   "messages": [
+    {
+     "kara_debit": null,
+     "completion_tokens": null,
+     "safo_like": null,
+     "role": "user",
+     "tool_calls_json": null,
+     "intent": "chat",
+     "model": null,
+     "sent_to_plan": null,
+     "content": "J'importe mon carnet de jardin : « Carnet de jardin ». Retrouve ce que j'y ai écrit sur le verger et fais-en un résumé d'une page dans une nouvelle note, en gardant mes idées.",
+     "id": "1797047745526-c3kk6ch",
+     "provider_id": null,
+     "followups_json": null,
+     "prompt_tokens": null,
+     "session_id": "1797047745327-dmoy5bm",
+     "timestamp": 1797047745429,
+     "sources_json": null,
+     "layout_id": null
+    }
+   ]
+  }
+ ]
+}

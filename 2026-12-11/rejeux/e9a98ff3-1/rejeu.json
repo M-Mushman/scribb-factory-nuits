@@ -1,0 +1,53 @@
+{
+ "journal": "/home/lea/factory-scripts/factory/nuits/2026-12-11/jeux/n20261211-01/journal.jsonl",
+ "pas": [
+  {
+   "n": 1,
+   "action": "deposer",
+   "label": null,
+   "empreinte": "4d1c0bd44a24a507c4adb8e05b1d3bbe30b14c0b",
+   "signaux": []
+  },
+  {
+   "n": 2,
+   "action": "ecrire",
+   "label": "Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne)",
+   "empreinte": "5d46245aa51d8392e1d8f52579df03d69dac5529",
+   "signaux": []
+  },
+  {
+   "n": 3,
+   "action": "cliquer",
+   "label": "Go (recommandé)",
+   "empreinte": "f2c873600f83675875c717537f86260f2c8e4df8",
+   "signaux": []
+  },
+  {
+   "n": 4,
+   "action": "cliquer",
+   "label": "Envoyer",
+   "empreinte": "eae5d24f08ca772fa2a73a4a9e0675fb9d549446",
+   "signaux": []
+  }
+ ],
+ "signaux": [
+  {
+   "detecteur": "rejeu_diverge",
+   "gravite": "mineur",
+   "detail": "« Chercher des sources → Documenter (recommandé) » introuvable",
+   "pas": 5
+  }
+ ],
+ "empreinte_finale": "eae5d24f08ca772fa2a73a4a9e0675fb9d549446",
+ "diverge": {
+  "pas": 5,
+  "cible": {
+   "role": "choix",
+   "label": "Chercher des sources → Documenter (recommandé)",
+   "zone": "fiche",
+   "testid": "clarify-option-choice-go:sources",
+   "chemin": "[data-testid='clarify-option-choice-go:sources']"
+  }
+ },
+ "forme_finale": "9e1fa8275647f9e6ed58edf78d40d673f1ab9b37"
+}

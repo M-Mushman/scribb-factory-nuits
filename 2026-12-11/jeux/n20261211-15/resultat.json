@@ -1,0 +1,59 @@
+{
+ "id": "n20261211-15",
+ "intention": "etudes-dissertation-plan",
+ "persona": "novice",
+ "meneur": "azoth",
+ "modele": "MAESTRO_A",
+ "abouti": false,
+ "fin": "abandon",
+ "gestes": 15,
+ "invalides": 0,
+ "credits_depenses": 0,
+ "jalons_atteints": 1,
+ "jalons_total": 2,
+ "restants": [
+  {
+   "export": {
+    "ext": "odt"
+   }
+  }
+ ],
+ "detours": {
+  "annonces": [],
+  "joues": []
+ },
+ "duree_s": 273,
+ "duree_sans_blocage_s": 195,
+ "signaux": [
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 7
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 8
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 9
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "J'avais un fichier ODT exporté, que j'ai maintenant ; je cesse.",
+   "pas": 15
+  },
+  {
+   "detecteur": "livrable_manquant",
+   "gravite": "bloquant",
+   "detail": "{\"export\":{\"ext\":\"odt\"}}",
+   "pas": 15
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+ONGLET : Notes
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Une note peut s'y relier : Outils, puis Liens »
+ERREUR : aucune
+FICHE « Précisions »
+  question « Un document : par où commencer ? »
+  [1] choix « Commencer par un plan (recommandé) » (choisi)
+  [2] choix « Répondre ici, sur la feuille »
+  [3] bouton « Annuler »
+  [4] bouton « Envoyer » (recommandé)
+SAISIE
+  [5] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [6] bouton « Plus d'actions »
+  [7] bouton « Écouter »
+  [8] bouton « Dicter »
+FIL (fin) : « . 1 Précisions Un document : par où commencer ? Un document : par où commencer ? Commencer par un plan (recommandé) Répondre ici, sur la feuille Annuler Envoyer »
+  [9] bouton « Lire la réponse » (plus haut, faire défiler)
+  [10] bouton « Éditer » (plus haut, faire défiler)
+  [11] bouton « Annoter » (plus haut, faire défiler)
+  [12] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [13] bouton « Écouter » (plus haut, faire défiler)
+  [14] bouton « Éditer » (plus haut, faire défiler)
+  [15] bouton « Annoter » (plus haut, faire défiler)
+  [16] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [17] bouton « Écouter » (plus haut, faire défiler)
+  [18] bouton « 1 source » (plus haut, faire défiler)
+  [19] bouton « Éditer » (plus haut, faire défiler)
+  [20] bouton « Annoter » (plus haut, faire défiler)
+  [21] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [22] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [23] bouton « Écouter » (plus haut, faire défiler)
+  [24] bouton « Éditer » (plus haut, faire défiler)
+  [25] bouton « Annoter » (plus haut, faire défiler)
+  [26] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [27] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [28] bouton « Écouter » (plus haut, faire défiler)
+  [29] bouton « Éditer » (plus haut, faire défiler)
+  [30] bouton « Annoter » (plus haut, faire défiler)
+  [31] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [32] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [33] bouton « Écouter » (plus haut, faire défiler)
+  [34] bouton « Éditer » (plus haut, faire défiler)
+  [35] bouton « Annoter » (plus haut, faire défiler)
+  [36] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [37] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [38] bouton « Écouter » (plus haut, faire défiler)
+  [39] bouton « Éditer » (plus haut, faire défiler)
+  [40] bouton « Annoter » (plus haut, faire défiler)
+  [41] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [42] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [43] bouton « Écouter » (plus haut, faire défiler)
+  [44] bouton « Éditer » (plus haut, faire défiler)
+  [45] bouton « Annoter » (plus haut, faire défiler)
+  [46] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [47] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [48] bouton « Écouter » (plus haut, faire défiler)
+  [49] bouton « Éditer » (plus haut, faire défiler)
+  [50] bouton « Annoter » (plus haut, faire défiler)
+  [51] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [52] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [53] bouton « Écouter » (plus haut, faire défiler)
+  [54] bouton « Éditer » (plus haut, faire défiler)
+  [55] bouton « Annoter » (plus haut, faire défiler)
+  [56] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [57] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [58] bouton « Écouter » (plus haut, faire défiler)
+  [59] bouton « Éditer » (plus haut, faire défiler)
+  [60] bouton « Annoter » (plus haut, faire défiler)
+  [61] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [62] bouton « Écouter » (plus haut, faire défiler)
+  [63] bouton « Éditer » (plus haut, faire défiler)
+  [64] bouton « Annoter » (plus haut, faire défiler)
+  [65] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [66] bouton « Écouter » (plus haut, faire défiler)
+  [67] bouton « 1 source » (plus haut, faire défiler)
+  [68] bouton « Éditer » (plus haut, faire défiler)
+  [69] bouton « Annoter » (plus haut, faire défiler)
+  [70] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [71] bouton « Écouter » (plus haut, faire défiler)
+  [72] bouton « 1 source » (plus haut, faire défiler)
+  [73] bouton « Éditer » (plus haut, faire défiler)
+  [74] bouton « Annoter » (plus haut, faire défiler)
+  [75] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [76] bouton « Écouter » (plus haut, faire défiler)
+  [77] bouton « 1 source » (plus haut, faire défiler)
+  [78] bouton « Éditer » (plus haut, faire défiler)
+  [79] bouton « Annoter » (plus haut, faire défiler)
+  [80] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [81] bouton « Écouter » (plus haut, faire défiler)
+  [82] bouton « 1 source » (plus haut, faire défiler)
+  [83] bouton « Éditer »
+  [84] bouton « Annoter »
+  [85] bouton « Copier la réponse (Markdown) »
+  [86] bouton « Écouter »
+  [87] bouton « 1 source »
+ONGLETS
+  [88] onglet « Paramètres »
+  [89] onglet « Ma bibliothèque »
+  [90] onglet « La Une »
+  [91] onglet « Contexte projet »
+  [92] onglet « Notes » (ouvert)
+  [93] onglet « Plan »
+  [94] onglet « Carte »
+  [95] onglet « Documenter »
+  [96] onglet « Produire »
+  [97] onglet « Illustrer »
+BANDEAU
+  [98] bouton « Crédits : 2 166 / 5 500 »
+  [99] bouton « L'IMPORTANCE DES ABEILLES POUR L'ALIMENTATION »
+  [100] case « Mode clair ou sombre » (ouvert)
+  [101] bouton « Menu utilisateur — compte connecté »
+  [102] bouton « Aide du mode Notes »
+  [103] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 219 mots | Web | 1 698 437 jetons Jetons de cette conversation : ent »
+  [104] bouton « Azoth · MAESTRO_A »
+  [105] bouton « Inconnu »
+  [106] bouton « 219 mots »
+  [107] bouton « Web »
+  [108] bouton « 1 698 437 jetons »
+  [109] case « Modèle local ou API » (ouvert)
+  [110] case « Pseudonymisation »
+AUTRE
+  [111] bouton « Afficher le menu »
+  [112] bouton « Fils et projets »
+  [113] bouton « Outils »
+  [114] bouton « Explique-moi pourquoi les abeilles sont importantes, en mots simples, pour un e… »
+  [115] bouton « Les abeilles sont des petites ouvrières sans lesquelles notre assiette serait b… »
+  [116] bouton « Trouve-moi des sources fiables sur la vie d'une ruche : la hiérarchie des abeil… »
+  [117] bouton « Je vais chercher deux sources fiables sur la hiérarchie des abeilles, le cycle … »
+  [118] bouton « Pour un exposé de collège, trouve deux sources fiables (site institutionnel ou … »
+  [119] bouton « ## Brief Objectif : trouver deux sources fiables (site institutionnel ou encycl… »
+  [120] bouton « Approfondis ces pistes, en gardant ce qui est déjà établi : - « site institutio… »

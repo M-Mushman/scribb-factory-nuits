@@ -1,0 +1,97 @@
+ONGLET : Produire
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Choisis un format : post, carrousel, rapport… »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Rapport A4 »
+  [7] bouton « Article »
+  [8] bouton « Lettre »
+  [9] bouton « Fiche »
+  [10] bouton « Flyer A5 »
+  [11] bouton « Faire-part »
+  [12] bouton « Affiche A3 »
+  [13] bouton « Imprimé carré »
+  [14] bouton « Rapport Lettre US »
+  [15] bouton « Carte pliée » (plus bas, faire défiler)
+  [16] bouton « Carte postale » (plus bas, faire défiler)
+  [17] bouton « Diapositives 16:9 » (plus bas, faire défiler)
+  [18] bouton « Diapositives 4:3 » (plus bas, faire défiler)
+  [19] bouton « Diapositives A4 » (plus bas, faire défiler)
+  [20] bouton « Diapositives Lettre US » (plus bas, faire défiler)
+  [21] bouton « Bannière X ou Bluesky » (plus bas, faire défiler)
+  [22] bouton « Bannière LinkedIn » (plus bas, faire défiler)
+  [23] bouton « Vignette YouTube » (plus bas, faire défiler)
+  [24] bouton « Carrousel carré » (plus bas, faire défiler)
+  [25] bouton « Post carré » (plus bas, faire défiler)
+  [26] bouton « Carrousel LinkedIn » (plus bas, faire défiler)
+  [27] bouton « Carrousel Instagram » (plus bas, faire défiler)
+  [28] bouton « Post portrait 4:5 » (plus bas, faire défiler)
+  [29] bouton « Story » (plus bas, faire défiler)
+  [30] bouton « Page web » (plus bas, faire défiler)
+  [31] bouton « Lettre d'information » (plus bas, faire défiler)
+FIL (fin) : « la modifier ; je génère ? Fais-moi une bannière pour mon compte « Vélo et Ville » : image de piste cyclable, le nom bien lisible, en image JPEG. Génère l'image. »
+  [32] bouton « Éditer » (plus haut, faire défiler)
+  [33] bouton « Annoter » (plus haut, faire défiler)
+  [34] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [35] bouton « Écouter » (plus haut, faire défiler)
+  [36] bouton « Copier l'image » (plus haut, faire défiler)
+  [37] bouton « Éditer » (plus haut, faire défiler)
+  [38] bouton « Annoter » (plus haut, faire défiler)
+  [39] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [40] bouton « Écouter » (plus haut, faire défiler)
+  [41] bouton « Éditer »
+  [42] bouton « Annoter »
+  [43] bouton « Copier la réponse (Markdown) »
+  [44] bouton « Écouter »
+  [45] bouton « Éditer » (plus bas, faire défiler)
+  [46] bouton « Annoter » (plus bas, faire défiler)
+  [47] bouton « Copier la réponse (Markdown) » (plus bas, faire défiler)
+  [48] bouton « Écouter » (plus bas, faire défiler)
+  [49] bouton « Copier l'image » (plus bas, faire défiler)
+ONGLETS
+  [50] onglet « Paramètres »
+  [51] onglet « Ma bibliothèque »
+  [52] onglet « La Une »
+  [53] onglet « Contexte projet »
+  [54] onglet « Notes »
+  [55] onglet « Plan »
+  [56] onglet « Carte »
+  [57] onglet « Documenter »
+  [58] onglet « Format »
+  [59] onglet « Produire » (ouvert)
+  [60] onglet « Illustrer »
+BANDEAU
+  [61] bouton « Crédits : 2 166 / 5 500 »
+  [62] bouton « Création d'une bannière JPEG pour le compte « Vélo et Ville »
+  [63] case « Mode clair ou sombre » (ouvert)
+  [64] bouton « Menu utilisateur — compte connecté »
+  [65] bouton « Aide du mode Produire »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 48 059 jetons Jetons de cette conversation : entrée, sortie — Conver »
+  [66] bouton « Azoth · MAESTRO_A »
+  [67] bouton « Inconnu »
+  [68] bouton « 48 059 jetons »
+  [69] case « Modèle local ou API » (ouvert)
+  [70] case « Pseudonymisation »
+AUTRE
+  [71] bouton « Afficher le menu »
+  [72] bouton « Fils et projets »
+  [73] bouton « Outils »
+  [74] bouton « Fais-moi une bannière pour mon compte Vélo et Ville : image de piste cyclable, … »
+  [75] bouton « Je prépare la bannière : piste cyclable, le nom « Vélo et Ville » bien lisible,… »
+  [76] bouton « Génère l'image. »
+  [77] bouton « ![Bannière JPEG pour le coJe veux une bannière pour mon compte Vélo et Ville : … »
+  [78] bouton « Fais-moi une bannière pour mon compte Vélo et Ville : image de piste cyclable, … »
+  [79] bouton « C'est noté dans la consigne, en bas de la page. Tu peux la modifier ; je génère… »
+  [80] bouton « Je veux une bannière pour mon compte « Vélo et Ville » : une image de piste cyc… »
+  [81] bouton « C'est noté dans la consigne, en bas de la page. Tu peux la modifier ; je génère… »
+  [82] bouton « Fais-moi une bannière pour mon compte « Vélo et Ville » : image de piste cyclab… » (ouvert)
+  [83] bouton « C'est noté dans la consigne, en bas de la page. Tu peux la modifier ; je génère… »
+  [84] bouton « Génère l'image. »
+  [85] bouton « ![Fais-moi une bannière pour mon compte « Vélo et Ville » : image de piste cycl… »

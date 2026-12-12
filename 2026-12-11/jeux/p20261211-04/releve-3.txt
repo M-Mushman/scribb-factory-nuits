@@ -1,0 +1,68 @@
+ONGLET : Notes
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « La poignée du haut : les outils de cet onglet »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Aa à empattements » (ouvert)
+  [7] bouton « Aa sans empattements »
+  [8] bouton « Titre 2 »
+  [9] bouton « Gras »
+  [10] bouton « Italique »
+  [11] bouton « Souligné »
+  [12] bouton « Aligner à gauche » (ouvert)
+  [13] bouton « Centrer »
+  [14] bouton « Aligner à droite »
+  [15] bouton « Justifier »
+  [16] bouton « Citation »
+  [17] bouton « Lien » (désactivé)
+  [18] bouton « Annuler la frappe » (désactivé)
+  [19] bouton « Rétablir la frappe » (désactivé)
+  [20] bouton « Ajouter une photo »
+  [21] bouton « Source Markdown »
+  [22] champ « Titre de la note » (« Explique-moi pourquoi les abeilles sont … »)
+  [23] bouton « Enregistrer »
+  [24] bouton « Écouter »
+  [25] bouton « Voix »
+  [26] champ « Texte de la note » (« Les abeilles sont des petites ouvrières … »)
+FIL (fin) : « rtantes, en mots simples, pour un exposé de collège. Un texte : Les abeilles sont des petites ouvrières sans lesquelles notre assiette serait b… Lire la réponse »
+  [27] bouton « Lire la réponse »
+  [28] bouton « Éditer »
+  [29] bouton « Annoter »
+  [30] bouton « Copier la réponse (Markdown) »
+  [31] bouton « Écouter »
+ONGLETS
+  [32] onglet « Paramètres »
+  [33] onglet « Ma bibliothèque »
+  [34] onglet « La Une »
+  [35] onglet « Contexte projet »
+  [36] onglet « Notes » (ouvert)
+  [37] onglet « Plan »
+  [38] onglet « Carte »
+  [39] onglet « Documenter »
+  [40] onglet « Produire »
+  [41] onglet « Illustrer »
+BANDEAU
+  [42] bouton « Crédits : 2 166 / 5 500 »
+  [43] bouton « L'IMPORTANCE DES ABEILLES POUR L'ALIMENTATION »
+  [44] case « Mode clair ou sombre » (ouvert)
+  [45] bouton « Menu utilisateur — compte connecté »
+  [46] bouton « Aide du mode Notes »
+  [47] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 219 mots | 22 209 jetons Jetons de cette conversation : entrée, sort »
+  [48] bouton « Azoth · MAESTRO_A »
+  [49] bouton « Inconnu »
+  [50] bouton « 219 mots »
+  [51] bouton « 22 209 jetons »
+  [52] case « Modèle local ou API » (ouvert)
+  [53] case « Pseudonymisation »
+AUTRE
+  [54] bouton « Afficher le menu »
+  [55] bouton « Fils et projets »
+  [56] bouton « Outils »

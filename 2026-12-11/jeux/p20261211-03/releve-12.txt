@@ -1,0 +1,103 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « La poignée du haut : les outils de cet onglet »
+ERREUR : aucune
+MENU
+  [1] menu « Nouveau projet avec ce fil »
+SAISIE
+  [2] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [3] bouton « Plus d'actions »
+  [4] bouton « Écouter »
+  [5] bouton « Dicter »
+PAGE
+  [6] bouton « Recherche dans les notes sur les tomates » (ouvert)
+  [7] bouton « Recherche dans les notes sur les tomates »
+  [8] bouton « Garder la Une »
+  [9] bouton « Écouter »
+  [10] bouton « Voix »
+  [11] bouton « Référence »
+  [12] bouton « Questions ouvertes »
+  [13] bouton « Images du sujet »
+  [14] bouton « Positions »
+  [15] bouton « Sujets annexes »
+  [16] bouton « Mots »
+  [17] bouton « Questions ouvertes » (ouvert)
+  [18] bouton « Référence » (ouvert)
+  [19] bouton « Puis-je coller le texte du carnet ici ? »
+  [20] bouton « W fr.wikipedia.org Tomate La tomate est une espèce de plantes herbacées du genre »
+  [21] bouton « Comment le texte sera-t-il converti en note ? »
+  [22] bouton « Quand le carnet sera-t-il indexé ? »
+  [23] bouton « Comment chercher les passages sur les tomates ? »
+  [24] bouton « Au contexte »
+  [25] bouton « Approfondir en Documenter »
+  [26] bouton « Images du sujet » (ouvert)
+  [27] bouton « Positions » (ouvert)
+  [28] bouton « Sujets annexes » (ouvert)
+  [29] bouton « texte collé dans la conversation »
+  [30] bouton « dépôt de documents »
+  [31] bouton « dépôt via lien du brain »
+  [32] bouton « conversion de notes »
+  [33] bouton « carnet de jardin »
+  [34] bouton « conversion en note »
+  [35] bouton « recherche dans le brain »
+  [36] bouton « Mots » (ouvert)
+  [37] bouton « tomates » (plus bas, faire défiler)
+  [38] bouton « carnet de jardin » (plus bas, faire défiler)
+  [39] bouton « contenu » (plus bas, faire défiler)
+  [40] bouton « conversation » (plus bas, faire défiler)
+  [41] bouton « disent » (plus bas, faire défiler)
+  [42] bouton « carnet » (plus bas, faire défiler)
+  [43] bouton « déposé » (plus bas, faire défiler)
+  [44] bouton « message » (plus bas, faire défiler)
+  [45] bouton « prochaine message » (plus bas, faire défiler)
+FIL (fin) : « : Copie le texte de ta page ou ton carnet de jardin ici (Ctrl+V) Dès que j'en ai le texte, je te dirai tout ce qu'il dit sur les tomates. Précisions · répondues »
+  [46] bouton « Éditer » (plus haut, faire défiler)
+  [47] bouton « Annoter » (plus haut, faire défiler)
+  [48] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [49] bouton « Écouter » (plus haut, faire défiler)
+  [50] bouton « Précisions · répondues » (plus haut, faire défiler)
+  [51] bouton « Éditer » (plus haut, faire défiler)
+  [52] bouton « Annoter » (plus haut, faire défiler)
+  [53] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [54] bouton « Écouter » (plus haut, faire défiler)
+  [55] bouton « Précisions · répondues »
+  [56] bouton « Éditer »
+  [57] bouton « Annoter »
+  [58] bouton « Copier la réponse (Markdown) »
+  [59] bouton « Écouter »
+ONGLETS
+  [60] onglet « Paramètres »
+  [61] onglet « Ma bibliothèque »
+  [62] onglet « La Une » (ouvert)
+  [63] onglet « Contexte projet »
+  [64] onglet « Notes »
+  [65] onglet « Plan »
+  [66] onglet « Carte »
+  [67] onglet « Documenter »
+  [68] onglet « Sommaire »
+  [69] onglet « Produire »
+  [70] onglet « Illustrer »
+BANDEAU
+  [71] bouton « Crédits : 2 166 / 5 500 »
+  [72] bouton « Recherche dans les notes sur les tomates » (ouvert)
+  [73] case « Mode clair ou sombre » (ouvert)
+  [74] bouton « Menu utilisateur — compte connecté »
+  [75] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 116 594 jetons Jetons de cette conversation : entrée, sortie — »
+  [76] bouton « Azoth · MAESTRO_A »
+  [77] bouton « Inconnu »
+  [78] bouton « Web » (ouvert)
+  [79] bouton « 116 594 jetons »
+  [80] case « Modèle local ou API » (ouvert)
+  [81] case « Pseudonymisation »
+AUTRE
+  [82] bouton « Afficher le menu »
+  [83] bouton « Fils et projets »
+  [84] bouton « Outils »
+  [85] bouton « Dis-moi ce que mes notes disent sur les tomates. »
+  [86] bouton « Je ne vois pas de notes indexées dans ton brain pour le moment ; il n'y a donc … »
+  [87] bouton « J'ai déposé le carnet de jardin. Dis-moi ce que mes notes y disent sur les toma… »
+  [88] bouton « Le carnet n'est pas encore arrivé dans la conversation : ton message dit que tu… »
+  [89] bouton « Peux-tu coller le contenu de mon carnet de jardin ici dans la conversation, pou… »
+  [90] bouton « Je n'ai pas le contenu de ton carnet de jardin dans la conversation : ton messa… » (ouvert)

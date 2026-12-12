@@ -1,0 +1,66 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Écris ici, puis Entrée pour envoyer »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Texte » (ouvert)
+  [7] bouton « Map »
+  [8] bouton « Nodes »
+  [9] bouton « Ajouter »
+  [10] bouton « Écouter »
+  [11] bouton « Voix »
+  [12] bouton « Aa à empattements » (ouvert)
+  [13] bouton « Aa sans empattements »
+  [14] champ « Titre du plan » (« Synthèse du compost dans mon carnet de j… »)
+FIL (fin) : « stante dédiée au projet « Carnet de jardin » de l'utilisateur. Si tu n'as pas d'instructions spécifiques, je rédigerai sa note de synthèse directement en notes. »
+  [15] champ « Éditer » (« **1. Identifier les notes pertinentes su… ») (plus haut, faire défiler)
+  [16] bouton « Annuler »
+  [17] bouton « Enregistrer »
+  [18] bouton « Éditer »
+  [19] bouton « Annoter »
+  [20] bouton « Copier la réponse (Markdown) »
+  [21] bouton « Écouter »
+  [22] bouton « Éditer »
+  [23] bouton « Annoter »
+  [24] bouton « Copier la réponse (Markdown) »
+  [25] bouton « Écouter »
+ONGLETS
+  [26] onglet « Paramètres »
+  [27] onglet « Ma bibliothèque »
+  [28] onglet « La Une »
+  [29] onglet « Contexte projet »
+  [30] onglet « Notes »
+  [31] onglet « Plan » (ouvert)
+  [32] onglet « Carte »
+  [33] onglet « Documenter »
+  [34] onglet « Produire »
+  [35] onglet « Illustrer »
+BANDEAU
+  [36] bouton « Crédits : 2 184 / 5 500 »
+  [37] bouton « Synthèse du compost dans mon carnet de jardin »
+  [38] case « Mode clair ou sombre »
+  [39] bouton « Menu utilisateur — compte connecté »
+  [40] bouton « Aide du mode Plan »
+PIED : « SAFO Choisir le modèle — Hébergé en Suisse | CH | Crédits 2 184 −3 Solde de crédits du compte, relu après chaque réponse Pack suisse : modèles hébergés en Suiss »
+  [41] bouton « SAFO »
+  [42] bouton « CH »
+  [43] bouton « Crédits 2 184 −3 »
+  [44] bouton « Web »
+  [45] bouton « 60 314 jetons »
+  [46] case « Modèle local ou API » (ouvert)
+  [47] case « Pseudonymisation »
+AUTRE
+  [48] bouton « Afficher le menu »
+  [49] bouton « Fils et projets »
+  [50] bouton « Outils »
+  [51] bouton « Je te dépose mon dossier « Carnet de jardin » d'Obsidian. Trouve-y tout ce que … »
+  [52] bouton « **1. Identifier les notes pertinentes sur le compost** Tu vas me présenter tes … »
+  [53] bouton « Je te dépose mon dossierJe te dépose mon dossier « Carnet de jardin » d'Obsidia… »
+  [54] bouton « Je m'appelle SAFO, assistante dédiée au projet « Carnet de jardin » de l'utilis… » (ouvert)

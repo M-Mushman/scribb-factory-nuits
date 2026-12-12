@@ -1,0 +1,66 @@
+ONGLET : Produire
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Illustre une figure, ou exporte depuis Outils »
+ERREUR : aucune
+FICHE « Précisions »
+  question « Parties trop longues pour une face de Affiche A3 (200 caractères) : 1 sur 1. Choisir un format plus  »
+  [1] choix « Choisir un format plus long (recommandé) » (choisi)
+  [2] choix « Raccourcir quand même »
+  [3] choix « Garder le texte tel quel »
+  [4] bouton « Envoyer » (recommandé)
+SAISIE
+  [5] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [6] bouton « Plus d'actions »
+  [7] bouton « Écouter »
+  [8] bouton « Dicter »
+PAGE
+  [9] bouton « Maximiser : mode concentration »
+  [10] bouton « Texte »
+  [11] bouton « Image »
+  [12] bouton « Monter le bloc »
+  [13] bouton « Descendre le bloc »
+  [14] bouton « Monter le paragraphe »
+  [15] bouton « Descendre le paragraphe »
+  [16] bouton « Grille des faces »
+  [17] bouton « CALENDRIER SEMIS POTAGER — MARS À SEPTEMBRE »
+  [18] champ « Retoucher la face 1 : une phrase » (vide)
+  [19] bouton « Retoucher » (désactivé)
+FIL (fin) : «  1 sur 1. Choisir un format plus long plutôt que tout réécrire ? Choisir un format plus long (recommandé) Raccourcir quand même Garder le texte tel quel Envoyer »
+  [20] bouton « Éditer »
+  [21] bouton « Annoter »
+  [22] bouton « Copier la réponse (Markdown) »
+  [23] bouton « Écouter »
+ONGLETS
+  [24] onglet « Paramètres »
+  [25] onglet « Ma bibliothèque »
+  [26] onglet « La Une »
+  [27] onglet « Contexte projet »
+  [28] onglet « Notes »
+  [29] onglet « Plan »
+  [30] onglet « Carte »
+  [31] onglet « Documenter »
+  [32] onglet « Sommaire »
+  [33] onglet « Produire » (ouvert)
+  [34] onglet « Format »
+  [35] onglet « Illustrer »
+BANDEAU
+  [36] bouton « Crédits : 2 166 / 5 500 »
+  [37] bouton « Affiche calendrier semis potager mars à septembre »
+  [38] case « Mode clair ou sombre »
+  [39] bouton « Menu utilisateur — compte connecté »
+  [40] bouton « Aide du mode Produire »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 92 541 jetons Jetons de cette conversation : entrée, sortie — Conver »
+  [41] bouton « Azoth · MAESTRO_A »
+  [42] bouton « Inconnu »
+  [43] bouton « 92 541 jetons »
+  [44] case « Modèle local ou API » (ouvert)
+  [45] case « Pseudonymisation »
+AUTRE
+  [46] bouton « Afficher le menu »
+  [47] bouton « Fils et projets »
+  [48] bouton « Outils »
+  [49] bouton « Fais-moi une affiche en une page, type calendrier des semis de potager, mois pa… »
+  [50] bouton « Écris un contenu complet et organisé pour chaque mois, de mars à septembre, ave… »
+  [51] bouton « Calendrier des semis de potager de mars à septembre Mars Sous verre ou en serre… »
+  [52] bouton « Produire · Affiche A3 — Affiche calendrier semis potager mars à septembre — L'u… » (ouvert)

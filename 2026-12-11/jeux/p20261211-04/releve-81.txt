@@ -1,0 +1,61 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Corrige le texte ; SAFO te proposera Produire »
+ERREUR : aucune
+PAGE
+  [1] bouton « 3 Rédaction » (ouvert)
+  [2] bouton « Maximiser : mode concentration »
+  [3] champ « Texte de la partie 1 » (« Notre assiette serait vide sans elles ![… »)
+  [4] bouton « Version précédente »
+  [5] champ « Texte de la partie 2 » (« Diapo 2 — Les trois castes de la ruche U… ») (plus bas, faire défiler)
+  [6] bouton « Version précédente » (plus bas, faire défiler)
+  [7] champ « Texte de la partie 3 » (« ![Le rucher vu de face, ruches empilées … ») (plus bas, faire défiler)
+  [8] bouton « Version précédente » (plus bas, faire défiler)
+  [9] champ « Texte de la partie 4 » (vide) (plus bas, faire défiler)
+  [10] champ « Texte de la partie 5 » (vide) (plus bas, faire défiler)
+ONGLETS
+  [11] onglet « Paramètres »
+  [12] onglet « Ma bibliothèque »
+  [13] onglet « La Une »
+  [14] onglet « Contexte projet »
+  [15] onglet « Notes »
+  [16] onglet « Plan » (ouvert)
+  [17] onglet « Carte »
+  [18] onglet « Documenter »
+  [19] onglet « Sommaire »
+  [20] onglet « Produire »
+  [21] onglet « Illustrer »
+BANDEAU
+  [22] bouton « Crédits : 2 166 / 5 500 »
+  [23] bouton « L'IMPORTANCE DES ABEILLES POUR L'ALIMENTATION »
+  [24] case « Mode clair ou sombre » (ouvert)
+  [25] bouton « Menu utilisateur — compte connecté »
+  [26] bouton « Aide du mode Plan »
+  [27] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 370 mots | 1 985 873 jetons Jetons de cette conversation : entrée, s »
+  [28] bouton « Azoth · MAESTRO_A »
+  [29] bouton « Inconnu »
+  [30] bouton « 370 mots »
+  [31] bouton « 1 985 873 jetons »
+  [32] case « Modèle local ou API » (ouvert)
+  [33] case « Pseudonymisation »
+AUTRE
+  [34] bouton « Afficher le menu »
+  [35] bouton « Fils et projets »
+  [36] bouton « Outils »
+  [37] bouton « Fermer »
+  [38] bouton « Écrit dans le document : Notre assiette serait vide sans elles, Diapo 2 — Les tr »
+  [39] bouton « Rétablir la version d'avant »
+  [40] bouton « Écrit dans le document : Partie 3 »
+  [41] bouton « Rétablir la version d'avant »
+  [42] bouton « Appliquer au bloc « Notre assiette serait vide sans elles » »
+  [43] bouton « Appliquer au bloc « Diapo 2 — Les trois castes de la ruche » »
+  [44] bouton « Appliquer au bloc « Partie 3 » »
+  [45] bouton « Appliquer au bloc « Partie 4 » »
+  [46] bouton « Appliquer au bloc « Partie 5 » »
+  [47] bouton « Effacer »
+  [48] champ « Demander au modèle » (vide)
+  [49] bouton « Plus d'actions »
+  [50] bouton « Écouter »
+  [51] bouton « Envoyer » (désactivé)

@@ -1,0 +1,63 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ajoute une partie par +, ou fais d'une réponse un plan »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Texte » (ouvert)
+  [7] bouton « Map »
+  [8] bouton « Nodes »
+  [9] bouton « Ajouter »
+  [10] bouton « Écouter »
+  [11] bouton « Voix »
+  [12] bouton « Aa à empattements » (ouvert)
+  [13] bouton « Aa sans empattements »
+  [14] champ « Titre du plan » (« Faire-part de naissance de Léa »)
+FIL (fin) : « EUR, DROITE Elle vient d'ouvrir ses yeux sur le monde. Avec toute notre tendresse, nous vous remercions de vos pensées et de votre chaleur. Précisions · passées »
+  [15] bouton « Précisions · passées » (plus haut, faire défiler)
+  [16] bouton « Éditer » (plus haut, faire défiler)
+  [17] bouton « Annoter » (plus haut, faire défiler)
+  [18] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [19] bouton « Écouter » (plus haut, faire défiler)
+  [20] bouton « Précisions · passées »
+  [21] bouton « Éditer »
+  [22] bouton « Annoter »
+  [23] bouton « Copier la réponse (Markdown) »
+  [24] bouton « Écouter »
+ONGLETS
+  [25] onglet « Paramètres »
+  [26] onglet « Ma bibliothèque »
+  [27] onglet « La Une »
+  [28] onglet « Contexte projet »
+  [29] onglet « Notes »
+  [30] onglet « Plan » (ouvert)
+  [31] onglet « Carte »
+  [32] onglet « Documenter »
+  [33] onglet « Produire »
+  [34] onglet « Illustrer »
+BANDEAU
+  [35] bouton « Crédits : 2 166 / 5 500 »
+  [36] bouton « Faire-part de naissance de Léa »
+  [37] case « Mode clair ou sombre » (ouvert)
+  [38] bouton « Menu utilisateur — compte connecté »
+  [39] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 113 414 jetons Jetons de cette conversation : entrée, sortie — Conve »
+  [40] bouton « Azoth · MAESTRO_A »
+  [41] bouton « Inconnu »
+  [42] bouton « 113 414 jetons »
+  [43] case « Modèle local ou API » (ouvert)
+  [44] case « Pseudonymisation »
+AUTRE
+  [45] bouton « Afficher le menu »
+  [46] bouton « Fils et projets »
+  [47] bouton « Outils »
+  [48] bouton « Fais-moi un faire-part de naissance pour ma fille Léa, née le 3 mai. Je veux qu… »
+  [49] bouton « *Hypothèses : carte pliée, illustration en pastels (rose poudré, bleu ciel), to… »
+  [50] bouton « Faire-part de naissance »
+  [51] bouton « *Hypothèses : aucun nom de famille, de lieu de naissance ou d'année n'a été com… » (ouvert)

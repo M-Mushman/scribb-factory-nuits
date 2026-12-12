@@ -1,0 +1,133 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Clique pour changer de mode »
+ERREUR : Aucune sortie son n'est disponible : branchez un casque ou des haut-parleurs, puis réessayez.
+SAISIE
+  [1] bouton « Aucune sortie son n'est disponible : branchez un casque ou des haut-parleurs, pu »
+  [2] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Texte » (ouvert)
+  [7] bouton « Map »
+  [8] bouton « Nodes »
+  [9] bouton « Ajouter »
+  [10] bouton « Écouter »
+  [11] bouton « Voix »
+  [12] bouton « Aa à empattements » (ouvert)
+  [13] bouton « Aa sans empattements »
+  [14] champ « Titre du plan » (« Petit guide de randonnée en montagne — D… »)
+  [15] champ « Titre de la partie 1 » (« Couverture »)
+  [16] bouton « Avancer la partie » (désactivé)
+  [17] bouton « Reculer la partie »
+  [18] bouton « Retirer la partie »
+  [19] champ « Résumé de la partie 1 » (« Objectif : que le guide soit reconnu en … »)
+  [20] champ « Titre de la partie 2 » (« Profil de la marche »)
+  [21] bouton « Avancer la partie »
+  [22] bouton « Reculer la partie »
+  [23] bouton « Retirer la partie »
+  [24] champ « Résumé de la partie 2 » (« Objectif : que le marcheur sache avant d… ») (plus bas, faire défiler)
+  [25] champ « Titre de la partie 3 » (« Itinéraire pas à pas ») (plus bas, faire défiler)
+  [26] bouton « Avancer la partie » (plus bas, faire défiler)
+  [27] bouton « Reculer la partie » (plus bas, faire défiler)
+  [28] bouton « Retirer la partie » (plus bas, faire défiler)
+  [29] champ « Résumé de la partie 3 » (« Objectif : que le marcheur puisse suivre… ») (plus bas, faire défiler)
+  … (20 autres éléments dans la page)
+FIL (fin) : « ique), une couche isolante (duvet ou polaire), une couche coupe-vent / coupe-pluie. On ajoute ou retire selon les conditions, on ne transpire pas en marchant. 1 »
+  [30] bouton « Éditer » (plus haut, faire défiler)
+  [31] bouton « Annoter » (plus haut, faire défiler)
+  [32] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [33] bouton « Écouter » (plus haut, faire défiler)
+  [34] bouton « Éditer » (plus haut, faire défiler)
+  [35] bouton « Annoter » (plus haut, faire défiler)
+  [36] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [37] bouton « Écouter » (plus haut, faire défiler)
+  [38] bouton « Éditer » (plus haut, faire défiler)
+  [39] bouton « Annoter » (plus haut, faire défiler)
+  [40] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [41] bouton « Écouter » (plus haut, faire défiler)
+  [42] bouton « Éditer » (plus haut, faire défiler)
+  [43] bouton « Annoter » (plus haut, faire défiler)
+  [44] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [45] bouton « Écouter » (plus haut, faire défiler)
+  [46] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [47] bouton « Écouter » (plus haut, faire défiler)
+  [48] bouton « 1 source » (plus haut, faire défiler)
+  [49] bouton « Éditer » (plus haut, faire défiler)
+  [50] bouton « Annoter » (plus haut, faire défiler)
+  [51] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [52] bouton « Écouter » (plus haut, faire défiler)
+  [53] bouton « 1 source » (plus haut, faire défiler)
+  [54] bouton « Éditer » (plus haut, faire défiler)
+  [55] bouton « Annoter » (plus haut, faire défiler)
+  [56] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [57] bouton « Écouter » (plus haut, faire défiler)
+  [58] bouton « 1 source » (plus haut, faire défiler)
+  [59] bouton « Éditer » (plus haut, faire défiler)
+  [60] bouton « Annoter » (plus haut, faire défiler)
+  [61] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [62] bouton « Écouter » (plus haut, faire défiler)
+  [63] bouton « 1 source » (plus haut, faire défiler)
+  [64] bouton « Copier l'image » (plus haut, faire défiler)
+  [65] bouton « Éditer » (plus haut, faire défiler)
+  [66] bouton « Annoter » (plus haut, faire défiler)
+  [67] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [68] bouton « Écouter » (plus haut, faire défiler)
+  [69] bouton « Éditer »
+  [70] bouton « Annoter »
+  [71] bouton « Copier la réponse (Markdown) »
+  [72] bouton « Écouter »
+  [73] bouton « 1 source »
+ONGLETS
+  [74] onglet « Paramètres »
+  [75] onglet « Ma bibliothèque »
+  [76] onglet « La Une »
+  [77] onglet « Contexte projet »
+  [78] onglet « Notes »
+  [79] onglet « Plan » (ouvert)
+  [80] onglet « Carte »
+  [81] onglet « Documenter »
+  [82] onglet « Sommaire »
+  [83] onglet « Produire »
+  [84] onglet « Illustrer »
+BANDEAU
+  [85] bouton « Crédits : 2 166 / 5 500 »
+  [86] bouton « GUIDE RANDONNÉE DÉBUTANTS CLUB »
+  [87] case « Mode clair ou sombre »
+  [88] bouton « Menu utilisateur — compte connecté »
+  [89] bouton « Aide du mode Plan »
+  [90] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 372 951 jetons Jetons de cette conversation : entrée, sortie — Conve »
+  [91] bouton « Azoth · MAESTRO_A »
+  [92] bouton « Inconnu »
+  [93] bouton « 372 951 jetons »
+  [94] case « Modèle local ou API » (ouvert)
+  [95] case « Pseudonymisation »
+AUTRE
+  [96] bouton « Afficher le menu »
+  [97] bouton « Fils et projets »
+  [98] bouton « Outils »
+  [99] bouton « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »
+  [100] bouton « Un guide pour débutants repose sur cinq éléments : le profil de la marche (dist… »
+  [101] bouton « Pour un petit groupe de débutants, sans région précise. Donne-moi la liste des … »
+  [102] bouton « Un guide pour débutants doit contenir : le profil de la marche (distance, déniv… »
+  [103] bouton « Élaborer le plan d'un guide illustré de randonnée en montagne pour débutants, s… »
+  [104] bouton « Tu as raison, le fil Documenter montre bien comment on structure un guide : cad… »
+  [105] bouton « Élaborer le plan d'un guide illustré de randonnée en montagne pour débutants, s… »
+  [106] bouton « Pour un guide illustré à plier en livret, voici les éléments à inclure, dans l'… »
+  [107] bouton « Dis-moi trois conseils de sécurité pour une randonnée en montagne de débutants,… »
+  [108] bouton « Ma recherche web est en panne, je ne peux donc pas vérifier en ce moment les pa… »
+  [109] bouton « Oui, garde-en deux et rattaché-les à la page sécurité du plan, avec l'associati… »
+  [110] bouton « **Page 4 : Sécurité et règles du groupe** - Numéroté 1 — Informed quelqu'un ava… »
+  [111] bouton « Peux-tu confirmer que la page sécurité du plan contient bien les deux conseils … »
+  [112] bouton « Oui, confirmée. La page 4 du plan (Sécurité et règles du groupe) porte deux con… »
+  [113] bouton « Fais-moi maintenant le plan complet du guide, en tenant compte de la page sécur… »
+  [114] bouton « # Petit guide de randonnée en montagne — Débutants du club ## Cadre Rôle : réda… »
+  [115] bouton « Génère l'image. »
+  [116] bouton « ![Paysage de montagne avec un sentier de randonnée, 3 randonneurs débutants ave… »
+  [117] bouton « Génère maintenant l'image demandée pour l'illustration du guide (paysage de mon… »
+  [118] bouton « Je passe à l'onglet Illustrer pour générer l'image du guide. go_to_tab »
+  [119] bouton « Peux-tu ajouter dans cette note les conseils de sécurité pour la randonnée de d… »
+  [120] bouton « **Conseils de sécurité — randonnée en montagne pour débutants** 1. **Informer u… » (ouvert)

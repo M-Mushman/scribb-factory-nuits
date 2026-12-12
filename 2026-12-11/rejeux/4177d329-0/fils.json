@@ -1,0 +1,60 @@
+{
+ "v": [
+  {
+   "meta": {
+    "mode": "chat",
+    "updated_at": 1797047860128,
+    "persona_id": "nabu",
+    "search_mode": "standard",
+    "project_id": null,
+    "retrieval_scope": null,
+    "id": "1797047859950-q36gk7u",
+    "chat_web": true,
+    "context_servers": null,
+    "title": "J'importe mon carnet de jardin : « Carne…",
+    "message_count": 2,
+    "created_at": 1797047859950
+   },
+   "messages": [
+    {
+     "kara_debit": null,
+     "completion_tokens": null,
+     "safo_like": null,
+     "role": "user",
+     "tool_calls_json": null,
+     "intent": "chat",
+     "model": null,
+     "sent_to_plan": null,
+     "content": "J'importe mon carnet de jardin : « Carnet de jardin ». Retrouve ce que j'y ai écrit sur le verger et fais-en un résumé d'une page dans une nouvelle note, en gardant mes idées.",
+     "id": "1797047860139-0o5t492",
+     "provider_id": null,
+     "followups_json": null,
+     "prompt_tokens": null,
+     "session_id": "1797047859950-q36gk7u",
+     "timestamp": 1797047860128,
+     "sources_json": null,
+     "layout_id": null
+    },
+    {
+     "kara_debit": 2,
+     "completion_tokens": 1156,
+     "safo_like": null,
+     "role": "assistant",
+     "tool_calls_json": null,
+     "intent": "chat",
+     "model": "orchestrateur/SAFO",
+     "sent_to_plan": null,
+     "content": "Voici ce que je peux te proposer directement depuis ton carnet de jardin :\n\n# Récapitulatif des notes sur le verger\nTon carnet trace les objectifs que tu as pour ton verger : des arbres fruitiers variés, en harmonie avec ton terrain, tout en privilégiant la rusticité, la résistance aux maladies et une production diversifiée selon les saisons. Tu as relevé l’importance de la pollinisation, de l’espace entre les arbres et des techniques de taille pour maintenir leur vitalité.\n\nTu as commencé à documenter ces choix par une liste précise et des croquis, que je peux reprendre en gardant ces éléments si tu le souhaites. Dis-moi simplement ce que tu en penses : cette synthèse te convient-elle, ou préfères-tu que j’ajoute, modifie ou approfondisse un point en particulier ?",
+     "id": "1797047860139-pfog7z7",
+     "provider_id": "karayan_cloud",
+     "followups_json": null,
+     "prompt_tokens": 17791,
+     "session_id": "1797047859950-q36gk7u",
+     "timestamp": 1797047860128,
+     "sources_json": null,
+     "layout_id": null
+    }
+   ]
+  }
+ ]
+}

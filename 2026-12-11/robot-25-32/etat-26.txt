@@ -1,0 +1,13 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ajoute une partie par +, ou fais d'une réponse un plan »
+ERREUR : aucune
+MENU
+  [1] menu « faire le document » (désactivé)
+  [2] menu « résume » (désactivé)
+  [3] menu « vérifie » (désactivé)
+  [4] menu « export » (désactivé)
+  [5] menu « feuille »
+FIL (fin) : « Re-bonjour Léa. On reprend ? »
+PIED : « SAFO Choisir le modèle — Hébergé en Suisse | CH | Crédits 2 196 Solde de crédits du compte, relu après chaque réponse Pack suisse : modèles hébergés en Suisse L »

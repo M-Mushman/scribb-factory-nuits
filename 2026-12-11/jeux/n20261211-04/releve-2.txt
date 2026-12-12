@@ -1,0 +1,51 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « C'est-à-dire...? »
+ERREUR : aucune
+FICHE « Précisions »
+  [1] bouton « Réduire »
+  question « Je ne vois pas vos trois recettes de famille dans le document joint (il s'agit d'un compte rendu d'a »
+  [2] choix « Je les colle en réponse (recommandé) » (choisi)
+  [3] choix « Travailler sans eux »
+  [4] choix « Autre »
+  [5] bouton « Annuler »
+  [6] bouton « Passer »
+  [7] bouton « Envoyer » (recommandé)
+SAISIE
+  [8] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (désactivé)
+  [9] bouton « Plus d'actions » (désactivé)
+  [10] bouton « Montrer les documents joints (1) »
+  [11] bouton « Arrêter »
+PAGE
+  [12] bouton « J'ai trois recettes de famille dans mes … »
+FIL (fin) : « Pourriez-vous les coller en réponse pour que je puisse rédiger le livret ? Je les colle en réponse (recommandé) Travailler sans eux Autre Annuler Passer Envoyer »
+  [13] bouton « Précisions · en attente »
+ONGLETS
+  [14] onglet « Paramètres » (désactivé)
+  [15] onglet « Ma bibliothèque »
+  [16] onglet « La Une » (désactivé)
+  [17] onglet « Contexte projet »
+  [18] onglet « Notes » (désactivé)
+  [19] onglet « Plan » (désactivé)
+  [20] onglet « Carte »
+  [21] onglet « Documenter » (désactivé)
+  [22] onglet « Produire » (désactivé)
+  [23] onglet « Illustrer » (désactivé)
+BANDEAU
+  [24] bouton « Crédits : 2 166 / 5 500 »
+  [25] bouton « J'ai trois recettes de famille dans mes … »
+  [26] case « Mode clair ou sombre » (ouvert)
+  [27] bouton « Menu utilisateur — compte connecté »
+  [28] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 1 doc. · 1 439 / 200 000 car. 1 439 caractères Local API Privé »
+  [29] bouton « Azoth · MAESTRO_A »
+  [30] bouton « Inconnu »
+  [31] bouton « Web »
+  [32] bouton « 1 doc. · 1 439 / 200 000 car. »
+  [33] case « Modèle local ou API » (désactivé)
+  [34] case « Pseudonymisation »
+AUTRE
+  [35] bouton « Afficher le menu »
+  [36] bouton « Fils et projets »
+  [37] bouton « Outils » (désactivé)

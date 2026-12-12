@@ -1,0 +1,68 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta réponse est prête »
+ERREUR : aucune
+FICHE « Précisions »
+  question « On passe dans Plan. On y va ? »
+  [1] choix « Go (recommandé) » (choisi)
+  [2] choix « Rester dans La Une »
+  [3] bouton « Envoyer » (recommandé)
+SAISIE
+  [4] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [5] bouton « Plus d'actions »
+  [6] bouton « Écouter »
+  [7] bouton « Dicter »
+PAGE
+  [8] bouton « naissance · carte pliée · face »
+  [9] bouton « Garder la Une »
+  [10] bouton « Écouter »
+  [11] bouton « Voix »
+  [12] bouton « Mots » (ouvert)
+  [13] bouton « naissance »
+  [14] bouton « carte pliée »
+  [15] bouton « face »
+  [16] bouton « fille »
+  [17] bouton « format carte »
+  [18] bouton « faire-part »
+  [19] bouton « annonce »
+  [20] bouton « douce »
+  [21] bouton « prêt »
+  [22] bouton « utilise »
+  [23] bouton « intérieur »
+  [24] bouton « rose »
+FIL (fin) : «  ample pour l'impression. Précisions · passées Précisions On passe dans Plan. On y va ? On passe dans Plan. On y va ? Go (recommandé) Rester dans La Une Envoyer »
+  [25] bouton « Précisions · passées »
+  [26] bouton « Éditer »
+  [27] bouton « Annoter »
+  [28] bouton « Copier la réponse (Markdown) »
+  [29] bouton « Écouter »
+ONGLETS
+  [30] onglet « Paramètres »
+  [31] onglet « Ma bibliothèque »
+  [32] onglet « La Une » (ouvert)
+  [33] onglet « Contexte projet »
+  [34] onglet « Notes »
+  [35] onglet « Plan »
+  [36] onglet « Carte »
+  [37] onglet « Documenter »
+  [38] onglet « Sommaire »
+  [39] onglet « Produire »
+  [40] onglet « Illustrer »
+BANDEAU
+  [41] bouton « Crédits : 2 166 / 5 500 »
+  [42] bouton « Fais-moi un faire-part de naissance pour… »
+  [43] case « Mode clair ou sombre » (ouvert)
+  [44] bouton « Menu utilisateur — compte connecté »
+  [45] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 76 307 jetons Jetons de cette conversation : entrée, sortie —  »
+  [46] bouton « Azoth · MAESTRO_A »
+  [47] bouton « Inconnu »
+  [48] bouton « Web »
+  [49] bouton « 76 307 jetons »
+  [50] case « Modèle local ou API » (ouvert)
+  [51] case « Pseudonymisation »
+AUTRE
+  [52] bouton « Afficher le menu »
+  [53] bouton « Fils et projets »
+  [54] bouton « Outils »

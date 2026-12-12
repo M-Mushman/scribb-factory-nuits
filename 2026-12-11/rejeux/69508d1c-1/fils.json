@@ -1,0 +1,60 @@
+{
+ "v": [
+  {
+   "meta": {
+    "mode": "chat",
+    "updated_at": 1797047803327,
+    "persona_id": "nabu",
+    "search_mode": "standard",
+    "project_id": null,
+    "retrieval_scope": null,
+    "id": "1797047803148-vyk6xoo",
+    "chat_web": true,
+    "context_servers": null,
+    "title": "J'importe mon carnet de jardin : « Carne…",
+    "message_count": 2,
+    "created_at": 1797047803148
+   },
+   "messages": [
+    {
+     "kara_debit": null,
+     "completion_tokens": null,
+     "safo_like": null,
+     "role": "user",
+     "tool_calls_json": null,
+     "intent": "chat",
+     "model": null,
+     "sent_to_plan": null,
+     "content": "J'importe mon carnet de jardin : « Carnet de jardin ». Retrouve ce que j'y ai écrit sur le verger et fais-en un résumé d'une page dans une nouvelle note, en gardant mes idées.",
+     "id": "1797047803333-5cloxhg",
+     "provider_id": null,
+     "followups_json": null,
+     "prompt_tokens": null,
+     "session_id": "1797047803148-vyk6xoo",
+     "timestamp": 1797047803327,
+     "sources_json": null,
+     "layout_id": null
+    },
+    {
+     "kara_debit": 2,
+     "completion_tokens": 1291,
+     "safo_like": "",
+     "role": "assistant",
+     "tool_calls_json": null,
+     "intent": "chat",
+     "model": "orchestrateur/SAFO",
+     "sent_to_plan": null,
+     "content": "Je vais faire une recherche dans le carnet « Carnet de jardin » pour en extraire ce que tu as écrit sur le verger et en faire un résumé d'une page, en conservant tes idées. Donne-moi un instant pour consulter les sources pertinentes. Que je trouve ou non dans le carnet des mentions spécifiques au verger, je te préparerai un résumé clair et fidèle à ton contenu. Je pourrai ainsi m'assurer que chaque information importante est incluse, et présenter les résultats sous forme de texte structuré si nécessaire. Je continue.",
+     "id": "1797047803333-6ddl5qk",
+     "provider_id": "karayan_cloud",
+     "followups_json": null,
+     "prompt_tokens": 16926,
+     "session_id": "1797047803148-vyk6xoo",
+     "timestamp": 1797047803327,
+     "sources_json": null,
+     "layout_id": null
+    }
+   ]
+  }
+ ]
+}

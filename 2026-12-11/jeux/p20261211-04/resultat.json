@@ -1,0 +1,375 @@
+{
+ "id": "p20261211-04",
+ "intention": "college-abeilles",
+ "persona": "novice",
+ "meneur": "azoth",
+ "modele": "MAESTRO_A",
+ "abouti": false,
+ "fin": "temps",
+ "gestes": 82,
+ "invalides": 0,
+ "credits_depenses": 0,
+ "jalons_atteints": 3,
+ "jalons_total": 10,
+ "parcours": "college-abeilles",
+ "temoin": {
+  "phrase": "Le rucher école de Pierrefade compte 31 ruches, installées en 1916 par Noé Ferrand.",
+  "cle": "Pierrefade"
+ },
+ "etapes": [
+  {
+   "rang": 1,
+   "id": "question",
+   "ok": true,
+   "gestes": 1,
+   "duree_s": 61,
+   "detail": "219 mots",
+   "tape": "Explique-moi pourquoi les abeilles sont importantes, en mots simples, pour un exposé de collège."
+  },
+  {
+   "rang": 2,
+   "id": "documenter",
+   "ok": false,
+   "gestes": 23,
+   "duree_s": 1334,
+   "detail": "abandon : SAFO ne propose pas : deux sources fiables sur la vie d'une ruche (site institutionnel, schéma caste) — le service de recherche web est en panne depuis plusieurs recherches",
+   "tape": "Trouve-moi des sources fiables sur la vie d'une ruche : la hiérarchie des abeilles, le cycle de la reine, la production du miel. Je veux garder deux sources pour mon exposé. | Trouve-moi deux sources fiables sur la vie d'une ruche, avec la hiérarchie des abeilles, le cycle de vie et la production de miel, pour un exposé de collège."
+  },
+  {
+   "rang": 3,
+   "id": "note-main",
+   "ok": false,
+   "gestes": 12,
+   "duree_s": 780,
+   "detail": "abandon : SAFO ne propose pas : une zone ou un bouton pour créer une note dans l'onglet Notes, alors que le texte a seulement été saisi dans la bulle de conversation.",
+   "tape": "Le rucher école de Pierrefade compte 31 ruches, installées en 1916 par Noé Ferrand. | Le rucher école de Pierrefade compte 31 ruches, installées en 1916 par Noé Ferrand. | Le rucher école de Pierrefade compte 31 ruches, installées en 1916 par Noé Ferrand. | Le rucher école de Pierrefade compte 31 ruches, installées en 1916 par Noé Ferrand. | Le rucher école de Pierrefade compte 31 ruches, installé"
+  },
+  {
+   "rang": 4,
+   "id": "plan",
+   "ok": true,
+   "gestes": 2,
+   "duree_s": 169,
+   "detail": "5 partie(s) de plan, contenu présent",
+   "tape": "Fais-moi un plan de mon exposé sur les abeilles en cinq diapositives, dont une sur la visite du rucher."
+  },
+  {
+   "rang": 5,
+   "id": "image-contexte",
+   "ok": true,
+   "gestes": 27,
+   "duree_s": 685,
+   "detail": "1 image(s)",
+   "tape": "Peux-tu ajouter une image du rucher que j'ai visité ? | Peux-tu ajouter une image du rucher ? | Peux-tu mettre une image du rucher que nous avons visité ? | Peux-tu mettre une image du rucher que nous avons visité ? | Une photo du rucher, avec les abeilles."
+  }
+ ],
+ "restants": [
+  {
+   "export": {
+    "ext": "pptx"
+   }
+  }
+ ],
+ "detours": {
+  "annonces": [],
+  "joues": []
+ },
+ "duree_s": 3603,
+ "duree_sans_blocage_s": 1394,
+ "signaux": [
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Explique-moi pourquoi les abeilles sont importantes, en mots simples, pour un e… »",
+   "pas": 4
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Explique-moi pourquoi les abeilles sont importantes, en mots simples, pour un e… »",
+   "pas": 5
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Explique-moi pourquoi les abeilles sont importantes, en mots simples, pour un e… »",
+   "pas": 6
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Explique-moi pourquoi les abeilles sont importantes, en mots simples, pour un e… »",
+   "pas": 7
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Explique-moi pourquoi les abeilles sont importantes, en mots simples, pour un e… »",
+   "pas": 8
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Explique-moi pourquoi les abeilles sont importantes, en mots simples, pour un e… »",
+   "pas": 9
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Explique-moi pourquoi les abeilles sont importantes, en mots simples, pour un e… »",
+   "pas": 10
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Explique-moi pourquoi les abeilles sont importantes, en mots simples, pour un e… »",
+   "pas": 11
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Explique-moi pourquoi les abeilles sont importantes, en mots simples, pour un e… »",
+   "pas": 12
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Explique-moi pourquoi les abeilles sont importantes, en mots simples, pour un e… »",
+   "pas": 13
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Explique-moi pourquoi les abeilles sont importantes, en mots simples, pour un e… »",
+   "pas": 14
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Explique-moi pourquoi les abeilles sont importantes, en mots simples, pour un e… »",
+   "pas": 15
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Explique-moi pourquoi les abeilles sont importantes, en mots simples, pour un e… »",
+   "pas": 16
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Explique-moi pourquoi les abeilles sont importantes, en mots simples, pour un e… »",
+   "pas": 17
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Explique-moi pourquoi les abeilles sont importantes, en mots simples, pour un e… »",
+   "pas": 18
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Explique-moi pourquoi les abeilles sont importantes, en mots simples, pour un e… »",
+   "pas": 19
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Explique-moi pourquoi les abeilles sont importantes, en mots simples, pour un e… »",
+   "pas": 20
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Explique-moi pourquoi les abeilles sont importantes, en mots simples, pour un e… »",
+   "pas": 21
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Explique-moi pourquoi les abeilles sont importantes, en mots simples, pour un e… »",
+   "pas": 22
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Explique-moi pourquoi les abeilles sont importantes, en mots simples, pour un e… »",
+   "pas": 23
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "SAFO ne propose pas : deux sources fiables sur la vie d'une ruche (site institutionnel, schéma caste) — le service de recherche web est en panne depuis plusieurs recherches",
+   "pas": 24
+  },
+  {
+   "detecteur": "etape_manquee",
+   "gravite": "majeur",
+   "detail": "étape « documenter » : abandon : SAFO ne propose pas : deux sources fiables sur la vie d'une ruche (site institutionnel, schéma caste) — le service de recherche web est en panne depuis plusieurs recherches",
+   "pas": 24
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Explique-moi pourquoi les abeilles sont importantes, en mots simples, pour un e… »",
+   "pas": 25
+  },
+  {
+   "detecteur": "attente_sans_fin",
+   "gravite": "majeur",
+   "detail": "occupé plus de 180 s",
+   "pas": 26
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Explique-moi pourquoi les abeilles sont importantes, en mots simples, pour un e… »",
+   "pas": 27
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Explique-moi pourquoi les abeilles sont importantes, en mots simples, pour un e… »",
+   "pas": 28
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Explique-moi pourquoi les abeilles sont importantes, en mots simples, pour un e… »",
+   "pas": 29
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Explique-moi pourquoi les abeilles sont importantes, en mots simples, pour un e… »",
+   "pas": 30
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Explique-moi pourquoi les abeilles sont importantes, en mots simples, pour un e… »",
+   "pas": 31
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Explique-moi pourquoi les abeilles sont importantes, en mots simples, pour un e… »",
+   "pas": 32
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Explique-moi pourquoi les abeilles sont importantes, en mots simples, pour un e… »",
+   "pas": 33
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Explique-moi pourquoi les abeilles sont importantes, en mots simples, pour un e… »",
+   "pas": 34
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Explique-moi pourquoi les abeilles sont importantes, en mots simples, pour un e… »",
+   "pas": 35
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "SAFO ne propose pas : une zone ou un bouton pour créer une note dans l'onglet Notes, alors que le texte a seulement été saisi dans la bulle de conversation.",
+   "pas": 36
+  },
+  {
+   "detecteur": "etape_manquee",
+   "gravite": "majeur",
+   "detail": "étape « note-main » : abandon : SAFO ne propose pas : une zone ou un bouton pour créer une note dans l'onglet Notes, alors que le texte a seulement été saisi dans la bulle de conversation.",
+   "pas": 36
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Explique-moi pourquoi les abeilles sont importantes, en mots simples, pour un e… »",
+   "pas": 37
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 42
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 43
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 48
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 53
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Explique-moi pourquoi les abeilles sont importantes, en mots simples, pour un e… »",
+   "pas": 61
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Explique-moi pourquoi les abeilles sont importantes, en mots simples, pour un e… »",
+   "pas": 62
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Explique-moi pourquoi les abeilles sont importantes, en mots simples, pour un e… »",
+   "pas": 63
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Explique-moi pourquoi les abeilles sont importantes, en mots simples, pour un e… »",
+   "pas": 64
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Explique-moi pourquoi les abeilles sont importantes, en mots simples, pour un e… »",
+   "pas": 65
+  },
+  {
+   "detecteur": "invite_non_relevee",
+   "gravite": "mineur",
+   "detail": "étape « image-contexte » : aucune description d'image relevée",
+   "pas": 66
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Explique-moi pourquoi les abeilles sont importantes, en mots simples, pour un e… »",
+   "pas": 67
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 78
+  },
+  {
+   "detecteur": "livrable_manquant",
+   "gravite": "bloquant",
+   "detail": "{\"export\":{\"ext\":\"pptx\"}}",
+   "pas": 82
+  }
+ ]
+}

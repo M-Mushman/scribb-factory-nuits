@@ -1,0 +1,42 @@
+{
+ "id": "n20261211-11",
+ "graine": 546380013,
+ "intention": "asso-statuts-resume",
+ "texte": "Voici les statuts de mon association (je les fournis). Je veux savoir en dix lignes ce qu'un nouvel adhérent doit retenir, et le garder dans une note.",
+ "persona": "novice",
+ "matiere": "input:docx",
+ "profil": "habite",
+ "reglages": [
+  "setting:theme=dark",
+  "setting:pseudo=off",
+  "setting:web=off"
+ ],
+ "detours": [
+  "fermer-rouvrir"
+ ],
+ "detour_pas": [
+  28
+ ],
+ "couverture": [
+  "tool:rephrase",
+  "tool:rewrite"
+ ],
+ "jalons": [
+  {
+   "reponse": {
+    "mots_min": 80
+   }
+  },
+  {
+   "note": {
+    "mots_min": 60
+   }
+  }
+ ],
+ "publics": [],
+ "budgets": {
+  "gestes": 80,
+  "minutes": 15,
+  "credits": 40
+ }
+}

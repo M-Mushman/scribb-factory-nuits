@@ -1,0 +1,74 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta réponse est prête »
+ERREUR : aucune
+FICHE « Précisions »
+  question « On passe dans Notes. On y va ? »
+  [1] choix « Go (recommandé) »
+  [2] choix « Rester dans La Une »
+  [3] bouton « Envoyer » (recommandé)
+  question « J'ai un texte. Je le mets dans tes Notes ? »
+  [4] choix « Go (recommandé) » (choisi)
+  [5] choix « On continue à discuter »
+  [6] bouton « Envoyer » (recommandé)
+SAISIE
+  [7] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [8] bouton « Plus d'actions »
+  [9] bouton « Écouter »
+  [10] bouton « Dicter »
+PAGE
+  [11] bouton « association · bureau · assemblée générale »
+  [12] bouton « Garder la Une »
+  [13] bouton « Écouter »
+  [14] bouton « Voix »
+  [15] bouton « Mots » (ouvert)
+  [16] bouton « association »
+  [17] bouton « bureau »
+  [18] bouton « assemblée générale »
+  [19] bouton « annuelles »
+  [20] bouton « membres »
+  [21] bouton « conseil de discipline »
+  [22] bouton « adhésions »
+  [23] bouton « statuts »
+  [24] bouton « trésorerie »
+  [25] bouton « contrôle de deux »
+  [26] bouton « deux trésoriers »
+  [27] bouton « adhérent »
+  [28] bouton « décisions »
+  [29] bouton « droit »
+FIL (fin) : « s La Une Envoyer Précisions J'ai un texte. Je le mets dans tes Notes ? J'ai un texte. Je le mets dans tes Notes ? Go (recommandé) On continue à discuter Envoyer »
+  [30] bouton « Lire la réponse » (plus haut, faire défiler)
+  [31] bouton « Éditer » (plus haut, faire défiler)
+  [32] bouton « Annoter » (plus haut, faire défiler)
+  [33] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [34] bouton « Écouter » (plus haut, faire défiler)
+ONGLETS
+  [35] onglet « Paramètres »
+  [36] onglet « Ma bibliothèque »
+  [37] onglet « La Une » (ouvert)
+  [38] onglet « Contexte projet »
+  [39] onglet « Notes »
+  [40] onglet « Plan »
+  [41] onglet « Carte »
+  [42] onglet « Documenter »
+  [43] onglet « Sommaire »
+  [44] onglet « Produire »
+  [45] onglet « Illustrer »
+BANDEAU
+  [46] bouton « Crédits : 2 166 / 5 500 »
+  [47] bouton « Voici les statuts de mon association : l… »
+  [48] case « Mode clair ou sombre » (ouvert)
+  [49] bouton « Menu utilisateur — compte connecté »
+  [50] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 49 635 jetons Jetons de cette conversation : entrée, sortie —  »
+  [51] bouton « Azoth · MAESTRO_A »
+  [52] bouton « Inconnu »
+  [53] bouton « Web »
+  [54] bouton « 49 635 jetons »
+  [55] case « Modèle local ou API » (ouvert)
+  [56] case « Pseudonymisation »
+AUTRE
+  [57] bouton « Afficher le menu »
+  [58] bouton « Fils et projets »
+  [59] bouton « Outils »

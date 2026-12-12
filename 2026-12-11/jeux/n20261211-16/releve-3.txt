@@ -1,0 +1,59 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Attends la fin, ou ARRÊTER pour couper »
+ERREUR : aucune
+FICHE « Précisions »
+  [1] bouton « Réduire » (plus haut, faire défiler)
+  question « Quels noms souhaitez-vous sur le faire-part (prénoms, noms de famille, ou les deux) ? »
+  [2] choix « Je donne les noms des parents Pour que le faire-part les mentionne par leur prén » (plus haut, faire défiler)
+  [3] choix « Prénoms uniquement On mentionne uniquement les prénoms, sans nom de famille. » (choisi)
+  [4] choix « Aucun nom de parents Le faire-part annonce Léa sans nommer les parents. »
+  [5] choix « Autre »
+  question « Quel est l'année de naissance de Léa ? »
+  [6] choix « Cette année Léa est née cette année. » (choisi)
+  [7] choix « Année précise Vous précisez l'année de naissance. »
+  [8] choix « Autre »
+  question « Souhaitez-vous ajouter des détails (lieu de naissance, poids, longueur) ? »
+  [9] choix « Aucun Simple annonce, sans chiffre ou lieu. »
+  [10] choix « Lieu de naissance On ajoute le lieu (hôpital, ville). » (plus bas, faire défiler)
+  [11] choix « Poids et longueur On ajoute les chiffres de naissance. » (plus bas, faire défiler)
+  [12] choix « Autre » (plus bas, faire défiler)
+  [13] bouton « Annuler » (plus bas, faire défiler)
+  [14] bouton « Passer » (plus bas, faire défiler)
+  [15] bouton « Envoyer » (désactivé) (recommandé) (plus bas, faire défiler)
+SAISIE
+  [16] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (désactivé)
+  [17] bouton « Plus d'actions » (désactivé)
+  [18] bouton « Arrêter »
+PAGE
+  [19] bouton « Fais-moi un faire-part de naissance pour… »
+FIL (fin) : «  sans chiffre ou lieu. Lieu de naissance On ajoute le lieu (hôpital, ville). Poids et longueur On ajoute les chiffres de naissance. Autre Annuler Passer Envoyer »
+  [20] bouton « Précisions · en attente » (plus haut, faire défiler)
+ONGLETS
+  [21] onglet « Paramètres » (désactivé)
+  [22] onglet « Ma bibliothèque »
+  [23] onglet « La Une » (désactivé)
+  [24] onglet « Contexte projet »
+  [25] onglet « Notes » (désactivé)
+  [26] onglet « Plan » (désactivé)
+  [27] onglet « Carte »
+  [28] onglet « Documenter » (désactivé)
+  [29] onglet « Produire » (désactivé)
+  [30] onglet « Illustrer » (désactivé)
+BANDEAU
+  [31] bouton « Crédits : 2 166 / 5 500 »
+  [32] bouton « Fais-moi un faire-part de naissance pour… »
+  [33] case « Mode clair ou sombre » (ouvert)
+  [34] bouton « Menu utilisateur — compte connecté »
+  [35] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web Local API Privé Public »
+  [36] bouton « Azoth · MAESTRO_A »
+  [37] bouton « Inconnu »
+  [38] bouton « Web »
+  [39] case « Modèle local ou API » (désactivé)
+  [40] case « Pseudonymisation »
+AUTRE
+  [41] bouton « Afficher le menu »
+  [42] bouton « Fils et projets »
+  [43] bouton « Outils » (désactivé)

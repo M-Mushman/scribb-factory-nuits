@@ -1,0 +1,58 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Corrige le texte ; SAFO te proposera Produire »
+ERREUR : aucune
+PAGE
+  [1] bouton « 3 Rédaction » (ouvert)
+  [2] bouton « Maximiser : mode concentration »
+  [3] bouton « Annuler la frappe »
+  [4] bouton « Rétablir la frappe »
+  [5] champ « Texte de la partie 1 » (vide)
+ONGLETS
+  [6] onglet « Paramètres »
+  [7] onglet « Ma bibliothèque »
+  [8] onglet « La Une »
+  [9] onglet « Contexte projet »
+  [10] onglet « Notes »
+  [11] onglet « Plan » (ouvert)
+  [12] onglet « Carte »
+  [13] onglet « Documenter »
+  [14] onglet « Produire »
+  [15] onglet « Illustrer »
+BANDEAU
+  [16] bouton « Crédits : 2 166 / 5 500 »
+  [17] bouton « Faire-part de naissance de Léa »
+  [18] case « Mode clair ou sombre » (ouvert)
+  [19] bouton « Menu utilisateur — compte connecté »
+  [20] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 0 mot | 142 273 jetons Jetons de cette conversation : entrée, sortie »
+  [21] bouton « Azoth · MAESTRO_A »
+  [22] bouton « Inconnu »
+  [23] bouton « 0 mot »
+  [24] bouton « 142 273 jetons »
+  [25] case « Modèle local ou API » (ouvert)
+  [26] case « Pseudonymisation »
+AUTRE
+  [27] bouton « Afficher le menu »
+  [28] bouton « Fils et projets »
+  [29] bouton « Outils »
+  [30] bouton « Fermer »
+  [31] bouton « Gras »
+  [32] bouton « Italique »
+  [33] bouton « Souligné »
+  [34] bouton « Barré »
+  [35] bouton « Code »
+  [36] bouton « Exposant »
+  [37] bouton « Indice »
+  [38] bouton « Couleur du texte »
+  [39] bouton « Surlignage »
+  [40] bouton « Effacer la mise en forme » (désactivé)
+  [41] bouton « Lien » (désactivé)
+  [42] bouton « Titres »
+  [43] bouton « Listes »
+  [44] bouton « Paragraphe »
+  [45] champ « Demander au modèle » (vide)
+  [46] bouton « Plus d'actions »
+  [47] bouton « Écouter »
+  [48] bouton « Envoyer » (désactivé)

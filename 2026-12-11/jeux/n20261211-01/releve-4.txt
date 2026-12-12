@@ -1,0 +1,59 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ajoute une partie par +, ou fais d'une réponse un plan »
+ERREUR : aucune
+FICHE « Précisions »
+  question « Et ensuite ? »
+  [1] choix « Chercher des sources → Documenter (recommandé) » (choisi)
+  [2] choix « Rester dans Plan »
+  [3] bouton « Envoyer » (recommandé)
+SAISIE
+  [4] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [5] bouton « Plus d'actions »
+  [6] bouton « Écouter »
+  [7] bouton « Dicter »
+PAGE
+  [8] bouton « Maximiser : mode concentration »
+  [9] bouton « Texte » (ouvert)
+  [10] bouton « Map »
+  [11] bouton « Nodes »
+  [12] bouton « Ajouter »
+  [13] bouton « Écouter »
+  [14] bouton « Voix »
+  [15] bouton « Aa à empattements » (ouvert)
+  [16] bouton « Aa sans empattements »
+  [17] champ « Titre du plan » (« Je te dépose mon dossier « Carnet de jar… »)
+FIL (fin) : « rai le plan détaillé pour ton « Carnet de jardin ». Précisions Et ensuite ? Et ensuite ? Chercher des sources → Documenter (recommandé) Rester dans Plan Envoyer »
+  [18] bouton « Éditer »
+  [19] bouton « Annoter »
+  [20] bouton « Copier la réponse (Markdown) »
+  [21] bouton « Écouter »
+ONGLETS
+  [22] onglet « Paramètres »
+  [23] onglet « Ma bibliothèque »
+  [24] onglet « La Une »
+  [25] onglet « Contexte projet »
+  [26] onglet « Notes »
+  [27] onglet « Plan » (ouvert)
+  [28] onglet « Carte »
+  [29] onglet « Documenter »
+  [30] onglet « Produire »
+  [31] onglet « Illustrer »
+BANDEAU
+  [32] bouton « Crédits : 2 188 / 5 500 »
+  [33] bouton « Je te dépose mon dossier « Carnet de jar… »
+  [34] case « Mode clair ou sombre »
+  [35] bouton « Menu utilisateur — compte connecté »
+  [36] bouton « Aide du mode Plan »
+PIED : « SAFO Choisir le modèle — Hébergé en Suisse | CH | Crédits 2 188 −2 Solde de crédits du compte, relu après chaque réponse Pack suisse : modèles hébergés en Suiss »
+  [37] bouton « SAFO »
+  [38] bouton « CH »
+  [39] bouton « Crédits 2 188 −2 »
+  [40] bouton « 31 812 jetons »
+  [41] case « Modèle local ou API » (ouvert)
+  [42] case « Pseudonymisation »
+AUTRE
+  [43] bouton « Afficher le menu »
+  [44] bouton « Fils et projets »
+  [45] bouton « Outils »

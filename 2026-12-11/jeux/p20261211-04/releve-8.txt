@@ -1,0 +1,101 @@
+ONGLET : Documenter
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta réponse est prête »
+ERREUR : aucune
+FICHE « Précisions »
+  question « Quelle piste approfondir ? — plusieurs choix »
+  [1] case « « INRAE fiche pédagogique abeille ruche biologie collégien » — page pédagogique  »
+  [2] case « « chambre d'agriculture apiculture fiche vie ruche collège » — la page apicultur »
+  [3] case « « fédération française apiculture fiches écoles collège abeilles ruche » — la pa »
+  [4] case « « INRAE abeille cycle de vie reine ouvrières drones production miel PDF » — un d »
+  [5] bouton « Passer »
+  [6] bouton « Envoyer » (désactivé) (recommandé)
+SAISIE
+  [7] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [8] bouton « Plus d'actions »
+  [9] bouton « Écouter »
+  [10] bouton « Dicter »
+PAGE
+  [11] bouton « Maximiser : mode concentration »
+  [12] bouton « Pour un exposé de collège, trouve deux sources fiables (site institutionnel ou… » (ouvert)
+  [13] bouton « Brief »
+  [14] bouton « Synthèse »
+  [15] bouton « Ce que l'on trouve généralement dans une fiche institutionnelle (INRAE, chambre… »
+  [16] bouton « Écouter »
+  [17] bouton « Voix »
+  [18] bouton « Aa à empattements » (ouvert)
+  [19] bouton « Aa sans empattements »
+  [20] bouton « Ce que l'on trouve généralement dans une fiche de fédération d'apiculture »
+  [21] bouton « Comment utiliser les deux dans ton exposé »
+  [22] bouton « Points à vérifier »
+  [23] bouton « Pistes »
+  [24] bouton « Objectif »
+  [25] champ « Objectif » (« approfondir deux pistes de sources fiabl… »)
+  [26] bouton « Contraintes »
+  [27] champ « Contraintes » (« exposé de collège, explication accessibl… »)
+  [28] bouton « Hypothèses »
+  [29] champ « Hypothèses » (« tu cherches des adresses de pages que tu… »)
+  [30] bouton « Période : Toute période · Sites : tout le web »
+  [31] bouton « Vérifier » (plus bas, faire défiler)
+  [32] bouton « Vérifier » (plus bas, faire défiler)
+  [33] bouton « Vérifier » (plus bas, faire défiler)
+  [34] bouton « Approfondir » (plus bas, faire défiler)
+FIL (fin) : « duction miel PDF » — un document technique INRAE en PDF, plus dense, mais qui peut servir de source secondaire pour vérifier les chiffres si la f Passer Envoyer »
+  [35] bouton « Éditer » (plus haut, faire défiler)
+  [36] bouton « Annoter » (plus haut, faire défiler)
+  [37] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [38] bouton « Écouter » (plus haut, faire défiler)
+  [39] bouton « Éditer » (plus haut, faire défiler)
+  [40] bouton « Annoter » (plus haut, faire défiler)
+  [41] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [42] bouton « Écouter » (plus haut, faire défiler)
+  [43] bouton « 1 source » (plus haut, faire défiler)
+  [44] bouton « Éditer » (plus haut, faire défiler)
+  [45] bouton « Annoter » (plus haut, faire défiler)
+  [46] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [47] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [48] bouton « Écouter » (plus haut, faire défiler)
+  [49] bouton « Éditer » (plus haut, faire défiler)
+  [50] bouton « Annoter » (plus haut, faire défiler)
+  [51] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [52] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [53] bouton « Écouter » (plus haut, faire défiler)
+ONGLETS
+  [54] onglet « Paramètres »
+  [55] onglet « Ma bibliothèque »
+  [56] onglet « La Une »
+  [57] onglet « Contexte projet »
+  [58] onglet « Notes »
+  [59] onglet « Plan »
+  [60] onglet « Carte »
+  [61] onglet « Documenter » (ouvert)
+  [62] onglet « Sommaire »
+  [63] onglet « Produire »
+  [64] onglet « Illustrer »
+BANDEAU
+  [65] bouton « Crédits : 2 166 / 5 500 »
+  [66] bouton « L'IMPORTANCE DES ABEILLES POUR L'ALIMENTATION »
+  [67] case « Mode clair ou sombre » (ouvert)
+  [68] bouton « Menu utilisateur — compte connecté »
+  [69] bouton « Aide du mode Documenter »
+  [70] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 499 576 jetons Jetons de cette conversation : entrée, sortie — »
+  [71] bouton « Azoth · MAESTRO_A »
+  [72] bouton « Inconnu »
+  [73] bouton « Web »
+  [74] bouton « 499 576 jetons »
+  [75] case « Modèle local ou API » (ouvert)
+  [76] case « Pseudonymisation »
+AUTRE
+  [77] bouton « Afficher le menu »
+  [78] bouton « Fils et projets »
+  [79] bouton « Outils »
+  [80] bouton « Explique-moi pourquoi les abeilles sont importantes, en mots simples, pour un e… »
+  [81] bouton « Les abeilles sont des petites ouvrières sans lesquelles notre assiette serait b… »
+  [82] bouton « Trouve-moi des sources fiables sur la vie d'une ruche : la hiérarchie des abeil… »
+  [83] bouton « Je vais chercher deux sources fiables sur la hiérarchie des abeilles, le cycle … »
+  [84] bouton « Pour un exposé de collège, trouve deux sources fiables (site institutionnel ou … »
+  [85] bouton « ## Brief Objectif : trouver deux sources fiables (site institutionnel ou encycl… »
+  [86] bouton « Approfondis ces pistes, en gardant ce qui est déjà établi : - « site institutio… »
+  [87] bouton « Le service de recherche web est en panne pour le moment ; je ne peux donc ni vé… » (ouvert)

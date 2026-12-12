@@ -1,0 +1,52 @@
+{
+ "id": "n20261211-10",
+ "graine": 580690094,
+ "intention": "asso-affiche",
+ "texte": "Je veux une affiche pour la bourse aux plantes du 12 avril, salle des fêtes, entrée libre, avec une image de fleurs.",
+ "persona": "distrait",
+ "matiere": "input:aucune",
+ "profil": "neuf",
+ "reglages": [
+  "setting:theme=light",
+  "setting:pseudo=on",
+  "setting:web=on"
+ ],
+ "detours": [
+  "fenetre-droite"
+ ],
+ "detour_pas": [
+  37
+ ],
+ "couverture": [
+  "tool:ratio",
+  "tool:keep"
+ ],
+ "jalons": [
+  {
+   "image": {
+    "min": 1
+   }
+  },
+  {
+   "production": {
+    "formats": [
+     "format:poster",
+     "format:flyer"
+    ]
+   }
+  },
+  {
+   "export": {
+    "ext": "pdf",
+    "pages_min": 1,
+    "images_min": 1
+   }
+  }
+ ],
+ "publics": [],
+ "budgets": {
+  "gestes": 80,
+  "minutes": 15,
+  "credits": 40
+ }
+}

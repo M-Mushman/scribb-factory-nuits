@@ -1,0 +1,66 @@
+{
+ "id": "n20261211-17",
+ "intention": "reseaux-carrousel-conseils",
+ "persona": "suit-safo",
+ "meneur": "suit-safo",
+ "modele": "MAESTRO_A",
+ "abouti": false,
+ "fin": "abandon",
+ "gestes": 2,
+ "invalides": 0,
+ "credits_depenses": 0,
+ "jalons_atteints": 0,
+ "jalons_total": 3,
+ "restants": [
+  {
+   "plan": {
+    "parties_min": 4
+   }
+  },
+  {
+   "production": {
+    "formats": [
+     "format:linkedin-carousel"
+    ]
+   }
+  },
+  {
+   "export": {
+    "ext": "pdf",
+    "pages_min": 4
+   }
+  }
+ ],
+ "detours": {
+  "annonces": [],
+  "joues": []
+ },
+ "duree_s": 96,
+ "duree_sans_blocage_s": 95,
+ "signaux": [
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "plus rien n'est proposé par l'assistante",
+   "pas": 2
+  },
+  {
+   "detecteur": "livrable_manquant",
+   "gravite": "bloquant",
+   "detail": "{\"plan\":{\"parties_min\":4}}",
+   "pas": 2
+  },
+  {
+   "detecteur": "livrable_manquant",
+   "gravite": "bloquant",
+   "detail": "{\"production\":{\"formats\":[\"format:linkedin-carousel\"]}}",
+   "pas": 2
+  },
+  {
+   "detecteur": "livrable_manquant",
+   "gravite": "bloquant",
+   "detail": "{\"export\":{\"ext\":\"pdf\",\"pages_min\":4}}",
+   "pas": 2
+  }
+ ]
+}

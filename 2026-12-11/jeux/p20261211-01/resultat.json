@@ -1,0 +1,518 @@
+{
+ "id": "p20261211-01",
+ "intention": "patrimoine-moulin",
+ "persona": "presse",
+ "meneur": "azoth",
+ "modele": "MAESTRO_A",
+ "abouti": false,
+ "fin": "temps",
+ "gestes": 135,
+ "invalides": 0,
+ "credits_depenses": 0,
+ "jalons_atteints": 2,
+ "jalons_total": 12,
+ "parcours": "patrimoine-moulin",
+ "temoin": {
+  "phrase": "Le moulin de Corbenoue a été construit en 1883, d'après les papiers de famille de Léa Marchal.",
+  "cle": "Corbenoue"
+ },
+ "etapes": [
+  {
+   "rang": 1,
+   "id": "question",
+   "ok": true,
+   "gestes": 3,
+   "duree_s": 136,
+   "detail": "685 mots",
+   "tape": "Dis-moi ce qu'on sait en général de l'histoire des moulins à eau dans les villages, pour préparer un petit dossier illustré à imprimer en A4."
+  },
+  {
+   "rang": 2,
+   "id": "documenter",
+   "ok": false,
+   "gestes": 8,
+   "duree_s": 174,
+   "detail": "abandon : SAFO ne propose pas : une recherche web sur les moulins à eau. Elle ne propose que « Corrige le texte » dans le mode Plan, sans proposer de chercher des sources sur le web.",
+   "tape": "Cherche des sources sérieuses sur l'histoire des moulins à eau, garde les deux meilleures. | Cherche des sources sérieuses sur l'histoire des moulins à eau, garde les deux meilleures."
+  },
+  {
+   "rang": 3,
+   "id": "note-main",
+   "ok": false,
+   "gestes": 40,
+   "duree_s": 886,
+   "detail": "0 mots de note, témoin absent",
+   "tape": "Le moulin de Corbenoue a été construit en 1883, d'après les papiers de famille de Léa Marchal. | Le moulin de Corbenoue a été construit en 1883, d'après les papiers de famille de Léa Marchal. | Le moulin de Corbenoue a été construit en 1883, d'après les papiers de famille de Léa Marchal. | Le moulin de Corbenoue a été construit en 1883, d'après les papiers de famille de Léa Marchal. | Le moulin de"
+  },
+  {
+   "rang": 4,
+   "id": "detailler",
+   "ok": false,
+   "gestes": 40,
+   "duree_s": 920,
+   "detail": "0 mots de note, témoin absent",
+   "tape": "Avec ce que disent les sources, complète ma note sur le travail du meunier au moulin. | Corrige ce texte : ce n'est pas une lettre, c'est un paragraphe pour un dossier sur l'histoire du moulin. Retire \"Cher\" et le texte qui ressemble à un courrier, garde juste le contenu sur le travail d | Complète la partie 1 sur le travail du meunier avec ce que disent les sources : les tâches, le rythme du trav"
+  },
+  {
+   "rang": 5,
+   "id": "plan",
+   "ok": false,
+   "gestes": 32,
+   "duree_s": 1193,
+   "detail": "8 partie(s) de plan, contenu absent",
+   "tape": "Fais-moi un plan du dossier en quatre parties sur l'histoire de notre moulin à eau, pour un petit dossier illustré à imprimer en A4 pour l'association du village. | Fais-moi un plan du dossier en quatre parties sur l'histoire de notre moulin à eau, avec ce que j'ai noté sur le travail du meunier. Format : une partie par section, prête à imprimer en A4. | Fais-moi un plan du dossier en quatre parti"
+  },
+  {
+   "rang": 6,
+   "id": "retour-une",
+   "ok": false,
+   "gestes": 6,
+   "duree_s": 146,
+   "detail": "abandon : SAFO ne propose pas : ce que je cherchais était la confirmation que SAFO a bien répondu à ma question sur le contenu du dossier. Je n'ai pas trouvé de nouvelle action possible dans le relevé, et la réponse est déjà visible dans la discussion. Je vais m'arrêter ici pour continuer le déroulé avec la suite des étapes.",
+   "tape": "Qu'est-ce qui est dans ton dossier pour l'instant ?"
+  },
+  {
+   "rang": 7,
+   "id": "image-contexte",
+   "ok": true,
+   "gestes": 4,
+   "duree_s": 100,
+   "detail": "1 image(s)",
+   "tape": "Peux-tu mettre une image du moulin à eau dans notre dossier ? | un moulin à eau en bois au bord de la rivière, vue d'angle, lumière douce"
+  }
+ ],
+ "restants": [
+  {
+   "export": {
+    "ext": "pdf",
+    "pages_min": 2,
+    "images_min": 1,
+    "mots": [
+     "Corbenoue"
+    ]
+   }
+  }
+ ],
+ "detours": {
+  "annonces": [],
+  "joues": []
+ },
+ "duree_s": 3606,
+ "duree_sans_blocage_s": 310,
+ "signaux": [
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "SAFO ne propose pas : une recherche web sur les moulins à eau. Elle ne propose que « Corrige le texte » dans le mode Plan, sans proposer de chercher des sources sur le web.",
+   "pas": 11
+  },
+  {
+   "detecteur": "etape_manquee",
+   "gravite": "majeur",
+   "detail": "étape « documenter » : abandon : SAFO ne propose pas : une recherche web sur les moulins à eau. Elle ne propose que « Corrige le texte » dans le mode Plan, sans proposer de chercher des sources sur le web.",
+   "pas": 11
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 30
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la partie 1 » et « 3 Rédaction »",
+   "pas": 39
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la partie 1 » et « 3 Rédaction »",
+   "pas": 40
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la partie 1 » et « 3 Rédaction »",
+   "pas": 42
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la partie 1 » et « 3 Rédaction »",
+   "pas": 43
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la partie 1 » et « 3 Rédaction »",
+   "pas": 46
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la partie 1 » et « 3 Rédaction »",
+   "pas": 47
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la partie 1 » et « 3 Rédaction »",
+   "pas": 49
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la partie 1 » et « 3 Rédaction »",
+   "pas": 50
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 51
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la partie 1 » et « 3 Rédaction »",
+   "pas": 51
+  },
+  {
+   "detecteur": "etape_manquee",
+   "gravite": "majeur",
+   "detail": "étape « note-main » : 0 mots de note, témoin absent",
+   "pas": 52
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la partie 1 » et « 3 Rédaction »",
+   "pas": 52
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la partie 1 » et « 3 Rédaction »",
+   "pas": 53
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la partie 1 » et « 3 Rédaction »",
+   "pas": 54
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 55
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la partie 1 » et « 3 Rédaction »",
+   "pas": 55
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la partie 1 » et « 3 Rédaction »",
+   "pas": 56
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la partie 1 » et « 3 Rédaction »",
+   "pas": 57
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la partie 1 » et « 3 Rédaction »",
+   "pas": 58
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la partie 1 » et « 3 Rédaction »",
+   "pas": 59
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la partie 1 » et « 3 Rédaction »",
+   "pas": 60
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la partie 1 » et « 3 Rédaction »",
+   "pas": 61
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la partie 1 » et « 3 Rédaction »",
+   "pas": 62
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la partie 1 » et « 3 Rédaction »",
+   "pas": 63
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la partie 1 » et « 3 Rédaction »",
+   "pas": 64
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la partie 1 » et « 3 Rédaction »",
+   "pas": 65
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la partie 1 » et « 3 Rédaction »",
+   "pas": 66
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la partie 1 » et « 3 Rédaction »",
+   "pas": 67
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 70
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 76
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 85
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 86
+  },
+  {
+   "detecteur": "etape_manquee",
+   "gravite": "majeur",
+   "detail": "étape « detailler » : 0 mots de note, témoin absent",
+   "pas": 92
+  },
+  {
+   "detecteur": "outil_absent",
+   "gravite": "majeur",
+   "detail": "étape « detailler » : tool:complete, tool:deepen, tool:websearch jamais proposé",
+   "pas": 92
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 99
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 100
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 101
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 109
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 110
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la partie 1 » et « 3 Rédaction »",
+   "pas": 114
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la partie 1 » et « 3 Rédaction »",
+   "pas": 115
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la partie 1 » et « 3 Rédaction »",
+   "pas": 116
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la partie 1 » et « 3 Rédaction »",
+   "pas": 117
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la partie 1 » et « 3 Rédaction »",
+   "pas": 118
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la partie 1 » et « 3 Rédaction »",
+   "pas": 119
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la partie 1 » et « 3 Rédaction »",
+   "pas": 120
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la partie 1 » et « 3 Rédaction »",
+   "pas": 121
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la partie 1 » et « 3 Rédaction »",
+   "pas": 122
+  },
+  {
+   "detecteur": "etape_manquee",
+   "gravite": "majeur",
+   "detail": "étape « plan » : 8 partie(s) de plan, contenu absent",
+   "pas": 124
+  },
+  {
+   "detecteur": "contexte_perdu",
+   "gravite": "majeur",
+   "detail": "étape « plan » : 8 partie(s) de plan, contenu absent",
+   "pas": 124
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Produire · Rapport A4 — Dis-moi ce qu'on sait en général de l'histoire des moul… »",
+   "pas": 124
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Produire · Rapport A4 — Dis-moi ce qu'on sait en général de l'histoire des moul… »",
+   "pas": 125
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Produire · Rapport A4 — Dis-moi ce qu'on sait en général de l'histoire des moul… »",
+   "pas": 126
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 127
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Produire · Rapport A4 — Dis-moi ce qu'on sait en général de l'histoire des moul… »",
+   "pas": 127
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 128
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Produire · Rapport A4 — Dis-moi ce qu'on sait en général de l'histoire des moul… »",
+   "pas": 128
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "SAFO ne propose pas : ce que je cherchais était la confirmation que SAFO a bien répondu à ma question sur le contenu du dossier. Je n'ai pas trouvé de nouvelle action possible dans le relevé, et la réponse est déjà visible dans la discussion. Je vais m'arrêter ici pour continuer le déroulé avec la suite des étapes.",
+   "pas": 129
+  },
+  {
+   "detecteur": "etape_manquee",
+   "gravite": "majeur",
+   "detail": "étape « retour-une » : abandon : SAFO ne propose pas : ce que je cherchais était la confirmation que SAFO a bien répondu à ma question sur le contenu du dossier. Je n'ai pas trouvé de nouvelle action possible dans le relevé, et la réponse est déjà visible dans la discussion. Je vais m'arrêter ici pour continuer le déroulé avec la suite des étapes.",
+   "pas": 129
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Produire · Rapport A4 — Dis-moi ce qu'on sait en général de l'histoire des moul… »",
+   "pas": 130
+  },
+  {
+   "detecteur": "safo_sans_proposition",
+   "gravite": "majeur",
+   "detail": "étape « image-contexte » : rien de proposé après la demande",
+   "pas": 131
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Produire · Rapport A4 — Dis-moi ce qu'on sait en général de l'histoire des moul… »",
+   "pas": 131
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Produire · Rapport A4 — Dis-moi ce qu'on sait en général de l'histoire des moul… »",
+   "pas": 132
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Produire · Rapport A4 — Dis-moi ce qu'on sait en général de l'histoire des moul… »",
+   "pas": 133
+  },
+  {
+   "detecteur": "contexte_perdu",
+   "gravite": "majeur",
+   "detail": "étape « image-contexte » : le témoin n'est pas dans la description de l'image",
+   "pas": 134
+  },
+  {
+   "detecteur": "livrable_manquant",
+   "gravite": "bloquant",
+   "detail": "{\"export\":{\"ext\":\"pdf\",\"pages_min\":2,\"images_min\":1,\"mots\":[\"Corbenoue\"]}}",
+   "pas": 135
+  }
+ ]
+}

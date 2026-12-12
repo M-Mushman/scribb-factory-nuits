@@ -1,0 +1,44 @@
+{
+ "id": "n20261211-13",
+ "graine": 958190391,
+ "intention": "famille-carnet-vacances",
+ "texte": "J'ai pris des notes pendant nos vacances en Bretagne (je les fournis). Je veux en faire un petit récit en trois chapitres, à imprimer.",
+ "persona": "novice",
+ "matiere": "input:photo",
+ "profil": "neuf",
+ "reglages": [
+  "setting:theme=dark",
+  "setting:pseudo=off",
+  "setting:web=on"
+ ],
+ "detours": [],
+ "detour_pas": [],
+ "couverture": [
+  "pass:notes>chat",
+  "tool:tosheet"
+ ],
+ "jalons": [
+  {
+   "plan": {
+    "parties_min": 3
+   }
+  },
+  {
+   "redaction": {
+    "parties_min": 3
+   }
+  },
+  {
+   "export": {
+    "ext": "pdf",
+    "pages_min": 2
+   }
+  }
+ ],
+ "publics": [],
+ "budgets": {
+  "gestes": 80,
+  "minutes": 15,
+  "credits": 40
+ }
+}

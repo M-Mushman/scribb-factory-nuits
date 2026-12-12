@@ -1,0 +1,69 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Corrige le texte ; SAFO te proposera Produire »
+ERREUR : aucune
+PAGE
+  [1] bouton « 3 Rédaction » (ouvert)
+  [2] bouton « Maximiser : mode concentration »
+  [3] bouton « Annuler la frappe »
+  [4] bouton « Rétablir la frappe »
+  [5] bouton « Tableau » (ouvert)
+  [6] bouton « Séparateur »
+  [7] bouton « Saut de page »
+  [8] bouton « Diagramme »
+  [9] bouton « Bloc »
+  [10] bouton « Figure »
+  [11] bouton « Insérer »
+  [12] champ « Lignes » (« 3 »)
+  [13] champ « Colonnes » (« 3 »)
+  [14] champ « Texte de la partie 1 » (« Calendrier semis potager — mars à septem… »)
+  [15] champ « Texte de la partie 2 » (« CALENDRIER SEMIS POTAGER — MARS À SEPTEM… »)
+ONGLETS
+  [16] onglet « Paramètres »
+  [17] onglet « Ma bibliothèque »
+  [18] onglet « La Une »
+  [19] onglet « Contexte projet »
+  [20] onglet « Notes »
+  [21] onglet « Plan » (ouvert)
+  [22] onglet « Carte »
+  [23] onglet « Documenter »
+  [24] onglet « Sommaire »
+  [25] onglet « Produire »
+  [26] onglet « Illustrer »
+BANDEAU
+  [27] bouton « Crédits : 2 166 / 5 500 »
+  [28] bouton « Affiche calendrier semis potager mars à septembre »
+  [29] case « Mode clair ou sombre »
+  [30] bouton « Menu utilisateur — compte connecté »
+  [31] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 99 mots | 336 462 jetons Jetons de cette conversation : entrée, sort »
+  [32] bouton « Azoth · MAESTRO_A »
+  [33] bouton « Inconnu »
+  [34] bouton « 99 mots »
+  [35] bouton « 336 462 jetons »
+  [36] case « Modèle local ou API » (ouvert)
+  [37] case « Pseudonymisation »
+AUTRE
+  [38] bouton « Afficher le menu »
+  [39] bouton « Fils et projets »
+  [40] bouton « Outils »
+  [41] bouton « Fermer »
+  [42] bouton « Gras »
+  [43] bouton « Italique »
+  [44] bouton « Souligné »
+  [45] bouton « Barré »
+  [46] bouton « Code »
+  [47] bouton « Exposant »
+  [48] bouton « Indice »
+  [49] bouton « Couleur du texte »
+  [50] bouton « Surlignage »
+  [51] bouton « Effacer la mise en forme » (désactivé)
+  [52] bouton « Lien » (désactivé)
+  [53] bouton « Titres »
+  [54] bouton « Listes »
+  [55] bouton « Paragraphe »
+  [56] champ « Demander au modèle » (vide)
+  [57] bouton « Plus d'actions »
+  [58] bouton « Écouter »
+  [59] bouton « Envoyer » (désactivé)

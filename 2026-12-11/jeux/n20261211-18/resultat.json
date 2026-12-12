@@ -1,0 +1,109 @@
+{
+ "id": "n20261211-18",
+ "intention": "voyage-itineraire",
+ "persona": "methodique",
+ "meneur": "azoth",
+ "modele": "MAESTRO_A",
+ "abouti": false,
+ "fin": "temps",
+ "gestes": 36,
+ "invalides": 0,
+ "credits_depenses": 0,
+ "jalons_atteints": 0,
+ "jalons_total": 2,
+ "restants": [
+  {
+   "sources": {
+    "min": 2
+   }
+  },
+  {
+   "export": {
+    "ext": "pdf",
+    "pages_min": 1
+   }
+  }
+ ],
+ "detours": {
+  "annonces": [
+   "fenetre-droite"
+  ],
+  "joues": []
+ },
+ "duree_s": 904,
+ "duree_sans_blocage_s": 471,
+ "signaux": [
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 17
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 18
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 19
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 25
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 26
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 27
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 31
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Produire · Rapport A4 — Fais-moi un itinéraire jour par jour à Lyon pour 3 jour… »",
+   "pas": 32
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Produire · Rapport A4 — Fais-moi un itinéraire jour par jour à Lyon pour 3 jour… »",
+   "pas": 33
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Produire · Rapport A4 — Fais-moi un itinéraire jour par jour à Lyon pour 3 jour… »",
+   "pas": 34
+  },
+  {
+   "detecteur": "livrable_manquant",
+   "gravite": "bloquant",
+   "detail": "{\"sources\":{\"min\":2}}",
+   "pas": 36
+  },
+  {
+   "detecteur": "livrable_manquant",
+   "gravite": "bloquant",
+   "detail": "{\"export\":{\"ext\":\"pdf\",\"pages_min\":1}}",
+   "pas": 36
+  }
+ ]
+}

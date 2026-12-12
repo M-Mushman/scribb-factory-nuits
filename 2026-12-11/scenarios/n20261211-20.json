@@ -1,0 +1,39 @@
+{
+ "id": "n20261211-20",
+ "graine": 223824590,
+ "intention": "asso-reunion-photo",
+ "texte": "J'ai photographié mes notes de la réunion du bureau (je fournis la photo). Je veux un compte rendu propre d'une page, en PDF.",
+ "persona": "presse",
+ "matiere": "input:photo",
+ "profil": "neuf",
+ "reglages": [
+  "setting:theme=dark",
+  "setting:pseudo=off",
+  "setting:web=on"
+ ],
+ "detours": [],
+ "detour_pas": [],
+ "couverture": [
+  "tool:figure",
+  "tool:illustrate"
+ ],
+ "jalons": [
+  {
+   "note": {
+    "mots_min": 60
+   }
+  },
+  {
+   "export": {
+    "ext": "pdf",
+    "pages_min": 1
+   }
+  }
+ ],
+ "publics": [],
+ "budgets": {
+  "gestes": 80,
+  "minutes": 15,
+  "credits": 40
+ }
+}

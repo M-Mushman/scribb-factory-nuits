@@ -1,0 +1,179 @@
+{
+ "id": "p20261211-02",
+ "graine": 331476127,
+ "parcours": "randonnee-guide",
+ "intention": "randonnee-guide",
+ "texte": "Je fais un petit guide d'une randonnée en montagne pour le club, illustré, à plier en livret.",
+ "persona": "distrait",
+ "matiere": "input:photo",
+ "profil": "neuf",
+ "reglages": [
+  "setting:theme=light",
+  "setting:pseudo=off",
+  "setting:web=on"
+ ],
+ "detours": [],
+ "detour_pas": [],
+ "couverture": [],
+ "temoin": {
+  "phrase": "Le col de Fontgrise se franchit en 14 minutes depuis le refuge que garde Léa Marchal depuis 1815.",
+  "cle": "Fontgrise"
+ },
+ "etapes": [
+  {
+   "id": "question",
+   "onglet": "chat",
+   "dire": "Demande à SAFO ce qu'il faut mettre dans un bon guide de randonnée pour débutants.",
+   "jalon": {
+    "reponse": {
+     "mots_min": 100
+    }
+   }
+  },
+  {
+   "id": "note-main",
+   "onglet": "notes",
+   "dire": "Écris toi-même une note avec le passage le plus difficile de la randonnée.",
+   "ecrire": "temoin",
+   "jalon": {
+    "note": {
+     "contient": "temoin"
+    }
+   }
+  },
+  {
+   "id": "documenter",
+   "onglet": "search",
+   "dire": "Demande des conseils de sécurité en montagne, avec des sources, et garde-en deux.",
+   "jalon": {
+    "sources": {
+     "min": 2
+    }
+   },
+   "outil_attendu": [
+    "tool:search",
+    "tool:keep",
+    "tool:web_search"
+   ]
+  },
+  {
+   "id": "retour-note",
+   "onglet": "notes",
+   "dire": "Reviens à ta note et demande à SAFO d'y ajouter les conseils de sécurité.",
+   "jalon": {
+    "note": {
+     "mots_min": 120,
+     "contient": "temoin"
+    }
+   }
+  },
+  {
+   "id": "plan",
+   "onglet": "document",
+   "dire": "Demande un plan du guide en quatre étapes de marche.",
+   "jalon": {
+    "plan": {
+     "parties_min": 4,
+     "contient": "temoin"
+    }
+   }
+  },
+  {
+   "id": "image-contexte",
+   "onglet": "image",
+   "dire": "Demande une image du col pour la couverture, sans redonner les détails.",
+   "jalon": {
+    "image": {
+     "min": 1
+    }
+   },
+   "verifier": {
+    "image": {
+     "invite_contient": "temoin"
+    }
+   }
+  },
+  {
+   "id": "plan-main",
+   "onglet": "document",
+   "dire": "Écris toi-même une partie de plus sur ce qu'il faut emporter : un titre et deux phrases.",
+   "ecrire": "libre",
+   "jalon": {
+    "plan": {
+     "parties_min": 5,
+     "contient": "ecrit"
+    }
+   }
+  },
+  {
+   "id": "ordre",
+   "onglet": "document",
+   "dire": "Mets la partie sur ce qu'il faut emporter en premier.",
+   "jalon": {
+    "plan": {
+     "ordre_change": true
+    }
+   }
+  },
+  {
+   "id": "retour-une",
+   "onglet": "chat",
+   "dire": "Reviens à la discussion et demande à SAFO ce que contient le guide.",
+   "jalon": {
+    "reponse": {
+     "contient": "temoin"
+    }
+   },
+   "verifier": {
+    "une": {
+     "contient": "temoin"
+    }
+   }
+  },
+  {
+   "id": "rediger",
+   "onglet": "document",
+   "dire": "Demande à SAFO de rédiger le guide.",
+   "jalon": {
+    "redaction": {
+     "parties_min": 4
+    }
+   }
+  },
+  {
+   "id": "exporter",
+   "onglet": "layout",
+   "dire": "Demande le guide en livret plié, en PDF.",
+   "jalon": {
+    "export": {
+     "ext": "pdf",
+     "pages_min": 1,
+     "images_min": 1,
+     "mots": [
+      "Fontgrise"
+     ]
+    }
+   }
+  }
+ ],
+ "jalons": [
+  {
+   "export": {
+    "ext": "pdf",
+    "pages_min": 1,
+    "images_min": 1,
+    "mots": [
+     "Fontgrise"
+    ]
+   }
+  }
+ ],
+ "publics": [
+  "formateur"
+ ],
+ "budgets": {
+  "gestes": 250,
+  "minutes": 60,
+  "credits": 120
+ }
+}

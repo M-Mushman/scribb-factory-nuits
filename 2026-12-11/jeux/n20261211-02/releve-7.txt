@@ -1,0 +1,104 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta réponse est prête »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Résumé verger du carnet » (ouvert)
+  [6] bouton « Résumé verger du carnet »
+  [7] bouton « Garder la Une »
+  [8] bouton « Écouter »
+  [9] bouton « Voix »
+  [10] bouton « Référence »
+  [11] bouton « Questions ouvertes »
+  [12] bouton « Images du sujet »
+  [13] bouton « Positions »
+  [14] bouton « Sujets annexes »
+  [15] bouton « Citations »
+  [16] bouton « Mots »
+  [17] bouton « Questions ouvertes » (ouvert)
+  [18] bouton « Référence » (ouvert)
+  [19] bouton « Quel fichier du carnet couvrir exactement ? »
+  [20] bouton « W fr.wikipedia.org Les Carnets de l'Apothicaire Les Carnets de l'Apothicaire (薬屋 »
+  [21] bouton « Quels éléments du verger privilégier ? »
+  [22] bouton « Faut-il conserver les termes exacts du carnet ? »
+  [23] bouton « La note doit-elle rester brève ou détaillée ? »
+  [24] bouton « Images du sujet » (ouvert)
+  [25] bouton « Au contexte »
+  [26] bouton « Approfondir en Documenter »
+  [27] bouton « Positions » (ouvert)
+  [28] bouton « Sujets annexes » (ouvert)
+  [29] bouton « Conservation intégrale des idées »
+  [30] bouton « entretien du verger »
+  [31] bouton « variétés de fruitiers »
+  [32] bouton « Résumé synthétique d'une page »
+  [33] bouton « calendar des travaux »
+  [34] bouton « Note prête à l'emploi »
+  [35] bouton « observations de saison »
+  [36] bouton « gestion du sol »
+  [37] bouton « Citations » (ouvert) (plus bas, faire défiler)
+  [38] bouton « « Retrouve ce que j'y ai écrit sur le verger et fais-en un résumé d'une page dan » (plus bas, faire défiler)
+  [39] bouton « Mots » (ouvert) (plus bas, faire défiler)
+  [40] bouton « Carnet de jardin » (plus bas, faire défiler)
+  [41] bouton « verger » (plus bas, faire défiler)
+  [42] bouton « carnet » (plus bas, faire défiler)
+  [43] bouton « importes » (plus bas, faire défiler)
+  [44] bouton « page » (plus bas, faire défiler)
+  [45] bouton « écrit » (plus bas, faire défiler)
+  [46] bouton « idées » (plus bas, faire défiler)
+  [47] bouton « nouvelle » (plus bas, faire défiler)
+  [48] bouton « gardant » (plus bas, faire défiler)
+  [49] bouton « retrouve » (plus bas, faire défiler)
+  [50] bouton « brain » (plus bas, faire défiler)
+  [51] bouton « dépôt » (plus bas, faire défiler)
+  [52] bouton « lien » (plus bas, faire défiler)
+  [53] bouton « lire » (plus bas, faire défiler)
+FIL (fin) : «  de ton application (ou le lien de dépôt qui t'a été proposé). Dès qu'il sera reçu, je pourrai identifier le ou les fichiers concernés et te produire le résumé. »
+  [54] lien « azoth.tailaae476.ts.net:8443 » (plus haut, faire défiler)
+  [55] bouton « Précisions · répondues »
+  [56] bouton « Éditer »
+  [57] bouton « Annoter »
+  [58] bouton « Copier la réponse (Markdown) »
+  [59] bouton « Écouter »
+  [60] bouton « Éditer »
+  [61] bouton « Annoter »
+  [62] bouton « Copier la réponse (Markdown) »
+  [63] bouton « Écouter »
+ONGLETS
+  [64] onglet « Paramètres »
+  [65] onglet « Ma bibliothèque »
+  [66] onglet « La Une » (ouvert)
+  [67] onglet « Contexte projet »
+  [68] onglet « Notes »
+  [69] onglet « Plan »
+  [70] onglet « Carte »
+  [71] onglet « Documenter »
+  [72] onglet « Sommaire »
+  [73] onglet « Produire »
+  [74] onglet « Illustrer »
+BANDEAU
+  [75] bouton « Crédits : 2 166 / 5 500 »
+  [76] bouton « Résumé verger du carnet »
+  [77] case « Mode clair ou sombre »
+  [78] bouton « Menu utilisateur — compte connecté »
+  [79] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 81 531 jetons Jetons de cette conversation : entrée, sortie —  »
+  [80] bouton « Azoth · MAESTRO_A »
+  [81] bouton « Inconnu »
+  [82] bouton « Web » (ouvert)
+  [83] bouton « 81 531 jetons »
+  [84] case « Modèle local ou API » (ouvert)
+  [85] case « Pseudonymisation »
+AUTRE
+  [86] bouton « Afficher le menu »
+  [87] bouton « Fils et projets »
+  [88] bouton « Outils »
+  [89] bouton « J'importe mon carnet de jardin : « Carnet de jardin ». Retrouve ce que j'y ai é… »
+  [90] bouton « Ton « Carnet de jardin » n'est pas encore dans ton brain : je n'y vois aucun do… »
+  [91] bouton « Quel fichier du carnet couvrir exactement ? »
+  [92] bouton « Aucun fichier du « Carnet de jardin » n'est encore dans ton brain : je ne peux … » (ouvert)

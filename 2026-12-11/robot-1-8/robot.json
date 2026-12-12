@@ -1,0 +1,152 @@
+{
+ "etats": [
+  {
+   "n": 1,
+   "nom": "accueil (avant ENTRER)",
+   "atteint": true,
+   "elements": 12,
+   "cliques": 8,
+   "exclus": 0,
+   "non_revenu": 3,
+   "ecart": [
+    "- saisie/champ/Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne)/désactivé",
+    "- saisie/bouton/Plus d'actions/désactivé",
+    "- fil/bouton/Régler/",
+    "- fil/bouton/Visiter/",
+    "- fil/bouton/Entrer/",
+    "- fil/case/Afficher au démarrage/ouvert"
+   ]
+  }
+ ],
+ "clics": [
+  {
+   "etat": 1,
+   "etat_nom": "accueil (avant ENTRER)",
+   "label": "Régler",
+   "role": "bouton",
+   "zone": "fil",
+   "testid": "splash-configure",
+   "onglet_apres": "une",
+   "change": true,
+   "ipc": 3,
+   "notes": [],
+   "signaux": []
+  },
+  {
+   "etat": 1,
+   "etat_nom": "accueil (avant ENTRER)",
+   "label": "Visiter",
+   "role": "bouton",
+   "zone": "fil",
+   "testid": "splash-tour",
+   "onglet_apres": "une",
+   "change": true,
+   "ipc": 0,
+   "notes": [],
+   "signaux": []
+  },
+  {
+   "etat": 1,
+   "etat_nom": "accueil (avant ENTRER)",
+   "label": "Entrer",
+   "role": "bouton",
+   "zone": "fil",
+   "testid": "splash-enter",
+   "onglet_apres": "une",
+   "change": true,
+   "ipc": 0,
+   "notes": [],
+   "signaux": []
+  },
+  {
+   "etat": 1,
+   "etat_nom": "accueil (avant ENTRER)",
+   "label": "Entrer",
+   "role": "bouton",
+   "zone": "fil",
+   "testid": "splash-enter-center",
+   "onglet_apres": "une",
+   "change": true,
+   "ipc": 0,
+   "notes": [],
+   "signaux": []
+  },
+  {
+   "etat": 1,
+   "etat_nom": "accueil (avant ENTRER)",
+   "label": "Afficher au démarrage",
+   "role": "case",
+   "zone": "fil",
+   "testid": null,
+   "onglet_apres": "une",
+   "change": true,
+   "ipc": 0,
+   "notes": [],
+   "signaux": []
+  },
+  {
+   "etat": 1,
+   "etat_nom": "accueil (avant ENTRER)",
+   "label": "Mode clair ou sombre",
+   "role": "case",
+   "zone": "bandeau",
+   "testid": null,
+   "onglet_apres": "une",
+   "change": true,
+   "ipc": 0,
+   "notes": [],
+   "signaux": [],
+   "non_revenu": [
+    "- saisie/champ/Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne)/désactivé",
+    "- saisie/bouton/Plus d'actions/désactivé",
+    "- fil/bouton/Régler/",
+    "- fil/bouton/Visiter/",
+    "- fil/bouton/Entrer/",
+    "- fil/case/Afficher au démarrage/ouvert"
+   ]
+  },
+  {
+   "etat": 1,
+   "etat_nom": "accueil (avant ENTRER)",
+   "label": "Menu utilisateur — compte connecté",
+   "role": "bouton",
+   "zone": "bandeau",
+   "testid": null,
+   "onglet_apres": "une",
+   "change": true,
+   "ipc": 0,
+   "notes": [],
+   "signaux": [],
+   "non_revenu": [
+    "- saisie/champ/Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne)/désactivé",
+    "- saisie/bouton/Plus d'actions/désactivé",
+    "- fil/bouton/Régler/",
+    "- fil/bouton/Visiter/",
+    "- fil/bouton/Entrer/",
+    "- fil/case/Afficher au démarrage/ouvert"
+   ]
+  },
+  {
+   "etat": 1,
+   "etat_nom": "accueil (avant ENTRER)",
+   "label": "Aide du mode La Une",
+   "role": "bouton",
+   "zone": "bandeau",
+   "testid": "mode-help",
+   "onglet_apres": "une",
+   "change": true,
+   "ipc": 0,
+   "notes": [],
+   "signaux": [],
+   "non_revenu": [
+    "- saisie/champ/Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne)/désactivé",
+    "- saisie/bouton/Plus d'actions/désactivé",
+    "- fil/bouton/Régler/",
+    "- fil/bouton/Visiter/",
+    "- fil/bouton/Entrer/",
+    "- fil/case/Afficher au démarrage/ouvert"
+   ]
+  }
+ ],
+ "signaux": []
+}

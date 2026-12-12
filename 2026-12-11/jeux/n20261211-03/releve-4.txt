@@ -1,0 +1,85 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Commente un passage, puis RÉÉCRIRE »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Calendrier des semis de potager — mars à septembre » (ouvert)
+  [7] bouton « Mars »
+  [8] bouton « Gras »
+  [9] bouton « Italique »
+  [10] bouton « Souligné »
+  [11] bouton « Barré »
+  [12] bouton « Code »
+  [13] bouton « Exposant »
+  [14] bouton « Indice »
+  [15] bouton « Couleur du texte »
+  [16] bouton « Surlignage »
+  [17] bouton « Effacer la mise en forme » (désactivé)
+  [18] bouton « Lien » (désactivé)
+  [19] bouton « Paragraphe » (ouvert)
+  [20] bouton « Titre 1 »
+  [21] bouton « Titre 2 »
+  [22] bouton « Titre 3 »
+  [23] bouton « Titre 4 »
+  [24] bouton « Citation »
+  [25] bouton « Bloc de code »
+  [26] bouton « Avril »
+  [27] bouton « Mai »
+  [28] bouton « Juin »
+  [29] bouton « Juillet »
+  [30] bouton « Liste à puces »
+  [31] bouton « Liste numérotée »
+  [32] bouton « Liste à cocher »
+  [33] bouton « Réduire le retrait »
+  [34] bouton « Augmenter le retrait »
+  [35] bouton « Interligne »
+  [36] bouton « Aligner à gauche » (ouvert)
+  [37] bouton « Centrer »
+  [38] bouton « Aligner à droite »
+  [39] bouton « Justifier »
+  [40] bouton « Source Markdown »
+  [41] bouton « Août »
+  [42] bouton « Septembre »
+  [43] bouton « Aa à empattements » (ouvert)
+  [44] bouton « Aa sans empattements »
+  [45] champ « Texte du document » (« Calendrier des semis de potager — mars à… »)
+FIL (fin) : « u radis et du chou-flor ; sowing de la betterave et du poireau pour l'hiver. Note : les dates varient selon la région et la protection (serre, voile d'ombrage). »
+  [46] bouton « Copier la réponse (Markdown) » (plus bas, faire défiler)
+  [47] bouton « Écouter » (plus bas, faire défiler)
+ONGLETS
+  [48] onglet « Paramètres »
+  [49] onglet « Ma bibliothèque »
+  [50] onglet « La Une »
+  [51] onglet « Contexte projet »
+  [52] onglet « Notes »
+  [53] onglet « Plan » (ouvert)
+  [54] onglet « Carte »
+  [55] onglet « Documenter »
+  [56] onglet « Sommaire »
+  [57] onglet « Produire »
+  [58] onglet « Illustrer »
+BANDEAU
+  [59] bouton « Crédits : 2 166 / 5 500 »
+  [60] bouton « Affiche calendrier semis potager mars à septembre »
+  [61] case « Mode clair ou sombre »
+  [62] bouton « Enregistrer »
+  [63] bouton « Annuler »
+  [64] bouton « Menu utilisateur — compte connecté »
+  [65] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 23 748 jetons Jetons de cette conversation : entrée, sortie — Conver »
+  [66] bouton « Azoth · MAESTRO_A »
+  [67] bouton « Inconnu »
+  [68] bouton « 23 748 jetons »
+  [69] case « Modèle local ou API » (ouvert)
+  [70] case « Pseudonymisation »
+AUTRE
+  [71] bouton « Afficher le menu »
+  [72] bouton « Fils et projets »
+  [73] bouton « Outils »

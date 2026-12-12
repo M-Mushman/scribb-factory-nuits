@@ -1,0 +1,9 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Attends la fin, ou ARRÊTER pour couper »
+ERREUR : aucune
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 230 mots | Web | 1 777 463 jetons Jetons de cette conversation : ent »
+AUTRE
+  [1] bouton « Arrêter »
+  [2] bouton « Reprendre la main »

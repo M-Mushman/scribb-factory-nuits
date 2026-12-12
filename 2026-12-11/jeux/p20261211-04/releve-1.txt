@@ -1,0 +1,64 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta réponse est prête »
+ERREUR : aucune
+FICHE « Précisions »
+  question « J'ai un texte. Je le mets dans tes Notes ? »
+  [1] choix « Go (recommandé) » (choisi)
+  [2] choix « On continue à discuter »
+  [3] bouton « Envoyer » (recommandé)
+SAISIE
+  [4] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [5] bouton « Plus d'actions »
+  [6] bouton « Écouter »
+  [7] bouton « Dicter »
+PAGE
+  [8] bouton « abeilles · fleurs · exposé »
+  [9] bouton « Garder la Une »
+  [10] bouton « Écouter »
+  [11] bouton « Voix »
+  [12] bouton « Mots » (ouvert)
+  [13] bouton « abeilles »
+  [14] bouton « fleurs »
+  [15] bouton « exposé »
+  [16] bouton « plantes »
+  [17] bouton « collège »
+  [18] bouton « importantes »
+  [19] bouton « mots »
+  [20] bouton « simples »
+FIL (fin) : «  Lire la réponse Précisions J'ai un texte. Je le mets dans tes Notes ? J'ai un texte. Je le mets dans tes Notes ? Go (recommandé) On continue à discuter Envoyer »
+  [21] bouton « Lire la réponse »
+  [22] bouton « Éditer »
+  [23] bouton « Annoter »
+  [24] bouton « Copier la réponse (Markdown) »
+  [25] bouton « Écouter »
+ONGLETS
+  [26] onglet « Paramètres »
+  [27] onglet « Ma bibliothèque »
+  [28] onglet « La Une » (ouvert)
+  [29] onglet « Contexte projet »
+  [30] onglet « Notes »
+  [31] onglet « Plan »
+  [32] onglet « Carte »
+  [33] onglet « Documenter »
+  [34] onglet « Sommaire »
+  [35] onglet « Produire »
+  [36] onglet « Illustrer »
+BANDEAU
+  [37] bouton « Crédits : 2 166 / 5 500 »
+  [38] bouton « Explique-moi pourquoi les abeilles sont … »
+  [39] case « Mode clair ou sombre » (ouvert)
+  [40] bouton « Menu utilisateur — compte connecté »
+  [41] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 22 209 jetons Jetons de cette conversation : entrée, sortie —  »
+  [42] bouton « Azoth · MAESTRO_A »
+  [43] bouton « Inconnu »
+  [44] bouton « Web » (ouvert)
+  [45] bouton « 22 209 jetons »
+  [46] case « Modèle local ou API » (ouvert)
+  [47] case « Pseudonymisation »
+AUTRE
+  [48] bouton « Afficher le menu »
+  [49] bouton « Fils et projets »
+  [50] bouton « Outils »

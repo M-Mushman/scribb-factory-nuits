@@ -1,0 +1,63 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « C'est-à-dire...? »
+ERREUR : aucune
+FICHE « Précisions »
+  [1] bouton « Réduire »
+  question « Quel est le nom exact de votre association ? »
+  [2] choix « Les Jardins Partagés (recommandé) Nom évocant des espaces cultivés en commun » (choisi)
+  [3] choix « Le Potager Commun Nom simple et direct, centré sur le potager »
+  [4] choix « Jardins Vivants Nom plus poétique, insistant sur la nature »
+  [5] choix « L'Association des Amis du Jardin Nom plus classique, axé sur la communauté »
+  [6] choix « Autre »
+  question « Quelles sont les activités principales de votre association ? »
+  [7] choix « Jardin partagé / potager commun Cultivation collective d'un espace en commun »
+  [8] choix « Ateliers, formations et sorties Diffusion du savoir jardiner et découverte de la »
+  [9] choix « Gardinerie et permaculture Pratiques écologiques, semences, compostage » (plus bas, faire défiler)
+  [10] choix « Un mix de plusieurs activités Plusieurs axes : culture, ateliers, événements, bé » (plus bas, faire défiler)
+  [11] choix « Autre » (plus bas, faire défiler)
+  question « Comment quelqu'un peut-il adhérer à votre association ? »
+  [12] choix « Contact par e-mail ou téléphone Une personne contacte l'association directement » (plus bas, faire défiler)
+  [13] choix « Formulaire ou page dédiée sur le site L'inscription se fait en ligne, sur votre  » (plus bas, faire défiler)
+  [14] choix « Inscription lors d'une réunion ou d'un événement L'adhésion se fait sur place, l » (plus bas, faire défiler)
+  [15] choix « Plusieurs voies possibles Le visiteur peut choisir son canal d'inscription » (plus bas, faire défiler)
+  [16] choix « Autre » (plus bas, faire défiler)
+  [17] bouton « Annuler » (plus bas, faire défiler)
+  [18] bouton « Passer » (plus bas, faire défiler)
+  [19] bouton « Envoyer » (désactivé) (recommandé) (plus bas, faire défiler)
+SAISIE
+  [20] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (désactivé)
+  [21] bouton « Plus d'actions » (désactivé)
+  [22] bouton « Arrêter »
+PAGE
+  [23] bouton « Je veux la page de présentation de mon a… »
+FIL (fin) : « nt L'adhésion se fait sur place, lors d'un rassemblement Plusieurs voies possibles Le visiteur peut choisir son canal d'inscription Autre Annuler Passer Envoyer »
+  [24] bouton « Précisions · en attente » (plus haut, faire défiler)
+ONGLETS
+  [25] onglet « Paramètres » (désactivé)
+  [26] onglet « Ma bibliothèque »
+  [27] onglet « La Une » (désactivé)
+  [28] onglet « Contexte projet »
+  [29] onglet « Notes » (désactivé)
+  [30] onglet « Plan » (désactivé)
+  [31] onglet « Carte »
+  [32] onglet « Documenter » (désactivé)
+  [33] onglet « Produire » (désactivé)
+  [34] onglet « Illustrer » (désactivé)
+BANDEAU
+  [35] bouton « Crédits : 2 166 / 5 500 »
+  [36] bouton « Je veux la page de présentation de mon a… »
+  [37] case « Mode clair ou sombre »
+  [38] bouton « Menu utilisateur — compte connecté »
+  [39] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web Local API Privé Public »
+  [40] bouton « Azoth · MAESTRO_A »
+  [41] bouton « Inconnu »
+  [42] bouton « Web » (ouvert)
+  [43] case « Modèle local ou API » (désactivé)
+  [44] case « Pseudonymisation »
+AUTRE
+  [45] bouton « Afficher le menu »
+  [46] bouton « Fils et projets »
+  [47] bouton « Outils » (désactivé)

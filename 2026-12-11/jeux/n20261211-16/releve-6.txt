@@ -1,0 +1,92 @@
+ONGLET : Notes
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Attends la fin, ou ARRÊTER pour couper »
+ERREUR : aucune
+FICHE « Précisions »
+  [1] bouton « Réduire »
+  question « Le format de la carte : »
+  [2] choix « Carte pliée »
+  [3] choix « Annonce »
+  [4] choix « Autre »
+  [5] choix « Carte pliée, illustration douce » (choisi)
+  [6] choix « Annonce, illustration douce »
+  [7] choix « Autre »
+  question « Le nom du père : »
+  [8] choix « Monsieur [Nom] »
+  [9] choix « Monsieur [Nom] et Madame [Nom] »
+  [10] choix « Sans nom de parents »
+  [11] choix « Autre »
+  question « Le nom de la mère : »
+  [12] choix « Madame [Nom] » (plus bas, faire défiler)
+  [13] choix « Monsieur [Nom] et Madame [Nom] » (plus bas, faire défiler)
+  [14] choix « Sans nom de mère » (plus bas, faire défiler)
+  [15] choix « Autre » (plus bas, faire défiler)
+  [16] bouton « Annuler » (plus bas, faire défiler)
+  [17] bouton « Passer » (plus bas, faire défiler)
+  [18] bouton « Envoyer » (désactivé) (recommandé) (plus bas, faire défiler)
+SAISIE
+  [19] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (désactivé)
+  [20] bouton « Plus d'actions » (désactivé)
+  [21] bouton « Arrêter »
+PAGE
+  [22] bouton « Maximiser : mode concentration »
+  [23] bouton « Titre 2 »
+  [24] bouton « Gras »
+  [25] bouton « Italique »
+  [26] bouton « Souligné »
+  [27] bouton « Aligner à gauche » (ouvert)
+  [28] bouton « Centrer »
+  [29] bouton « Aligner à droite »
+  [30] bouton « Justifier »
+  [31] bouton « Citation »
+  [32] bouton « Lien » (désactivé)
+  [33] bouton « Annuler la frappe » (désactivé)
+  [34] bouton « Rétablir la frappe » (désactivé)
+  [35] bouton « Ajouter une photo »
+  [36] bouton « Source Markdown »
+  [37] bouton « Aa à empattements » (ouvert)
+  [38] bouton « Aa sans empattements »
+  [39] champ « Titre de la note » (« Faire-part de naissance de Léa »)
+  [40] bouton « Écouter »
+  [41] bouton « Voix »
+  [42] champ « Texte de la note » (vide)
+FIL (fin) : « Nom] Sans nom de parents Autre Le nom de la mère : Le nom de la mère : Madame [Nom] Monsieur [Nom] et Madame [Nom] Sans nom de mère Autre Annuler Passer Envoyer »
+  [43] bouton « Précisions · passées » (plus haut, faire défiler)
+  [44] bouton « Éditer » (désactivé) (plus haut, faire défiler)
+  [45] bouton « Annoter » (désactivé) (plus haut, faire défiler)
+  [46] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [47] bouton « Écouter » (désactivé) (plus haut, faire défiler)
+  [48] bouton « Précisions · en attente » (plus haut, faire défiler)
+ONGLETS
+  [49] onglet « Paramètres » (désactivé)
+  [50] onglet « Ma bibliothèque »
+  [51] onglet « La Une » (désactivé)
+  [52] onglet « Contexte projet »
+  [53] onglet « Notes » (désactivé)
+  [54] onglet « Plan » (désactivé)
+  [55] onglet « Carte »
+  [56] onglet « Documenter » (désactivé)
+  [57] onglet « Produire » (désactivé)
+  [58] onglet « Illustrer » (désactivé)
+BANDEAU
+  [59] bouton « Crédits : 2 166 / 5 500 »
+  [60] bouton « Faire-part de naissance de Léa »
+  [61] case « Mode clair ou sombre » (ouvert)
+  [62] bouton « Menu utilisateur — compte connecté »
+  [63] bouton « Aide du mode Notes »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 0 mot | 76 307 jetons Jetons de cette conversation : entrée, sortie  »
+  [64] bouton « Azoth · MAESTRO_A »
+  [65] bouton « Inconnu »
+  [66] bouton « 0 mot »
+  [67] bouton « 76 307 jetons »
+  [68] case « Modèle local ou API » (désactivé)
+  [69] case « Pseudonymisation »
+AUTRE
+  [70] bouton « Afficher le menu »
+  [71] bouton « Fils et projets »
+  [72] bouton « Outils » (désactivé)
+  [73] bouton « Fais-moi un faire-part de naissance pour ma fille Léa, née le 3 mai. Je veux qu… »
+  [74] bouton « *Hypothèses : carte pliée, illustration en pastels (rose poudré, bleu ciel), to… »
+  [75] bouton « Faire-part de naissance »
+  [76] bouton « sans nom » (ouvert)

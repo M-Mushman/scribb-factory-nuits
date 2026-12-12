@@ -1,0 +1,71 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta réponse est prête »
+ERREUR : aucune
+FICHE « Précisions »
+  question « C'est un plan. On va le voir dans l'atelier de Plan ? »
+  [1] choix « Go (recommandé) » (choisi)
+  [2] choix « On continue à discuter »
+  [3] bouton « Envoyer » (recommandé)
+SAISIE
+  [4] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [5] bouton « Plus d'actions »
+  [6] bouton « Écouter »
+  [7] bouton « Dicter »
+PAGE
+  [8] bouton « semis · betterave · salade »
+  [9] bouton « Garder la Une »
+  [10] bouton « Écouter »
+  [11] bouton « Voix »
+  [12] bouton « Mots » (ouvert)
+  [13] bouton « semis »
+  [14] bouton « betterave »
+  [15] bouton « salade »
+  [16] bouton « chou-flor »
+  [17] bouton « mars »
+  [18] bouton « radis »
+  [19] bouton « sowing »
+  [20] bouton « aubergine »
+  [21] bouton « haricot »
+  [22] bouton « page »
+  [23] bouton « tomate »
+  [24] bouton « type »
+  [25] bouton « poireau »
+  [26] bouton « poivron »
+FIL (fin) : « sions C'est un plan. On va le voir dans l'atelier de Plan ? C'est un plan. On va le voir dans l'atelier de Plan ? Go (recommandé) On continue à discuter Envoyer »
+  [27] bouton « Lire la réponse »
+  [28] bouton « Éditer »
+  [29] bouton « Annoter »
+  [30] bouton « Faire de cette réponse un plan »
+  [31] bouton « Copier la réponse (Markdown) »
+  [32] bouton « Écouter »
+ONGLETS
+  [33] onglet « Paramètres »
+  [34] onglet « Ma bibliothèque »
+  [35] onglet « La Une » (ouvert)
+  [36] onglet « Contexte projet »
+  [37] onglet « Notes »
+  [38] onglet « Plan »
+  [39] onglet « Carte »
+  [40] onglet « Documenter »
+  [41] onglet « Sommaire »
+  [42] onglet « Produire »
+  [43] onglet « Illustrer »
+BANDEAU
+  [44] bouton « Crédits : 2 166 / 5 500 »
+  [45] bouton « Fais-moi une affiche en une page, type c… »
+  [46] case « Mode clair ou sombre »
+  [47] bouton « Menu utilisateur — compte connecté »
+  [48] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 23 748 jetons Jetons de cette conversation : entrée, sortie —  »
+  [49] bouton « Azoth · MAESTRO_A »
+  [50] bouton « Inconnu »
+  [51] bouton « Web » (ouvert)
+  [52] bouton « 23 748 jetons »
+  [53] case « Modèle local ou API » (ouvert)
+  [54] case « Pseudonymisation »
+AUTRE
+  [55] bouton « Afficher le menu »
+  [56] bouton « Fils et projets »
+  [57] bouton « Outils »

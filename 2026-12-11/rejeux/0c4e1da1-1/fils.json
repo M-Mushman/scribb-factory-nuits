@@ -1,0 +1,60 @@
+{
+ "v": [
+  {
+   "meta": {
+    "mode": "document",
+    "updated_at": 1797047683844,
+    "persona_id": "nabu",
+    "search_mode": "standard",
+    "project_id": null,
+    "retrieval_scope": null,
+    "id": "1797047677231-vu04jc0",
+    "chat_web": true,
+    "context_servers": null,
+    "title": "Je te dépose mon dossier « Carnet de jar…",
+    "message_count": 2,
+    "created_at": 1797047677231
+   },
+   "messages": [
+    {
+     "kara_debit": null,
+     "completion_tokens": null,
+     "safo_like": null,
+     "role": "user",
+     "tool_calls_json": null,
+     "intent": "document",
+     "model": null,
+     "sent_to_plan": null,
+     "content": "Je te dépose mon dossier « Carnet de jardin » d'Obsidian. Trouve-y tout ce que j'y ai écrit sur le compost. En fais-moi une note de synthèse qui renvoie à mes notes d'origine.",
+     "id": "1797047683952-viv6izi",
+     "provider_id": null,
+     "followups_json": null,
+     "prompt_tokens": null,
+     "session_id": "1797047677231-vu04jc0",
+     "timestamp": 1797047683844,
+     "sources_json": null,
+     "layout_id": null
+    },
+    {
+     "kara_debit": 2,
+     "completion_tokens": 1300,
+     "safo_like": null,
+     "role": "assistant",
+     "tool_calls_json": null,
+     "intent": "document",
+     "model": "orchestrateur/SAFO",
+     "sent_to_plan": null,
+     "content": "# Carnet de jardin : Synthèse compost\nJe veux rédiger une note pour toi, en t’appuyant sur les notes et idées que tu as écrites dans ce carnet, à propos du compost. Cette note doit être rédigée uniquement avec les éléments que tu as toi-même produits (notes de lecture, observations personnelles, descriptions de taches) et ne doit pas ajouter de contenu non présent dans ton dossier.\n\n## Partie 1 : Origines de la recherche\n**Objectif** : Rédige cette partie comme une synthèse des notes initiales liées au compost.\n\n**Contenu attendu** :\nTrouve dans ton dossier Obsidian toutes les entrées, fichiers ou pages qui mentionnent le compost (titres, corps de texte, références, images). Rassemble les, supprime tout ce qui n'est pas en lien direct avec le compost, puis rédige une phrase qui résume leur contenu et leur objectif. Ajoute à la fin un retour sur les origines et mets en avant les enjeux de cette synthèse.\n\n**Longueur visée** : Une page, avec sommaire et chiffres clés en tuiles.\n\n## Partie 2 : Corps de la formule de rédaction\n**Objectif** : Rédige cette partie comme une note structurée qui renvoie à tes notes d'origine.\n\n**Contenu attendu** :\nPour chaque thème ou sujet identifié dans les notes source liés au compost, écris une section qui renvoie aux notes d'origine de ton carnet. Si la section contient des chiffres, met-les en tuiles comme des indicateurs. Structure le texte en deux colonnes à gauche ou à droite selon le sens, sans jargon non défini.\n\n**Longueur visée** : Une ou deux pages.\n\n## Partie 3 : Conclusion de la note\n**Objectif** : Rédige cette partie comme une synthèse des conclusions que tu peux tirer des notes sources.\n\n**Contenu attendu** :\nRassemble les points clés et les conclusions des notes sources sur le compost dans une section d'une page. Mets en avant ce que tu as déjà appris ou compris. Finis par un retour sur la contribution de cette note à ton carnet, et mentionne qu'elle signale les notes d'origine pour que tu puisses y revenir.\n\n**Longueur visée** : Une partie.",
+     "id": "1797047683952-xi6jufi",
+     "provider_id": "karayan_cloud",
+     "followups_json": null,
+     "prompt_tokens": 21861,
+     "session_id": "1797047677231-vu04jc0",
+     "timestamp": 1797047683844,
+     "sources_json": null,
+     "layout_id": null
+    }
+   ]
+  }
+ ]
+}

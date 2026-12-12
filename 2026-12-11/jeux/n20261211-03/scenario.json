@@ -1,0 +1,54 @@
+{
+ "id": "n20261211-03",
+ "graine": 514125322,
+ "intention": "maison-jardin-calendrier",
+ "texte": "Je veux un calendrier des semis de mon potager, mois par mois, de mars à septembre, sur une affiche.",
+ "persona": "novice",
+ "matiere": "input:aucune",
+ "profil": "neuf",
+ "reglages": [
+  "setting:theme=light",
+  "setting:pseudo=off",
+  "setting:web=on"
+ ],
+ "detours": [
+  "nouveau-fil",
+  "fermer-rouvrir",
+  "annuler-fiche"
+ ],
+ "detour_pas": [
+  47,
+  55,
+  24
+ ],
+ "couverture": [
+  "tool:version",
+  "tool:replace"
+ ],
+ "jalons": [
+  {
+   "plan": {
+    "parties_min": 3
+   }
+  },
+  {
+   "production": {
+    "formats": [
+     "format:poster"
+    ]
+   }
+  },
+  {
+   "export": {
+    "ext": "pdf",
+    "pages_min": 1
+   }
+  }
+ ],
+ "publics": [],
+ "budgets": {
+  "gestes": 80,
+  "minutes": 15,
+  "credits": 40
+ }
+}

@@ -1,0 +1,70 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Corrige le texte ; SAFO te proposera Produire »
+ERREUR : aucune
+PAGE
+  [1] bouton « Annuler la frappe » (plus haut, faire défiler)
+  [2] bouton « Rétablir la frappe » (plus haut, faire défiler)
+  [3] bouton « Tableau » (plus haut, faire défiler)
+  [4] bouton « Séparateur » (plus haut, faire défiler)
+  [5] bouton « Saut de page » (plus haut, faire défiler)
+  [6] bouton « Diagramme » (plus haut, faire défiler)
+  [7] bouton « Bloc » (plus haut, faire défiler)
+  [8] bouton « Figure » (plus haut, faire défiler)
+  [9] champ « Texte de la partie 1 » (« Le travail du meunier dans le moulin à e… »)
+  [10] bouton « 3 Rédaction » (ouvert)
+  [11] bouton « Maximiser : mode concentration »
+  [12] bouton « Réponse appliquée au bloc. La version d'avant se restaure ici. »
+  [13] bouton « Version précédente »
+  [14] champ « Texte de la partie 2 » (vide)
+  [15] champ « Texte de la partie 3 » (vide)
+  [16] champ « Texte de la partie 4 » (vide)
+  [17] champ « Texte de la partie 5 » (vide)
+  [18] champ « Texte de la partie 6 » (vide)
+  [19] champ « Texte de la partie 7 » (vide)
+ONGLETS
+  [20] onglet « Paramètres »
+  [21] onglet « Ma bibliothèque »
+  [22] onglet « La Une »
+  [23] onglet « Contexte projet »
+  [24] onglet « Notes »
+  [25] onglet « Plan » (ouvert)
+  [26] onglet « Carte »
+  [27] onglet « Documenter »
+  [28] onglet « Produire »
+  [29] onglet « Illustrer »
+BANDEAU
+  [30] bouton « Crédits : 2 177 / 5 500 »
+  [31] bouton « Dis-moi ce qu'on sait en général de l'hi… »
+  [32] case « Mode clair ou sombre »
+  [33] bouton « Menu utilisateur — compte connecté »
+  [34] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 150 mots | 355 200 jetons Jetons de cette conversation : entrée, sor »
+  [35] bouton « Azoth · MAESTRO_A »
+  [36] bouton « Inconnu »
+  [37] bouton « 150 mots »
+  [38] bouton « 355 200 jetons »
+  [39] case « Modèle local ou API » (ouvert)
+  [40] case « Pseudonymisation »
+AUTRE
+  [41] bouton « Afficher le menu »
+  [42] bouton « Fils et projets »
+  [43] bouton « Outils »
+  [44] bouton « Fermer »
+  [45] bouton « Appliquer au bloc « Partie 1 » »
+  [46] bouton « Appliquer au bloc « Partie 2 » »
+  [47] bouton « Appliquer au bloc « Partie 3 » »
+  [48] bouton « Appliquer au bloc « Partie 4 » »
+  [49] bouton « Appliquer au bloc « Partie 5 » »
+  [50] bouton « Appliquer au bloc « Partie 6 » »
+  [51] bouton « Appliquer au bloc « Partie 7 » »
+  [52] bouton « Effacer »
+  [53] bouton « Écrit dans le document : Partie 1 »
+  [54] bouton « Rétablir la version d'avant »
+  [55] bouton « Écrit dans le document : Partie 1 »
+  [56] bouton « Rétablir la version d'avant »
+  [57] champ « Demander au modèle » (« Complète la partie 1 sur le travail du m… »)
+  [58] bouton « Plus d'actions »
+  [59] bouton « Écouter »
+  [60] bouton « Envoyer »

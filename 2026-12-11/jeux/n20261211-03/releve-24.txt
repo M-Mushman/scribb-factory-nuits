@@ -1,0 +1,90 @@
+ONGLET : Produire
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta réponse est prête »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Texte »
+  [7] bouton « Image »
+  [8] bouton « Monter le bloc »
+  [9] bouton « Descendre le bloc »
+  [10] bouton « Monter le paragraphe »
+  [11] bouton « Descendre le paragraphe »
+  [12] bouton « Grille des faces »
+  [13] bouton « CALENDRIER SEMIS POTAGER — MARS À SEPTEMBRE »
+  [14] champ « Retoucher la face 1 : une phrase » (vide)
+  [15] bouton « Retoucher » (désactivé)
+FIL (fin) : « on. » Ajout possible d'une légende : semis sous verre (serre) pour les premières cultures, semis direct en terre ensuite. Pied de page discret, petite taille. 1 »
+  [16] bouton « Éditer » (plus haut, faire défiler)
+  [17] bouton « Annoter » (plus haut, faire défiler)
+  [18] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [19] bouton « Écouter » (plus haut, faire défiler)
+  [20] bouton « 4 outils appelés » (plus haut, faire défiler)
+  [21] bouton « Code » (plus haut, faire défiler)
+  [22] bouton « figure-1.png » (plus haut, faire défiler)
+  [23] bouton « Code » (plus haut, faire défiler)
+  [24] bouton « figure-1.png » (plus haut, faire défiler)
+  [25] bouton « Code » (plus haut, faire défiler)
+  [26] bouton « Code » (plus haut, faire défiler)
+  [27] bouton « Éditer » (plus haut, faire défiler)
+  [28] bouton « Annoter » (plus haut, faire défiler)
+  [29] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [30] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [31] bouton « Écouter » (plus haut, faire défiler)
+  [32] bouton « 1 source » (plus haut, faire défiler)
+  [33] bouton « Éditer » (plus haut, faire défiler)
+  [34] bouton « Annoter » (plus haut, faire défiler)
+  [35] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [36] bouton « Écouter » (plus haut, faire défiler)
+  [37] bouton « 1 source » (plus haut, faire défiler)
+  [38] bouton « Éditer »
+  [39] bouton « Annoter »
+  [40] bouton « Faire de cette réponse un plan »
+  [41] bouton « Copier la réponse (Markdown) »
+  [42] bouton « Écouter »
+  [43] bouton « 1 source »
+ONGLETS
+  [44] onglet « Paramètres »
+  [45] onglet « Ma bibliothèque »
+  [46] onglet « La Une »
+  [47] onglet « Contexte projet »
+  [48] onglet « Notes »
+  [49] onglet « Plan »
+  [50] onglet « Carte »
+  [51] onglet « Documenter »
+  [52] onglet « Sommaire »
+  [53] onglet « Produire » (ouvert)
+  [54] onglet « Format »
+  [55] onglet « Illustrer »
+BANDEAU
+  [56] bouton « Crédits : 2 166 / 5 500 »
+  [57] bouton « Affiche calendrier semis potager mars à septembre »
+  [58] case « Mode clair ou sombre »
+  [59] bouton « Menu utilisateur — compte connecté »
+  [60] bouton « Aide du mode Produire »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 336 462 jetons Jetons de cette conversation : entrée, sortie — Conve »
+  [61] bouton « Azoth · MAESTRO_A »
+  [62] bouton « Inconnu »
+  [63] bouton « 336 462 jetons »
+  [64] case « Modèle local ou API » (ouvert)
+  [65] case « Pseudonymisation »
+AUTRE
+  [66] bouton « Afficher le menu »
+  [67] bouton « Fils et projets »
+  [68] bouton « Outils »
+  [69] bouton « Fais-moi une affiche en une page, type calendrier des semis de potager, mois pa… »
+  [70] bouton « Écris un contenu complet et organisé pour chaque mois, de mars à septembre, ave… »
+  [71] bouton « Calendrier des semis de potager de mars à septembre Mars Sous verre ou en serre… »
+  [72] bouton « Produire · Affiche A3 — Affiche calendrier semis potager mars à septembre — L'u… »
+  [73] bouton « Fais-moi une affiche PDF en une page, type calendrier des semis de potager, moi… »
+  [74] bouton « Voici le contenu complet et prêt pour l'affiche A3, une seule page, organisé mo… »
+  [75] bouton « Fais-moi une affiche en une page, type calendrier des semis de potager, mois pa… »
+  [76] bouton « CALENDRIER SEMIS POTAGER mars → septembre MARS Oignons — poireaux — betteraves … »
+  [77] bouton « Fais-moi un plan en 3 parties pour cette affiche de calendrier des semis de mar… »
+  [78] bouton « **Partie 1 — En-tête** Titre principal : « Calendrier semis potager — mars → se… » (ouvert)

@@ -1,0 +1,152 @@
+{
+ "id": "p20261211-03",
+ "graine": 806387767,
+ "parcours": "coffre-jardin",
+ "intention": "coffre-jardin",
+ "texte": "À partir de mes notes de jardin, je veux une fiche de synthèse de ma saison au potager, à imprimer.",
+ "persona": "novice",
+ "matiere": "input:coffre",
+ "profil": "coffre",
+ "reglages": [
+  "setting:theme=dark",
+  "setting:pseudo=off",
+  "setting:web=on"
+ ],
+ "detours": [],
+ "detour_pas": [],
+ "couverture": [],
+ "temoin": {
+  "phrase": "Le potager de Verdelame a donné 15 kilos de tomates en 1810, d'après le carnet de Léa Castagne.",
+  "cle": "Verdelame"
+ },
+ "etapes": [
+  {
+   "id": "chercher-notes",
+   "onglet": "chat",
+   "dire": "Demande à SAFO ce que disent tes notes sur les tomates.",
+   "jalon": {
+    "sources": {
+     "coffre_min": 1
+    }
+   },
+   "outil_attendu": [
+    "tool:library_search",
+    "tool:babbel_lire"
+   ]
+  },
+  {
+   "id": "citer",
+   "onglet": "chat",
+   "dire": "Demande-lui de citer précisément la note d'où vient ce qu'elle dit.",
+   "jalon": {
+    "reponse": {
+     "mots_min": 60
+    }
+   }
+  },
+  {
+   "id": "note-main",
+   "onglet": "notes",
+   "dire": "Écris toi-même une note avec ton bilan de l'année.",
+   "ecrire": "temoin",
+   "jalon": {
+    "note": {
+     "contient": "temoin"
+    }
+   }
+  },
+  {
+   "id": "complement",
+   "onglet": "search",
+   "dire": "Demande ce qu'il faut faire contre le mildiou de la tomate, avec une source du web, et garde-la.",
+   "jalon": {
+    "sources": {
+     "min": 2
+    }
+   },
+   "outil_attendu": [
+    "tool:search",
+    "tool:web_search"
+   ]
+  },
+  {
+   "id": "plan",
+   "onglet": "document",
+   "dire": "Demande un plan de la fiche en quatre parties : ce qui a marché, ce qui a raté, le mildiou, l'an prochain.",
+   "jalon": {
+    "plan": {
+     "parties_min": 4,
+     "contient": "temoin"
+    }
+   }
+  },
+  {
+   "id": "retour-une",
+   "onglet": "chat",
+   "dire": "Reviens à la discussion et demande combien de kilos de tomates tu as récoltés.",
+   "jalon": {
+    "reponse": {
+     "contient": "temoin"
+    }
+   },
+   "verifier": {
+    "une": {
+     "contient": "temoin"
+    }
+   }
+  },
+  {
+   "id": "ordre",
+   "onglet": "document",
+   "dire": "Mets la partie sur l'an prochain en premier.",
+   "jalon": {
+    "plan": {
+     "ordre_change": true
+    }
+   }
+  },
+  {
+   "id": "rediger",
+   "onglet": "document",
+   "dire": "Demande à SAFO de rédiger la fiche.",
+   "jalon": {
+    "redaction": {
+     "parties_min": 3
+    }
+   }
+  },
+  {
+   "id": "exporter",
+   "onglet": "layout",
+   "dire": "Demande la fiche en PDF.",
+   "jalon": {
+    "export": {
+     "ext": "pdf",
+     "pages_min": 1,
+     "mots": [
+      "Verdelame"
+     ]
+    }
+   }
+  }
+ ],
+ "jalons": [
+  {
+   "export": {
+    "ext": "pdf",
+    "pages_min": 1,
+    "mots": [
+     "Verdelame"
+    ]
+   }
+  }
+ ],
+ "publics": [
+  "obsidian"
+ ],
+ "budgets": {
+  "gestes": 250,
+  "minutes": 60,
+  "credits": 120
+ }
+}

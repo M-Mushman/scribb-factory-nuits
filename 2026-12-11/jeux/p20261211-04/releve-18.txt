@@ -1,0 +1,135 @@
+ONGLET : Documenter
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta réponse est prête »
+ERREUR : aucune
+FICHE « Précisions »
+  question « Quelle piste approfondir ? — plusieurs choix »
+  [1] case « « INRAE Abes abeille ruche biologie collégien PDF schéma caste » — recherche sur »
+  [2] case « « INRAE Abes cycle de vie reine ouvrières drones production miel PDF schéma » —  »
+  [3] case « « INRAE Abes abeille ruche schéma caste PDF téléchargement » — recherche sur le  »
+  [4] bouton « Passer »
+  [5] bouton « Envoyer » (désactivé) (recommandé)
+SAISIE
+  [6] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [7] bouton « Plus d'actions »
+  [8] bouton « Écouter »
+  [9] bouton « Dicter »
+PAGE
+  [10] bouton « Maximiser : mode concentration »
+  [11] bouton « Pour un exposé de collège, trouve deux sources fiables (site institutionnel ou… » (ouvert)
+  [12] bouton « Brief »
+  [13] bouton « Synthèse »
+  [14] bouton « Ce que le réseau Abes de l'INRAE propose sur le portail »
+  [15] bouton « Écouter »
+  [16] bouton « Voix »
+  [17] bouton « Aa à empattements » (ouvert)
+  [18] bouton « Aa sans empattements »
+  [19] bouton « Ce que l'on trouve généralement dans ces fiches pédagogiques »
+  [20] bouton « Comment localiser la fiche sur le portail »
+  [21] bouton « Ce que cette fiche t'apporte dans ton exposé »
+  [22] bouton « Points à vérifier »
+  [23] bouton « Pistes »
+  [24] bouton « Objectif »
+  [25] champ « Objectif » (« approfondir la piste « INRAE Abes abeill… »)
+  [26] bouton « Contraintes »
+  [27] champ « Contraintes » (« exposé de collège, explication accessibl… »)
+  [28] bouton « Hypothèses »
+  [29] champ « Hypothèses » (« l'utilisateur cherche le document exact … »)
+  [30] bouton « Période : Toute période · Sites : tout le web »
+  [31] bouton « Vérifier » (plus bas, faire défiler)
+  [32] bouton « Vérifier » (plus bas, faire défiler)
+  … (3 autres éléments dans la page)
+FIL (fin) : « hargement » — recherche sur le portail INRAE avec le mot « téléchargement » pour trouver directement le PDF de la fiche, plutôt qu'une page HTML. Passer Envoyer »
+  [33] bouton « Éditer » (plus haut, faire défiler)
+  [34] bouton « Annoter » (plus haut, faire défiler)
+  [35] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [36] bouton « Écouter » (plus haut, faire défiler)
+  [37] bouton « Éditer » (plus haut, faire défiler)
+  [38] bouton « Annoter » (plus haut, faire défiler)
+  [39] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [40] bouton « Écouter » (plus haut, faire défiler)
+  [41] bouton « 1 source » (plus haut, faire défiler)
+  [42] bouton « Éditer » (plus haut, faire défiler)
+  [43] bouton « Annoter » (plus haut, faire défiler)
+  [44] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [45] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [46] bouton « Écouter » (plus haut, faire défiler)
+  [47] bouton « Éditer » (plus haut, faire défiler)
+  [48] bouton « Annoter » (plus haut, faire défiler)
+  [49] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [50] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [51] bouton « Écouter » (plus haut, faire défiler)
+  [52] bouton « Éditer » (plus haut, faire défiler)
+  [53] bouton « Annoter » (plus haut, faire défiler)
+  [54] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [55] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [56] bouton « Écouter » (plus haut, faire défiler)
+  [57] bouton « Éditer » (plus haut, faire défiler)
+  [58] bouton « Annoter » (plus haut, faire défiler)
+  [59] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [60] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [61] bouton « Écouter » (plus haut, faire défiler)
+  [62] bouton « Éditer » (plus haut, faire défiler)
+  [63] bouton « Annoter » (plus haut, faire défiler)
+  [64] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [65] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [66] bouton « Écouter » (plus haut, faire défiler)
+  [67] bouton « Éditer » (plus haut, faire défiler)
+  [68] bouton « Annoter » (plus haut, faire défiler)
+  [69] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [70] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [71] bouton « Écouter » (plus haut, faire défiler)
+  [72] bouton « Éditer »
+  [73] bouton « Annoter »
+  [74] bouton « Faire de cette réponse un plan »
+  [75] bouton « Copier la réponse (Markdown) »
+  [76] bouton « Écouter »
+ONGLETS
+  [77] onglet « Paramètres »
+  [78] onglet « Ma bibliothèque »
+  [79] onglet « La Une »
+  [80] onglet « Contexte projet »
+  [81] onglet « Notes »
+  [82] onglet « Plan »
+  [83] onglet « Carte »
+  [84] onglet « Documenter » (ouvert)
+  [85] onglet « Sommaire »
+  [86] onglet « Produire »
+  [87] onglet « Illustrer »
+BANDEAU
+  [88] bouton « Crédits : 2 166 / 5 500 »
+  [89] bouton « L'IMPORTANCE DES ABEILLES POUR L'ALIMENTATION »
+  [90] case « Mode clair ou sombre » (ouvert)
+  [91] bouton « Menu utilisateur — compte connecté »
+  [92] bouton « Aide du mode Documenter »
+  [93] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 904 805 jetons Jetons de cette conversation : entrée, sortie — »
+  [94] bouton « Azoth · MAESTRO_A »
+  [95] bouton « Inconnu »
+  [96] bouton « Web »
+  [97] bouton « 904 805 jetons »
+  [98] case « Modèle local ou API » (ouvert)
+  [99] case « Pseudonymisation »
+AUTRE
+  [100] bouton « Afficher le menu »
+  [101] bouton « Fils et projets »
+  [102] bouton « Outils »
+  [103] bouton « Explique-moi pourquoi les abeilles sont importantes, en mots simples, pour un e… »
+  [104] bouton « Les abeilles sont des petites ouvrières sans lesquelles notre assiette serait b… »
+  [105] bouton « Trouve-moi des sources fiables sur la vie d'une ruche : la hiérarchie des abeil… »
+  [106] bouton « Je vais chercher deux sources fiables sur la hiérarchie des abeilles, le cycle … »
+  [107] bouton « Pour un exposé de collège, trouve deux sources fiables (site institutionnel ou … »
+  [108] bouton « ## Brief Objectif : trouver deux sources fiables (site institutionnel ou encycl… »
+  [109] bouton « Approfondis ces pistes, en gardant ce qui est déjà établi : - « site institutio… »
+  [110] bouton « Le service de recherche web est en panne pour le moment ; je ne peux donc ni vé… »
+  [111] bouton « Approfondis cette piste, en gardant ce qui est déjà établi : « INRAE fiche péda… »
+  [112] bouton « ## Brief Objectif : approfondir la piste « INRAE fiche pédagogique abeille ruch… »
+  [113] bouton « Approfondis cette piste, en gardant ce qui est déjà établi : « INRAE abeille cy… »
+  [114] bouton « Le service de recherche web n'a pas abouti pour l'une des deux fois (panne pass… »
+  [115] bouton « Approfondis ces pistes, en gardant ce qui est déjà établi : - « INRAE Abes fich… »
+  [116] bouton « ## Brief Objectif : approfondir deux pistes de recherche sur le portail INRAE /… »
+  [117] bouton « Trouve-moi deux sources fiables sur la vie d'une ruche, avec la hiérarchie des … »
+  [118] bouton « La recherche web n'a pas abouti pour le moment (panne passagère du service), je… »
+  [119] bouton « Approfondis cette piste, en gardant ce qui est déjà établi : « INRAE Abes abeil… »
+  [120] bouton « La recherche web n'a pas abouti pour le moment (panne passagère du service), je… » (ouvert)

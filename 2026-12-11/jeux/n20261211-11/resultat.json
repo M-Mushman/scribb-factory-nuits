@@ -1,0 +1,29 @@
+{
+ "id": "n20261211-11",
+ "intention": "asso-statuts-resume",
+ "persona": "novice",
+ "meneur": "azoth",
+ "modele": "MAESTRO_A",
+ "abouti": true,
+ "fin": "abouti",
+ "gestes": 2,
+ "invalides": 0,
+ "credits_depenses": 0,
+ "jalons_atteints": 2,
+ "jalons_total": 2,
+ "restants": [],
+ "detours": {
+  "annonces": [],
+  "joues": []
+ },
+ "duree_s": 123,
+ "duree_sans_blocage_s": 123,
+ "signaux": [
+  {
+   "detecteur": "deux_fiches",
+   "gravite": "majeur",
+   "detail": "mode-switch-ask, reply-route-ask",
+   "pas": 1
+  }
+ ]
+}

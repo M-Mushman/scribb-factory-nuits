@@ -1,0 +1,68 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Attends la fin, ou ARRÊTER pour couper »
+ERREUR : aucune
+PAGE
+  [1] bouton « Annuler la frappe » (plus haut, faire défiler)
+  [2] bouton « Rétablir la frappe » (plus haut, faire défiler)
+  [3] bouton « Tableau » (plus haut, faire défiler)
+  [4] bouton « Séparateur » (plus haut, faire défiler)
+  [5] bouton « Saut de page » (plus haut, faire défiler)
+  [6] bouton « Diagramme » (plus haut, faire défiler)
+  [7] bouton « Bloc » (plus haut, faire défiler)
+  [8] bouton « Figure » (plus haut, faire défiler)
+  [9] champ « Texte de la partie 1 » (« Cher [destinataire à compléter], Le moul… »)
+  [10] bouton « 3 Rédaction » (ouvert)
+  [11] bouton « Maximiser : mode concentration »
+  [12] bouton « Réponse appliquée au bloc. La version d'avant se restaure ici. » (plus bas, faire défiler)
+  [13] bouton « Version précédente » (désactivé) (plus bas, faire défiler)
+  [14] champ « Texte de la partie 2 » (vide) (plus bas, faire défiler)
+  [15] champ « Texte de la partie 3 » (vide) (plus bas, faire défiler)
+  [16] champ « Texte de la partie 4 » (vide) (plus bas, faire défiler)
+  [17] champ « Texte de la partie 5 » (vide) (plus bas, faire défiler)
+  [18] champ « Texte de la partie 6 » (vide) (plus bas, faire défiler)
+  [19] champ « Texte de la partie 7 » (vide) (plus bas, faire défiler)
+ONGLETS
+  [20] onglet « Paramètres » (désactivé)
+  [21] onglet « Ma bibliothèque »
+  [22] onglet « La Une » (désactivé)
+  [23] onglet « Contexte projet »
+  [24] onglet « Notes » (désactivé)
+  [25] onglet « Plan » (désactivé)
+  [26] onglet « Carte »
+  [27] onglet « Documenter » (désactivé)
+  [28] onglet « Produire » (désactivé)
+  [29] onglet « Illustrer » (désactivé)
+BANDEAU
+  [30] bouton « Crédits : 2 177 / 5 500 »
+  [31] bouton « Dis-moi ce qu'on sait en général de l'hi… »
+  [32] case « Mode clair ou sombre »
+  [33] bouton « Menu utilisateur — compte connecté »
+  [34] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 282 mots | 335 545 jetons Jetons de cette conversation : entrée, sor »
+  [35] bouton « Azoth · MAESTRO_A »
+  [36] bouton « Inconnu »
+  [37] bouton « 282 mots »
+  [38] bouton « 335 545 jetons »
+  [39] case « Modèle local ou API » (désactivé)
+  [40] case « Pseudonymisation »
+AUTRE
+  [41] bouton « Afficher le menu »
+  [42] bouton « Fils et projets »
+  [43] bouton « Outils » (désactivé)
+  [44] bouton « Fermer »
+  [45] bouton « Appliquer au bloc « Partie 1 » » (désactivé)
+  [46] bouton « Appliquer au bloc « Partie 2 » » (désactivé)
+  [47] bouton « Appliquer au bloc « Partie 3 » » (désactivé)
+  [48] bouton « Appliquer au bloc « Partie 4 » » (désactivé)
+  [49] bouton « Appliquer au bloc « Partie 5 » » (désactivé)
+  [50] bouton « Appliquer au bloc « Partie 6 » » (désactivé)
+  [51] bouton « Appliquer au bloc « Partie 7 » » (désactivé)
+  [52] bouton « Effacer »
+  [53] bouton « Écrit dans le document : Partie 1 »
+  [54] bouton « Rétablir la version d'avant » (désactivé)
+  [55] champ « Demander au modèle » (désactivé)
+  [56] bouton « Plus d'actions » (désactivé)
+  [57] bouton « Écouter »
+  [58] bouton « Envoyer » (désactivé)

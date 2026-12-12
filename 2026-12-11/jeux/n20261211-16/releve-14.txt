@@ -1,0 +1,83 @@
+ONGLET : Produire
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Dis le sujet et le ton, puis PRODUIRE »
+ERREUR : aucune
+FICHE « Production »
+  question « Sujet »
+  [1] champ « Sujet » (« Faire-part de naissance de Léa — L'utili… ») (plus haut, faire défiler)
+  question « Source »
+  [2] choix « Ce fil (recommandé) » (choisi)
+  [3] choix « La Bibliothèque »
+  [4] choix « Une consigne seulement »
+  question « Ton »
+  [5] choix « Professionnel (recommandé) »
+  [6] choix « Pédagogique »
+  [7] choix « Enthousiaste » (choisi)
+  [8] choix « Sobre »
+  question « Images »
+  [9] choix « Générer les images · coût lu après la première image (recommandé) » (choisi)
+  [10] choix « Sans images »
+  [11] bouton « Annuler »
+  [12] bouton « Passer »
+  [13] bouton « PRODUIRE » (recommandé)
+SAISIE
+  [14] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (« Fais-moi une image douce pour le faire-p… »)
+  [15] bouton « Plus d'actions »
+  [16] bouton « Écouter »
+  [17] bouton « Dicter »
+  [18] bouton « Envoyer »
+PAGE
+  [19] bouton « Maximiser : mode concentration »
+FIL (fin) : «  (recommandé) Pédagogique Enthousiaste Sobre Images Images Générer les images · coût lu après la première image (recommandé) Sans images Annuler Passer PRODUIRE »
+  [20] bouton « Précisions · passées » (plus haut, faire défiler)
+  [21] bouton « Éditer » (plus haut, faire défiler)
+  [22] bouton « Annoter » (plus haut, faire défiler)
+  [23] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [24] bouton « Écouter » (plus haut, faire défiler)
+  [25] bouton « Précisions · passées » (plus haut, faire défiler)
+  [26] bouton « Éditer » (plus haut, faire défiler)
+  [27] bouton « Annoter » (plus haut, faire défiler)
+  [28] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [29] bouton « Écouter » (plus haut, faire défiler)
+  [30] bouton « Copier l'image » (plus haut, faire défiler)
+  [31] bouton « Éditer » (plus haut, faire défiler)
+  [32] bouton « Annoter » (plus haut, faire défiler)
+  [33] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [34] bouton « Écouter » (plus haut, faire défiler)
+ONGLETS
+  [35] onglet « Paramètres »
+  [36] onglet « Ma bibliothèque »
+  [37] onglet « La Une »
+  [38] onglet « Contexte projet »
+  [39] onglet « Notes »
+  [40] onglet « Plan »
+  [41] onglet « Carte »
+  [42] onglet « Documenter »
+  [43] onglet « Format »
+  [44] onglet « Produire » (ouvert)
+  [45] onglet « Illustrer »
+BANDEAU
+  [46] bouton « Crédits : 2 166 / 5 500 »
+  [47] bouton « Faire-part de naissance de Léa »
+  [48] case « Mode clair ou sombre » (ouvert)
+  [49] bouton « Menu utilisateur — compte connecté »
+  [50] bouton « Aide du mode Produire »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 113 414 jetons Jetons de cette conversation : entrée, sortie — Conve »
+  [51] bouton « Azoth · MAESTRO_A »
+  [52] bouton « Inconnu »
+  [53] bouton « 113 414 jetons »
+  [54] case « Modèle local ou API » (ouvert)
+  [55] case « Pseudonymisation »
+AUTRE
+  [56] bouton « Afficher le menu »
+  [57] bouton « Fils et projets »
+  [58] bouton « Outils »
+  [59] bouton « Fais-moi un faire-part de naissance pour ma fille Léa, née le 3 mai. Je veux qu… »
+  [60] bouton « *Hypothèses : carte pliée, illustration en pastels (rose poudré, bleu ciel), to… »
+  [61] bouton « Faire-part de naissance »
+  [62] bouton « *Hypothèses : aucun nom de famille, de lieu de naissance ou d'année n'a été com… »
+  [63] bouton « Génère l'image. »
+  [64] bouton « ![Illustration douce pour un faire-part de naissance : Léa, petite fille née le… »
+  [65] bouton « Fais-moi une image douce pour le faire-part : petite fille née le 3 mai, pastel… »
+  [66] bouton « La consigne ne change pas. Mettre l'image dans la page avec ton texte, puis l'e… » (ouvert)

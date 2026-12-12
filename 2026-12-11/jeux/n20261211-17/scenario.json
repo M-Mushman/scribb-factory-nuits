@@ -1,0 +1,50 @@
+{
+ "id": "n20261211-17",
+ "graine": 551960709,
+ "intention": "reseaux-carrousel-conseils",
+ "texte": "Je veux un carrousel LinkedIn de six pages : « cinq conseils pour bien composter en appartement », une idée par page.",
+ "persona": "suit-safo",
+ "matiere": "input:aucune",
+ "profil": "neuf",
+ "reglages": [
+  "setting:theme=dark",
+  "setting:pseudo=on",
+  "setting:web=off"
+ ],
+ "detours": [
+  "fenetre-droite"
+ ],
+ "detour_pas": [
+  36
+ ],
+ "couverture": [
+  "tool:harmonize",
+  "pass:chat>document"
+ ],
+ "jalons": [
+  {
+   "plan": {
+    "parties_min": 4
+   }
+  },
+  {
+   "production": {
+    "formats": [
+     "format:linkedin-carousel"
+    ]
+   }
+  },
+  {
+   "export": {
+    "ext": "pdf",
+    "pages_min": 4
+   }
+  }
+ ],
+ "publics": [],
+ "budgets": {
+  "gestes": 80,
+  "minutes": 15,
+  "credits": 40
+ }
+}

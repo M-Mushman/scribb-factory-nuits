@@ -1,0 +1,60 @@
+{
+ "v": [
+  {
+   "meta": {
+    "mode": "document",
+    "updated_at": 1797046848634,
+    "persona_id": "nabu",
+    "search_mode": "standard",
+    "project_id": null,
+    "retrieval_scope": null,
+    "id": "1797046841735-cefdou2",
+    "chat_web": true,
+    "context_servers": null,
+    "title": "Je te dépose mon dossier « Carnet de jar…",
+    "message_count": 2,
+    "created_at": 1797046841735
+   },
+   "messages": [
+    {
+     "kara_debit": null,
+     "completion_tokens": null,
+     "safo_like": null,
+     "role": "user",
+     "tool_calls_json": null,
+     "intent": "document",
+     "model": null,
+     "sent_to_plan": null,
+     "content": "Je te dépose mon dossier « Carnet de jardin » d'Obsidian. Trouve-y tout ce que j'y ai écrit sur le compost. En fais-moi une note de synthèse qui renvoie à mes notes d'origine.",
+     "id": "1797046848738-pyt7ztr",
+     "provider_id": null,
+     "followups_json": null,
+     "prompt_tokens": null,
+     "session_id": "1797046841735-cefdou2",
+     "timestamp": 1797046848634,
+     "sources_json": null,
+     "layout_id": null
+    },
+    {
+     "kara_debit": 2,
+     "completion_tokens": 1408,
+     "safo_like": null,
+     "role": "assistant",
+     "tool_calls_json": null,
+     "intent": "document",
+     "model": "orchestrateur/SAFO",
+     "sent_to_plan": null,
+     "content": "---\n\n**Plan de la note de synthèse sur le compost**\n\n## Synthèse du compost : une note qui résume tes pratiques et idées\n\n## **Cadre**\nRédige une note personnelle, concise et inspirante, qui parle de **ton compost**, en partant de tes observations, de tes essais ou de tes notes pour en tirer des enseignements. Elle se suffit à elle-même pour un public qui te connaît déjà : ton nom (SAFO) figure au bas de chaque page, sans introduction ni commentaire. Si ton dossier est technique ou très précis, tu peux en tenir compte ; sinon, assume une version plus générale sans entrer dans les détails.\n\n## **Partie 1 : État d'esprit**\n**Objectif :** Inscrire la note dans un ton intime, comme un dialogue entre toi et ton compost.\n**Contenu attendu :** Une accroche, une question ou une pensée qui donne envie de poursuivre la lecture. Comme une réflexion personnelle (« Et si on parlait de mon compost ? ») ou une incitation (« Observe tes notes sur le compost »).\n**Longueur :** Une à trois lignes, pas plus.\n**Liberté :** Si tu veux donner une touche plus personnelle, tu peux ajouter une phrase qui rappelle tes liens habituels.\n\n## **Partie 2 : Définition du compost**\n**Objectif :** Diffuser une synthèse simple et accessible de ce qu’est un compost, adaptée à tes notes.\n**Contenu attendu :** Une définition concise, qui rappelle les grandes lignes : origine des notes (Obsidian, dossier « Carnet de jardin »), sujet approfondi (« compost »), et ton intention (« en extraire une note de synthèse »).\n**Longueur :** 40 à 80 mots.\n**Liens :** Renvoie à la partie 3 pour la explication détaillée et aux notes que tu cites — « Ton Carnet de jardin ».\n\n.\n**Option recommandée :** utilise cette mise en page — Extrait la partie **Note** avec la mise en page `strada:doc/note-decision`. Tu as 21 cm : la première page est un vrai livre de notes, pas un tableau comparatif. 사람들의문을T людей нет.\n**Demande au plan :** clarifier son intention par rapport à son **Carnet de jardin**. Ici, des **notes non expirées** ; j’ai déjà fait un plan, et une **Conseil** qui vise à une **note intime** (« Synthèse du compost : une note qui résume tes pratiques et idées ») est demandé.grpc.caixa.outcome.partitions_layout : ⬇️\n```strada-layout\n{\"layout\":\"strada:id/police/note\",\"d\":true,\"p\":1}\n``` ---</function>",
+     "id": "1797046848738-b6z7seb",
+     "provider_id": "karayan_cloud",
+     "followups_json": null,
+     "prompt_tokens": 21861,
+     "session_id": "1797046841735-cefdou2",
+     "timestamp": 1797046848634,
+     "sources_json": null,
+     "layout_id": null
+    }
+   ]
+  }
+ ]
+}

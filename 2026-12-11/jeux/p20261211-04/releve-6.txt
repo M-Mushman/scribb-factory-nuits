@@ -1,0 +1,93 @@
+ONGLET : Documenter
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « /rapport, dans les outils, en fait un document »
+ERREUR : aucune
+FICHE « Précisions »
+  question « Quelle piste approfondir ? — plusieurs choix »
+  [1] case « « site institutionnel apiculture ruche vie de la ruche INRAE » — un article sur  » (ouvert)
+  [2] case « « encyclopédique abeille reine ouvrières drone cycle de vie production miel » —  »
+  [3] case « « site de la fédération française de l'apiculture ruche vie de la ruche » — une  »
+  [4] bouton « Passer » (plus bas, faire défiler)
+  [5] bouton « Envoyer » (recommandé) (plus bas, faire défiler)
+SAISIE
+  [6] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [7] bouton « Plus d'actions »
+  [8] bouton « Écouter »
+  [9] bouton « Dicter »
+PAGE
+  [10] bouton « Maximiser : mode concentration »
+  [11] bouton « Pour un exposé de collège, trouve deux sources fiables (site institutionnel ou… » (ouvert)
+  [12] bouton « Brief »
+  [13] bouton « Synthèse »
+  [14] bouton « La hiérarchie dans la ruche »
+  [15] bouton « Écouter »
+  [16] bouton « Voix »
+  [17] bouton « Aa à empattements » (ouvert)
+  [18] bouton « Aa sans empattements »
+  [19] bouton « Le cycle de la reine »
+  [20] bouton « La production du miel »
+  [21] bouton « Points à vérifier »
+  [22] bouton « Pistes »
+  [23] bouton « Objectif »
+  [24] champ « Objectif » (« trouver deux sources fiables (site insti… »)
+  [25] bouton « Contraintes »
+  [26] champ « Contraintes » (« — »)
+  [27] bouton « Hypothèses »
+  [28] champ « Hypothèses » (« L'utilisateur est au collège, il veut un… »)
+  [29] bouton « Période : Toute période · Sites : tout le web »
+  [30] bouton « Vérifier » (plus bas, faire défiler)
+  [31] bouton « Vérifier » (plus bas, faire défiler)
+  [32] bouton « Vérifier » (plus bas, faire défiler)
+  [33] bouton « Approfondir » (plus bas, faire défiler)
+FIL (fin) : «  de la fédération française de l'apiculture ruche vie de la ruche » — une association professionnelle qui publie des fiches pédagogiques simples. Passer Envoyer »
+  [34] bouton « Éditer » (plus haut, faire défiler)
+  [35] bouton « Annoter » (plus haut, faire défiler)
+  [36] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [37] bouton « Écouter » (plus haut, faire défiler)
+  [38] bouton « Éditer » (plus haut, faire défiler)
+  [39] bouton « Annoter » (plus haut, faire défiler)
+  [40] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [41] bouton « Écouter » (plus haut, faire défiler)
+  [42] bouton « 1 source » (plus haut, faire défiler)
+  [43] bouton « Éditer »
+  [44] bouton « Annoter »
+  [45] bouton « Faire de cette réponse un plan »
+  [46] bouton « Copier la réponse (Markdown) »
+  [47] bouton « Écouter »
+ONGLETS
+  [48] onglet « Paramètres »
+  [49] onglet « Ma bibliothèque »
+  [50] onglet « La Une »
+  [51] onglet « Contexte projet »
+  [52] onglet « Notes »
+  [53] onglet « Plan »
+  [54] onglet « Carte »
+  [55] onglet « Documenter » (ouvert)
+  [56] onglet « Sommaire »
+  [57] onglet « Produire »
+  [58] onglet « Illustrer »
+BANDEAU
+  [59] bouton « Crédits : 2 166 / 5 500 »
+  [60] bouton « L'IMPORTANCE DES ABEILLES POUR L'ALIMENTATION »
+  [61] case « Mode clair ou sombre » (ouvert)
+  [62] bouton « Menu utilisateur — compte connecté »
+  [63] bouton « Aide du mode Documenter »
+  [64] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 440 311 jetons Jetons de cette conversation : entrée, sortie — »
+  [65] bouton « Azoth · MAESTRO_A »
+  [66] bouton « Inconnu »
+  [67] bouton « Web »
+  [68] bouton « 440 311 jetons »
+  [69] case « Modèle local ou API » (ouvert)
+  [70] case « Pseudonymisation »
+AUTRE
+  [71] bouton « Afficher le menu »
+  [72] bouton « Fils et projets »
+  [73] bouton « Outils »
+  [74] bouton « Explique-moi pourquoi les abeilles sont importantes, en mots simples, pour un e… »
+  [75] bouton « Les abeilles sont des petites ouvrières sans lesquelles notre assiette serait b… »
+  [76] bouton « Trouve-moi des sources fiables sur la vie d'une ruche : la hiérarchie des abeil… »
+  [77] bouton « Je vais chercher deux sources fiables sur la hiérarchie des abeilles, le cycle … »
+  [78] bouton « Pour un exposé de collège, trouve deux sources fiables (site institutionnel ou … »
+  [79] bouton « ## Brief Objectif : trouver deux sources fiables (site institutionnel ou encycl… » (ouvert)

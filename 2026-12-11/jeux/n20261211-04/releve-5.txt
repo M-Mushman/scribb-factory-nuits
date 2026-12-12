@@ -1,0 +1,70 @@
+ONGLET : Notes
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Réponds pour affiner ton document »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (« Réunir les trois recettes de famille de … »)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Montrer les documents joints (1) »
+  [4] bouton « Écouter »
+  [5] bouton « Dicter »
+  [6] bouton « Envoyer »
+PAGE
+  [7] bouton « Maximiser : mode concentration »
+  [8] bouton « Titre 2 »
+  [9] bouton « Gras »
+  [10] bouton « Italique »
+  [11] bouton « Souligné »
+  [12] bouton « Aligner à gauche » (ouvert)
+  [13] bouton « Centrer »
+  [14] bouton « Aligner à droite »
+  [15] bouton « Justifier »
+  [16] bouton « Citation »
+  [17] bouton « Lien » (désactivé)
+  [18] bouton « Annuler la frappe » (désactivé)
+  [19] bouton « Rétablir la frappe » (désactivé)
+  [20] bouton « Ajouter une photo »
+  [21] bouton « Source Markdown »
+  [22] bouton « Aa à empattements » (ouvert)
+  [23] bouton « Aa sans empattements »
+  [24] champ « Titre de la note » (« Livret de trois recettes familiales »)
+  [25] bouton « Écouter »
+  [26] bouton « Voix »
+  [27] champ « Texte de la note » (vide)
+FIL (fin) : « pas. Copiez-les ici — noms, ingrédients, mesures, étapes — et j'écris immédiatement le livret, une recette par partie, prêt à imprimer. Précisions · répondues 1 »
+  [28] bouton « Précisions · répondues »
+  [29] bouton « Éditer »
+  [30] bouton « Annoter »
+  [31] bouton « Copier la réponse (Markdown) »
+  [32] bouton « Écouter »
+  [33] bouton « 1 source »
+ONGLETS
+  [34] onglet « Paramètres »
+  [35] onglet « Ma bibliothèque »
+  [36] onglet « La Une »
+  [37] onglet « Contexte projet »
+  [38] onglet « Notes » (ouvert)
+  [39] onglet « Plan »
+  [40] onglet « Carte »
+  [41] onglet « Documenter »
+  [42] onglet « Produire »
+  [43] onglet « Illustrer »
+BANDEAU
+  [44] bouton « Crédits : 2 166 / 5 500 »
+  [45] bouton « Livret de trois recettes familiales »
+  [46] case « Mode clair ou sombre » (ouvert)
+  [47] bouton « Menu utilisateur — compte connecté »
+  [48] bouton « Aide du mode Notes »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 0 mot | 1 doc. · 1 439 / 200 000 car. 1 439 caractères | 73 772 jeto »
+  [49] bouton « Azoth · MAESTRO_A »
+  [50] bouton « Inconnu »
+  [51] bouton « 0 mot »
+  [52] bouton « 1 doc. · 1 439 / 200 000 car. »
+  [53] bouton « 73 772 jetons »
+  [54] case « Modèle local ou API » (ouvert)
+  [55] case « Pseudonymisation »
+AUTRE
+  [56] bouton « Afficher le menu »
+  [57] bouton « Fils et projets »
+  [58] bouton « Outils »

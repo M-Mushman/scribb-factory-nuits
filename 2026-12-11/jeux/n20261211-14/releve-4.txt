@@ -1,0 +1,54 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ajoute une partie par +, ou fais d'une réponse un plan »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Texte » (ouvert)
+  [7] bouton « Map »
+  [8] bouton « Nodes »
+  [9] bouton « Ajouter »
+  [10] bouton « Écouter »
+  [11] bouton « Voix »
+  [12] bouton « Aa à empattements » (ouvert)
+  [13] bouton « Aa sans empattements »
+  [14] champ « Titre du plan » (« Gardienne de phare, lettre découverte »)
+FIL (fin) : « taculaire ni un closure définitive ; c'est un réglage fin, comme la mise au point du phare, une légère correction de l'axe qui change ce que la lumière atteint. »
+  [15] bouton « Éditer »
+  [16] bouton « Annoter »
+  [17] bouton « Copier la réponse (Markdown) »
+  [18] bouton « Écouter »
+ONGLETS
+  [19] onglet « Paramètres »
+  [20] onglet « Ma bibliothèque »
+  [21] onglet « La Une »
+  [22] onglet « Contexte projet »
+  [23] onglet « Notes »
+  [24] onglet « Plan » (ouvert)
+  [25] onglet « Carte »
+  [26] onglet « Documenter »
+  [27] onglet « Produire »
+  [28] onglet « Illustrer »
+BANDEAU
+  [29] bouton « Crédits : 2 166 / 5 500 »
+  [30] bouton « GARDIENNE DE PHARE, LETTRE DÉCOUVERTE »
+  [31] case « Mode clair ou sombre »
+  [32] bouton « Menu utilisateur — compte connecté »
+  [33] bouton « Aide du mode Plan »
+  [34] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 44 305 jetons Jetons de cette conversation : entrée, sortie — Conver »
+  [35] bouton « Azoth · MAESTRO_A »
+  [36] bouton « Inconnu »
+  [37] bouton « 44 305 jetons »
+  [38] case « Modèle local ou API » (ouvert)
+  [39] case « Pseudonymisation »
+AUTRE
+  [40] bouton « Afficher le menu »
+  [41] bouton « Fils et projets »
+  [42] bouton « Outils »

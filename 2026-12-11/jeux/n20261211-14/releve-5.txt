@@ -1,0 +1,58 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ajoute une partie par +, ou fais d'une réponse un plan »
+ERREUR : aucune
+MENU
+  [1] menu « Partie »
+  [2] menu « Note »
+  [3] menu « Image vide » (désactivé)
+SAISIE
+  [4] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [5] bouton « Plus d'actions »
+  [6] bouton « Écouter »
+  [7] bouton « Dicter »
+PAGE
+  [8] bouton « Maximiser : mode concentration »
+  [9] bouton « Ajouter » (ouvert)
+  [10] bouton « Texte » (ouvert)
+  [11] bouton « Map »
+  [12] bouton « Nodes »
+  [13] bouton « Écouter »
+  [14] bouton « Voix »
+  [15] bouton « Aa à empattements » (ouvert)
+  [16] bouton « Aa sans empattements »
+  [17] champ « Titre du plan » (« Gardienne de phare, lettre découverte »)
+FIL (fin) : « taculaire ni un closure définitive ; c'est un réglage fin, comme la mise au point du phare, une légère correction de l'axe qui change ce que la lumière atteint. »
+  [18] bouton « Éditer »
+  [19] bouton « Annoter »
+  [20] bouton « Copier la réponse (Markdown) »
+  [21] bouton « Écouter »
+ONGLETS
+  [22] onglet « Paramètres »
+  [23] onglet « Ma bibliothèque »
+  [24] onglet « La Une »
+  [25] onglet « Contexte projet »
+  [26] onglet « Notes »
+  [27] onglet « Plan » (ouvert)
+  [28] onglet « Carte »
+  [29] onglet « Documenter »
+  [30] onglet « Produire »
+  [31] onglet « Illustrer »
+BANDEAU
+  [32] bouton « Crédits : 2 166 / 5 500 »
+  [33] bouton « GARDIENNE DE PHARE, LETTRE DÉCOUVERTE »
+  [34] case « Mode clair ou sombre »
+  [35] bouton « Menu utilisateur — compte connecté »
+  [36] bouton « Aide du mode Plan »
+  [37] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 44 305 jetons Jetons de cette conversation : entrée, sortie — Conver »
+  [38] bouton « Azoth · MAESTRO_A »
+  [39] bouton « Inconnu »
+  [40] bouton « 44 305 jetons »
+  [41] case « Modèle local ou API » (ouvert)
+  [42] case « Pseudonymisation »
+AUTRE
+  [43] bouton « Afficher le menu »
+  [44] bouton « Fils et projets »
+  [45] bouton « Outils »

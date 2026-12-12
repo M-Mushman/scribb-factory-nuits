@@ -1,0 +1,64 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Corrige le texte ; SAFO te proposera Produire »
+ERREUR : aucune
+PAGE
+  [1] bouton « 3 Rédaction » (ouvert)
+  [2] bouton « Maximiser : mode concentration »
+  [3] bouton « Annuler la frappe »
+  [4] bouton « Rétablir la frappe »
+  [5] bouton « Tableau »
+  [6] bouton « Séparateur »
+  [7] bouton « Saut de page »
+  [8] bouton « Diagramme »
+  [9] bouton « Bloc »
+  [10] bouton « Figure »
+  [11] champ « Texte de la partie 1 » (« Fais-mFais-moi le texte du faire-part de… »)
+ONGLETS
+  [12] onglet « Paramètres »
+  [13] onglet « Ma bibliothèque »
+  [14] onglet « La Une »
+  [15] onglet « Contexte projet »
+  [16] onglet « Notes »
+  [17] onglet « Plan » (ouvert)
+  [18] onglet « Carte »
+  [19] onglet « Documenter »
+  [20] onglet « Produire »
+  [21] onglet « Illustrer »
+BANDEAU
+  [22] bouton « Crédits : 2 166 / 5 500 »
+  [23] bouton « Faire-part de naissance de Léa »
+  [24] case « Mode clair ou sombre » (ouvert)
+  [25] bouton « Menu utilisateur — compte connecté »
+  [26] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 158 mots | 142 273 jetons Jetons de cette conversation : entrée, sor »
+  [27] bouton « Azoth · MAESTRO_A »
+  [28] bouton « Inconnu »
+  [29] bouton « 158 mots »
+  [30] bouton « 142 273 jetons »
+  [31] case « Modèle local ou API » (ouvert)
+  [32] case « Pseudonymisation »
+AUTRE
+  [33] bouton « Afficher le menu »
+  [34] bouton « Fils et projets »
+  [35] bouton « Outils »
+  [36] bouton « Fermer »
+  [37] bouton « Gras »
+  [38] bouton « Italique »
+  [39] bouton « Souligné »
+  [40] bouton « Barré »
+  [41] bouton « Code »
+  [42] bouton « Exposant »
+  [43] bouton « Indice »
+  [44] bouton « Couleur du texte »
+  [45] bouton « Surlignage »
+  [46] bouton « Effacer la mise en forme » (désactivé)
+  [47] bouton « Lien » (désactivé)
+  [48] bouton « Titres »
+  [49] bouton « Listes »
+  [50] bouton « Paragraphe »
+  [51] champ « Demander au modèle » (vide)
+  [52] bouton « Plus d'actions »
+  [53] bouton « Écouter »
+  [54] bouton « Envoyer » (désactivé)

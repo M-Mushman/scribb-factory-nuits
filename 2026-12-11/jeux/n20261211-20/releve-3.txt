@@ -1,0 +1,81 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Fichier écrit : n20261211-20-01.pdf »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Compte rendu d'une photo de notes » (ouvert)
+  [6] bouton « Compte rendu d'une photo de notes »
+  [7] bouton « Garder la Une »
+  [8] bouton « Écouter »
+  [9] bouton « Voix »
+  [10] bouton « Référence »
+  [11] bouton « Questions ouvertes »
+  [12] bouton « Images du sujet »
+  [13] bouton « Citations »
+  [14] bouton « Sujets annexes »
+  [15] bouton « Positions »
+  [16] bouton « Mots »
+  [17] bouton « Questions ouvertes » (ouvert)
+  [18] bouton « Référence » (ouvert)
+  [19] bouton « Quand la photo sera-t-elle envoyée ? »
+  [20] bouton « W fr.wikipedia.org Compte rendu de réunion Le compte rendu de réunion est le rés »
+  [21] bouton « Quelle est la date de la réunion ? »
+  [22] bouton « Quels participants doivent figurer dans le compte rendu ? »
+  [23] bouton « Images du sujet » (ouvert)
+  [24] bouton « Au contexte »
+  [25] bouton « Approfondir en Documenter »
+  [26] bouton « Citations » (ouvert)
+  [27] bouton « Sujets annexes » (ouvert)
+  [28] bouton « « Fais-en un compte rendu propre, d'une page, et exporte-le en PDF. » Utilisateu »
+  [29] bouton « compte rendu de réunion »
+  [30] bouton « structurer un compte rendu »
+  [31] bouton « exporter un PDF »
+  [32] bouton « Positions » (ouvert)
+  [33] bouton « envoyer la photo » (plus bas, faire défiler)
+  [34] bouton « coller le texte des notes » (plus bas, faire défiler)
+  [35] bouton « Mots » (ouvert) (plus bas, faire défiler)
+  [36] bouton « compte rendu » (plus bas, faire défiler)
+  [37] bouton « page » (plus bas, faire défiler)
+  [38] bouton « réunion » (plus bas, faire défiler)
+  [39] bouton « bureau » (plus bas, faire défiler)
+FIL (fin) : «  tu ne me as pas transmis. Envoie-moi la photo (ou un texte des notes) et j'écris immédiatement le compte rendu, une page, prêt à exporter. Précisions · passées »
+  [40] bouton « Précisions · passées »
+  [41] bouton « Éditer »
+  [42] bouton « Annoter »
+  [43] bouton « Copier la réponse (Markdown) »
+  [44] bouton « Écouter »
+ONGLETS
+  [45] onglet « Paramètres »
+  [46] onglet « Ma bibliothèque »
+  [47] onglet « La Une » (ouvert)
+  [48] onglet « Contexte projet »
+  [49] onglet « Notes »
+  [50] onglet « Plan »
+  [51] onglet « Carte »
+  [52] onglet « Documenter »
+  [53] onglet « Sommaire »
+  [54] onglet « Produire »
+  [55] onglet « Illustrer »
+BANDEAU
+  [56] bouton « Crédits : 2 166 / 5 500 »
+  [57] bouton « Compte rendu d'une photo de notes »
+  [58] case « Mode clair ou sombre » (ouvert)
+  [59] bouton « Menu utilisateur — compte connecté »
+  [60] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 38 110 jetons Jetons de cette conversation : entrée, sortie —  »
+  [61] bouton « Azoth · MAESTRO_A »
+  [62] bouton « Inconnu »
+  [63] bouton « Web » (ouvert)
+  [64] bouton « 38 110 jetons »
+  [65] case « Modèle local ou API » (ouvert)
+  [66] case « Pseudonymisation »
+AUTRE
+  [67] bouton « Afficher le menu »
+  [68] bouton « Fils et projets »
+  [69] bouton « Outils »

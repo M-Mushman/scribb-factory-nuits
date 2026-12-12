@@ -1,0 +1,73 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta réponse est prête »
+ERREUR : aucune
+FICHE « Précisions »
+  question « On passe dans Notes. On y va ? »
+  [1] choix « Go (recommandé) » (choisi)
+  [2] choix « Rester dans La Une »
+  [3] bouton « Envoyer » (recommandé)
+SAISIE
+  [4] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [5] bouton « Plus d'actions »
+  [6] bouton « Montrer les documents joints (1) »
+  [7] bouton « Écouter »
+  [8] bouton « Dicter »
+PAGE
+  [9] bouton « trois recettes · livret · recettes de famille »
+  [10] bouton « Garder la Une »
+  [11] bouton « Écouter »
+  [12] bouton « Voix »
+  [13] bouton « Mots » (ouvert)
+  [14] bouton « trois recettes »
+  [15] bouton « livret »
+  [16] bouton « recettes de famille »
+  [17] bouton « partie »
+  [18] bouton « fournis »
+  [19] bouton « petit »
+  [20] bouton « fêtes »
+  [21] bouton « trois »
+  [22] bouton « compte rendu »
+  [23] bouton « rapport moral »
+  [24] bouton « recettes »
+  [25] bouton « assemblée »
+  [26] bouton « deux »
+  [27] bouton « séance »
+FIL (fin) : « e, prêt à imprimer. Précisions · répondues 1 Précisions On passe dans Notes. On y va ? On passe dans Notes. On y va ? Go (recommandé) Rester dans La Une Envoyer »
+  [28] bouton « Précisions · répondues »
+  [29] bouton « Éditer »
+  [30] bouton « Annoter »
+  [31] bouton « Copier la réponse (Markdown) »
+  [32] bouton « Écouter »
+  [33] bouton « 1 source »
+ONGLETS
+  [34] onglet « Paramètres »
+  [35] onglet « Ma bibliothèque »
+  [36] onglet « La Une » (ouvert)
+  [37] onglet « Contexte projet »
+  [38] onglet « Notes »
+  [39] onglet « Plan »
+  [40] onglet « Carte »
+  [41] onglet « Documenter »
+  [42] onglet « Sommaire »
+  [43] onglet « Produire »
+  [44] onglet « Illustrer »
+BANDEAU
+  [45] bouton « Crédits : 2 166 / 5 500 »
+  [46] bouton « J'ai trois recettes de famille dans mes … »
+  [47] case « Mode clair ou sombre » (ouvert)
+  [48] bouton « Menu utilisateur — compte connecté »
+  [49] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 1 doc. · 1 439 / 200 000 car. 1 439 caractères | 73 772 jetons »
+  [50] bouton « Azoth · MAESTRO_A »
+  [51] bouton « Inconnu »
+  [52] bouton « Web »
+  [53] bouton « 1 doc. · 1 439 / 200 000 car. »
+  [54] bouton « 73 772 jetons »
+  [55] case « Modèle local ou API » (ouvert)
+  [56] case « Pseudonymisation »
+AUTRE
+  [57] bouton « Afficher le menu »
+  [58] bouton « Fils et projets »
+  [59] bouton « Outils »

@@ -1,0 +1,21 @@
+{
+ "v": [
+  {
+   "meta": {
+    "mode": "chat",
+    "updated_at": 1797043691244,
+    "persona_id": "nabu",
+    "search_mode": "standard",
+    "project_id": null,
+    "retrieval_scope": null,
+    "id": "1797043691244-tfael2w",
+    "chat_web": true,
+    "context_servers": null,
+    "title": "Nouvelle conversation",
+    "message_count": 0,
+    "created_at": 1797043691244
+   },
+   "messages": []
+  }
+ ]
+}

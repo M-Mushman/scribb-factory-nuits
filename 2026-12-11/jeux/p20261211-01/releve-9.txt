@@ -1,0 +1,72 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Corrige le texte ; SAFO te proposera Produire »
+ERREUR : aucune
+PAGE
+  [1] bouton « 3 Rédaction » (ouvert)
+  [2] bouton « Maximiser : mode concentration »
+  [3] bouton « Annuler la frappe »
+  [4] bouton « Rétablir la frappe »
+  [5] champ « Texte de la partie 1 » (vide)
+  [6] champ « Texte de la partie 2 » (vide)
+  [7] champ « Texte de la partie 3 » (vide)
+  [8] champ « Texte de la partie 4 » (vide)
+  [9] champ « Texte de la partie 5 » (vide)
+  [10] champ « Texte de la partie 6 » (vide)
+  [11] champ « Texte de la partie 7 » (vide)
+ONGLETS
+  [12] onglet « Paramètres »
+  [13] onglet « Ma bibliothèque »
+  [14] onglet « La Une »
+  [15] onglet « Contexte projet »
+  [16] onglet « Notes »
+  [17] onglet « Plan » (ouvert)
+  [18] onglet « Carte »
+  [19] onglet « Documenter »
+  [20] onglet « Produire »
+  [21] onglet « Illustrer »
+BANDEAU
+  [22] bouton « Crédits : 2 177 / 5 500 »
+  [23] bouton « Dis-moi ce qu'on sait en général de l'hi… »
+  [24] case « Mode clair ou sombre »
+  [25] bouton « Menu utilisateur — compte connecté »
+  [26] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 0 mot | 283 606 jetons Jetons de cette conversation : entrée, sortie »
+  [27] bouton « Azoth · MAESTRO_A »
+  [28] bouton « Inconnu »
+  [29] bouton « 0 mot »
+  [30] bouton « 283 606 jetons »
+  [31] case « Modèle local ou API » (ouvert)
+  [32] case « Pseudonymisation »
+AUTRE
+  [33] bouton « Afficher le menu »
+  [34] bouton « Fils et projets »
+  [35] bouton « Outils »
+  [36] bouton « Fermer »
+  [37] bouton « Gras »
+  [38] bouton « Italique »
+  [39] bouton « Souligné »
+  [40] bouton « Barré »
+  [41] bouton « Code »
+  [42] bouton « Exposant »
+  [43] bouton « Indice »
+  [44] bouton « Couleur du texte »
+  [45] bouton « Surlignage »
+  [46] bouton « Effacer la mise en forme » (désactivé)
+  [47] bouton « Lien » (désactivé)
+  [48] bouton « Titres »
+  [49] bouton « Listes »
+  [50] bouton « Paragraphe »
+  [51] bouton « Appliquer au bloc « Partie 1 » »
+  [52] bouton « Appliquer au bloc « Partie 2 » »
+  [53] bouton « Appliquer au bloc « Partie 3 » »
+  [54] bouton « Appliquer au bloc « Partie 4 » »
+  [55] bouton « Appliquer au bloc « Partie 5 » »
+  [56] bouton « Appliquer au bloc « Partie 6 » »
+  [57] bouton « Appliquer au bloc « Partie 7 » »
+  [58] bouton « Effacer »
+  [59] champ « Demander au modèle » (vide)
+  [60] bouton « Plus d'actions »
+  [61] bouton « Écouter »
+  [62] bouton « Envoyer » (désactivé)

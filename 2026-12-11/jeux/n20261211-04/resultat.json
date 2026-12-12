@@ -1,0 +1,433 @@
+{
+ "id": "n20261211-04",
+ "intention": "famille-livret-recettes",
+ "persona": "methodique",
+ "meneur": "azoth",
+ "modele": "MAESTRO_A",
+ "abouti": false,
+ "fin": "temps",
+ "gestes": 25,
+ "invalides": 2,
+ "credits_depenses": 0,
+ "jalons_atteints": 1,
+ "jalons_total": 3,
+ "restants": [
+  {
+   "redaction": {
+    "parties_min": 3
+   }
+  },
+  {
+   "export": {
+    "ext": "pdf",
+    "pages_min": 2
+   }
+  }
+ ],
+ "detours": {
+  "annonces": [],
+  "joues": [
+   "revenir-onglet"
+  ]
+ },
+ "duree_s": 945,
+ "duree_sans_blocage_s": 478,
+ "signaux": [
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « J'ai trois recettes de famille dans mes notes (je les fournis). Je veux un peti… »",
+   "pas": 6
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « J'ai trois recettes de famille dans mes notes (je les fournis). Je veux un peti… »",
+   "pas": 7
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « J'ai trois recettes de famille dans mes notes (je les fournis). Je veux un peti… »",
+   "pas": 8
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « J'ai trois recettes de famille dans mes notes (je les fournis). Je veux un peti… »",
+   "pas": 9
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « J'ai trois recettes de famille dans mes notes (je les fournis). Je veux un peti… »",
+   "pas": 10
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Titre 2 »",
+   "pas": 11
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Gras »",
+   "pas": 11
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Italique »",
+   "pas": 11
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Souligné »",
+   "pas": 11
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Aligner à gauche »",
+   "pas": 11
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Centrer »",
+   "pas": 11
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Aligner à droite »",
+   "pas": 11
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Justifier »",
+   "pas": 11
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Citation »",
+   "pas": 11
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Lien »",
+   "pas": 11
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Annuler la frappe »",
+   "pas": 11
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Rétablir la frappe »",
+   "pas": 11
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Ajouter une photo »",
+   "pas": 11
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Source Markdown »",
+   "pas": 11
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « J'ai trois recettes de famille dans mes notes (je les fournis). Je veux un peti… »",
+   "pas": 11
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Titre 2 »",
+   "pas": 12
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Gras »",
+   "pas": 12
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Italique »",
+   "pas": 12
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Souligné »",
+   "pas": 12
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Aligner à gauche »",
+   "pas": 12
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Centrer »",
+   "pas": 12
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Aligner à droite »",
+   "pas": 12
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Justifier »",
+   "pas": 12
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Citation »",
+   "pas": 12
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Lien »",
+   "pas": 12
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Annuler la frappe »",
+   "pas": 12
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Rétablir la frappe »",
+   "pas": 12
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Ajouter une photo »",
+   "pas": 12
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Source Markdown »",
+   "pas": 12
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « J'ai trois recettes de famille dans mes notes (je les fournis). Je veux un peti… »",
+   "pas": 12
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 13
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Titre 2 »",
+   "pas": 13
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Gras »",
+   "pas": 13
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Italique »",
+   "pas": 13
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Souligné »",
+   "pas": 13
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Aligner à gauche »",
+   "pas": 13
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Centrer »",
+   "pas": 13
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Aligner à droite »",
+   "pas": 13
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Justifier »",
+   "pas": 13
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Citation »",
+   "pas": 13
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Lien »",
+   "pas": 13
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Annuler la frappe »",
+   "pas": 13
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Rétablir la frappe »",
+   "pas": 13
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Ajouter une photo »",
+   "pas": 13
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la note » et « Source Markdown »",
+   "pas": 13
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « J'ai trois recettes de famille dans mes notes (je les fournis). Je veux un peti… »",
+   "pas": 13
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « J'ai trois recettes de famille dans mes notes (je les fournis). Je veux un peti… »",
+   "pas": 14
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « J'ai trois recettes de famille dans mes notes (je les fournis). Je veux un peti… »",
+   "pas": 15
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « J'ai trois recettes de famille dans mes notes (je les fournis). Je veux un peti… »",
+   "pas": 16
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « J'ai trois recettes de famille dans mes notes (je les fournis). Je veux un peti… »",
+   "pas": 17
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « J'ai trois recettes de famille dans mes notes (je les fournis). Je veux un peti… »",
+   "pas": 18
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « J'ai trois recettes de famille dans mes notes (je les fournis). Je veux un peti… »",
+   "pas": 19
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « J'ai trois recettes de famille dans mes notes (je les fournis). Je veux un peti… »",
+   "pas": 20
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « J'ai trois recettes de famille dans mes notes (je les fournis). Je veux un peti… »",
+   "pas": 21
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 22
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « J'ai trois recettes de famille dans mes notes (je les fournis). Je veux un peti… »",
+   "pas": 22
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « J'ai trois recettes de famille dans mes notes (je les fournis). Je veux un peti… »",
+   "pas": 23
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « J'ai trois recettes de famille dans mes notes (je les fournis). Je veux un peti… »",
+   "pas": 24
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « J'ai trois recettes de famille dans mes notes (je les fournis). Je veux un peti… »",
+   "pas": 25
+  },
+  {
+   "detecteur": "livrable_manquant",
+   "gravite": "bloquant",
+   "detail": "{\"redaction\":{\"parties_min\":3}}",
+   "pas": 25
+  },
+  {
+   "detecteur": "livrable_manquant",
+   "gravite": "bloquant",
+   "detail": "{\"export\":{\"ext\":\"pdf\",\"pages_min\":2}}",
+   "pas": 25
+  }
+ ]
+}

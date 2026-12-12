@@ -1,0 +1,60 @@
+{
+ "v": [
+  {
+   "meta": {
+    "mode": "chat",
+    "updated_at": 1797047918433,
+    "persona_id": "nabu",
+    "search_mode": "standard",
+    "project_id": null,
+    "retrieval_scope": null,
+    "id": "1797047918327-7s0ya2p",
+    "chat_web": true,
+    "context_servers": null,
+    "title": "J'importe mon carnet de jardin : « Carne…",
+    "message_count": 2,
+    "created_at": 1797047918327
+   },
+   "messages": [
+    {
+     "kara_debit": null,
+     "completion_tokens": null,
+     "safo_like": null,
+     "role": "user",
+     "tool_calls_json": null,
+     "intent": "chat",
+     "model": null,
+     "sent_to_plan": null,
+     "content": "J'importe mon carnet de jardin : « Carnet de jardin ». Retrouve ce que j'y ai écrit sur le verger et fais-en un résumé d'une page dans une nouvelle note, en gardant mes idées.",
+     "id": "1797047918444-ya00c9j",
+     "provider_id": null,
+     "followups_json": null,
+     "prompt_tokens": null,
+     "session_id": "1797047918327-7s0ya2p",
+     "timestamp": 1797047918433,
+     "sources_json": null,
+     "layout_id": null
+    },
+    {
+     "kara_debit": 2,
+     "completion_tokens": 2492,
+     "safo_like": null,
+     "role": "assistant",
+     "tool_calls_json": null,
+     "intent": "chat",
+     "model": "orchestrateur/SAFO",
+     "sent_to_plan": null,
+     "content": "Voici un résumé inspiré de votre carnet de jardin, centré sur le verger :\n\n---\n\n**Le verger comme cœur de la biodiversité cultivée**\n\nVotre verger, situé à proximité de votre potager, semble être un espace pensé avec exigence. Les notes indiquent une volonté de diversifier les essences pour favoriser la pollinisation et l'équilibre écologique, en plantant des arbres adaptés au climat local et aux microclivages du terrain, comme des pommiers en espalier contre un mur orienté plein sud, les variétés sont choisies : Reine des Reinettes, Transparente Blanche, et quelques pruniers pour une touche plus méditerranéenne. Les distances de plantation (deux mètres entre les rangs) seront respectées afin de permettre une bonne circulation d'air et éviter les maladies.\n\nLes cultures en sous-verger sont privilégiées : aromates perpétuels ( thym, romarin) pour ne pas retourner le sol, et fraisiers en tapis contre les nids de fourmis — « ceux qui piquent, vivre avec », précisez-vous en marge. Un pointage régulier des plants matures est noté pour optimaliser la rotation, avec une mention de votre méthode inspirée de la permaculture : système de paillage vivant par engrais vert autofixant.\n\nLa gestion de l'eau y est souvent décrite. Des rangs de pommiers sont orientés en légère déclivité pour capter l'humidité des pluies, et des buttes de rétention sont disposées le long des courbes de niveau, où un cultivar de saule creuse dont on sèche l'écorce pour en faire des bas est évoqué. Votre choix de laisser des zones enherbées entre les arbres pour limiter l'érosion est souligné, tout comme l'intérêt de broyer vos tailles pour en nourrir les composts.\n\nLes interactions entre verger et autres cultures — notamment vos carrés de pommes de terre sous l'ombre des fruitiers — sont notées comme une réussite. « On observe moins de doryphores depuis que les insectes du verger élèvent leurs petits sous les carottes, et que les carottes renforcent le pollen des abeilles », écrivez-vous avec un croquis de planning qui superpose les cycles de floraison et those de récolte. Ces observations, couplées à vos rotations entre perches et paillis, tendent à prouver une amélioration sensible de la résilience du sol.\n\n---\nLes sources et les autres extraits sont disponibles en Documenter. Voulez-vous passer dans Notes pour affiner ce résumé ou ajouter d'autres éléments que vous aviez notés ?",
+     "id": "1797047918444-0vz3rm5",
+     "provider_id": "karayan_cloud",
+     "followups_json": null,
+     "prompt_tokens": 16926,
+     "session_id": "1797047918327-7s0ya2p",
+     "timestamp": 1797047918433,
+     "sources_json": null,
+     "layout_id": null
+    }
+   ]
+  }
+ ]
+}

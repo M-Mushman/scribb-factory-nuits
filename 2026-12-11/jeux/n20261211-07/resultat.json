@@ -1,0 +1,125 @@
+{
+ "id": "n20261211-07",
+ "intention": "reseaux-banniere-x",
+ "persona": "methodique",
+ "meneur": "azoth",
+ "modele": "MAESTRO_A",
+ "abouti": true,
+ "fin": "abouti",
+ "gestes": 21,
+ "invalides": 1,
+ "credits_depenses": 0,
+ "jalons_atteints": 3,
+ "jalons_total": 3,
+ "restants": [],
+ "detours": {
+  "annonces": [],
+  "joues": []
+ },
+ "duree_s": 600,
+ "duree_sans_blocage_s": 466,
+ "signaux": [
+  {
+   "detecteur": "erreur_montree",
+   "gravite": "majeur",
+   "detail": "Le générateur d'images est occupé. Réessayez dans un instant.",
+   "pas": 5
+  },
+  {
+   "detecteur": "erreur_cachee",
+   "gravite": "majeur",
+   "detail": "ipc-refus image_generate busy",
+   "pas": 5
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une bannière pour mon compte Vélo et Ville : image de piste cyclable, … »",
+   "pas": 5
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une bannière pour mon compte Vélo et Ville : image de piste cyclable, … »",
+   "pas": 9
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une bannière pour mon compte Vélo et Ville : image de piste cyclable, … »",
+   "pas": 10
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une bannière pour mon compte Vélo et Ville : image de piste cyclable, … »",
+   "pas": 11
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une bannière pour mon compte Vélo et Ville : image de piste cyclable, … »",
+   "pas": 12
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une bannière pour mon compte Vélo et Ville : image de piste cyclable, … »",
+   "pas": 13
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une bannière pour mon compte Vélo et Ville : image de piste cyclable, … »",
+   "pas": 14
+  },
+  {
+   "detecteur": "clic_sans_effet",
+   "gravite": "mineur",
+   "detail": "« ![Fais-moi une bannière pour mon compte « Vélo et Ville » : image de piste cycl… » (autre)",
+   "pas": 15
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 15
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une bannière pour mon compte Vélo et Ville : image de piste cyclable, … »",
+   "pas": 15
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une bannière pour mon compte Vélo et Ville : image de piste cyclable, … »",
+   "pas": 16
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une bannière pour mon compte Vélo et Ville : image de piste cyclable, … »",
+   "pas": 17
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une bannière pour mon compte Vélo et Ville : image de piste cyclable, … »",
+   "pas": 18
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une bannière pour mon compte Vélo et Ville : image de piste cyclable, … »",
+   "pas": 19
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une bannière pour mon compte Vélo et Ville : image de piste cyclable, … »",
+   "pas": 20
+  }
+ ]
+}

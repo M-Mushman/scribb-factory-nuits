@@ -1,0 +1,82 @@
+ONGLET : Notes
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Réponds pour affiner ton document »
+ERREUR : aucune
+FICHE « Précisions »
+  question « La complétion de vos phrases, en grisé pendant que vous écrivez, est éteinte sur ce poste. L'allumer »
+  [1] choix « Sur cet ordinateur »
+  [2] choix « En ligne (crédits) »
+  [3] choix « Non merci »
+  [4] bouton « Non »
+  [5] bouton « Confirmer » (désactivé) (recommandé)
+SAISIE
+  [6] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [7] bouton « Plus d'actions »
+  [8] bouton « Écouter »
+  [9] bouton « Dicter »
+PAGE
+  [10] bouton « Aa à empattements » (ouvert) (plus haut, faire défiler)
+  [11] bouton « Aa sans empattements » (plus haut, faire défiler)
+  [12] champ « Titre de la note » (« Compte rendu sur l'avancement des toits … ») (plus haut, faire défiler)
+  [13] bouton « Enregistrer » (plus haut, faire défiler)
+  [14] bouton « Écouter » (plus haut, faire défiler)
+  [15] bouton « Voix » (plus haut, faire défiler)
+  [16] champ « Texte de la note » (« Compte rendu sur l'avancement des toits … ») (plus haut, faire défiler)
+  [17] bouton « Maximiser : mode concentration »
+  [18] bouton « Compte rendu sur l'avancement des toits végétalisés en ville »
+  [19] bouton « Ce que l'on plante sur les toits »
+  [20] bouton « Titre 2 »
+  [21] bouton « Gras »
+  [22] bouton « Italique »
+  [23] bouton « Souligné »
+  [24] bouton « Aligner à gauche » (ouvert)
+  [25] bouton « Centrer »
+  [26] bouton « Aligner à droite »
+  [27] bouton « Justifier »
+  [28] bouton « Citation »
+  [29] bouton « Lien » (désactivé)
+  [30] bouton « Annuler la frappe » (désactivé)
+  [31] bouton « Rétablir la frappe » (désactivé)
+  [32] bouton « Ajouter une photo »
+  [33] bouton « Source Markdown »
+  [34] bouton « Où l'on en est dans les villes »
+  [35] bouton « Ce que cela rend concret »
+  [36] bouton « Ce qui freine encore » (ouvert)
+FIL (fin) : « omplétion de vos phrases, en grisé pendant que vous écrivez, est éteinte sur ce poste. L'allumer ? Sur cet ordinateur En ligne (crédits) Non merci Non Confirmer »
+  [37] bouton « Lire la réponse »
+  [38] bouton « Éditer »
+  [39] bouton « Annoter »
+  [40] bouton « Faire de cette réponse un plan »
+  [41] bouton « Copier la réponse (Markdown) »
+  [42] bouton « Écouter »
+ONGLETS
+  [43] onglet « Paramètres »
+  [44] onglet « Ma bibliothèque »
+  [45] onglet « La Une »
+  [46] onglet « Contexte projet »
+  [47] onglet « Notes » (ouvert)
+  [48] onglet « Plan »
+  [49] onglet « Carte »
+  [50] onglet « Documenter »
+  [51] onglet « Sommaire »
+  [52] onglet « Produire »
+  [53] onglet « Illustrer »
+BANDEAU
+  [54] bouton « Crédits : 2 166 / 5 500 »
+  [55] bouton « JE VEUX SAVOIR OÙ EN SONT LES TOITS VÉGÉ… »
+  [56] case « Mode clair ou sombre »
+  [57] bouton « Menu utilisateur — compte connecté »
+  [58] bouton « Aide du mode Notes »
+  [59] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 464 mots | 58 086 jetons Jetons de cette conversation : entrée, sort »
+  [60] bouton « Azoth · MAESTRO_A »
+  [61] bouton « Inconnu »
+  [62] bouton « 464 mots »
+  [63] bouton « 58 086 jetons »
+  [64] case « Modèle local ou API » (ouvert)
+  [65] case « Pseudonymisation »
+AUTRE
+  [66] bouton « Afficher le menu »
+  [67] bouton « Fils et projets »
+  [68] bouton « Outils »

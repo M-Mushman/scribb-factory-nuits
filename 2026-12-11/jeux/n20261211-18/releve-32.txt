@@ -1,0 +1,62 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « C'est-à-dire...? »
+ERREUR : aucune
+FICHE « Précisions »
+  [1] bouton « Réduire »
+  question « Quelle période de départ souhaitez-vous pour Lyon ? »
+  [2] choix « Mars 2026 Heures d'ouverture et fermetures de mars 2026 »
+  [3] choix « Été 2026 (juillet-aout) Heures d'été, fermetures possibles en août »
+  [4] choix « Hiver 2026 (janvier-février) Heures d'hiver, fermetures plus fréquentes »
+  [5] choix « Aucune date précise, heures habituelles (recommandé) Horaires moyens de référenc » (choisi)
+  [6] choix « Autre »
+  [7] bouton « Annuler »
+  [8] bouton « Passer »
+  [9] bouton « Envoyer » (recommandé)
+SAISIE
+  [10] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (désactivé)
+  [11] bouton « Plus d'actions » (désactivé)
+  [12] bouton « Arrêter »
+PAGE
+  [13] bouton « Maximiser : mode concentration »
+  [14] bouton « Aa à empattements » (ouvert)
+  [15] bouton « Aa sans empattements »
+FIL (fin) : « s d'hiver, fermetures plus fréquentes Aucune date précise, heures habituelles (recommandé) Horaires moyens de référence sans saison Autre Annuler Passer Envoyer »
+  [16] bouton « Précisions · répondues » (plus haut, faire défiler)
+  [17] bouton « Éditer » (désactivé) (plus haut, faire défiler)
+  [18] bouton « Annoter » (désactivé) (plus haut, faire défiler)
+  [19] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [20] bouton « Écouter » (désactivé) (plus haut, faire défiler)
+  [21] bouton « Précisions · en attente »
+ONGLETS
+  [22] onglet « Paramètres » (désactivé)
+  [23] onglet « Ma bibliothèque »
+  [24] onglet « La Une » (désactivé)
+  [25] onglet « Contexte projet »
+  [26] onglet « Notes » (désactivé)
+  [27] onglet « Plan » (désactivé)
+  [28] onglet « Carte »
+  [29] onglet « Documenter » (désactivé)
+  [30] onglet « Produire » (désactivé)
+  [31] onglet « Illustrer » (désactivé)
+BANDEAU
+  [32] bouton « Crédits : 2 166 / 5 500 »
+  [33] bouton « Itinéraire jour par jour à Lyon pour 3 j… »
+  [34] case « Mode clair ou sombre »
+  [35] bouton « Menu utilisateur — compte connecté »
+  [36] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 124 606 jetons Jetons de cette conversation : entrée, sortie — Conve »
+  [37] bouton « Azoth · MAESTRO_A »
+  [38] bouton « Inconnu »
+  [39] bouton « 124 606 jetons »
+  [40] case « Modèle local ou API » (désactivé)
+  [41] case « Pseudonymisation »
+AUTRE
+  [42] bouton « Afficher le menu »
+  [43] bouton « Fils et projets »
+  [44] bouton « Outils » (désactivé)
+  [45] bouton « Produire · Rapport A4 — Fais-moi un itinéraire jour par jour à Lyon pour 3 jour… »
+  [46] bouton « strada-layout # Itinéraire à Lyon en trois jours strada-layout ## Synthèse Troi… »
+  [47] bouton « Rédige-moi l'itinéraire jour par jour pour 3 jours à Lyon. Pour chaque jour, li… »
+  [48] bouton « sans nom » (ouvert)

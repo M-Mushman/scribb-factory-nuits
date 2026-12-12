@@ -1,0 +1,90 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Continue, ou édite la réponse »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Résumé verger du carnet » (ouvert)
+  [6] bouton « Résumé verger du carnet »
+  [7] bouton « Garder la Une »
+  [8] bouton « Écouter »
+  [9] bouton « Voix »
+  [10] bouton « Référence »
+  [11] bouton « Questions ouvertes »
+  [12] bouton « Citations »
+  [13] bouton « Images du sujet »
+  [14] bouton « Sujets annexes »
+  [15] bouton « Positions »
+  [16] bouton « Mots »
+  [17] bouton « Questions ouvertes » (ouvert)
+  [18] bouton « Référence » (ouvert)
+  [19] bouton « Quel fichier du carnet couvrir exactement ? »
+  [20] bouton « W fr.wikipedia.org Les Carnets de l'Apothicaire Les Carnets de l'Apothicaire (薬屋 »
+  [21] bouton « Quels éléments du verger privilégier ? »
+  [22] bouton « Faut-il conserver les termes exacts du carnet ? »
+  [23] bouton « La note doit-elle rester brève ou détaillée ? »
+  [24] bouton « Citations » (ouvert)
+  [25] bouton « « Retrouve ce que j'y ai écrit sur le verger et fais-en un résumé d'une page dan »
+  [26] bouton « Au contexte »
+  [27] bouton « Approfondir en Documenter »
+  [28] bouton « Images du sujet » (ouvert)
+  [29] bouton « Sujets annexes » (ouvert)
+  [30] bouton « entretien du verger »
+  [31] bouton « variétés de fruitiers »
+  [32] bouton « calendar des travaux » (plus bas, faire défiler)
+  [33] bouton « observations de saison » (plus bas, faire défiler)
+  [34] bouton « gestion du sol » (plus bas, faire défiler)
+  [35] bouton « Positions » (ouvert) (plus bas, faire défiler)
+  [36] bouton « Conservation intégrale des idées » (plus bas, faire défiler)
+  [37] bouton « Résumé synthétique d'une page » (plus bas, faire défiler)
+  [38] bouton « Note prête à l'emploi » (plus bas, faire défiler)
+  [39] bouton « Mots » (ouvert) (plus bas, faire défiler)
+  [40] bouton « Carnet de jardin » (plus bas, faire défiler)
+  [41] bouton « verger » (plus bas, faire défiler)
+  [42] bouton « idées » (plus bas, faire défiler)
+  [43] bouton « nouvelle » (plus bas, faire défiler)
+  [44] bouton « page » (plus bas, faire défiler)
+  [45] bouton « écrit » (plus bas, faire défiler)
+  [46] bouton « gardant » (plus bas, faire défiler)
+  [47] bouton « retrouve » (plus bas, faire défiler)
+FIL (fin) : « s.net:8443 Une fois le dépôt fait, reviens ici : je vérifierai ce qui a été reçu, puis je rédigerai directement la note résumé du verger. Précisions · répondues »
+  [48] lien « azoth.tailaae476.ts.net:8443 »
+  [49] bouton « Précisions · répondues »
+  [50] bouton « Éditer »
+  [51] bouton « Annoter »
+  [52] bouton « Copier la réponse (Markdown) »
+  [53] bouton « Écouter »
+ONGLETS
+  [54] onglet « Paramètres »
+  [55] onglet « Ma bibliothèque »
+  [56] onglet « La Une » (ouvert)
+  [57] onglet « Contexte projet »
+  [58] onglet « Notes »
+  [59] onglet « Plan »
+  [60] onglet « Carte »
+  [61] onglet « Documenter »
+  [62] onglet « Sommaire »
+  [63] onglet « Produire »
+  [64] onglet « Illustrer »
+BANDEAU
+  [65] bouton « Crédits : 2 166 / 5 500 »
+  [66] bouton « Résumé verger du carnet »
+  [67] case « Mode clair ou sombre »
+  [68] bouton « Menu utilisateur — compte connecté »
+  [69] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 57 568 jetons Jetons de cette conversation : entrée, sortie —  »
+  [70] bouton « Azoth · MAESTRO_A »
+  [71] bouton « Inconnu »
+  [72] bouton « Web » (ouvert)
+  [73] bouton « 57 568 jetons »
+  [74] case « Modèle local ou API » (ouvert)
+  [75] case « Pseudonymisation »
+AUTRE
+  [76] bouton « Afficher le menu »
+  [77] bouton « Fils et projets »
+  [78] bouton « Outils »

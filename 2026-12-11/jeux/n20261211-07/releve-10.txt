@@ -1,0 +1,81 @@
+ONGLET : Illustrer
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Écris ici, puis Entrée pour envoyer »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Image seule » (ouvert)
+  [7] bouton « Images du document »
+  [8] bouton « Aa à empattements » (ouvert)
+  [9] bouton « Aa sans empattements »
+  [10] bouton « Ouvrir une image »
+  [11] bouton « ImgSampler : un style tiré d'une image »
+  [12] bouton « Zone »
+  [13] bouton « Pinceau »
+  [14] bouton « Gomme » (désactivé)
+  [15] bouton « Variante »
+  [16] bouton « Agrandir ×4 »
+  [17] bouton « Vectoriser en SVG »
+  [18] bouton « Exporter l'image »
+  [19] bouton « Chercher une image libre de droits »
+  [20] bouton « Annuler la frappe » (désactivé)
+  [21] bouton « Rétablir la frappe » (désactivé)
+  [22] champ « Consigne » (« Bannière en format 16:9 avec une piste c… ») (plus bas, faire défiler)
+  [23] bouton « Générer » (plus bas, faire défiler)
+  [24] bouton « Enregistré » (ouvert) (plus bas, faire défiler)
+FIL (fin) : « énère ? Bannière en format 16:9 avec une piste cyclable, couleurs bleue et verte, lumière douce. Le nom « Vélo et Ville » est bien lisible, sans texte superflu. »
+  [25] bouton « Éditer » (plus haut, faire défiler)
+  [26] bouton « Annoter » (plus haut, faire défiler)
+  [27] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [28] bouton « Écouter » (plus haut, faire défiler)
+  [29] bouton « Copier l'image » (plus haut, faire défiler)
+  [30] bouton « Éditer »
+  [31] bouton « Annoter »
+  [32] bouton « Copier la réponse (Markdown) »
+  [33] bouton « Écouter »
+  [34] bouton « Éditer »
+  [35] bouton « Annoter »
+  [36] bouton « Copier la réponse (Markdown) »
+  [37] bouton « Écouter »
+ONGLETS
+  [38] onglet « Paramètres »
+  [39] onglet « Ma bibliothèque »
+  [40] onglet « La Une »
+  [41] onglet « Contexte projet »
+  [42] onglet « Notes »
+  [43] onglet « Plan »
+  [44] onglet « Carte »
+  [45] onglet « Documenter »
+  [46] onglet « Style d'image »
+  [47] onglet « Produire »
+  [48] onglet « Illustrer » (ouvert)
+BANDEAU
+  [49] bouton « Crédits : 2 166 / 5 500 »
+  [50] bouton « Création d'une bannière JPEG pour le compte « Vélo et Ville »
+  [51] case « Mode clair ou sombre » (ouvert)
+  [52] bouton « Menu utilisateur — compte connecté »
+  [53] bouton « Aide du mode Illustrer »
+PIED : « Azoth · image/flux2-klein-4b Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 48 059 jetons Jetons de cette conversation : entrée, sort »
+  [54] bouton « Azoth · image/flux2-klein-4b »
+  [55] bouton « Inconnu »
+  [56] bouton « 48 059 jetons »
+  [57] case « Modèle local ou API » (ouvert)
+  [58] case « Pseudonymisation »
+AUTRE
+  [59] bouton « Afficher le menu »
+  [60] bouton « Fils et projets »
+  [61] bouton « Outils »
+  [62] bouton « Fais-moi une bannière pour mon compte Vélo et Ville : image de piste cyclable, … »
+  [63] bouton « Je prépare la bannière : piste cyclable, le nom « Vélo et Ville » bien lisible,… »
+  [64] bouton « Génère l'image. »
+  [65] bouton « ![Bannière JPEG pour le coJe veux une bannière pour mon compte Vélo et Ville : … »
+  [66] bouton « Fais-moi une bannière pour mon compte Vélo et Ville : image de piste cyclable, … »
+  [67] bouton « C'est noté dans la consigne, en bas de la page. Tu peux la modifier ; je génère… »
+  [68] bouton « Je veux une bannière pour mon compte « Vélo et Ville » : une image de piste cyc… »
+  [69] bouton « C'est noté dans la consigne, en bas de la page. Tu peux la modifier ; je génère… » (ouvert)

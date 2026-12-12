@@ -1,0 +1,59 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « /rapport, dans les outils, en fait un document »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Itinéraire jour par jour à Lyon pour 3 j… »
+  [6] bouton « Où en est-on ? » (ouvert)
+  [7] bouton « Complétude »
+  [8] bouton « Prochaine étape »
+  [9] bouton « Plan · 1/5 parties »
+  [10] bouton « Rédiger 4 parties → Plan »
+  [11] bouton « La Une »
+  [12] bouton « Documenter »
+  [13] bouton « Notes »
+  [14] bouton « Plan »
+  [15] bouton « Illustrer »
+  [16] bouton « Format · Rapport A4 »
+  [17] bouton « Produire »
+FIL (fin) : « s du marché Règles : vérifier la veille du jour concerné. Noter le numéro de téléphone de l'établissement. Conserver une copie du billet. Précisions · répondues »
+  [18] bouton « Précisions · répondues »
+  [19] bouton « Éditer »
+  [20] bouton « Annoter »
+  [21] bouton « Copier la réponse (Markdown) »
+  [22] bouton « Écouter »
+ONGLETS
+  [23] onglet « Paramètres »
+  [24] onglet « Ma bibliothèque »
+  [25] onglet « La Une » (ouvert)
+  [26] onglet « Contexte projet »
+  [27] onglet « Notes »
+  [28] onglet « Plan »
+  [29] onglet « Carte »
+  [30] onglet « Documenter »
+  [31] onglet « Sommaire »
+  [32] onglet « Produire »
+  [33] onglet « Illustrer »
+BANDEAU
+  [34] bouton « Crédits : 2 166 / 5 500 »
+  [35] bouton « Itinéraire jour par jour à Lyon pour 3 j… »
+  [36] case « Mode clair ou sombre »
+  [37] bouton « Menu utilisateur — compte connecté »
+  [38] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 44 536 jetons Jetons de cette conversation : entrée, sortie —  »
+  [39] bouton « Azoth · MAESTRO_A »
+  [40] bouton « Inconnu »
+  [41] bouton « Web » (ouvert)
+  [42] bouton « 44 536 jetons »
+  [43] case « Modèle local ou API » (ouvert)
+  [44] case « Pseudonymisation »
+AUTRE
+  [45] bouton « Afficher le menu »
+  [46] bouton « Fils et projets »
+  [47] bouton « Outils »

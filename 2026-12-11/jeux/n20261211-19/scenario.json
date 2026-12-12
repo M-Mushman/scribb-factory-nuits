@@ -1,0 +1,46 @@
+{
+ "id": "n20261211-19",
+ "graine": 23622839,
+ "intention": "asso-page-web",
+ "texte": "Je veux la page de présentation de mon association de jardiniers pour notre site : qui nous sommes, nos activités, comment adhérer.",
+ "persona": "suit-safo",
+ "matiere": "input:md",
+ "profil": "neuf",
+ "reglages": [
+  "setting:theme=light",
+  "setting:pseudo=off",
+  "setting:web=on"
+ ],
+ "detours": [
+  "annuler-fiche",
+  "renommer"
+ ],
+ "detour_pas": [
+  42,
+  47
+ ],
+ "couverture": [
+  "tool:illustrate",
+  "tool:explain"
+ ],
+ "jalons": [
+  {
+   "plan": {
+    "parties_min": 3
+   }
+  },
+  {
+   "production": {
+    "formats": [
+     "format:web-page"
+    ]
+   }
+  }
+ ],
+ "publics": [],
+ "budgets": {
+  "gestes": 80,
+  "minutes": 15,
+  "credits": 40
+ }
+}

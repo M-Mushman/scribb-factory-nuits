@@ -1,0 +1,107 @@
+ONGLET : Documenter
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta réponse est prête »
+ERREUR : aucune
+FICHE « Précisions »
+  question « Quelle piste approfondir ? — plusieurs choix »
+  [1] case « « rapport évaluation compostage quartier municipal tonnage coût participation ac »
+  [2] case « « étude comparative compostage urbain quartier performance coûts résultats » — p »
+  [3] case « « revue synthèse compostage processus thermique rapport carbone-nitrogène qualit »
+  [4] case « « qualité compost urbain métaux lourds stérilisation valorisation agriculture ur »
+  [5] case « « acceptation habituelle compostage urbain enquête quartier ressenti gênes parti »
+  [6] bouton « Passer » (plus bas, faire défiler)
+  [7] bouton « Envoyer » (désactivé) (recommandé) (plus bas, faire défiler)
+SAISIE
+  [8] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [9] bouton « Plus d'actions »
+  [10] bouton « Écouter »
+  [11] bouton « Dicter »
+PAGE
+  [12] bouton « Maximiser : mode concentration »
+  [13] bouton « Le web est-il de retour » (ouvert)
+  [14] bouton « Brief »
+  [15] bouton « Synthèse »
+  [16] bouton « Points à vérifier »
+  [17] bouton « Écouter »
+  [18] bouton « Voix »
+  [19] bouton « Aa à empattements » (ouvert)
+  [20] bouton « Aa sans empattements »
+  [21] bouton « Pistes »
+  [22] bouton « Objectif »
+  [23] champ « Objectif » (« approfondir la piste « étude cas compost… »)
+  [24] bouton « Contraintes »
+  [25] champ « Contraintes » (« aucune posée par toi, hors l'exigence de… »)
+  [26] bouton « Hypothèses »
+  [27] champ « Hypothèses » (« le mémoire s'appuie sur le cadre institu… »)
+  [28] bouton « Période : Toute période · Sites : tout le web » (plus bas, faire défiler)
+  [29] bouton « Vérifier » (plus bas, faire défiler)
+  [30] bouton « Vérifier » (plus bas, faire défiler)
+  [31] bouton « Vérifier » (plus bas, faire défiler)
+  [32] bouton « Vérifier » (plus bas, faire défiler)
+  [33] bouton « Approfondir » (plus bas, faire défiler)
+FIL (fin) : « eptation habituelle compostage urbain enquête quartier ressenti gênes participation rapport institutionnel » — pour le volet acceptation des cas. Passer Envoyer »
+  [34] bouton « Éditer » (plus haut, faire défiler)
+  [35] bouton « Annoter » (plus haut, faire défiler)
+  [36] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [37] bouton « Écouter » (plus haut, faire défiler)
+  [38] bouton « Éditer » (plus haut, faire défiler)
+  [39] bouton « Annoter » (plus haut, faire défiler)
+  [40] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [41] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [42] bouton « Écouter » (plus haut, faire défiler)
+  [43] bouton « Éditer » (plus haut, faire défiler)
+  [44] bouton « Annoter » (plus haut, faire défiler)
+  [45] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [46] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [47] bouton « Écouter » (plus haut, faire défiler)
+  [48] bouton « Éditer » (plus haut, faire défiler)
+  [49] bouton « Annoter » (plus haut, faire défiler)
+  [50] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [51] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [52] bouton « Écouter » (plus haut, faire défiler)
+  [53] bouton « Éditer » (plus haut, faire défiler)
+  [54] bouton « Annoter » (plus haut, faire défiler)
+  [55] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [56] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [57] bouton « Écouter » (plus haut, faire défiler)
+ONGLETS
+  [58] onglet « Paramètres »
+  [59] onglet « Ma bibliothèque »
+  [60] onglet « La Une »
+  [61] onglet « Contexte projet »
+  [62] onglet « Notes »
+  [63] onglet « Plan »
+  [64] onglet « Carte »
+  [65] onglet « Documenter » (ouvert)
+  [66] onglet « Sommaire »
+  [67] onglet « Produire »
+  [68] onglet « Illustrer »
+BANDEAU
+  [69] bouton « Crédits : 2 166 / 5 500 »
+  [70] bouton « SOURCES FIABLES MÉMOIRE COMPOSTAGE URBAIN »
+  [71] case « Mode clair ou sombre » (ouvert)
+  [72] bouton « Menu utilisateur — compte connecté »
+  [73] bouton « Aide du mode Documenter »
+  [74] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 314 579 jetons Jetons de cette conversation : entrée, sortie — »
+  [75] bouton « Azoth · MAESTRO_A »
+  [76] bouton « Inconnu »
+  [77] bouton « Web »
+  [78] bouton « 314 579 jetons »
+  [79] case « Modèle local ou API » (ouvert)
+  [80] case « Pseudonymisation »
+AUTRE
+  [81] bouton « Afficher le menu »
+  [82] bouton « Fils et projets »
+  [83] bouton « Outils »
+  [84] bouton « Je prépare un mémoire sur le compostage urbain. Je veux cinq sources fiables, g… »
+  [85] bouton « La recherche web est en panne passagère, je ne peux donc pas vérifier en ligne … »
+  [86] bouton « Le web est-il de retour ? Si oui, cherche cinq sources fiables récentes sur le … »
+  [87] bouton « ## Brief Objectif : déterminer si le service de recherche web est disponible, p… »
+  [88] bouton « Approfondis ces pistes, en gardant ce qui est déjà établi : - « circularité éco… »
+  [89] bouton « La recherche web ne répond toujours pas, je ne peux donc pas vérifier ces deux … »
+  [90] bouton « Tu as retrouvé le web. Choisis la piste la plus utile pour mon mémoire sur le c… »
+  [91] bouton « La recherche web n'a pas abouti à nouveau — le service ne répond pas pour l'ins… »
+  [92] bouton « Approfondis ces pistes, en gardant ce qui est déjà établi : - « étude cas compo… »
+  [93] bouton « La recherche web n'est toujours pas disponible — je te le dis tout simplement :… » (ouvert)

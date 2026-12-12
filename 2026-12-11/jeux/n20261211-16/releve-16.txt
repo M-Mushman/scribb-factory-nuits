@@ -1,0 +1,42 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Corrige le texte ; SAFO te proposera Produire »
+ERREUR : aucune
+PAGE
+  [1] bouton « 3 Rédaction » (ouvert)
+  [2] bouton « Maximiser : mode concentration »
+  [3] champ « Texte de la partie 1 » (vide)
+ONGLETS
+  [4] onglet « Paramètres »
+  [5] onglet « Ma bibliothèque »
+  [6] onglet « La Une »
+  [7] onglet « Contexte projet »
+  [8] onglet « Notes »
+  [9] onglet « Plan » (ouvert)
+  [10] onglet « Carte »
+  [11] onglet « Documenter »
+  [12] onglet « Produire »
+  [13] onglet « Illustrer »
+BANDEAU
+  [14] bouton « Crédits : 2 166 / 5 500 »
+  [15] bouton « Faire-part de naissance de Léa »
+  [16] case « Mode clair ou sombre » (ouvert)
+  [17] bouton « Menu utilisateur — compte connecté »
+  [18] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 0 mot | 142 273 jetons Jetons de cette conversation : entrée, sortie »
+  [19] bouton « Azoth · MAESTRO_A »
+  [20] bouton « Inconnu »
+  [21] bouton « 0 mot »
+  [22] bouton « 142 273 jetons »
+  [23] case « Modèle local ou API » (ouvert)
+  [24] case « Pseudonymisation »
+AUTRE
+  [25] bouton « Afficher le menu »
+  [26] bouton « Fils et projets »
+  [27] bouton « Outils »
+  [28] bouton « Fermer »
+  [29] champ « Demander au modèle » (vide)
+  [30] bouton « Plus d'actions »
+  [31] bouton « Écouter »
+  [32] bouton « Envoyer » (désactivé)

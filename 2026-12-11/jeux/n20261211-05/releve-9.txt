@@ -1,0 +1,97 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Réponds pour affiner ton document »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Texte » (ouvert)
+  [7] bouton « Map »
+  [8] bouton « Nodes »
+  [9] bouton « Ajouter »
+  [10] bouton « Écouter »
+  [11] bouton « Voix »
+  [12] bouton « Aa à empattements » (ouvert)
+  [13] bouton « Aa sans empattements »
+  [14] champ « Titre du plan » (« Compte rendu sur l'avancement des toits … »)
+  [15] champ « Titre de la partie 1 » (« Ce que l'on plante sur les toits »)
+  [16] bouton « Avancer la partie » (désactivé)
+  [17] bouton « Reculer la partie »
+  [18] bouton « Retirer la partie »
+  [19] champ « Résumé de la partie 1 » (« Un toit végétalisé est une couverture vi… »)
+  [20] champ « Titre de la partie 2 » (« Où l'on en est dans les villes »)
+  [21] bouton « Avancer la partie »
+  [22] bouton « Reculer la partie »
+  [23] bouton « Retirer la partie »
+  [24] champ « Résumé de la partie 2 » (« Sur les dernières années, le toit végéta… ») (plus bas, faire défiler)
+  [25] champ « Titre de la partie 3 » (« Ce que cela rend concret ») (plus bas, faire défiler)
+  [26] bouton « Avancer la partie » (plus bas, faire défiler)
+  [27] bouton « Reculer la partie » (plus bas, faire défiler)
+  [28] bouton « Retirer la partie » (plus bas, faire défiler)
+  [29] champ « Résumé de la partie 3 » (« Le bilan des toits végétalisés se lit su… ») (plus bas, faire défiler)
+  [30] champ « Titre de la partie 4 » (« Ce qui freine encore ») (plus bas, faire défiler)
+  [31] bouton « Avancer la partie » (plus bas, faire défiler)
+  [32] bouton « Reculer la partie » (désactivé) (plus bas, faire défiler)
+  [33] bouton « Retirer la partie » (plus bas, faire défiler)
+  [34] champ « Résumé de la partie 4 » (« Trois obstacles reviennent sans cesse. L… ») (plus bas, faire défiler)
+FIL (fin) : « sujet et les garder dans le fil. Souhaitez-vous que je reprenne cette recherche dès que l'outil sera prêt, ou avez-vous besoin d'autre chose d'ici entre-temps ? »
+  [35] bouton « Lire la réponse » (plus haut, faire défiler)
+  [36] bouton « Éditer » (plus haut, faire défiler)
+  [37] bouton « Annoter » (plus haut, faire défiler)
+  [38] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [39] bouton « Écouter » (plus haut, faire défiler)
+  [40] bouton « Éditer » (plus haut, faire défiler)
+  [41] bouton « Annoter » (plus haut, faire défiler)
+  [42] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [43] bouton « Écouter » (plus haut, faire défiler)
+  [44] bouton « 1 source » (plus haut, faire défiler)
+  [45] bouton « Éditer » (plus haut, faire défiler)
+  [46] bouton « Annoter » (plus haut, faire défiler)
+  [47] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [48] bouton « Écouter » (plus haut, faire défiler)
+  [49] bouton « Éditer »
+  [50] bouton « Annoter »
+  [51] bouton « Copier la réponse (Markdown) »
+  [52] bouton « Écouter »
+ONGLETS
+  [53] onglet « Paramètres »
+  [54] onglet « Ma bibliothèque »
+  [55] onglet « La Une »
+  [56] onglet « Contexte projet »
+  [57] onglet « Notes »
+  [58] onglet « Plan » (ouvert)
+  [59] onglet « Carte »
+  [60] onglet « Documenter »
+  [61] onglet « Sommaire »
+  [62] onglet « Produire »
+  [63] onglet « Illustrer »
+BANDEAU
+  [64] bouton « Crédits : 2 166 / 5 500 »
+  [65] bouton « SYNTHÈSE DES TOITS VÉGÉTALISÉS EN VILLE »
+  [66] case « Mode clair ou sombre »
+  [67] bouton « Menu utilisateur — compte connecté »
+  [68] bouton « Aide du mode Plan »
+  [69] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 159 317 jetons Jetons de cette conversation : entrée, sortie — Conve »
+  [70] bouton « Azoth · MAESTRO_A »
+  [71] bouton « Inconnu »
+  [72] bouton « 159 317 jetons »
+  [73] case « Modèle local ou API » (ouvert)
+  [74] case « Pseudonymisation »
+AUTRE
+  [75] bouton « Afficher le menu »
+  [76] bouton « Fils et projets »
+  [77] bouton « Outils »
+  [78] bouton « Je veux savoir où en sont les toits végétalisés en ville. Cherche et garde au m… »
+  [79] bouton « # Compte rendu sur l'avancement des toits végétalisés en ville ## Ce que l'on p… »
+  [80] bouton « Rédige la synthèse en quatre parties, dans le ton d'un compte rendu simple et c… »
+  [81] bouton « # Compte rendu sur l'avancement des toits végétalisés en ville ## Partie 1 : Ce… »
+  [82] bouton « Garde deux autres sources dans le fil, puis vérifie que la synthèse fait bien q… »
+  [83] bouton « La synthèse fait bien quatre parties : « Ce que l'on plante sur les toits », « … »
+  [84] bouton « Oui, passe sur l'onglet Documenter, cherche deux autres sources fiables sur les… »
+  [85] bouton « C'est confirmé : la synthèse fait bien quatre parties rédigées — « Ce que l'on … » (ouvert)

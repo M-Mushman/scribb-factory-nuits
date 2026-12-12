@@ -1,0 +1,85 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ton plan est prêt »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Montrer les documents joints (1) »
+  [4] bouton « Écouter »
+  [5] bouton « Dicter »
+PAGE
+  [6] bouton « Maximiser : mode concentration »
+  [7] bouton « Texte » (ouvert)
+  [8] bouton « Map »
+  [9] bouton « Nodes »
+  [10] bouton « Ajouter »
+  [11] bouton « Écouter »
+  [12] bouton « Voix »
+  [13] bouton « Aa à empattements » (ouvert)
+  [14] bouton « Aa sans empattements »
+  [15] champ « Titre du plan » (vide)
+  [16] champ « Titre de la partie 1 » (« 1 — Gâteau au miel »)
+  [17] bouton « Avancer la partie » (désactivé)
+  [18] bouton « Reculer la partie »
+  [19] bouton « Retirer la partie »
+  [20] champ « Résumé de la partie 1 » (« **Ingrédients** - 100 g de miel - 2 œufs… »)
+  [21] champ « Titre de la partie 2 » (« 2 — Soupe de courge ») (plus bas, faire défiler)
+  [22] bouton « Avancer la partie » (plus bas, faire défiler)
+  [23] bouton « Reculer la partie » (désactivé) (plus bas, faire défiler)
+  [24] bouton « Retirer la partie » (plus bas, faire défiler)
+  [25] champ « Résumé de la partie 2 » (« **Ingrédients** - 1 kg de courge - 1 oig… ») (plus bas, faire défiler)
+FIL (fin) : « tement dans la casserole ou dans un blender. Replacer sur feu doux, ajouter la muscade et saler. Servir bien chaude, parsemée de noix de muscade si l'on veut. 2 »
+  [26] bouton « Précisions · répondues » (plus haut, faire défiler)
+  [27] bouton « Éditer » (plus haut, faire défiler)
+  [28] bouton « Annoter » (plus haut, faire défiler)
+  [29] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [30] bouton « Écouter » (plus haut, faire défiler)
+  [31] bouton « 1 source » (plus haut, faire défiler)
+  [32] bouton « Éditer » (plus haut, faire défiler)
+  [33] bouton « Annoter » (plus haut, faire défiler)
+  [34] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [35] bouton « Écouter » (plus haut, faire défiler)
+  [36] bouton « 1 source » (plus haut, faire défiler)
+  [37] bouton « Éditer »
+  [38] bouton « Annoter »
+  [39] bouton « Copier la réponse (Markdown) »
+  [40] bouton « Écouter »
+  [41] bouton « 2 sources »
+ONGLETS
+  [42] onglet « Paramètres »
+  [43] onglet « Ma bibliothèque »
+  [44] onglet « La Une »
+  [45] onglet « Contexte projet »
+  [46] onglet « Notes »
+  [47] onglet « Plan » (ouvert)
+  [48] onglet « Carte »
+  [49] onglet « Documenter »
+  [50] onglet « Sommaire »
+  [51] onglet « Produire »
+  [52] onglet « Illustrer »
+BANDEAU
+  [53] bouton « Crédits : 2 166 / 5 500 »
+  [54] bouton « LIVRET DE TROIS RECETTES FAMILIALES »
+  [55] case « Mode clair ou sombre » (ouvert)
+  [56] bouton « Menu utilisateur — compte connecté »
+  [57] bouton « Aide du mode Plan »
+  [58] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 1 doc. · 1 439 / 200 000 car. 1 439 caractères | 172 761 jetons Jeto »
+  [59] bouton « Azoth · MAESTRO_A »
+  [60] bouton « Inconnu »
+  [61] bouton « 1 doc. · 1 439 / 200 000 car. »
+  [62] bouton « 172 761 jetons »
+  [63] case « Modèle local ou API » (ouvert)
+  [64] case « Pseudonymisation »
+AUTRE
+  [65] bouton « Afficher le menu »
+  [66] bouton « Fils et projets »
+  [67] bouton « Outils »
+  [68] bouton « J'ai trois recettes de famille dans mes notes (je les fournis). Je veux un peti… »
+  [69] bouton « Je n'ai pas les trois recettes sous les yeux : le seul document joint reste le … »
+  [70] bouton « Réunir les trois receVoici mes trois recettes. 1) Gâteau au miel : 100g miel, 2… »
+  [71] bouton « --- # Recettes de famille ## 1 — Gâteau au miel **Ingrédients** - 100 g de miel… »
+  [72] bouton « J'ai déjà mes trois recettes dans le plan. Je veux maintenant rédiger chaque pa… »
+  [73] bouton « ## 1 — Gâteau au miel **Ingrédients** - 100 g de miel - 2 œufs - 150 g de farin… » (ouvert)

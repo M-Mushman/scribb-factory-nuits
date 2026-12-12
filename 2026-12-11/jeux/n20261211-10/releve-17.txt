@@ -1,0 +1,65 @@
+ONGLET : Produire
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Illustre une figure, ou exporte depuis Outils »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (« Je veux une affiche pour lAjoute une ima… »)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+  [5] bouton « Envoyer »
+PAGE
+  [6] bouton « Maximiser : mode concentration »
+  [7] bouton « Texte »
+  [8] bouton « Image »
+  [9] bouton « Monter le bloc »
+  [10] bouton « Descendre le bloc »
+  [11] bouton « Monter le paragraphe »
+  [12] bouton « Descendre le paragraphe »
+  [13] bouton « Grille des faces »
+  [14] champ « Retoucher la face 1 : une phrase » (vide)
+  [15] bouton « Retoucher » (désactivé)
+FIL (fin) : «  ton texte, puis l'exporter, cela se fait dans Produire. Produire · Affiche A3 — Affiche pour la bourse aux plantes — L'utilisateur demande une affiche pour la… »
+  [16] bouton « Éditer » (plus haut, faire défiler)
+  [17] bouton « Annoter » (plus haut, faire défiler)
+  [18] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [19] bouton « Écouter » (plus haut, faire défiler)
+  [20] bouton « Éditer »
+  [21] bouton « Annoter »
+  [22] bouton « Copier la réponse (Markdown) »
+  [23] bouton « Écouter »
+ONGLETS
+  [24] onglet « Paramètres »
+  [25] onglet « Ma bibliothèque »
+  [26] onglet « La Une »
+  [27] onglet « Contexte projet »
+  [28] onglet « Notes »
+  [29] onglet « Plan »
+  [30] onglet « Carte »
+  [31] onglet « Documenter »
+  [32] onglet « Format »
+  [33] onglet « Produire » (ouvert)
+  [34] onglet « Illustrer »
+BANDEAU
+  [35] bouton « Crédits : 2 166 / 5 500 »
+  [36] bouton « Affiche pour la bourse aux plantes »
+  [37] case « Mode clair ou sombre »
+  [38] bouton « Menu utilisateur — compte connecté »
+  [39] bouton « Aide du mode Produire »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 51 083 jetons Jetons de cette conversation : entrée, sortie —  »
+  [40] bouton « Azoth · MAESTRO_A »
+  [41] bouton « Inconnu »
+  [42] bouton « Web »
+  [43] bouton « 51 083 jetons »
+  [44] case « Modèle local ou API » (ouvert)
+  [45] case « Pseudonymisation » (ouvert)
+AUTRE
+  [46] bouton « Afficher le menu »
+  [47] bouton « Fils et projets »
+  [48] bouton « Outils »
+  [49] bouton « Je veux une affiche pour la bourse aux plantes du 12 avril, salle des fêtes, en… »
+  [50] bouton « Pour te donner l'affiche en format poster avec l'image de fleurs, je te propose… »
+  [51] bouton « Je veux une affiche pour lAjoute une image de fleurs au fond de l'affiche, pour… »
+  [52] bouton « La consigne ne change pas. Mettre l'image dans la page avec ton texte, puis l'e… »
+  [53] bouton « Produire · Affiche A3 — Affiche pour la bourse aux plantes — L'utilisateur dema… » (ouvert)

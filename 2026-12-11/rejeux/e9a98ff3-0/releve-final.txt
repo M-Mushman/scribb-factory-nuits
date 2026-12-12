@@ -1,0 +1,9 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : oui
+BULLE DE SAFO : « Attends la fin, ou ARRÊTER pour couper »
+ERREUR : aucune
+FIL (fin) : « le compost. En fais-moi une note de synthèse qui renvoie à mes notes d'origine. Je fais un plan… clarifier · en cours · 1/3 · Réflexion · léger intention · fait »
+PIED : « SAFO Choisir le modèle — Hébergé en Suisse | CH | Crédits 2 156 −1 Solde de crédits du compte, relu après chaque réponse Pack suisse : modèles hébergés en Suiss »
+AUTRE
+  [1] bouton « Arrêter »

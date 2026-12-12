@@ -1,0 +1,79 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « La poignée du haut : les outils de cet onglet »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Recherche dans les notes sur les tomates » (ouvert)
+  [6] bouton « Recherche dans les notes sur les tomates »
+  [7] bouton « Gardée dans la Bibliothèque » (désactivé)
+  [8] bouton « Écouter »
+  [9] bouton « Voix »
+  [10] bouton « Référence »
+  [11] bouton « Questions ouvertes »
+  [12] bouton « Citations »
+  [13] bouton « Positions »
+  [14] bouton « Sujets annexes »
+  [15] bouton « Mots »
+  [16] bouton « Questions ouvertes » (ouvert)
+  [17] bouton « Référence » (ouvert)
+  [18] bouton « Quand les notes sur les tomates ont-elles été déposées ? »
+  [19] bouton « W fr.wikipedia.org Tomate La tomate est une espèce de plantes herbacées du genre »
+  [20] bouton « Comment ajouter des notes sur les tomates ? »
+  [21] bouton « Quel est le contenu exact de vos notes ? »
+  [22] bouton « Citations » (ouvert)
+  [23] bouton « « Dis-moi ce que mes notes disent sur les tomates. » user »
+  [24] bouton « « Je ne vois pas de notes indexées dans ton brain pour le moment ; il n'y a donc »
+  [25] bouton « Au contexte »
+  [26] bouton « Approfondir en Documenter »
+  [27] bouton « Positions » (ouvert) (plus bas, faire défiler)
+  [28] bouton « Sujets annexes » (ouvert) (plus bas, faire défiler)
+  [29] bouton « notes indexées » (plus bas, faire défiler)
+  [30] bouton « indexation » (plus bas, faire défiler)
+  [31] bouton « recherche » (plus bas, faire défiler)
+  [32] bouton « brain » (plus bas, faire défiler)
+  [33] bouton « notes manquantes » (plus bas, faire défiler)
+  [34] bouton « conversion » (plus bas, faire défiler)
+  [35] bouton « dépôt de documents » (plus bas, faire défiler)
+  [36] bouton « Mots » (ouvert) (plus bas, faire défiler)
+  [37] bouton « tomates » (plus bas, faire défiler)
+  [38] bouton « disent » (plus bas, faire défiler)
+FIL (fin) : « s indexées dans ton brain pour le moment ; il n'y a donc pas de texte disponible sur les tomates. Si tu m'en transmets l'un, je pourrai te dire ce qu'il en dit. »
+  [39] bouton « Éditer »
+  [40] bouton « Annoter »
+  [41] bouton « Copier la réponse (Markdown) »
+  [42] bouton « Écouter »
+ONGLETS
+  [43] onglet « Paramètres »
+  [44] onglet « Ma bibliothèque »
+  [45] onglet « La Une » (ouvert)
+  [46] onglet « Contexte projet »
+  [47] onglet « Notes »
+  [48] onglet « Plan »
+  [49] onglet « Carte »
+  [50] onglet « Documenter »
+  [51] onglet « Sommaire »
+  [52] onglet « Produire »
+  [53] onglet « Illustrer »
+BANDEAU
+  [54] bouton « Crédits : 2 166 / 5 500 »
+  [55] bouton « Recherche dans les notes sur les tomates »
+  [56] case « Mode clair ou sombre » (ouvert)
+  [57] bouton « Menu utilisateur — compte connecté »
+  [58] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 29 160 jetons Jetons de cette conversation : entrée, sortie —  »
+  [59] bouton « Azoth · MAESTRO_A »
+  [60] bouton « Inconnu »
+  [61] bouton « Web » (ouvert)
+  [62] bouton « 29 160 jetons »
+  [63] case « Modèle local ou API » (ouvert)
+  [64] case « Pseudonymisation »
+AUTRE
+  [65] bouton « Afficher le menu »
+  [66] bouton « Fils et projets »
+  [67] bouton « Outils »

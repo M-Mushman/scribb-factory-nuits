@@ -1,0 +1,83 @@
+ONGLET : Produire
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Illustre une figure, ou exporte depuis Outils »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Texte »
+  [7] bouton « Image »
+  [8] bouton « Monter le bloc »
+  [9] bouton « Descendre le bloc »
+  [10] bouton « Monter le paragraphe »
+  [11] bouton « Descendre le paragraphe »
+  [12] bouton « Grille des faces »
+  [13] bouton « CALENDRIER SEMIS POTAGER — MARS À SEPTEMBRE »
+  [14] champ « Retoucher la face 1 : une phrase » (vide)
+  [15] bouton « Retoucher » (désactivé)
+FIL (fin) : «  — échalotes Dates indicatives selon la région et la protection. 1 Fais-moi un plan en 3 parties pour cette affiche de calendrier des semis de mars à septembre. »
+  [16] bouton « Éditer » (plus haut, faire défiler)
+  [17] bouton « Annoter » (plus haut, faire défiler)
+  [18] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [19] bouton « Écouter » (plus haut, faire défiler)
+  [20] bouton « 4 outils appelés » (plus haut, faire défiler)
+  [21] bouton « Code » (plus haut, faire défiler)
+  [22] bouton « figure-1.png » (plus haut, faire défiler)
+  [23] bouton « Code » (plus haut, faire défiler)
+  [24] bouton « figure-1.png »
+  [25] bouton « Code »
+  [26] bouton « Code » (plus bas, faire défiler)
+  [27] bouton « Éditer » (plus bas, faire défiler)
+  [28] bouton « Annoter » (plus bas, faire défiler)
+  [29] bouton « Faire de cette réponse un plan » (plus bas, faire défiler)
+  [30] bouton « Copier la réponse (Markdown) » (plus bas, faire défiler)
+  [31] bouton « Écouter » (plus bas, faire défiler)
+  [32] bouton « 1 source » (plus bas, faire défiler)
+  [33] bouton « Éditer » (plus bas, faire défiler)
+  [34] bouton « Annoter » (plus bas, faire défiler)
+  [35] bouton « Copier la réponse (Markdown) » (plus bas, faire défiler)
+  [36] bouton « Écouter » (plus bas, faire défiler)
+  [37] bouton « 1 source » (plus bas, faire défiler)
+ONGLETS
+  [38] onglet « Paramètres »
+  [39] onglet « Ma bibliothèque »
+  [40] onglet « La Une »
+  [41] onglet « Contexte projet »
+  [42] onglet « Notes »
+  [43] onglet « Plan »
+  [44] onglet « Carte »
+  [45] onglet « Documenter »
+  [46] onglet « Sommaire »
+  [47] onglet « Produire » (ouvert)
+  [48] onglet « Format »
+  [49] onglet « Illustrer »
+BANDEAU
+  [50] bouton « Crédits : 2 166 / 5 500 »
+  [51] bouton « Affiche calendrier semis potager mars à septembre »
+  [52] case « Mode clair ou sombre »
+  [53] bouton « Menu utilisateur — compte connecté »
+  [54] bouton « Aide du mode Produire »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 336 462 jetons Jetons de cette conversation : entrée, sortie — Conve »
+  [55] bouton « Azoth · MAESTRO_A »
+  [56] bouton « Inconnu »
+  [57] bouton « 336 462 jetons »
+  [58] case « Modèle local ou API » (ouvert)
+  [59] case « Pseudonymisation »
+AUTRE
+  [60] bouton « Afficher le menu »
+  [61] bouton « Fils et projets »
+  [62] bouton « Outils »
+  [63] bouton « Fais-moi une affiche en une page, type calendrier des semis de potager, mois pa… »
+  [64] bouton « Écris un contenu complet et organisé pour chaque mois, de mars à septembre, ave… »
+  [65] bouton « Calendrier des semis de potager de mars à septembre Mars Sous verre ou en serre… »
+  [66] bouton « Produire · Affiche A3 — Affiche calendrier semis potager mars à septembre — L'u… »
+  [67] bouton « Fais-moi une affiche PDF en une page, type calendrier des semis de potager, moi… »
+  [68] bouton « Voici le contenu complet et prêt pour l'affiche A3, une seule page, organisé mo… » (ouvert)
+  [69] bouton « Fais-moi une affiche en une page, type calendrier des semis de potager, mois pa… »
+  [70] bouton « CALENDRIER SEMIS POTAGER mars → septembre MARS Oignons — poireaux — betteraves … »
+  [71] bouton « Fais-moi un plan en 3 parties pour cette affiche de calendrier des semis de mar… »

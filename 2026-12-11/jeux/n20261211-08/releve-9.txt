@@ -1,0 +1,86 @@
+ONGLET : Documenter
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « /rapport, dans les outils, en fait un document »
+ERREUR : aucune
+FICHE « Précisions »
+  question « Quelle piste approfondir ? — plusieurs choix »
+  [1] case « « rapports institutionnels gestion déchets alimentaires compostage urbain 2024 2 » (plus haut, faire défiler)
+  [2] case « « étude scientifique compost urbain effets sur les sols déchets ménagers revue » »
+  [3] case « « circularité économie des déchets alimentaires compostage municipal programme i » (ouvert)
+  [4] case « « note technique compostage domestique et urbain collectivités gestion organique »
+  [5] case « « bibliographie compostage urbain mémoire environnement gestion organique urbain » (ouvert)
+  [6] bouton « Passer »
+  [7] bouton « Envoyer » (recommandé)
+SAISIE
+  [8] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [9] bouton « Plus d'actions »
+  [10] bouton « Écouter »
+  [11] bouton « Dicter »
+PAGE
+  [12] bouton « Maximiser : mode concentration »
+  [13] bouton « Le web est-il de retour » (ouvert)
+  [14] bouton « Brief »
+  [15] bouton « Synthèse »
+  [16] bouton « Points à vérifier »
+  [17] bouton « Écouter »
+  [18] bouton « Voix »
+  [19] bouton « Aa à empattements » (ouvert)
+  [20] bouton « Aa sans empattements »
+  [21] bouton « Pistes »
+  [22] bouton « Objectif »
+  [23] champ « Objectif » (« déterminer si le service de recherche we… »)
+  [24] bouton « Contraintes »
+  [25] champ « Contraintes » (« aucune posée par toi, hors le format dem… »)
+  [26] bouton « Hypothèses »
+  [27] champ « Hypothèses » (« le fil porte sur la préparation d'un mém… »)
+  [28] bouton « Période : Toute période · Sites : tout le web »
+  [29] bouton « Vérifier » (plus bas, faire défiler)
+  [30] bouton « Vérifier » (plus bas, faire défiler)
+  [31] bouton « Vérifier » (plus bas, faire défiler)
+  [32] bouton « Vérifier » (plus bas, faire défiler)
+  [33] bouton « Approfondir » (plus bas, faire défiler)
+FIL (fin) : « compostage urbain mémoire environnement gestion organique urbaine » — pour recueillir d'emblée des repères bibliographiques de travaux existants. Passer Envoyer »
+  [34] bouton « Éditer » (plus haut, faire défiler)
+  [35] bouton « Annoter » (plus haut, faire défiler)
+  [36] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [37] bouton « Écouter » (plus haut, faire défiler)
+  [38] bouton « Éditer » (plus haut, faire défiler)
+  [39] bouton « Annoter » (plus haut, faire défiler)
+  [40] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [41] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [42] bouton « Écouter » (plus haut, faire défiler)
+ONGLETS
+  [43] onglet « Paramètres »
+  [44] onglet « Ma bibliothèque »
+  [45] onglet « La Une »
+  [46] onglet « Contexte projet »
+  [47] onglet « Notes »
+  [48] onglet « Plan »
+  [49] onglet « Carte »
+  [50] onglet « Documenter » (ouvert)
+  [51] onglet « Sommaire »
+  [52] onglet « Produire »
+  [53] onglet « Illustrer »
+BANDEAU
+  [54] bouton « Crédits : 2 166 / 5 500 »
+  [55] bouton « SOURCES FIABLES MÉMOIRE COMPOSTAGE URBAIN »
+  [56] case « Mode clair ou sombre » (ouvert)
+  [57] bouton « Menu utilisateur — compte connecté »
+  [58] bouton « Aide du mode Documenter »
+  [59] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 101 047 jetons Jetons de cette conversation : entrée, sortie — »
+  [60] bouton « Azoth · MAESTRO_A »
+  [61] bouton « Inconnu »
+  [62] bouton « Web »
+  [63] bouton « 101 047 jetons »
+  [64] case « Modèle local ou API » (ouvert)
+  [65] case « Pseudonymisation »
+AUTRE
+  [66] bouton « Afficher le menu »
+  [67] bouton « Fils et projets »
+  [68] bouton « Outils »
+  [69] bouton « Je prépare un mémoire sur le compostage urbain. Je veux cinq sources fiables, g… »
+  [70] bouton « La recherche web est en panne passagère, je ne peux donc pas vérifier en ligne … »
+  [71] bouton « Le web est-il de retour ? Si oui, cherche cinq sources fiables récentes sur le … »
+  [72] bouton « ## Brief Objectif : déterminer si le service de recherche web est disponible, p… » (ouvert)

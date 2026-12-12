@@ -1,0 +1,60 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta réponse est prête »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Carnet de jardin · verger · idées »
+  [6] bouton « Garder la Une »
+  [7] bouton « Écouter »
+  [8] bouton « Voix »
+  [9] bouton « Mots » (ouvert)
+  [10] bouton « Carnet de jardin »
+  [11] bouton « verger »
+  [12] bouton « idées »
+  [13] bouton « page »
+  [14] bouton « carnet »
+  [15] bouton « écrit »
+  [16] bouton « nouvelle »
+  [17] bouton « gardant »
+  [18] bouton « retrouve »
+FIL (fin) : « . Je pourrai ainsi m'assurer que chaque information importante est incluse, et présenter les résultats sous forme de texte structuré si nécessaire. Je continue. »
+  [19] bouton « Éditer »
+  [20] bouton « Annoter »
+  [21] bouton « Copier la réponse (Markdown) »
+  [22] bouton « Écouter »
+ONGLETS
+  [23] onglet « Paramètres »
+  [24] onglet « Ma bibliothèque »
+  [25] onglet « La Une » (ouvert)
+  [26] onglet « Contexte projet »
+  [27] onglet « Notes »
+  [28] onglet « Plan »
+  [29] onglet « Carte »
+  [30] onglet « Documenter »
+  [31] onglet « Sommaire »
+  [32] onglet « Produire »
+  [33] onglet « Illustrer »
+BANDEAU
+  [34] bouton « Crédits : 2 134 / 5 500 »
+  [35] bouton « J'importe mon carnet de jardin : « Carne… »
+  [36] case « Mode clair ou sombre » (ouvert)
+  [37] bouton « Menu utilisateur — compte connecté »
+  [38] bouton « Aide du mode La Une »
+PIED : « SAFO Choisir le modèle — Hébergé en Suisse | CH | Crédits 2 134 −2 Solde de crédits du compte, relu après chaque réponse Pack suisse : modèles hébergés en Suiss »
+  [39] bouton « SAFO »
+  [40] bouton « CH »
+  [41] bouton « Crédits 2 134 −2 »
+  [42] bouton « Web » (ouvert)
+  [43] bouton « 18 217 jetons »
+  [44] case « Modèle local ou API » (ouvert)
+  [45] case « Pseudonymisation »
+AUTRE
+  [46] bouton « Afficher le menu »
+  [47] bouton « Fils et projets »
+  [48] bouton « Outils »

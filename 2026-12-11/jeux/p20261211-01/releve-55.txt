@@ -1,0 +1,64 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Attends la fin, ou ARRÊTER pour couper »
+ERREUR : aucune
+PAGE
+  [1] bouton « Annuler la frappe » (plus haut, faire défiler)
+  [2] bouton « Rétablir la frappe » (plus haut, faire défiler)
+  [3] bouton « Tableau » (plus haut, faire défiler)
+  [4] bouton « Séparateur » (plus haut, faire défiler)
+  [5] bouton « Saut de page » (plus haut, faire défiler)
+  [6] bouton « Diagramme » (plus haut, faire défiler)
+  [7] bouton « Bloc » (plus haut, faire défiler)
+  [8] bouton « Figure » (plus haut, faire défiler)
+  [9] champ « Texte de la partie 1 » (« CherLe moulin de Corbenoue a été constru… »)
+  [10] bouton « 3 Rédaction » (ouvert)
+  [11] bouton « Maximiser : mode concentration »
+  [12] champ « Texte de la partie 2 » (vide) (plus bas, faire défiler)
+  [13] champ « Texte de la partie 3 » (vide) (plus bas, faire défiler)
+  [14] champ « Texte de la partie 4 » (vide) (plus bas, faire défiler)
+  [15] champ « Texte de la partie 5 » (vide) (plus bas, faire défiler)
+  [16] champ « Texte de la partie 6 » (vide) (plus bas, faire défiler)
+  [17] champ « Texte de la partie 7 » (vide) (plus bas, faire défiler)
+ONGLETS
+  [18] onglet « Paramètres » (désactivé)
+  [19] onglet « Ma bibliothèque »
+  [20] onglet « La Une » (désactivé)
+  [21] onglet « Contexte projet »
+  [22] onglet « Notes » (désactivé)
+  [23] onglet « Plan » (désactivé)
+  [24] onglet « Carte »
+  [25] onglet « Documenter » (désactivé)
+  [26] onglet « Produire » (désactivé)
+  [27] onglet « Illustrer » (désactivé)
+BANDEAU
+  [28] bouton « Crédits : 2 177 / 5 500 »
+  [29] bouton « Dis-moi ce qu'on sait en général de l'hi… »
+  [30] case « Mode clair ou sombre »
+  [31] bouton « Menu utilisateur — compte connecté »
+  [32] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 400 mots | 283 606 jetons Jetons de cette conversation : entrée, sor »
+  [33] bouton « Azoth · MAESTRO_A »
+  [34] bouton « Inconnu »
+  [35] bouton « 400 mots »
+  [36] bouton « 283 606 jetons »
+  [37] case « Modèle local ou API » (désactivé)
+  [38] case « Pseudonymisation »
+AUTRE
+  [39] bouton « Afficher le menu »
+  [40] bouton « Fils et projets »
+  [41] bouton « Outils » (désactivé)
+  [42] bouton « Fermer »
+  [43] bouton « Appliquer au bloc « Partie 1 » » (désactivé)
+  [44] bouton « Appliquer au bloc « Partie 2 » » (désactivé)
+  [45] bouton « Appliquer au bloc « Partie 3 » » (désactivé)
+  [46] bouton « Appliquer au bloc « Partie 4 » » (désactivé)
+  [47] bouton « Appliquer au bloc « Partie 5 » » (désactivé)
+  [48] bouton « Appliquer au bloc « Partie 6 » » (désactivé)
+  [49] bouton « Appliquer au bloc « Partie 7 » » (désactivé)
+  [50] bouton « Effacer »
+  [51] champ « Demander au modèle » (désactivé)
+  [52] bouton « Plus d'actions » (désactivé)
+  [53] bouton « Écouter »
+  [54] bouton « Envoyer » (désactivé)

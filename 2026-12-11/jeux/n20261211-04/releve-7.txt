@@ -1,0 +1,82 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Réponds pour affiner ton document »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Montrer les documents joints (1) »
+  [4] bouton « Écouter »
+  [5] bouton « Dicter »
+PAGE
+  [6] bouton « Maximiser : mode concentration »
+  [7] bouton « Texte » (ouvert)
+  [8] bouton « Map »
+  [9] bouton « Nodes »
+  [10] bouton « Ajouter »
+  [11] bouton « Écouter »
+  [12] bouton « Voix »
+  [13] bouton « Aa à empattements » (ouvert)
+  [14] bouton « Aa sans empattements »
+  [15] champ « Titre du plan » (« Recettes de famille »)
+  [16] champ « Titre de la partie 1 » (« 1 — Gâteau au miel »)
+  [17] bouton « Avancer la partie » (désactivé)
+  [18] bouton « Reculer la partie »
+  [19] bouton « Retirer la partie »
+  [20] champ « Résumé de la partie 1 » (« **Ingrédients** - 100 g de miel - 2 œufs… »)
+  [21] champ « Titre de la partie 2 » (« 2 — Soupe de courge »)
+  [22] bouton « Avancer la partie »
+  [23] bouton « Reculer la partie »
+  [24] bouton « Retirer la partie »
+  [25] champ « Résumé de la partie 2 » (« **Ingrédients** - 1 kg de courge - 1 oig… ») (plus bas, faire défiler)
+  [26] champ « Titre de la partie 3 » (« 3 — Pâtes au pesto ») (plus bas, faire défiler)
+  [27] bouton « Avancer la partie » (plus bas, faire défiler)
+  [28] bouton « Reculer la partie » (désactivé) (plus bas, faire défiler)
+  [29] bouton « Retirer la partie » (plus bas, faire défiler)
+  [30] champ « Résumé de la partie 3 » (« **Ingrédients** - 400 g de pâtes - 1 gou… ») (plus bas, faire défiler)
+FIL (fin) : « n Cuire les pâtes. Émincer la gousse d'ail, ajouter le parmesan, les feuilles de basilic et la cuillère à soupe. Mixer le pesto, puis le servir sur les pâtes. 1 »
+  [31] bouton « Précisions · répondues » (plus haut, faire défiler)
+  [32] bouton « Éditer » (plus haut, faire défiler)
+  [33] bouton « Annoter » (plus haut, faire défiler)
+  [34] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [35] bouton « Écouter » (plus haut, faire défiler)
+  [36] bouton « 1 source » (plus haut, faire défiler)
+  [37] bouton « Copier la réponse (Markdown) »
+  [38] bouton « Éditer »
+  [39] bouton « Annoter »
+  [40] bouton « Écouter »
+  [41] bouton « 1 source »
+ONGLETS
+  [42] onglet « Paramètres »
+  [43] onglet « Ma bibliothèque »
+  [44] onglet « La Une »
+  [45] onglet « Contexte projet »
+  [46] onglet « Notes »
+  [47] onglet « Plan » (ouvert)
+  [48] onglet « Carte »
+  [49] onglet « Documenter »
+  [50] onglet « Sommaire »
+  [51] onglet « Produire »
+  [52] onglet « Illustrer »
+BANDEAU
+  [53] bouton « Crédits : 2 166 / 5 500 »
+  [54] bouton « Livret de trois recettes familiales »
+  [55] case « Mode clair ou sombre » (ouvert)
+  [56] bouton « Menu utilisateur — compte connecté »
+  [57] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 1 doc. · 1 439 / 200 000 car. 1 439 caractères | 142 521 jetons Jeto »
+  [58] bouton « Azoth · MAESTRO_A »
+  [59] bouton « Inconnu »
+  [60] bouton « 1 doc. · 1 439 / 200 000 car. »
+  [61] bouton « 142 521 jetons »
+  [62] case « Modèle local ou API » (ouvert)
+  [63] case « Pseudonymisation »
+AUTRE
+  [64] bouton « Afficher le menu »
+  [65] bouton « Fils et projets »
+  [66] bouton « Outils »
+  [67] bouton « J'ai trois recettes de famille dans mes notes (je les fournis). Je veux un peti… »
+  [68] bouton « Je n'ai pas les trois recettes sous les yeux : le seul document joint reste le … »
+  [69] bouton « Réunir les trois receVoici mes trois recettes. 1) Gâteau au miel : 100g miel, 2… »
+  [70] bouton « --- # Recettes de famille ## 1 — Gâteau au miel **Ingrédients** - 100 g de miel… » (ouvert)

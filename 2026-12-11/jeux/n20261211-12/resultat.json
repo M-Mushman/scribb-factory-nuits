@@ -1,0 +1,37 @@
+{
+ "id": "n20261211-12",
+ "intention": "maison-notice-chauffage",
+ "persona": "methodique",
+ "meneur": "azoth",
+ "modele": "MAESTRO_A",
+ "abouti": false,
+ "fin": "meneur_invalide",
+ "gestes": 1,
+ "invalides": 2,
+ "credits_depenses": 0,
+ "jalons_atteints": 0,
+ "jalons_total": 2,
+ "restants": [
+  {
+   "note": {
+    "mots_min": 60
+   }
+  },
+  {
+   "export": {
+    "ext": "pdf",
+    "pages_min": 1,
+    "mots": [
+     "radiateur"
+    ]
+   }
+  }
+ ],
+ "detours": {
+  "annonces": [],
+  "joues": []
+ },
+ "duree_s": 45,
+ "duree_sans_blocage_s": 45,
+ "signaux": []
+}

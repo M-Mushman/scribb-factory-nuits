@@ -1,0 +1,94 @@
+{
+ "v": [
+  {
+   "meta": {
+    "mode": "document",
+    "updated_at": 1797043829826,
+    "persona_id": "nabu",
+    "search_mode": "standard",
+    "project_id": "1797043903637-bomno0p",
+    "retrieval_scope": null,
+    "id": "1797043820843-bkjvay2",
+    "chat_web": false,
+    "context_servers": null,
+    "title": "Gardienne de phare, lettre découverte",
+    "message_count": 2,
+    "created_at": 1797043820843
+   },
+   "messages": [
+    {
+     "kara_debit": null,
+     "completion_tokens": null,
+     "safo_like": null,
+     "role": "user",
+     "tool_calls_json": null,
+     "intent": "notes",
+     "model": null,
+     "sent_to_plan": null,
+     "content": "Je veux noter mes idées pour ma nouvelle : une gardienne de phare qui trouve une lettre. Ajoute une note avec ces idées, puis propose un plan en trois temps.",
+     "id": "1797043829846-2ih95zv",
+     "provider_id": null,
+     "followups_json": null,
+     "prompt_tokens": null,
+     "session_id": "1797043820843-bkjvay2",
+     "timestamp": 1797043829826,
+     "sources_json": null,
+     "layout_id": null
+    },
+    {
+     "kara_debit": null,
+     "completion_tokens": 5882,
+     "safo_like": null,
+     "role": "assistant",
+     "tool_calls_json": null,
+     "intent": "notes",
+     "model": "orchestrateur/MAESTRO_A",
+     "sent_to_plan": null,
+     "content": "Une gardienne de phare qui trouve une lettre.\n\n**Plan en trois temps**\n\n**Premier temps — Le geste.** La gardienne, au milieu d'une routine de veille, découvre la lettre dans un endroit inattendu : un tiroir, une pochette, une boîte qui n'était pas là. Elle ne lit pas. Ou elle lit, mais ne comprend pas. Le phare tourne, la mer fait son bruit, et la lettre reste là, fermée ou déjà déchirée, posée sur la table du garde-manger. Ce temps pose le monde sans le troubler encore : la solitude habituelle, le rituel du feu, la distance entre la lumière et l'horizon.\n\n**Deuxième temps — La lettre.** Elle ouvre. Ou quelqu'un la force à ouvrir. Ce qui est écrit bouscule le reste : un nom, une phrase qui ne devrait pas être là, un lien à une personne ou à un événement que la gardienne a enterré, oublié ou qu'elle n'avait jamais su. Le phare devient un espace qui retient le souffle. Le passé n'arrive pas : il rentre. Ce temps porte le tour de la nouvelle ; le lecteur apprend ce que la gardienne apprend, ou ce qu'elle refuse d'accepter.\n\n**Troisième temps — La lumière.** La gardienne fait un choix : répondre, détruire, laisser l'encre sécher sans jamais relire. Elle repart à son poste, ou elle quitte le phare, ou elle garde la lettre mais change la façon dont elle garde le feu. Le dernier geste n'est ni une révélation spectaculaire ni un closure définitive ; c'est un réglage fin, comme la mise au point du phare, une légère correction de l'axe qui change ce que la lumière atteint.",
+     "id": "1797043829846-rz4pmyn",
+     "provider_id": "custom_azoth",
+     "followups_json": null,
+     "prompt_tokens": 38423,
+     "session_id": "1797043820843-bkjvay2",
+     "timestamp": 1797043829826,
+     "sources_json": null,
+     "layout_id": null
+    }
+   ]
+  },
+  {
+   "meta": {
+    "mode": "document",
+    "updated_at": 1796853119580,
+    "persona_id": "nabu",
+    "search_mode": "standard",
+    "project_id": "1796853111794-35si8s4",
+    "retrieval_scope": null,
+    "id": "1796853119580-md303z8",
+    "chat_web": true,
+    "context_servers": null,
+    "title": "Nouvelle conversation",
+    "message_count": 0,
+    "created_at": 1796853119580
+   },
+   "messages": []
+  },
+  {
+   "meta": {
+    "mode": "document",
+    "updated_at": 1796853107604,
+    "persona_id": "nabu",
+    "search_mode": "standard",
+    "project_id": "1796853107687-m58qpbi",
+    "retrieval_scope": null,
+    "id": "1796853107604-9o6hkcw",
+    "chat_web": true,
+    "context_servers": null,
+    "title": "Nouvelle conversation",
+    "message_count": 0,
+    "created_at": 1796853107604
+   },
+   "messages": []
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+ONGLET : Documenter
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « /rapport, dans les outils, en fait un document »
+ERREUR : aucune
+FICHE « Précisions »
+  question « Quelle piste approfondir ? — plusieurs choix »
+  [1] case « « INRAE Abes fiche pédagogique abeille ruche collégien PDF » — recherche sur le  »
+  [2] case « « INRAE Abes biologie abeille cycle de vie reine ouvrières drones schéma » — rec » (ouvert)
+  [3] case « « INRAE Abes production miel butinage alvéole évaporation cire PDF » — recherche »
+  [4] bouton « Passer »
+  [5] bouton « Envoyer » (recommandé)
+SAISIE
+  [6] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [7] bouton « Plus d'actions »
+  [8] bouton « Écouter »
+  [9] bouton « Dicter »
+PAGE
+  [10] bouton « Maximiser : mode concentration »
+  [11] bouton « Pour un exposé de collège, trouve deux sources fiables (site institutionnel ou… » (ouvert)
+  [12] bouton « Brief »
+  [13] bouton « Synthèse »
+  [14] bouton « Le réseau Abes »
+  [15] bouton « Écouter »
+  [16] bouton « Voix »
+  [17] bouton « Aa à empattements » (ouvert)
+  [18] bouton « Aa sans empattements »
+  [19] bouton « Ce que l'on trouve sur la page « Éducation » du réseau Abes »
+  [20] bouton « Comment retrouver la fiche exacte »
+  [21] bouton « Ce que cette fiche t'apporte par rapport à la fédération »
+  [22] bouton « Points à vérifier »
+  [23] bouton « Pistes »
+  [24] bouton « Objectif »
+  [25] champ « Objectif » (« approfondir la piste « INRAE réseau Abes… »)
+  [26] bouton « Contraintes »
+  [27] champ « Contraintes » (« exposé de collège, explication accessibl… »)
+  [28] bouton « Hypothèses »
+  [29] champ « Hypothèses » (« tu cherches une page du portail INRAE qu… »)
+  [30] bouton « Période : Toute période · Sites : tout le web »
+  [31] bouton « Vérifier » (plus bas, faire défiler)
+  [32] bouton « Vérifier » (plus bas, faire défiler)
+  [33] bouton « Vérifier » (plus bas, faire défiler)
+  [34] bouton « Vérifier » (plus bas, faire défiler)
+  [35] bouton « Approfondir » (plus bas, faire défiler)
+FIL (fin) : « on cire PDF » — recherche sur le portail INRAE, rubrique « Environnement » ou « Biodiversité » ; on y trouve les fiches sur la production du miel Passer Envoyer »
+  [36] bouton « Éditer » (plus haut, faire défiler)
+  [37] bouton « Annoter » (plus haut, faire défiler)
+  [38] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [39] bouton « Écouter » (plus haut, faire défiler)
+  [40] bouton « Éditer » (plus haut, faire défiler)
+  [41] bouton « Annoter » (plus haut, faire défiler)
+  [42] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [43] bouton « Écouter » (plus haut, faire défiler)
+  [44] bouton « 1 source » (plus haut, faire défiler)
+  [45] bouton « Éditer » (plus haut, faire défiler)
+  [46] bouton « Annoter » (plus haut, faire défiler)
+  [47] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [48] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [49] bouton « Écouter » (plus haut, faire défiler)
+  [50] bouton « Éditer » (plus haut, faire défiler)
+  [51] bouton « Annoter » (plus haut, faire défiler)
+  [52] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [53] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [54] bouton « Écouter » (plus haut, faire défiler)
+  [55] bouton « Éditer » (plus haut, faire défiler)
+  [56] bouton « Annoter » (plus haut, faire défiler)
+  [57] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [58] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [59] bouton « Écouter » (plus haut, faire défiler)
+  [60] bouton « Éditer »
+  [61] bouton « Annoter »
+  [62] bouton « Faire de cette réponse un plan »
+  [63] bouton « Copier la réponse (Markdown) »
+  [64] bouton « Écouter »
+ONGLETS
+  [65] onglet « Paramètres »
+  [66] onglet « Ma bibliothèque »
+  [67] onglet « La Une »
+  [68] onglet « Contexte projet »
+  [69] onglet « Notes »
+  [70] onglet « Plan »
+  [71] onglet « Carte »
+  [72] onglet « Documenter » (ouvert)
+  [73] onglet « Sommaire »
+  [74] onglet « Produire »
+  [75] onglet « Illustrer »
+BANDEAU
+  [76] bouton « Crédits : 2 166 / 5 500 »
+  [77] bouton « L'IMPORTANCE DES ABEILLES POUR L'ALIMENTATION »
+  [78] case « Mode clair ou sombre » (ouvert)
+  [79] bouton « Menu utilisateur — compte connecté »
+  [80] bouton « Aide du mode Documenter »
+  [81] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 651 853 jetons Jetons de cette conversation : entrée, sortie — »
+  [82] bouton « Azoth · MAESTRO_A »
+  [83] bouton « Inconnu »
+  [84] bouton « Web »
+  [85] bouton « 651 853 jetons »
+  [86] case « Modèle local ou API » (ouvert)
+  [87] case « Pseudonymisation »
+AUTRE
+  [88] bouton « Afficher le menu »
+  [89] bouton « Fils et projets »
+  [90] bouton « Outils »
+  [91] bouton « Explique-moi pourquoi les abeilles sont importantes, en mots simples, pour un e… »
+  [92] bouton « Les abeilles sont des petites ouvrières sans lesquelles notre assiette serait b… »
+  [93] bouton « Trouve-moi des sources fiables sur la vie d'une ruche : la hiérarchie des abeil… »
+  [94] bouton « Je vais chercher deux sources fiables sur la hiérarchie des abeilles, le cycle … »
+  [95] bouton « Pour un exposé de collège, trouve deux sources fiables (site institutionnel ou … »
+  [96] bouton « ## Brief Objectif : trouver deux sources fiables (site institutionnel ou encycl… »
+  [97] bouton « Approfondis ces pistes, en gardant ce qui est déjà établi : - « site institutio… »
+  [98] bouton « Le service de recherche web est en panne pour le moment ; je ne peux donc ni vé… »
+  [99] bouton « Approfondis cette piste, en gardant ce qui est déjà établi : « INRAE fiche péda… »
+  [100] bouton « ## Brief Objectif : approfondir la piste « INRAE fiche pédagogique abeille ruch… »
+  [101] bouton « Approfondis cette piste, en gardant ce qui est déjà établi : « INRAE abeille cy… »
+  [102] bouton « Le service de recherche web n'a pas abouti pour l'une des deux fois (panne pass… » (ouvert)

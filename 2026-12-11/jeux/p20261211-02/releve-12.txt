@@ -1,0 +1,70 @@
+ONGLET : Documenter
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « La poignée du haut : les outils de cet onglet »
+ERREUR : Aucune sortie son n'est disponible : branchez un casque ou des haut-parleurs, puis réessayez.
+SAISIE
+  [1] bouton « Aucune sortie son n'est disponible : branchez un casque ou des haut-parleurs, pu »
+  [2] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (« Élaborer le plan d'un guide illustré de … »)
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+  [5] bouton « Envoyer »
+PAGE
+  [6] bouton « Maximiser : mode concentration »
+  [7] bouton « Aa à empattements » (ouvert)
+  [8] bouton « Aa sans empattements »
+  [9] bouton « Objectif »
+  [10] champ « Objectif » (« Élaborer le plan d'un guide illustré de … »)
+  [11] bouton « Contraintes »
+  [12] champ « Contraintes » (vide)
+  [13] bouton « Hypothèses »
+  [14] champ « Hypothèses » (« Sujet : guide illustré de randonnée en m… ») (plus bas, faire défiler)
+  [15] bouton « Période : Toute période · Sites : tout le web » (plus bas, faire défiler)
+FIL (fin) : « voir comment on structure le guide. Tu as raison, le fil Documenter montre bien comment on structure un guide : cadrage, sources, vérification, plan, rédaction. »
+  [16] bouton « Éditer »
+  [17] bouton « Annoter »
+  [18] bouton « Copier la réponse (Markdown) »
+  [19] bouton « Écouter »
+  [20] bouton « Éditer » (plus bas, faire défiler)
+  [21] bouton « Annoter » (plus bas, faire défiler)
+  [22] bouton « Copier la réponse (Markdown) » (plus bas, faire défiler)
+  [23] bouton « Écouter » (plus bas, faire défiler)
+  [24] bouton « Éditer » (plus bas, faire défiler)
+  [25] bouton « Annoter » (plus bas, faire défiler)
+  [26] bouton « Copier la réponse (Markdown) » (plus bas, faire défiler)
+  [27] bouton « Écouter » (plus bas, faire défiler)
+ONGLETS
+  [28] onglet « Paramètres »
+  [29] onglet « Ma bibliothèque »
+  [30] onglet « La Une »
+  [31] onglet « Contexte projet »
+  [32] onglet « Notes »
+  [33] onglet « Plan »
+  [34] onglet « Carte »
+  [35] onglet « Documenter » (ouvert)
+  [36] onglet « Sommaire »
+  [37] onglet « Produire »
+  [38] onglet « Illustrer »
+BANDEAU
+  [39] bouton « Crédits : 2 177 / 5 500 »
+  [40] bouton « Guide randonnée débutants club »
+  [41] case « Mode clair ou sombre »
+  [42] bouton « Menu utilisateur — compte connecté »
+  [43] bouton « Aide du mode Documenter »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 97 896 jetons Jetons de cette conversation : entrée, sortie —  »
+  [44] bouton « Azoth · MAESTRO_A »
+  [45] bouton « Inconnu »
+  [46] bouton « Web »
+  [47] bouton « 97 896 jetons »
+  [48] case « Modèle local ou API » (ouvert)
+  [49] case « Pseudonymisation »
+AUTRE
+  [50] bouton « Afficher le menu »
+  [51] bouton « Fils et projets »
+  [52] bouton « Outils »
+  [53] bouton « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… » (ouvert)
+  [54] bouton « Un guide pour débutants repose sur cinq éléments : le profil de la marche (dist… »
+  [55] bouton « Pour un petit groupe de débutants, sans région précise. Donne-moi la liste des … »
+  [56] bouton « Un guide pour débutants doit contenir : le profil de la marche (distance, déniv… »
+  [57] bouton « Élaborer le plan d'un guide illustré de randonnée en montagne pour débutants, s… »
+  [58] bouton « Tu as raison, le fil Documenter montre bien comment on structure un guide : cad… »

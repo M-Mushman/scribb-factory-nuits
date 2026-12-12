@@ -1,0 +1,65 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « La poignée du haut : les outils de cet onglet »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Carnet de jardin · verger · idées »
+  [6] bouton « Garder la Une »
+  [7] bouton « Écouter »
+  [8] bouton « Voix »
+  [9] bouton « Images du sujet » (ouvert)
+  [10] bouton « Référence » (ouvert)
+  [11] bouton « W fr.wikipedia.org Les Carnets de l'Apothicaire Les Carnets de l'Apothicaire (薬屋 »
+  [12] bouton « Mots » (ouvert)
+  [13] bouton « Carnet de jardin »
+  [14] bouton « verger »
+  [15] bouton « idées »
+  [16] bouton « nouvelle »
+  [17] bouton « page »
+  [18] bouton « écrit »
+  [19] bouton « gardant »
+  [20] bouton « retrouve »
+  [21] bouton « Au contexte »
+  [22] bouton « Approfondir en Documenter »
+FIL (fin) : « s.net:8443 Une fois le dépôt fait, reviens ici : je vérifierai ce qui a été reçu, puis je rédigerai directement la note résumé du verger. Précisions · répondues »
+  [23] lien « azoth.tailaae476.ts.net:8443 »
+  [24] bouton « Précisions · répondues »
+  [25] bouton « Éditer »
+  [26] bouton « Annoter »
+  [27] bouton « Copier la réponse (Markdown) »
+  [28] bouton « Écouter »
+ONGLETS
+  [29] onglet « Paramètres »
+  [30] onglet « Ma bibliothèque »
+  [31] onglet « La Une » (ouvert)
+  [32] onglet « Contexte projet »
+  [33] onglet « Notes »
+  [34] onglet « Plan »
+  [35] onglet « Carte »
+  [36] onglet « Documenter »
+  [37] onglet « Sommaire »
+  [38] onglet « Produire »
+  [39] onglet « Illustrer »
+BANDEAU
+  [40] bouton « Crédits : 2 166 / 5 500 »
+  [41] bouton « J'importe mon carnet de jardin : « Carne… »
+  [42] case « Mode clair ou sombre »
+  [43] bouton « Menu utilisateur — compte connecté »
+  [44] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 57 568 jetons Jetons de cette conversation : entrée, sortie —  »
+  [45] bouton « Azoth · MAESTRO_A »
+  [46] bouton « Inconnu »
+  [47] bouton « Web » (ouvert)
+  [48] bouton « 57 568 jetons »
+  [49] case « Modèle local ou API » (ouvert)
+  [50] case « Pseudonymisation »
+AUTRE
+  [51] bouton « Afficher le menu »
+  [52] bouton « Fils et projets »
+  [53] bouton « Outils »

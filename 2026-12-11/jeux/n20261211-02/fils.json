@@ -1,0 +1,98 @@
+{
+ "v": [
+  {
+   "meta": {
+    "mode": "chat",
+    "updated_at": 1797037562437,
+    "persona_id": "nabu",
+    "search_mode": "standard",
+    "project_id": null,
+    "retrieval_scope": null,
+    "id": "1797037395531-bud3417",
+    "chat_web": true,
+    "context_servers": null,
+    "title": "Résumé verger du carnet",
+    "message_count": 4,
+    "created_at": 1797037395531
+   },
+   "messages": [
+    {
+     "kara_debit": null,
+     "completion_tokens": null,
+     "safo_like": null,
+     "role": "user",
+     "tool_calls_json": null,
+     "intent": "chat",
+     "model": null,
+     "sent_to_plan": null,
+     "content": "J'importe mon carnet de jardin : « Carnet de jardin ». Retrouve ce que j'y ai écrit sur le verger et fais-en un résumé d'une page dans une nouvelle note, en gardant mes idées.",
+     "id": "1797037395849-axyv3vc",
+     "provider_id": null,
+     "followups_json": null,
+     "prompt_tokens": null,
+     "session_id": "1797037395531-bud3417",
+     "timestamp": 1797037395842,
+     "sources_json": null,
+     "layout_id": null
+    },
+    {
+     "kara_debit": null,
+     "completion_tokens": 4204,
+     "safo_like": null,
+     "role": "assistant",
+     "tool_calls_json": "[{\"call_id\":\"1797037395842-6bgwlyt:c1\",\"server_name\":\"orchestrateur/MAESTRO_A\",\"tool_name\":\"ask_user\",\"arguments\":null,\"risk\":\"read_only_declared\",\"decision\":\"auto\",\"clarification\":{\"pivot\":{\"v\":1,\"request_id\":\"1797037395842-6bgwlyt:c1\",\"kind\":\"questions\",\"source\":{\"kind\":\"orchestrator\",\"name\":\"orchestrateur/MAESTRO_A\",\"provider_id\":\"custom_azoth\",\"server_id\":null,\"pseudonymized\":false},\"message\":\"\",\"plan\":null,\"questions\":[{\"id\":\"documents\",\"header\":\"Carnet\",\"question\":\"Votre carnet « Carnet de jardin » n'est pas encore disponible dans cette conversation. Pour retrouver ce que vous avez écrit sur le verger et en rédiger un résumé, pourriez-vous coller ici les passages qui en parlent ?\",\"select\":\"single\",\"required\":true,\"options\":[{\"value\":\"1\",\"label\":\"Je les colle en réponse\",\"description\":\"\",\"recommended\":true},{\"value\":\"2\",\"label\":\"Travailler sans eux\",\"description\":\"\",\"recommended\":false}],\"allow_other\":true,\"text\":null,\"min_items\":null,\"max_items\":null}],\"warning\":null,\"round\":1},\"asked_at\":1797037420427,\"answer\":{\"outcome\":\"accept\",\"answers\":{\"documents\":\"1\"},\"other\":{},\"note\":\"\"},\"outcome\":\"accept\",\"line\":\"Précisions de l'utilisateur : Carnet — Je les colle en réponse.\",\"closed_at\":1797037451349},\"mode\":\"chat\",\"step\":null}]",
+     "intent": "chat",
+     "model": "orchestrateur/MAESTRO_A",
+     "sent_to_plan": null,
+     "content": "Ton « Carnet de jardin » n'est pas encore dans ton brain : je n'y vois aucun document.\n\nPour que je puisse le lire et te produire le résumé, dépose-le via ce lien (fichiers texte, markdown, pdf, docx, odt, images — max 20 fichiers, 50 Mio chacun) :\n\nhttps://azoth.tailaae476.ts.net:8443/brain/depot/bd1.5adba807dabb4f6d946c8840976b2cf8.1797038402.QOC2fW1caAwP7ndgPjjTL2KQAT9ZYRZToI_2EPfG74w\n\nUne fois le dépôt fait, reviens ici : je vérifierai ce qui a été reçu, puis je rédigerai directement la note résumé du verger.",
+     "id": "1797037395849-onei2sr",
+     "provider_id": "custom_azoth",
+     "followups_json": null,
+     "prompt_tokens": 53364,
+     "session_id": "1797037395531-bud3417",
+     "timestamp": 1797037395842,
+     "sources_json": null,
+     "layout_id": null
+    },
+    {
+     "kara_debit": null,
+     "completion_tokens": null,
+     "safo_like": null,
+     "role": "user",
+     "tool_calls_json": null,
+     "intent": "chat",
+     "model": null,
+     "sent_to_plan": null,
+     "content": "Quel fichier du carnet couvrir exactement ?",
+     "id": "1797037562438-bpu9mv3",
+     "provider_id": null,
+     "followups_json": null,
+     "prompt_tokens": null,
+     "session_id": "1797037395531-bud3417",
+     "timestamp": 1797037562437,
+     "sources_json": null,
+     "layout_id": null
+    },
+    {
+     "kara_debit": null,
+     "completion_tokens": 2763,
+     "safo_like": null,
+     "role": "assistant",
+     "tool_calls_json": null,
+     "intent": "chat",
+     "model": "orchestrateur/MAESTRO_A",
+     "sent_to_plan": null,
+     "content": "Aucun fichier du « Carnet de jardin » n'est encore dans ton brain : je ne peux donc pas désigner un fichier, un chapitre ou une page précis — il n'y a rien à choisir.\n\nPour que je puisse lire ce que tu y as écrit sur le verger, il faut d'abord que tu l'importes via le bouton d'import de ton application (ou le lien de dépôt qui t'a été proposé). Dès qu'il sera reçu, je pourrai identifier le ou les fichiers concernés et te produire le résumé.",
+     "id": "1797037562438-mpwoy7z",
+     "provider_id": "custom_azoth",
+     "followups_json": null,
+     "prompt_tokens": 21200,
+     "session_id": "1797037395531-bud3417",
+     "timestamp": 1797037562437,
+     "sources_json": null,
+     "layout_id": null
+    }
+   ]
+  }
+ ]
+}

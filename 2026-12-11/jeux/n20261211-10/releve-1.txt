@@ -1,0 +1,70 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta réponse est prête »
+ERREUR : aucune
+FICHE « Précisions »
+  question « Et ensuite ? »
+  [1] choix « Chercher des sources → Documenter (recommandé) » (choisi)
+  [2] choix « Faire le plan → Plan »
+  [3] choix « On continue à discuter »
+  [4] bouton « Envoyer » (recommandé)
+SAISIE
+  [5] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [6] bouton « Plus d'actions »
+  [7] bouton « Écouter »
+  [8] bouton « Dicter »
+PAGE
+  [9] bouton « fleurs · format · page »
+  [10] bouton « Garder la Une »
+  [11] bouton « Écouter »
+  [12] bouton « Voix »
+  [13] bouton « Mots » (ouvert)
+  [14] bouton « fleurs »
+  [15] bouton « format »
+  [16] bouton « page »
+  [17] bouton « avril »
+  [18] bouton « belle »
+  [19] bouton « bourse »
+  [20] bouton « centre »
+  [21] bouton « fêtes »
+  [22] bouton « informations »
+  [23] bouton « plantes »
+  [24] bouton « entrée »
+  [25] bouton « haut »
+  [26] bouton « préférence »
+  [27] bouton « salle »
+FIL (fin) : « tu veux que je le fasse. Précisions Et ensuite ? Et ensuite ? Chercher des sources → Documenter (recommandé) Faire le plan → Plan On continue à discuter Envoyer »
+  [28] bouton « Éditer »
+  [29] bouton « Annoter »
+  [30] bouton « Copier la réponse (Markdown) »
+  [31] bouton « Écouter »
+ONGLETS
+  [32] onglet « Paramètres »
+  [33] onglet « Ma bibliothèque »
+  [34] onglet « La Une » (ouvert)
+  [35] onglet « Contexte projet »
+  [36] onglet « Notes »
+  [37] onglet « Plan »
+  [38] onglet « Carte »
+  [39] onglet « Documenter »
+  [40] onglet « Sommaire »
+  [41] onglet « Produire »
+  [42] onglet « Illustrer »
+BANDEAU
+  [43] bouton « Crédits : 2 166 / 5 500 »
+  [44] bouton « Je veux une affiche pour la bourse aux p… »
+  [45] case « Mode clair ou sombre »
+  [46] bouton « Menu utilisateur — compte connecté »
+  [47] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 23 156 jetons Jetons de cette conversation : entrée, sortie —  »
+  [48] bouton « Azoth · MAESTRO_A »
+  [49] bouton « Inconnu »
+  [50] bouton « Web » (ouvert)
+  [51] bouton « 23 156 jetons »
+  [52] case « Modèle local ou API » (ouvert)
+  [53] case « Pseudonymisation » (ouvert)
+AUTRE
+  [54] bouton « Afficher le menu »
+  [55] bouton « Fils et projets »
+  [56] bouton « Outils »

@@ -1,0 +1,94 @@
+{
+ "v": [
+  {
+   "meta": {
+    "mode": "document",
+    "updated_at": 1797040727829,
+    "persona_id": "nabu",
+    "search_mode": "standard",
+    "project_id": null,
+    "retrieval_scope": null,
+    "id": "1797040692021-b38owbi",
+    "chat_web": true,
+    "context_servers": null,
+    "title": "Remise en forme compte-rendu AG 2025",
+    "message_count": 2,
+    "created_at": 1797040692021
+   },
+   "messages": [
+    {
+     "kara_debit": null,
+     "completion_tokens": null,
+     "safo_like": null,
+     "role": "user",
+     "tool_calls_json": null,
+     "intent": "chat",
+     "model": null,
+     "sent_to_plan": null,
+     "content": "Avec le compte-rendu déposé, remets mes notes en une note propre, en les classant par thèmes avec des titres, et garde le résultat. Format : une note claire avec des titres, sans code.",
+     "id": "1797040727927-lk0sqem",
+     "provider_id": null,
+     "followups_json": null,
+     "prompt_tokens": null,
+     "session_id": "1797040692021-b38owbi",
+     "timestamp": 1797040727829,
+     "sources_json": null,
+     "layout_id": null
+    },
+    {
+     "kara_debit": null,
+     "completion_tokens": 1550,
+     "safo_like": null,
+     "role": "assistant",
+     "tool_calls_json": null,
+     "intent": "chat",
+     "model": "orchestrateur/MAESTRO_A",
+     "sent_to_plan": true,
+     "content": "# Compte rendu — Assemblée générale 2025 (Jardins du Plateau)\n\n## Séance\n\nDate : 14 mars 2025 — salle des fêtes. 31 adhérents présents sur 54, quorum atteint. Présidence : Léa Martin. Secrétaire : Noé Bernard. Séance levée à 21 h 40. Prochaine assemblée : mars 2026.\n\n## Rapport moral\n\nL'année a vu l'ouverture de deux nouvelles parcelles, une fête des semences en avril (environ 200 visiteurs) et trois ateliers de taille en hiver. Les difficultés ont porté sur l'arrosage en juillet, cuves vides dès le 10, et deux vols d'outils dans l'abri. Le rapport moral est adopté à l'unanimité.\n\n## Rapport financier\n\nRecettes : 4 820 € (dont 2 700 € de cotisations, 1 450 € de subvention municipale). Dépenses : 4 310 € (dont 1 900 € pour la nouvelle cuve, 640 € d'assurance). Excédent : 510 €. Le rapport financier est adopté (29 pour, 2 abstentions).\n\n## Décisions\n\nCotisation : passe de 50 € à 55 € à partir de 2026 (adopté, 27 pour, 4 contre). Achat d'une troisième cuve de 1 000 litres avant juin (adopté à l'unanimité). Installation d'un cadenas à code pour l'abri, code changé chaque trimestre (adopté). Création d'un groupe « compost » animé par Noé Bernard (adopté).\n\n## Questions diverses\n\nAtelier pour les enfants le mercredi : à étudier par le bureau. Échange de graines avec l'école voisine : accueillie favorablement.",
+     "id": "1797040727927-wf0bdqp",
+     "provider_id": "custom_azoth",
+     "followups_json": null,
+     "prompt_tokens": 22603,
+     "session_id": "1797040692021-b38owbi",
+     "timestamp": 1797040727829,
+     "sources_json": "[{\"content\":\"# Assemblée générale 2025 — association Les Jardins du Plateau\\n\\nCompte rendu brut, pris en séance le 14 mars 2025, salle des fêtes. Présents : 31 adhérents sur 54,\\nle quorum est atteint. Présidence de séance : Léa Martin. Secrétaire : Noé Bernard.\\n\\n## Rapport moral\\n\\nLa présidente rappelle l'année : deux nouvelles parcelles ouvertes, la fête des semences en avril\\n(environ 200 visiteurs), trois ateliers de taille en hiver. Difficultés : l'arrosage en juillet, les\\ncuves vides dès le 10 ; deux vols d'outils dans l'abri. Le rapport moral est adopté à l'unanimité.\\n\\n## Rapport financier\\n\\nJean Dupont,\",\"source\":\"compte-rendu_AG-2025.md\",\"score\":1,\"collection\":\"compte-rendu_AG-2025.md\",\"whole\":true}]",
+     "layout_id": null
+    }
+   ]
+  },
+  {
+   "meta": {
+    "mode": "document",
+    "updated_at": 1796853119580,
+    "persona_id": "nabu",
+    "search_mode": "standard",
+    "project_id": "1796853111794-35si8s4",
+    "retrieval_scope": null,
+    "id": "1796853119580-md303z8",
+    "chat_web": true,
+    "context_servers": null,
+    "title": "Nouvelle conversation",
+    "message_count": 0,
+    "created_at": 1796853119580
+   },
+   "messages": []
+  },
+  {
+   "meta": {
+    "mode": "document",
+    "updated_at": 1796853107604,
+    "persona_id": "nabu",
+    "search_mode": "standard",
+    "project_id": "1796853107687-m58qpbi",
+    "retrieval_scope": null,
+    "id": "1796853107604-9o6hkcw",
+    "chat_web": true,
+    "context_servers": null,
+    "title": "Nouvelle conversation",
+    "message_count": 0,
+    "created_at": 1796853107604
+   },
+   "messages": []
+  }
+ ]
+}

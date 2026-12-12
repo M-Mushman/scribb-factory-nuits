@@ -1,0 +1,74 @@
+ONGLET : Produire
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Choisis un format : post, carrousel, rapport… »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Rapport A4 »
+  [7] bouton « Article »
+  [8] bouton « Lettre »
+  [9] bouton « Fiche »
+  [10] bouton « Flyer A5 »
+  [11] bouton « Faire-part »
+  [12] bouton « Affiche A3 »
+  [13] bouton « Imprimé carré »
+  [14] bouton « Rapport Lettre US »
+  [15] bouton « Carte pliée » (plus bas, faire défiler)
+  [16] bouton « Carte postale » (plus bas, faire défiler)
+  [17] bouton « Diapositives 16:9 » (plus bas, faire défiler)
+  [18] bouton « Diapositives 4:3 » (plus bas, faire défiler)
+  [19] bouton « Diapositives A4 » (plus bas, faire défiler)
+  [20] bouton « Diapositives Lettre US » (plus bas, faire défiler)
+  [21] bouton « Bannière X ou Bluesky » (plus bas, faire défiler)
+  [22] bouton « Bannière LinkedIn » (plus bas, faire défiler)
+  [23] bouton « Vignette YouTube » (plus bas, faire défiler)
+  [24] bouton « Carrousel carré » (plus bas, faire défiler)
+  [25] bouton « Post carré » (plus bas, faire défiler)
+  [26] bouton « Carrousel LinkedIn » (plus bas, faire défiler)
+  [27] bouton « Carrousel Instagram » (plus bas, faire défiler)
+  [28] bouton « Post portrait 4:5 » (plus bas, faire défiler)
+  [29] bouton « Story » (plus bas, faire défiler)
+  [30] bouton « Page web » (plus bas, faire défiler)
+  [31] bouton « Lettre d'information » (plus bas, faire défiler)
+FIL (fin) : « alade, radis, chou-fris, poireau, navet, ciboulette, oignon. Note : les dates varient selon la région, le microclimat et la protection (serre, voile, paillage). »
+  [32] bouton « Éditer »
+  [33] bouton « Annoter »
+  [34] bouton « Copier la réponse (Markdown) »
+  [35] bouton « Écouter »
+ONGLETS
+  [36] onglet « Paramètres »
+  [37] onglet « Ma bibliothèque »
+  [38] onglet « La Une »
+  [39] onglet « Contexte projet »
+  [40] onglet « Notes »
+  [41] onglet « Plan »
+  [42] onglet « Carte »
+  [43] onglet « Documenter »
+  [44] onglet « Format »
+  [45] onglet « Produire » (ouvert)
+  [46] onglet « Illustrer »
+BANDEAU
+  [47] bouton « Crédits : 2 166 / 5 500 »
+  [48] bouton « Affiche calendrier semis potager mars à septembre »
+  [49] case « Mode clair ou sombre »
+  [50] bouton « Menu utilisateur — compte connecté »
+  [51] bouton « Aide du mode Produire »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 50 099 jetons Jetons de cette conversation : entrée, sortie — Conver »
+  [52] bouton « Azoth · MAESTRO_A »
+  [53] bouton « Inconnu »
+  [54] bouton « 50 099 jetons »
+  [55] case « Modèle local ou API » (ouvert)
+  [56] case « Pseudonymisation »
+AUTRE
+  [57] bouton « Afficher le menu »
+  [58] bouton « Fils et projets »
+  [59] bouton « Outils »
+  [60] bouton « Fais-moi une affiche en une page, type calendrier des semis de potager, mois pa… »
+  [61] bouton « Écris un contenu complet et organisé pour chaque mois, de mars à septembre, ave… »
+  [62] bouton « Calendrier des semis de potager de mars à septembre Mars Sous verre ou en serre… » (ouvert)

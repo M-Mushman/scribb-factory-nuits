@@ -1,0 +1,80 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Réponds pour affiner ton document »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Texte » (ouvert)
+  [7] bouton « Map »
+  [8] bouton « Nodes »
+  [9] bouton « Ajouter »
+  [10] bouton « Écouter »
+  [11] bouton « Voix »
+  [12] bouton « Aa à empattements » (ouvert)
+  [13] bouton « Aa sans empattements »
+  [14] champ « Titre du plan » (« Itinéraire à Lyon en trois jours »)
+  [15] champ « Titre de la partie 1 » (« Preparations pratiques »)
+  [16] bouton « Avancer la partie » (désactivé)
+  [17] bouton « Reculer la partie »
+  [18] bouton « Retirer la partie »
+  [19] champ « Résumé de la partie 1 » (vide)
+  [20] champ « Titre de la partie 2 » (« Jour 1 — Presqu'île et Vieux Lyon »)
+  [21] bouton « Avancer la partie »
+  [22] bouton « Reculer la partie »
+  [23] bouton « Retirer la partie »
+  [24] champ « Résumé de la partie 2 » (vide)
+  [25] champ « Titre de la partie 3 » (« Jour 2 — Croix-Rousse et musées »)
+  [26] bouton « Avancer la partie »
+  [27] bouton « Reculer la partie »
+  [28] bouton « Retirer la partie »
+  [29] champ « Résumé de la partie 3 » (vide)
+  [30] champ « Titre de la partie 4 » (« Jour 3 — Confluence et Gerland ») (plus bas, faire défiler)
+  [31] bouton « Avancer la partie » (plus bas, faire défiler)
+  [32] bouton « Reculer la partie » (plus bas, faire défiler)
+  [33] bouton « Retirer la partie » (plus bas, faire défiler)
+  [34] champ « Résumé de la partie 4 » (vide) (plus bas, faire défiler)
+  [35] champ « Titre de la partie 5 » (« Sources et heures à vérifier ») (plus bas, faire défiler)
+  [36] bouton « Avancer la partie » (plus bas, faire défiler)
+  [37] bouton « Reculer la partie » (désactivé) (plus bas, faire défiler)
+  [38] bouton « Retirer la partie » (plus bas, faire défiler)
+  [39] champ « Résumé de la partie 5 » (« Les heures mentionnées dans ce document … ») (plus bas, faire défiler)
+FIL (fin) : « s du marché Règles : vérifier la veille du jour concerné. Noter le numéro de téléphone de l'établissement. Conserver une copie du billet. Précisions · répondues »
+  [40] bouton « Précisions · répondues »
+  [41] bouton « Éditer »
+  [42] bouton « Annoter »
+  [43] bouton « Copier la réponse (Markdown) »
+  [44] bouton « Écouter »
+ONGLETS
+  [45] onglet « Paramètres »
+  [46] onglet « Ma bibliothèque »
+  [47] onglet « La Une »
+  [48] onglet « Contexte projet »
+  [49] onglet « Notes »
+  [50] onglet « Plan » (ouvert)
+  [51] onglet « Carte »
+  [52] onglet « Documenter »
+  [53] onglet « Sommaire »
+  [54] onglet « Produire »
+  [55] onglet « Illustrer »
+BANDEAU
+  [56] bouton « Crédits : 2 166 / 5 500 »
+  [57] bouton « Itinéraire jour par jour à Lyon pour 3 j… »
+  [58] case « Mode clair ou sombre »
+  [59] bouton « Menu utilisateur — compte connecté »
+  [60] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 124 606 jetons Jetons de cette conversation : entrée, sortie — Conve »
+  [61] bouton « Azoth · MAESTRO_A »
+  [62] bouton « Inconnu »
+  [63] bouton « 124 606 jetons »
+  [64] case « Modèle local ou API » (ouvert)
+  [65] case « Pseudonymisation »
+AUTRE
+  [66] bouton « Afficher le menu »
+  [67] bouton « Fils et projets »
+  [68] bouton « Outils »

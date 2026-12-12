@@ -1,0 +1,134 @@
+{
+ "journal": "/home/lea/factory-scripts/factory/nuits/2026-12-11/jeux/n20261211-01/journal.jsonl",
+ "pas": [
+  {
+   "n": 1,
+   "action": "deposer",
+   "label": null,
+   "empreinte": "59eefd82ab4205cf55cc74fb11c9b41866fc6814",
+   "signaux": []
+  },
+  {
+   "n": 2,
+   "action": "ecrire",
+   "label": "Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne)",
+   "empreinte": "3debd582d75d6bef42c11081b726157aad37946a",
+   "signaux": []
+  },
+  {
+   "n": 3,
+   "action": "cliquer",
+   "label": "Go (recommandé)",
+   "empreinte": "5826803dc6ec4cdcbdfbbef5082803fddfad029d",
+   "signaux": []
+  },
+  {
+   "n": 4,
+   "action": "cliquer",
+   "label": "Envoyer",
+   "empreinte": "9da6dd26b3bfef03b278fd993296a81b83f3b7f8",
+   "signaux": []
+  },
+  {
+   "n": 5,
+   "action": "cliquer",
+   "label": "Chercher des sources → Documenter (recommandé)",
+   "empreinte": "846bec1b95ea59f00b63ee1c23913ced2f59a3d0",
+   "signaux": []
+  },
+  {
+   "n": 6,
+   "action": "cliquer",
+   "label": "Plan",
+   "empreinte": "f19973e4f2558f59f476c89595de3a9bd2c7ff1d",
+   "signaux": []
+  },
+  {
+   "n": 7,
+   "action": "cliquer",
+   "label": "Éditer",
+   "empreinte": "f19973e4f2558f59f476c89595de3a9bd2c7ff1d",
+   "signaux": []
+  },
+  {
+   "n": 8,
+   "action": "ecrire",
+   "label": "Éditer",
+   "empreinte": "f19973e4f2558f59f476c89595de3a9bd2c7ff1d",
+   "signaux": [
+    "impasse"
+   ]
+  },
+  {
+   "n": 9,
+   "action": "attendre",
+   "label": null,
+   "empreinte": "f19973e4f2558f59f476c89595de3a9bd2c7ff1d",
+   "signaux": [
+    "impasse"
+   ]
+  },
+  {
+   "n": 10,
+   "action": "attendre",
+   "label": null,
+   "empreinte": "f19973e4f2558f59f476c89595de3a9bd2c7ff1d",
+   "signaux": [
+    "impasse"
+   ]
+  },
+  {
+   "n": 11,
+   "action": "ecrire",
+   "label": "Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne)",
+   "empreinte": "ef64175330fe262e5fed8271362770b1d6dfa13e",
+   "signaux": [
+    "attente_sans_fin"
+   ]
+  }
+ ],
+ "signaux": [
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 8
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 9
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 10
+  },
+  {
+   "detecteur": "attente_sans_fin",
+   "gravite": "majeur",
+   "detail": "occupé plus de 180 s",
+   "pas": 11
+  },
+  {
+   "detecteur": "rejeu_diverge",
+   "gravite": "mineur",
+   "detail": "« Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » introuvable",
+   "pas": 12
+  }
+ ],
+ "empreinte_finale": "ef64175330fe262e5fed8271362770b1d6dfa13e",
+ "diverge": {
+  "pas": 12,
+  "cible": {
+   "role": "champ",
+   "label": "Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne)",
+   "zone": "saisie",
+   "testid": null,
+   "chemin": "[data-testid='composer-field'] > textarea:nth-child(2)"
+  }
+ },
+ "forme_finale": "a53184bfa1719331eddfcb90d850497a6edb1fba"
+}

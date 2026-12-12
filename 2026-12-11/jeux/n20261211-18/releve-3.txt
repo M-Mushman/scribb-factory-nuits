@@ -1,0 +1,52 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « C'est-à-dire...? »
+ERREUR : aucune
+FICHE « Précisions »
+  [1] bouton « Réduire »
+  question « À qui s'adresse cet itinéraire de 3 jours à Lyon ? »
+  [2] choix « Voyageur solo »
+  [3] choix « Couple (recommandé) » (choisi)
+  [4] choix « En famille Itinéraire adapté aux enfants »
+  [5] choix « Groupe d'amis Itinéraire en groupe »
+  [6] choix « Autre »
+  [7] bouton « Annuler »
+  [8] bouton « Passer »
+  [9] bouton « Envoyer » (recommandé)
+SAISIE
+  [10] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (désactivé)
+  [11] bouton « Plus d'actions » (désactivé)
+  [12] bouton « Arrêter »
+PAGE
+  [13] bouton « Maximiser : mode concentration »
+  [14] bouton « Aa à empattements » (ouvert)
+  [15] bouton « Aa sans empattements »
+FIL (fin) : « e de 3 jours à Lyon ? Voyageur solo Couple (recommandé) En famille Itinéraire adapté aux enfants Groupe d'amis Itinéraire en groupe Autre Annuler Passer Envoyer »
+  [16] bouton « Précisions · en attente » (plus haut, faire défiler)
+ONGLETS
+  [17] onglet « Paramètres » (désactivé)
+  [18] onglet « Ma bibliothèque »
+  [19] onglet « La Une » (désactivé)
+  [20] onglet « Contexte projet »
+  [21] onglet « Notes » (désactivé)
+  [22] onglet « Plan » (désactivé)
+  [23] onglet « Carte »
+  [24] onglet « Documenter » (désactivé)
+  [25] onglet « Produire » (désactivé)
+  [26] onglet « Illustrer » (désactivé)
+BANDEAU
+  [27] bouton « Crédits : 2 166 / 5 500 »
+  [28] bouton « Itinéraire jour par jour à Lyon pour 3 j… »
+  [29] case « Mode clair ou sombre »
+  [30] bouton « Menu utilisateur — compte connecté »
+  [31] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu Local API Privé Public »
+  [32] bouton « Azoth · MAESTRO_A »
+  [33] bouton « Inconnu »
+  [34] case « Modèle local ou API » (désactivé)
+  [35] case « Pseudonymisation »
+AUTRE
+  [36] bouton « Afficher le menu »
+  [37] bouton « Fils et projets »
+  [38] bouton « Outils » (désactivé)

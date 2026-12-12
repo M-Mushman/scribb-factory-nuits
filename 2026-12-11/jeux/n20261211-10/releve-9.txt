@@ -1,0 +1,77 @@
+ONGLET : Illustrer
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta demande va mieux dans un autre onglet »
+ERREUR : aucune
+FICHE « Précisions »
+  question « On passe dans Produire. On y va ? »
+  [1] choix « Go (recommandé) » (choisi)
+  [2] choix « Rester dans Illustrer »
+  [3] bouton « Envoyer » (recommandé)
+SAISIE
+  [4] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [5] bouton « Plus d'actions »
+  [6] bouton « Écouter »
+  [7] bouton « Dicter »
+PAGE
+  [8] bouton « Image seule » (ouvert)
+  [9] bouton « Images du document »
+  [10] bouton « Aa à empattements » (ouvert)
+  [11] bouton « Aa sans empattements »
+  [12] bouton « Ouvrir une image »
+  [13] bouton « ImgSampler : un style tiré d'une image »
+  [14] bouton « Zone » (désactivé)
+  [15] bouton « Pinceau » (désactivé)
+  [16] bouton « Gomme » (désactivé)
+  [17] bouton « Variante » (désactivé)
+  [18] bouton « Agrandir ×4 » (désactivé)
+  [19] bouton « Vectoriser en SVG » (désactivé)
+  [20] bouton « Exporter l'image » (désactivé)
+  [21] bouton « Chercher une image libre de droits »
+  [22] bouton « Annuler la frappe » (désactivé)
+  [23] bouton « Rétablir la frappe » (désactivé)
+  [24] champ « Consigne » (vide)
+  [25] bouton « Générer » (désactivé) (plus bas, faire défiler)
+  [26] bouton « Enregistré » (ouvert) (plus bas, faire défiler)
+FIL (fin) : « porter, cela se fait dans Produire. Précisions On passe dans Produire. On y va ? On passe dans Produire. On y va ? Go (recommandé) Rester dans Illustrer Envoyer »
+  [27] bouton « Éditer » (plus haut, faire défiler)
+  [28] bouton « Annoter » (plus haut, faire défiler)
+  [29] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [30] bouton « Écouter » (plus haut, faire défiler)
+  [31] bouton « Éditer »
+  [32] bouton « Annoter »
+  [33] bouton « Copier la réponse (Markdown) »
+  [34] bouton « Écouter »
+ONGLETS
+  [35] onglet « Paramètres »
+  [36] onglet « Ma bibliothèque »
+  [37] onglet « La Une »
+  [38] onglet « Contexte projet »
+  [39] onglet « Notes »
+  [40] onglet « Plan »
+  [41] onglet « Carte »
+  [42] onglet « Documenter »
+  [43] onglet « Style d'image »
+  [44] onglet « Produire »
+  [45] onglet « Illustrer » (ouvert)
+BANDEAU
+  [46] bouton « Crédits : 2 166 / 5 500 »
+  [47] bouton « Affiche pour la bourse aux plantes »
+  [48] case « Mode clair ou sombre »
+  [49] bouton « Menu utilisateur — compte connecté »
+  [50] bouton « Aide du mode Illustrer »
+PIED : « Azoth · image/flux2-klein-4b Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 23 156 jetons Jetons de cette conversation : entrée »
+  [51] bouton « Azoth · image/flux2-klein-4b »
+  [52] bouton « Inconnu »
+  [53] bouton « Web »
+  [54] bouton « 23 156 jetons »
+  [55] case « Modèle local ou API » (ouvert)
+  [56] case « Pseudonymisation » (ouvert)
+AUTRE
+  [57] bouton « Afficher le menu »
+  [58] bouton « Fils et projets »
+  [59] bouton « Outils »
+  [60] bouton « Je veux une affiche pour la bourse aux plantes du 12 avril, salle des fêtes, en… »
+  [61] bouton « Pour te donner l'affiche en format poster avec l'image de fleurs, je te propose… »
+  [62] bouton « Je veux une affiche pour lAjoute une image de fleurs au fond de l'affiche, pour… »
+  [63] bouton « La consigne ne change pas. Mettre l'image dans la page avec ton texte, puis l'e… » (ouvert)

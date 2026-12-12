@@ -1,0 +1,79 @@
+ONGLET : Illustrer
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « La poignée du haut : les outils de cet onglet »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Image seule » (ouvert) (plus haut, faire défiler)
+  [6] bouton « Images du document » (plus haut, faire défiler)
+  [7] bouton « Aa à empattements » (ouvert) (plus haut, faire défiler)
+  [8] bouton « Aa sans empattements » (plus haut, faire défiler)
+  [9] bouton « Ouvrir une image »
+  [10] bouton « ImgSampler : un style tiré d'une image »
+  [11] bouton « Zone » (désactivé)
+  [12] bouton « Pinceau » (désactivé)
+  [13] bouton « Gomme » (désactivé)
+  [14] bouton « Variante » (désactivé)
+  [15] bouton « Agrandir ×4 » (désactivé)
+  [16] bouton « Vectoriser en SVG » (désactivé)
+  [17] bouton « Exporter l'image » (désactivé)
+  [18] bouton « Chercher une image libre de droits »
+  [19] bouton « Annuler la frappe » (désactivé)
+  [20] bouton « Rétablir la frappe » (désactivé)
+  [21] champ « Consigne » (« un moulin à eau en bois au bord de la ri… »)
+  [22] bouton « Générer »
+  [23] bouton « Enregistré » (ouvert)
+FIL (fin) : « u mettre une image du moulin à eau dans notre dossier ? J'ai proposé le passage à l'onglet Illustrer ; dis « Go » quand tu veux que je crée la première image. 1 »
+  [24] bouton « Éditer » (plus bas, faire défiler)
+  [25] bouton « Annoter » (plus bas, faire défiler)
+  [26] bouton « Copier la réponse (Markdown) » (plus bas, faire défiler)
+  [27] bouton « Écouter » (plus bas, faire défiler)
+  [28] bouton « Éditer » (plus bas, faire défiler)
+  [29] bouton « Annoter » (plus bas, faire défiler)
+  [30] bouton « Copier la réponse (Markdown) » (plus bas, faire défiler)
+  [31] bouton « Écouter » (plus bas, faire défiler)
+  [32] bouton « 1 source » (plus bas, faire défiler)
+  [33] bouton « Éditer » (plus bas, faire défiler)
+  [34] bouton « Annoter » (plus bas, faire défiler)
+  [35] bouton « Copier la réponse (Markdown) » (plus bas, faire défiler)
+  [36] bouton « Écouter » (plus bas, faire défiler)
+  [37] bouton « 1 source » (plus bas, faire défiler)
+ONGLETS
+  [38] onglet « Paramètres »
+  [39] onglet « Ma bibliothèque »
+  [40] onglet « La Une »
+  [41] onglet « Contexte projet »
+  [42] onglet « Notes »
+  [43] onglet « Plan »
+  [44] onglet « Carte »
+  [45] onglet « Documenter »
+  [46] onglet « Style d'image »
+  [47] onglet « Produire »
+  [48] onglet « Illustrer » (ouvert)
+BANDEAU
+  [49] bouton « Crédits : 2 177 / 5 500 »
+  [50] bouton « Dis-moi ce qu'on sait en général de l'hi… »
+  [51] case « Mode clair ou sombre »
+  [52] bouton « Menu utilisateur — compte connecté »
+  [53] bouton « Aide du mode Illustrer »
+PIED : « Azoth · image/flux2-klein-4b Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 659 541 jetons Jetons de cette conversation : entrée, sor »
+  [54] bouton « Azoth · image/flux2-klein-4b »
+  [55] bouton « Inconnu »
+  [56] bouton « 659 541 jetons »
+  [57] case « Modèle local ou API » (ouvert)
+  [58] case « Pseudonymisation »
+AUTRE
+  [59] bouton « Afficher le menu »
+  [60] bouton « Fils et projets »
+  [61] bouton « Outils »
+  [62] bouton « Produire · Rapport A4 — Dis-moi ce qu'on sait en général de l'histoire des moul… »
+  [63] bouton « # Les moulins à eau dans les villages ## Cadre - Rôle : rédiger un dossier cour… » (ouvert)
+  [64] bouton « Qu'est-ce qui est dans ton dossier pour l'instant ? »
+  [65] bouton « Voici ce que je vois dans ton dossier pour l'instant : **Le plan** Il est en pl… »
+  [66] bouton « Peux-tu mettre une image du moulin à eau dans notre dossier ? »
+  [67] bouton « J'ai proposé le passage à l'onglet Illustrer ; dis « Go » quand tu veux que je … »

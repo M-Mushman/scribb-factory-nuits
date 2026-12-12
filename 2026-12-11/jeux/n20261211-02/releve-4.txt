@@ -1,0 +1,60 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta réponse est prête »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Carnet de jardin · verger · idées »
+  [6] bouton « Garder la Une »
+  [7] bouton « Écouter »
+  [8] bouton « Voix »
+  [9] bouton « Mots » (ouvert)
+  [10] bouton « Carnet de jardin »
+  [11] bouton « verger »
+  [12] bouton « idées »
+  [13] bouton « nouvelle »
+  [14] bouton « page »
+  [15] bouton « écrit »
+  [16] bouton « gardant »
+  [17] bouton « retrouve »
+FIL (fin) : « s.net:8443 Une fois le dépôt fait, reviens ici : je vérifierai ce qui a été reçu, puis je rédigerai directement la note résumé du verger. Précisions · répondues »
+  [18] lien « azoth.tailaae476.ts.net:8443 »
+  [19] bouton « Précisions · répondues »
+  [20] bouton « Éditer »
+  [21] bouton « Annoter »
+  [22] bouton « Copier la réponse (Markdown) »
+  [23] bouton « Écouter »
+ONGLETS
+  [24] onglet « Paramètres »
+  [25] onglet « Ma bibliothèque »
+  [26] onglet « La Une » (ouvert)
+  [27] onglet « Contexte projet »
+  [28] onglet « Notes »
+  [29] onglet « Plan »
+  [30] onglet « Carte »
+  [31] onglet « Documenter »
+  [32] onglet « Sommaire »
+  [33] onglet « Produire »
+  [34] onglet « Illustrer »
+BANDEAU
+  [35] bouton « Crédits : 2 166 / 5 500 »
+  [36] bouton « J'importe mon carnet de jardin : « Carne… »
+  [37] case « Mode clair ou sombre »
+  [38] bouton « Menu utilisateur — compte connecté »
+  [39] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 57 568 jetons Jetons de cette conversation : entrée, sortie —  »
+  [40] bouton « Azoth · MAESTRO_A »
+  [41] bouton « Inconnu »
+  [42] bouton « Web » (ouvert)
+  [43] bouton « 57 568 jetons »
+  [44] case « Modèle local ou API » (ouvert)
+  [45] case « Pseudonymisation »
+AUTRE
+  [46] bouton « Afficher le menu »
+  [47] bouton « Fils et projets »
+  [48] bouton « Outils »

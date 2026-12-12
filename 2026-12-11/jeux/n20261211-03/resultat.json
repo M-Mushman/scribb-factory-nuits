@@ -1,0 +1,187 @@
+{
+ "id": "n20261211-03",
+ "intention": "maison-jardin-calendrier",
+ "persona": "novice",
+ "meneur": "azoth",
+ "modele": "MAESTRO_A",
+ "abouti": false,
+ "fin": "abandon",
+ "gestes": 34,
+ "invalides": 1,
+ "credits_depenses": 0,
+ "jalons_atteints": 1,
+ "jalons_total": 3,
+ "restants": [
+  {
+   "plan": {
+    "parties_min": 3
+   }
+  },
+  {
+   "export": {
+    "ext": "pdf",
+    "pages_min": 1
+   }
+  }
+ ],
+ "detours": {
+  "annonces": [
+   "annuler-fiche"
+  ],
+  "joues": []
+ },
+ "duree_s": 884,
+ "duree_sans_blocage_s": 366,
+ "signaux": [
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Maximiser : mode concentration » et « Bloc de code »",
+   "pas": 4
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Maximiser : mode concentration » et « Bloc de code »",
+   "pas": 5
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une affiche en une page, type calendrier des semis de potager, mois pa… »",
+   "pas": 5
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Maximiser : mode concentration » et « Bloc de code »",
+   "pas": 6
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une affiche en une page, type calendrier des semis de potager, mois pa… »",
+   "pas": 6
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une affiche en une page, type calendrier des semis de potager, mois pa… »",
+   "pas": 7
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une affiche en une page, type calendrier des semis de potager, mois pa… »",
+   "pas": 8
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 13
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une affiche en une page, type calendrier des semis de potager, mois pa… »",
+   "pas": 16
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une affiche en une page, type calendrier des semis de potager, mois pa… »",
+   "pas": 17
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une affiche en une page, type calendrier des semis de potager, mois pa… »",
+   "pas": 18
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une affiche en une page, type calendrier des semis de potager, mois pa… »",
+   "pas": 19
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une affiche en une page, type calendrier des semis de potager, mois pa… »",
+   "pas": 20
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une affiche en une page, type calendrier des semis de potager, mois pa… »",
+   "pas": 21
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une affiche en une page, type calendrier des semis de potager, mois pa… »",
+   "pas": 22
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 23
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une affiche en une page, type calendrier des semis de potager, mois pa… »",
+   "pas": 23
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une affiche en une page, type calendrier des semis de potager, mois pa… »",
+   "pas": 24
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la partie 1 » et « 3 Rédaction »",
+   "pas": 26
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Texte de la partie 1 » et « 3 Rédaction »",
+   "pas": 27
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une affiche en une page, type calendrier des semis de potager, mois pa… »",
+   "pas": 31
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi une affiche en une page, type calendrier des semis de potager, mois pa… »",
+   "pas": 33
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "SAFO ne propose pas : export PDF en une page depuis l'affiche déjà produite",
+   "pas": 34
+  },
+  {
+   "detecteur": "livrable_manquant",
+   "gravite": "bloquant",
+   "detail": "{\"plan\":{\"parties_min\":3}}",
+   "pas": 34
+  },
+  {
+   "detecteur": "livrable_manquant",
+   "gravite": "bloquant",
+   "detail": "{\"export\":{\"ext\":\"pdf\",\"pages_min\":1}}",
+   "pas": 34
+  }
+ ]
+}

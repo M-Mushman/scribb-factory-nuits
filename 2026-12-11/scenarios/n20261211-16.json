@@ -1,0 +1,54 @@
+{
+ "id": "n20261211-16",
+ "graine": 866720001,
+ "intention": "famille-faire-part",
+ "texte": "Je veux le faire-part de naissance de Léa, née le 3 mai, avec une illustration douce, prêt à imprimer.",
+ "persona": "presse",
+ "matiere": "input:aucune",
+ "profil": "habite",
+ "reglages": [
+  "setting:theme=dark",
+  "setting:pseudo=off",
+  "setting:web=off"
+ ],
+ "detours": [
+  "changer-format",
+  "nouveau-fil"
+ ],
+ "detour_pas": [
+  48,
+  33
+ ],
+ "couverture": [
+  "tool:replace",
+  "tool:usethis"
+ ],
+ "jalons": [
+  {
+   "image": {
+    "min": 1
+   }
+  },
+  {
+   "production": {
+    "formats": [
+     "format:announcement",
+     "format:folded-card"
+    ]
+   }
+  },
+  {
+   "export": {
+    "ext": "pdf",
+    "pages_min": 1,
+    "images_min": 1
+   }
+  }
+ ],
+ "publics": [],
+ "budgets": {
+  "gestes": 80,
+  "minutes": 15,
+  "credits": 40
+ }
+}

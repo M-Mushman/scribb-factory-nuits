@@ -1,0 +1,82 @@
+ONGLET : Notes
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Écris ici, puis Entrée pour envoyer »
+ERREUR : aucune
+FICHE « Précisions »
+  question « On passe dans Documenter. On y va ? »
+  [1] choix « Go (recommandé) » (choisi)
+  [2] choix « Rester dans Notes »
+  [3] bouton « Envoyer » (recommandé)
+SAISIE
+  [4] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [5] bouton « Plus d'actions »
+  [6] bouton « Écouter »
+  [7] bouton « Dicter »
+PAGE
+  [8] bouton « Maximiser : mode concentration »
+  [9] bouton « Aa à empattements » (ouvert)
+  [10] bouton « Aa sans empattements »
+  [11] bouton « Titre 2 »
+  [12] bouton « Gras »
+  [13] bouton « Italique »
+  [14] bouton « Souligné »
+  [15] bouton « Aligner à gauche » (ouvert)
+  [16] bouton « Centrer »
+  [17] bouton « Aligner à droite »
+  [18] bouton « Justifier »
+  [19] bouton « Citation »
+  [20] bouton « Lien » (désactivé)
+  [21] bouton « Annuler la frappe » (désactivé)
+  [22] bouton « Rétablir la frappe » (désactivé)
+  [23] bouton « Ajouter une photo »
+  [24] bouton « Source Markdown »
+  [25] champ « Titre de la note » (« Explique-moi pourquoi les abeilles sont … »)
+  [26] bouton « Enregistrer »
+  [27] bouton « Écouter »
+  [28] bouton « Voix »
+  [29] champ « Texte de la note » (« Les abeilles sont des petites ouvrières … »)
+FIL (fin) : « u en gardes deux dans ton exposé. 1 Précisions On passe dans Documenter. On y va ? On passe dans Documenter. On y va ? Go (recommandé) Rester dans Notes Envoyer »
+  [30] bouton « Lire la réponse » (plus haut, faire défiler)
+  [31] bouton « Éditer » (plus haut, faire défiler)
+  [32] bouton « Annoter » (plus haut, faire défiler)
+  [33] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [34] bouton « Écouter » (plus haut, faire défiler)
+  [35] bouton « Éditer »
+  [36] bouton « Annoter »
+  [37] bouton « Copier la réponse (Markdown) »
+  [38] bouton « Écouter »
+  [39] bouton « 1 source »
+ONGLETS
+  [40] onglet « Paramètres »
+  [41] onglet « Ma bibliothèque »
+  [42] onglet « La Une »
+  [43] onglet « Contexte projet »
+  [44] onglet « Notes » (ouvert)
+  [45] onglet « Plan »
+  [46] onglet « Carte »
+  [47] onglet « Documenter »
+  [48] onglet « Produire »
+  [49] onglet « Illustrer »
+BANDEAU
+  [50] bouton « Crédits : 2 166 / 5 500 »
+  [51] bouton « L'IMPORTANCE DES ABEILLES POUR L'ALIMENTATION »
+  [52] case « Mode clair ou sombre » (ouvert)
+  [53] bouton « Menu utilisateur — compte connecté »
+  [54] bouton « Aide du mode Notes »
+  [55] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 219 mots | 73 241 jetons Jetons de cette conversation : entrée, sort »
+  [56] bouton « Azoth · MAESTRO_A »
+  [57] bouton « Inconnu »
+  [58] bouton « 219 mots »
+  [59] bouton « 73 241 jetons »
+  [60] case « Modèle local ou API » (ouvert)
+  [61] case « Pseudonymisation »
+AUTRE
+  [62] bouton « Afficher le menu »
+  [63] bouton « Fils et projets »
+  [64] bouton « Outils »
+  [65] bouton « Explique-moi pourquoi les abeilles sont importantes, en mots simples, pour un e… »
+  [66] bouton « Les abeilles sont des petites ouvrières sans lesquelles notre assiette serait b… »
+  [67] bouton « Trouve-moi des sources fiables sur la vie d'une ruche : la hiérarchie des abeil… »
+  [68] bouton « Je vais chercher deux sources fiables sur la hiérarchie des abeilles, le cycle … » (ouvert)

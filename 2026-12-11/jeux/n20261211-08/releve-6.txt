@@ -1,0 +1,56 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Écris ici, puis Entrée pour envoyer »
+ERREUR : aucune
+FICHE « Précisions »
+  question « On passe dans Documenter. On y va ? »
+  [1] choix « Go (recommandé) » (choisi)
+  [2] choix « Rester dans La Une »
+  [3] bouton « Envoyer » (recommandé)
+SAISIE
+  [4] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (« Le web est-il de retour ? Si oui, cherch… »)
+  [5] bouton « Plus d'actions »
+  [6] bouton « Écouter »
+  [7] bouton « Dicter »
+  [8] bouton « Envoyer »
+PAGE
+  [9] bouton « Maximiser : mode concentration »
+  [10] bouton « Revenir à la Une »
+  [11] bouton « Aa à empattements » (ouvert)
+  [12] bouton « Aa sans empattements »
+FIL (fin) : « érifier en ligne… Revenir à la Une Précisions On passe dans Documenter. On y va ? On passe dans Documenter. On y va ? Go (recommandé) Rester dans La Une Envoyer »
+  [13] bouton « Revenir à la Une » (ouvert)
+  [14] bouton « Éditer »
+  [15] bouton « Annoter »
+  [16] bouton « Copier la réponse (Markdown) »
+  [17] bouton « Écouter »
+ONGLETS
+  [18] onglet « Paramètres »
+  [19] onglet « Ma bibliothèque »
+  [20] onglet « La Une » (ouvert)
+  [21] onglet « Contexte projet »
+  [22] onglet « Notes »
+  [23] onglet « Plan »
+  [24] onglet « Carte »
+  [25] onglet « Documenter »
+  [26] onglet « Produire »
+  [27] onglet « Illustrer »
+BANDEAU
+  [28] bouton « Crédits : 2 166 / 5 500 »
+  [29] bouton « SOURCES FIABLES MÉMOIRE COMPOSTAGE URBAIN »
+  [30] case « Mode clair ou sombre » (ouvert)
+  [31] bouton « Menu utilisateur — compte connecté »
+  [32] bouton « Aide du mode La Une »
+  [33] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 49 273 jetons Jetons de cette conversation : entrée, sortie —  »
+  [34] bouton « Azoth · MAESTRO_A »
+  [35] bouton « Inconnu »
+  [36] bouton « Web » (ouvert)
+  [37] bouton « 49 273 jetons »
+  [38] case « Modèle local ou API » (ouvert)
+  [39] case « Pseudonymisation »
+AUTRE
+  [40] bouton « Afficher le menu »
+  [41] bouton « Fils et projets »
+  [42] bouton « Outils »

@@ -1,0 +1,104 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Je dois y voir plus clair. »
+ERREUR : aucune
+FICHE « Précisions »
+  [1] bouton « Réduire »
+  question « Le carnet n'est pas dans la conversation : je n'ai pas accès à ton appareil et je ne peux pas le pro »
+  [2] choix « Je colle le texte du carnet (recommandé) Tu copies le contenu du carnet de jardi » (choisi)
+  [3] choix « Je l'ai déjà chargé dans SCRIBB »
+  [4] choix « Autre »
+  [5] bouton « Annuler »
+  [6] bouton « Passer »
+  [7] bouton « Envoyer » (recommandé)
+SAISIE
+  [8] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (désactivé)
+  [9] bouton « Plus d'actions » (désactivé)
+  [10] bouton « Arrêter »
+PAGE
+  [11] bouton « Recherche dans les notes sur les tomates » (ouvert)
+  [12] bouton « Recherche dans les notes sur les tomates »
+  [13] bouton « Garder la Une »
+  [14] bouton « Écouter »
+  [15] bouton « Voix »
+  [16] bouton « Référence »
+  [17] bouton « Questions ouvertes »
+  [18] bouton « Citations »
+  [19] bouton « Sujets annexes »
+  [20] bouton « Positions »
+  [21] bouton « Mots »
+  [22] bouton « Questions ouvertes » (ouvert)
+  [23] bouton « Référence » (ouvert)
+  [24] bouton « Puis-je coller le texte du carnet ici ? »
+  [25] bouton « W fr.wikipedia.org Tomate La tomate est une espèce de plantes herbacées du genre »
+  [26] bouton « Comment le texte sera-t-il converti en note ? »
+  [27] bouton « Quand le carnet sera-t-il indexé ? »
+  [28] bouton « Comment chercher les passages sur les tomates ? »
+  [29] bouton « Citations » (ouvert)
+  [30] bouton « « J'ai déposé le carnet de jardin. Dis-moi ce que mes notes y disent sur les tom »
+  [31] bouton « « Le carnet n'est pas encore arrivé dans la conversation : ton message dit que t »
+  [32] bouton « Au contexte » (plus bas, faire défiler)
+  [33] bouton « Approfondir en Documenter » (plus bas, faire défiler)
+  [34] bouton « Positions » (ouvert) (plus bas, faire défiler)
+  [35] bouton « Sujets annexes » (ouvert) (plus bas, faire défiler)
+  [36] bouton « texte collé dans la conversation » (plus bas, faire défiler)
+  [37] bouton « dépôt de documents » (plus bas, faire défiler)
+  [38] bouton « dépôt via lien du brain » (plus bas, faire défiler)
+  [39] bouton « conversion de notes » (plus bas, faire défiler)
+  [40] bouton « carnet de jardin » (plus bas, faire défiler)
+  [41] bouton « conversion en note » (plus bas, faire défiler)
+  [42] bouton « recherche dans le brain » (plus bas, faire défiler)
+  [43] bouton « Mots » (ouvert) (plus bas, faire défiler)
+  [44] bouton « tomates » (plus bas, faire défiler)
+  [45] bouton « disent » (plus bas, faire défiler)
+  [46] bouton « carnet » (plus bas, faire défiler)
+  [47] bouton « déposé » (plus bas, faire défiler)
+  [48] bouton « jardin » (plus bas, faire défiler)
+  [49] bouton « message » (plus bas, faire défiler)
+FIL (fin) : « colle le texte du carnet (recommandé) Tu copies le contenu du carnet de jardin et tu le colles ici. Je l'ai déjà chargé dans SCRIBB Autre Annuler Passer Envoyer »
+  [50] bouton « Éditer » (désactivé) (plus haut, faire défiler)
+  [51] bouton « Annoter » (désactivé) (plus haut, faire défiler)
+  [52] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [53] bouton « Écouter » (désactivé) (plus haut, faire défiler)
+  [54] bouton « Précisions · répondues » (plus haut, faire défiler)
+  [55] bouton « Éditer » (désactivé) (plus haut, faire défiler)
+  [56] bouton « Annoter » (désactivé) (plus haut, faire défiler)
+  [57] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [58] bouton « Écouter » (désactivé) (plus haut, faire défiler)
+  [59] bouton « Précisions · en attente »
+ONGLETS
+  [60] onglet « Paramètres » (désactivé)
+  [61] onglet « Ma bibliothèque »
+  [62] onglet « La Une » (désactivé)
+  [63] onglet « Contexte projet »
+  [64] onglet « Notes » (désactivé)
+  [65] onglet « Plan » (désactivé)
+  [66] onglet « Carte »
+  [67] onglet « Documenter » (désactivé)
+  [68] onglet « Sommaire »
+  [69] onglet « Produire » (désactivé)
+  [70] onglet « Illustrer » (désactivé)
+BANDEAU
+  [71] bouton « Crédits : 2 166 / 5 500 »
+  [72] bouton « Recherche dans les notes sur les tomates »
+  [73] case « Mode clair ou sombre » (ouvert)
+  [74] bouton « Menu utilisateur — compte connecté »
+  [75] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 78 638 jetons Jetons de cette conversation : entrée, sortie —  »
+  [76] bouton « Azoth · MAESTRO_A »
+  [77] bouton « Inconnu »
+  [78] bouton « Web » (ouvert)
+  [79] bouton « 78 638 jetons »
+  [80] case « Modèle local ou API » (désactivé)
+  [81] case « Pseudonymisation »
+AUTRE
+  [82] bouton « Afficher le menu »
+  [83] bouton « Fils et projets »
+  [84] bouton « Outils » (désactivé)
+  [85] bouton « Dis-moi ce que mes notes disent sur les tomates. »
+  [86] bouton « Je ne vois pas de notes indexées dans ton brain pour le moment ; il n'y a donc … »
+  [87] bouton « J'ai déposé le carnet de jardin. Dis-moi ce que mes notes y disent sur les toma… »
+  [88] bouton « Le carnet n'est pas encore arrivé dans la conversation : ton message dit que tu… »
+  [89] bouton « Peux-tu coller le contenu de mon carnet de jardin ici dans la conversation, pou… »
+  [90] bouton « sans nom » (ouvert)

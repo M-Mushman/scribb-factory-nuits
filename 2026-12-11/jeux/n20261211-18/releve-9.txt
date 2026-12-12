@@ -1,0 +1,68 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Corrige le texte ; SAFO te proposera Produire »
+ERREUR : aucune
+PAGE
+  [1] bouton « 3 Rédaction » (ouvert)
+  [2] bouton « Maximiser : mode concentration »
+  [3] bouton « Annuler la frappe »
+  [4] bouton « Rétablir la frappe »
+  [5] bouton « Tableau »
+  [6] bouton « Séparateur »
+  [7] bouton « Saut de page »
+  [8] bouton « Diagramme »
+  [9] bouton « Bloc »
+  [10] bouton « Figure »
+  [11] champ « Texte de la partie 1 » (« ItinérItinéraire à Lyon, 3 jours.Jour 1 … »)
+  [12] champ « Texte de la partie 2 » (vide) (plus bas, faire défiler)
+  [13] champ « Texte de la partie 3 » (vide) (plus bas, faire défiler)
+  [14] champ « Texte de la partie 4 » (vide) (plus bas, faire défiler)
+  [15] champ « Texte de la partie 5 » (vide) (plus bas, faire défiler)
+ONGLETS
+  [16] onglet « Paramètres »
+  [17] onglet « Ma bibliothèque »
+  [18] onglet « La Une »
+  [19] onglet « Contexte projet »
+  [20] onglet « Notes »
+  [21] onglet « Plan » (ouvert)
+  [22] onglet « Carte »
+  [23] onglet « Documenter »
+  [24] onglet « Produire »
+  [25] onglet « Illustrer »
+BANDEAU
+  [26] bouton « Crédits : 2 166 / 5 500 »
+  [27] bouton « Itinéraire jour par jour à Lyon pour 3 j… »
+  [28] case « Mode clair ou sombre »
+  [29] bouton « Menu utilisateur — compte connecté »
+  [30] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 197 mots | 44 536 jetons Jetons de cette conversation : entrée, sort »
+  [31] bouton « Azoth · MAESTRO_A »
+  [32] bouton « Inconnu »
+  [33] bouton « 197 mots »
+  [34] bouton « 44 536 jetons »
+  [35] case « Modèle local ou API » (ouvert)
+  [36] case « Pseudonymisation »
+AUTRE
+  [37] bouton « Afficher le menu »
+  [38] bouton « Fils et projets »
+  [39] bouton « Outils »
+  [40] bouton « Fermer »
+  [41] bouton « Gras »
+  [42] bouton « Italique »
+  [43] bouton « Souligné »
+  [44] bouton « Barré »
+  [45] bouton « Code »
+  [46] bouton « Exposant »
+  [47] bouton « Indice »
+  [48] bouton « Couleur du texte »
+  [49] bouton « Surlignage »
+  [50] bouton « Effacer la mise en forme » (désactivé)
+  [51] bouton « Lien » (désactivé)
+  [52] bouton « Titres »
+  [53] bouton « Listes »
+  [54] bouton « Paragraphe »
+  [55] champ « Demander au modèle » (vide)
+  [56] bouton « Plus d'actions »
+  [57] bouton « Écouter »
+  [58] bouton « Envoyer » (désactivé)

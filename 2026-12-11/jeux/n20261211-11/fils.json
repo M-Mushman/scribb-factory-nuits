@@ -1,0 +1,94 @@
+{
+ "v": [
+  {
+   "meta": {
+    "mode": "document",
+    "updated_at": 1797043434153,
+    "persona_id": "nabu",
+    "search_mode": "standard",
+    "project_id": "1797043510341-gupnkdo",
+    "retrieval_scope": null,
+    "id": "1797043433932-1c05kpu",
+    "chat_web": false,
+    "context_servers": null,
+    "title": "Synthèse adhérent association",
+    "message_count": 2,
+    "created_at": 1797043433932
+   },
+   "messages": [
+    {
+     "kara_debit": null,
+     "completion_tokens": null,
+     "safo_like": null,
+     "role": "user",
+     "tool_calls_json": null,
+     "intent": "chat",
+     "model": null,
+     "sent_to_plan": null,
+     "content": "Voici les statuts de mon association : le bureau est élu pour 3 ans, les assemblées générales sont annuelles, la trésorerie est sous contrôle de deux trésoriers, le conseil de discipline a 5 membres, les adhésions sont annuelles. Fais-moi une synthèse d'une page, en dix lignes, de ce qu'un nouvel adhérent doit retenir, et mets-la dans une note.",
+     "id": "1797043434228-vh4nbr8",
+     "provider_id": null,
+     "followups_json": null,
+     "prompt_tokens": null,
+     "session_id": "1797043433932-1c05kpu",
+     "timestamp": 1797043434153,
+     "sources_json": null,
+     "layout_id": null
+    },
+    {
+     "kara_debit": null,
+     "completion_tokens": 4569,
+     "safo_like": null,
+     "role": "assistant",
+     "tool_calls_json": null,
+     "intent": "chat",
+     "model": "orchestrateur/MAESTRO_A",
+     "sent_to_plan": null,
+     "content": "Vous adhérez à une association dont le cycle annuel est organisé autour de l'assemblée générale, où se prennent les grandes décisions et où s'élisent les membres du bureau.\nLe bureau, élu pour un mandat de trois ans, assure la direction de l'association au quotidien et représente la structure auprès des partenaires et des institutions.\nChaque année, vous êtes convié à l'assemblée générale, qui consacre un bilan sur l'activité, la trésorerie et les perspectives de l'association.\nLes adhésions sont annuelles, ce qui signifie que votre engagement se renouvelle chaque année et qu'aucun renouvellement n'est exigé au-delà.\nLa gestion financière est placée sous le contrôle de deux trésoriers, ce qui garantit une vigilance partagée sur les dépenses et les recettes.\nLe conseil de discipline, composé de cinq membres, veille à l'application des règles internes de l'association et traite les cas d'irrégularité ou de faute.\nEn tant qu'adhérent, vous bénéficiez des droits inscrits dans les statuts, dont le droit de vote en assemblée générale et le droit d'être informé des décisions.\nVotre participation à l'activité de l'association — assemblées, commissions, actions — est encouragée, sans obligation de présence à chaque séance.\nLe bureau vous recontacte en cas d'urgence ou de nécessité de décision, et vous peut être sollicité pour une mission ou une contribution.\nEn cas de désaccord ou de situation difficile, vous pouvez vous rapprocher du conseil de discipline, qui dispose du pouvoir de sanction ou de médiation.",
+     "id": "1797043434228-limgmkd",
+     "provider_id": "custom_azoth",
+     "followups_json": null,
+     "prompt_tokens": 45066,
+     "session_id": "1797043433932-1c05kpu",
+     "timestamp": 1797043434153,
+     "sources_json": null,
+     "layout_id": null
+    }
+   ]
+  },
+  {
+   "meta": {
+    "mode": "document",
+    "updated_at": 1796853119580,
+    "persona_id": "nabu",
+    "search_mode": "standard",
+    "project_id": "1796853111794-35si8s4",
+    "retrieval_scope": null,
+    "id": "1796853119580-md303z8",
+    "chat_web": true,
+    "context_servers": null,
+    "title": "Nouvelle conversation",
+    "message_count": 0,
+    "created_at": 1796853119580
+   },
+   "messages": []
+  },
+  {
+   "meta": {
+    "mode": "document",
+    "updated_at": 1796853107604,
+    "persona_id": "nabu",
+    "search_mode": "standard",
+    "project_id": "1796853107687-m58qpbi",
+    "retrieval_scope": null,
+    "id": "1796853107604-9o6hkcw",
+    "chat_web": true,
+    "context_servers": null,
+    "title": "Nouvelle conversation",
+    "message_count": 0,
+    "created_at": 1796853107604
+   },
+   "messages": []
+  }
+ ]
+}

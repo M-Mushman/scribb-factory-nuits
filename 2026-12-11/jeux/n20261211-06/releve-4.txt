@@ -1,0 +1,95 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Choisis MAGIC MODE ou EXPERT MODE pour continuer »
+ERREUR : aucune
+FICHE « Précisions »
+  question « Choisir le parcours »
+  [1] choix « Éditer le plan »
+  [2] choix « MAGIC MODE (recommandé) » (choisi)
+  [3] choix « EXPERT MODE »
+  question « Générer les images ? »
+  [4] choix « Avec images (recommandé) » (choisi)
+  [5] choix « Sans images »
+  [6] bouton « Annuler »
+  [7] bouton « Passer »
+  [8] bouton « Envoyer » (recommandé)
+SAISIE
+  [9] bouton « Retirer compte-rendu_AG-2025.md »
+  [10] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [11] bouton « Plus d'actions »
+  [12] bouton « Replier les documents joints » (ouvert)
+  [13] bouton « Écouter »
+  [14] bouton « Dicter »
+PAGE
+  [15] bouton « Maximiser : mode concentration »
+  [16] bouton « Texte » (ouvert)
+  [17] bouton « Map »
+  [18] bouton « Nodes »
+  [19] bouton « Ajouter »
+  [20] bouton « Écouter »
+  [21] bouton « Voix »
+  [22] bouton « Aa à empattements » (ouvert)
+  [23] bouton « Aa sans empattements »
+  [24] champ « Titre du plan » (« Compte rendu — Assemblée générale 2025 (… »)
+  [25] champ « Titre de la partie 1 » (« Séance »)
+  [26] bouton « Avancer la partie » (désactivé)
+  [27] bouton « Reculer la partie »
+  [28] bouton « Retirer la partie »
+  [29] champ « Résumé de la partie 1 » (« Date : 14 mars 2025 — salle des fêtes. 3… »)
+  [30] champ « Titre de la partie 2 » (« Rapport moral »)
+  [31] bouton « Avancer la partie »
+  [32] bouton « Reculer la partie »
+  [33] bouton « Retirer la partie »
+  [34] champ « Résumé de la partie 2 » (« L'année a vu l'ouverture de deux nouvell… »)
+  [35] champ « Titre de la partie 3 » (« Rapport financier ») (plus bas, faire défiler)
+  [36] bouton « Avancer la partie » (plus bas, faire défiler)
+  [37] bouton « Reculer la partie » (plus bas, faire défiler)
+  [38] bouton « Retirer la partie » (plus bas, faire défiler)
+  [39] champ « Résumé de la partie 3 » (« Recettes : 4 820 € (dont 2 700 € de coti… ») (plus bas, faire défiler)
+  [40] champ « Titre de la partie 4 » (« Décisions ») (plus bas, faire défiler)
+  [41] bouton « Avancer la partie » (plus bas, faire défiler)
+  [42] bouton « Reculer la partie » (plus bas, faire défiler)
+  [43] bouton « Retirer la partie » (plus bas, faire défiler)
+  [44] champ « Résumé de la partie 4 » (« Cotisation : passe de 50 € à 55 € à part… ») (plus bas, faire défiler)
+  [45] champ « Titre de la partie 5 » (« Questions diverses ») (plus bas, faire défiler)
+  [46] bouton « Avancer la partie » (plus bas, faire défiler)
+  [47] bouton « Reculer la partie » (désactivé) (plus bas, faire défiler)
+  [48] bouton « Retirer la partie » (plus bas, faire défiler)
+  [49] champ « Résumé de la partie 5 » (« Atelier pour les enfants le mercredi : à… ») (plus bas, faire défiler)
+FIL (fin) : « arcours Éditer le plan MAGIC MODE (recommandé) EXPERT MODE Générer les images ? Générer les images ? Avec images (recommandé) Sans images Annuler Passer Envoyer »
+  [50] bouton « Lire la réponse » (plus haut, faire défiler)
+  [51] bouton « Éditer »
+  [52] bouton « Annoter »
+  [53] bouton « Copier la réponse (Markdown) »
+  [54] bouton « Écouter »
+  [55] bouton « 1 source »
+ONGLETS
+  [56] onglet « Paramètres »
+  [57] onglet « Ma bibliothèque »
+  [58] onglet « La Une »
+  [59] onglet « Contexte projet »
+  [60] onglet « Notes »
+  [61] onglet « Plan » (ouvert)
+  [62] onglet « Carte »
+  [63] onglet « Documenter »
+  [64] onglet « Sommaire »
+  [65] onglet « Produire »
+  [66] onglet « Illustrer »
+BANDEAU
+  [67] bouton « Crédits : 2 166 / 5 500 »
+  [68] bouton « Remise en forme compte-rendu AG 2025 »
+  [69] case « Mode clair ou sombre » (ouvert)
+  [70] bouton « Menu utilisateur — compte connecté »
+  [71] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 1 doc. · 1 439 / 200 000 car. 1 439 caractères | 24 153 jetons Jeton »
+  [72] bouton « Azoth · MAESTRO_A »
+  [73] bouton « Inconnu »
+  [74] bouton « 1 doc. · 1 439 / 200 000 car. »
+  [75] bouton « 24 153 jetons »
+  [76] case « Modèle local ou API » (ouvert)
+  [77] case « Pseudonymisation »
+AUTRE
+  [78] bouton « Afficher le menu »
+  [79] bouton « Fils et projets »
+  [80] bouton « Outils »

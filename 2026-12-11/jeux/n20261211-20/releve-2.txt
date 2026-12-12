@@ -1,0 +1,60 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta réponse est prête »
+ERREUR : aucune
+FICHE « Précisions »
+  question « Le document est prêt : on l'exporte ? »
+  [1] choix « Exporter la réponse (recommandé) » (choisi)
+  [2] choix « Plus tard »
+  [3] bouton « Envoyer » (recommandé)
+SAISIE
+  [4] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [5] bouton « Plus d'actions »
+  [6] bouton « Écouter »
+  [7] bouton « Dicter »
+PAGE
+  [8] bouton « compte rendu · page · réunion »
+  [9] bouton « Garder la Une »
+  [10] bouton « Écouter »
+  [11] bouton « Voix »
+  [12] bouton « Mots » (ouvert)
+  [13] bouton « compte rendu »
+  [14] bouton « page »
+  [15] bouton « réunion »
+  [16] bouton « bureau »
+FIL (fin) : « . Précisions · passées Précisions Le document est prêt : on l'exporte ? Le document est prêt : on l'exporte ? Exporter la réponse (recommandé) Plus tard Envoyer »
+  [17] bouton « Précisions · passées »
+  [18] bouton « Éditer »
+  [19] bouton « Annoter »
+  [20] bouton « Copier la réponse (Markdown) »
+  [21] bouton « Écouter »
+ONGLETS
+  [22] onglet « Paramètres »
+  [23] onglet « Ma bibliothèque »
+  [24] onglet « La Une » (ouvert)
+  [25] onglet « Contexte projet »
+  [26] onglet « Notes »
+  [27] onglet « Plan »
+  [28] onglet « Carte »
+  [29] onglet « Documenter »
+  [30] onglet « Sommaire »
+  [31] onglet « Produire »
+  [32] onglet « Illustrer »
+BANDEAU
+  [33] bouton « Crédits : 2 166 / 5 500 »
+  [34] bouton « Voici ma photo des notes de la réunion d… »
+  [35] case « Mode clair ou sombre » (ouvert)
+  [36] bouton « Menu utilisateur — compte connecté »
+  [37] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 38 110 jetons Jetons de cette conversation : entrée, sortie —  »
+  [38] bouton « Azoth · MAESTRO_A »
+  [39] bouton « Inconnu »
+  [40] bouton « Web » (ouvert)
+  [41] bouton « 38 110 jetons »
+  [42] case « Modèle local ou API » (ouvert)
+  [43] case « Pseudonymisation »
+AUTRE
+  [44] bouton « Afficher le menu »
+  [45] bouton « Fils et projets »
+  [46] bouton « Outils »

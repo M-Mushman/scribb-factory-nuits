@@ -1,0 +1,115 @@
+ONGLET : Illustrer
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Écris /produis pour mettre ton image en page »
+ERREUR : Aucune sortie son n'est disponible : branchez un casque ou des haut-parleurs, puis réessayez.
+SAISIE
+  [1] bouton « Aucune sortie son n'est disponible : branchez un casque ou des haut-parleurs, pu »
+  [2] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Image seule » (ouvert) (plus haut, faire défiler)
+  [6] bouton « Images du document » (plus haut, faire défiler)
+  [7] bouton « Aa à empattements » (ouvert) (plus haut, faire défiler)
+  [8] bouton « Aa sans empattements » (plus haut, faire défiler)
+  [9] bouton « Maximiser : mode concentration »
+  [10] bouton « Ouvrir une image »
+  [11] bouton « ImgSampler : un style tiré d'une image »
+  [12] bouton « Zone »
+  [13] bouton « Pinceau »
+  [14] bouton « Gomme » (désactivé)
+  [15] bouton « Variante »
+  [16] bouton « Agrandir ×4 »
+  [17] bouton « Vectoriser en SVG »
+  [18] bouton « Exporter l'image »
+  [19] bouton « Chercher une image libre de droits »
+  [20] bouton « Annuler la frappe » (désactivé)
+  [21] bouton « Rétablir la frappe » (désactivé)
+  [22] champ « Consigne » (« Paysage de montagne avec un sentier de r… ») (plus bas, faire défiler)
+  [23] bouton « Générer » (plus bas, faire défiler)
+  [24] bouton « Enregistré » (ouvert) (plus bas, faire défiler)
+FIL (fin) : « randonnée, 3 randonneurs débutants avec sacs à dos sur la crête, sommets enneigés en arrière-plan, ciel bleu avec quelques nuages, style illustration douce type »
+  [25] bouton « Éditer » (plus haut, faire défiler)
+  [26] bouton « Annoter » (plus haut, faire défiler)
+  [27] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [28] bouton « Écouter » (plus haut, faire défiler)
+  [29] bouton « Éditer » (plus haut, faire défiler)
+  [30] bouton « Annoter » (plus haut, faire défiler)
+  [31] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [32] bouton « Écouter » (plus haut, faire défiler)
+  [33] bouton « Éditer » (plus haut, faire défiler)
+  [34] bouton « Annoter » (plus haut, faire défiler)
+  [35] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [36] bouton « Écouter » (plus haut, faire défiler)
+  [37] bouton « Éditer » (plus haut, faire défiler)
+  [38] bouton « Annoter » (plus haut, faire défiler)
+  [39] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [40] bouton « Écouter » (plus haut, faire défiler)
+  [41] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [42] bouton « Écouter » (plus haut, faire défiler)
+  [43] bouton « 1 source » (plus haut, faire défiler)
+  [44] bouton « Éditer » (plus haut, faire défiler)
+  [45] bouton « Annoter » (plus haut, faire défiler)
+  [46] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [47] bouton « Écouter » (plus haut, faire défiler)
+  [48] bouton « 1 source » (plus haut, faire défiler)
+  [49] bouton « Éditer » (plus haut, faire défiler)
+  [50] bouton « Annoter » (plus haut, faire défiler)
+  [51] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [52] bouton « Écouter » (plus haut, faire défiler)
+  [53] bouton « 1 source » (plus haut, faire défiler)
+  [54] bouton « Éditer »
+  [55] bouton « Annoter »
+  [56] bouton « Copier la réponse (Markdown) »
+  [57] bouton « Écouter »
+  [58] bouton « 1 source »
+  [59] bouton « Copier l'image »
+ONGLETS
+  [60] onglet « Paramètres »
+  [61] onglet « Ma bibliothèque »
+  [62] onglet « La Une »
+  [63] onglet « Contexte projet »
+  [64] onglet « Notes »
+  [65] onglet « Plan »
+  [66] onglet « Carte »
+  [67] onglet « Documenter »
+  [68] onglet « Style d'image »
+  [69] onglet « Produire »
+  [70] onglet « Illustrer » (ouvert)
+BANDEAU
+  [71] bouton « Crédits : 2 166 / 5 500 »
+  [72] bouton « GUIDE RANDONNÉE DÉBUTANTS CLUB »
+  [73] case « Mode clair ou sombre »
+  [74] bouton « Menu utilisateur — compte connecté »
+  [75] bouton « Aide du mode Illustrer »
+  [76] bouton « Ce fil »
+PIED : « Azoth · image/flux2-klein-4b Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 302 133 jetons Jetons de cette conversation : entré »
+  [77] bouton « Azoth · image/flux2-klein-4b »
+  [78] bouton « Inconnu »
+  [79] bouton « Web »
+  [80] bouton « 302 133 jetons »
+  [81] case « Modèle local ou API » (ouvert)
+  [82] case « Pseudonymisation »
+AUTRE
+  [83] bouton « Afficher le menu »
+  [84] bouton « Fils et projets »
+  [85] bouton « Outils »
+  [86] bouton « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »
+  [87] bouton « Un guide pour débutants repose sur cinq éléments : le profil de la marche (dist… »
+  [88] bouton « Pour un petit groupe de débutants, sans région précise. Donne-moi la liste des … »
+  [89] bouton « Un guide pour débutants doit contenir : le profil de la marche (distance, déniv… »
+  [90] bouton « Élaborer le plan d'un guide illustré de randonnée en montagne pour débutants, s… »
+  [91] bouton « Tu as raison, le fil Documenter montre bien comment on structure un guide : cad… »
+  [92] bouton « Élaborer le plan d'un guide illustré de randonnée en montagne pour débutants, s… »
+  [93] bouton « Pour un guide illustré à plier en livret, voici les éléments à inclure, dans l'… »
+  [94] bouton « Dis-moi trois conseils de sécurité pour une randonnée en montagne de débutants,… »
+  [95] bouton « Ma recherche web est en panne, je ne peux donc pas vérifier en ce moment les pa… »
+  [96] bouton « Oui, garde-en deux et rattaché-les à la page sécurité du plan, avec l'associati… »
+  [97] bouton « **Page 4 : Sécurité et règles du groupe** - Numéroté 1 — Informed quelqu'un ava… »
+  [98] bouton « Peux-tu confirmer que la page sécurité du plan contient bien les deux conseils … »
+  [99] bouton « Oui, confirmée. La page 4 du plan (Sécurité et règles du groupe) porte deux con… »
+  [100] bouton « Fais-moi maintenant le plan complet du guide, en tenant compte de la page sécur… »
+  [101] bouton « # Petit guide de randonnée en montagne — Débutants du club ## Cadre Rôle : réda… »
+  [102] bouton « Génère l'image. »
+  [103] bouton « ![Paysage de montagne avec un sentier de randonnée, 3 randonneurs débutants ave… » (ouvert)

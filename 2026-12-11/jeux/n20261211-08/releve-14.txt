@@ -1,0 +1,100 @@
+ONGLET : Documenter
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « /rapport, dans les outils, en fait un document »
+ERREUR : aucune
+FICHE « Précisions »
+  question « Quelle piste approfondir ? — plusieurs choix »
+  [1] case « « rapport municipal gestion organique compostage urbain indicateurs tonnage 2023 »
+  [2] case « « cadre réglementaire organique ménagers compostage municipal directives nationa »
+  [3] case « « étude cas compostage urbain quartier performance coûts acceptation rapport ins »
+  [4] case « « revue littérature compostage urbain processus qualité compost publications sci » (ouvert)
+  [5] case « « bilan compostage urbain agriculture urbaine réutilisation compost indicateurs  »
+  [6] bouton « Passer »
+  [7] bouton « Envoyer » (recommandé)
+SAISIE
+  [8] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [9] bouton « Plus d'actions »
+  [10] bouton « Écouter »
+  [11] bouton « Dicter »
+PAGE
+  [12] bouton « Maximiser : mode concentration »
+  [13] bouton « Le web est-il de retour » (ouvert)
+  [14] bouton « Brief »
+  [15] bouton « Synthèse »
+  [16] bouton « Points à vérifier »
+  [17] bouton « Écouter »
+  [18] bouton « Voix »
+  [19] bouton « Aa à empattements » (ouvert)
+  [20] bouton « Aa sans empattements »
+  [21] bouton « Pistes »
+  [22] bouton « Objectif »
+  [23] champ « Objectif » (« choisir la piste la plus utile pour un m… »)
+  [24] bouton « Contraintes »
+  [25] champ « Contraintes » (« aucune posée par toi, hors la demande de… »)
+  [26] bouton « Hypothèses »
+  [27] champ « Hypothèses » (« le mémoire a besoin d'un cadre analytiqu… »)
+  [28] bouton « Période : Toute période · Sites : tout le web »
+  [29] bouton « Vérifier » (plus bas, faire défiler)
+  [30] bouton « Vérifier » (plus bas, faire défiler)
+  [31] bouton « Vérifier » (plus bas, faire défiler)
+  [32] bouton « Vérifier » (plus bas, faire défiler)
+  [33] bouton « Approfondir » (plus bas, faire défiler)
+FIL (fin) : «  urbaine réutilisation compost indicateurs performance rapport » — pour le bloc sur les limites et les tensions (marché, réutilisation, qualité). Passer Envoyer »
+  [34] bouton « Éditer » (plus haut, faire défiler)
+  [35] bouton « Annoter » (plus haut, faire défiler)
+  [36] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [37] bouton « Écouter » (plus haut, faire défiler)
+  [38] bouton « Éditer » (plus haut, faire défiler)
+  [39] bouton « Annoter » (plus haut, faire défiler)
+  [40] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [41] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [42] bouton « Écouter » (plus haut, faire défiler)
+  [43] bouton « Éditer » (plus haut, faire défiler)
+  [44] bouton « Annoter » (plus haut, faire défiler)
+  [45] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [46] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [47] bouton « Écouter » (plus haut, faire défiler)
+  [48] bouton « Éditer » (plus haut, faire défiler)
+  [49] bouton « Annoter » (plus haut, faire défiler)
+  [50] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [51] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [52] bouton « Écouter » (plus haut, faire défiler)
+ONGLETS
+  [53] onglet « Paramètres »
+  [54] onglet « Ma bibliothèque »
+  [55] onglet « La Une »
+  [56] onglet « Contexte projet »
+  [57] onglet « Notes »
+  [58] onglet « Plan »
+  [59] onglet « Carte »
+  [60] onglet « Documenter » (ouvert)
+  [61] onglet « Sommaire »
+  [62] onglet « Produire »
+  [63] onglet « Illustrer »
+BANDEAU
+  [64] bouton « Crédits : 2 166 / 5 500 »
+  [65] bouton « SOURCES FIABLES MÉMOIRE COMPOSTAGE URBAIN »
+  [66] case « Mode clair ou sombre » (ouvert)
+  [67] bouton « Menu utilisateur — compte connecté »
+  [68] bouton « Aide du mode Documenter »
+  [69] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 233 405 jetons Jetons de cette conversation : entrée, sortie — »
+  [70] bouton « Azoth · MAESTRO_A »
+  [71] bouton « Inconnu »
+  [72] bouton « Web »
+  [73] bouton « 233 405 jetons »
+  [74] case « Modèle local ou API » (ouvert)
+  [75] case « Pseudonymisation »
+AUTRE
+  [76] bouton « Afficher le menu »
+  [77] bouton « Fils et projets »
+  [78] bouton « Outils »
+  [79] bouton « Je prépare un mémoire sur le compostage urbain. Je veux cinq sources fiables, g… »
+  [80] bouton « La recherche web est en panne passagère, je ne peux donc pas vérifier en ligne … »
+  [81] bouton « Le web est-il de retour ? Si oui, cherche cinq sources fiables récentes sur le … »
+  [82] bouton « ## Brief Objectif : déterminer si le service de recherche web est disponible, p… »
+  [83] bouton « Approfondis ces pistes, en gardant ce qui est déjà établi : - « circularité éco… »
+  [84] bouton « La recherche web ne répond toujours pas, je ne peux donc pas vérifier ces deux … »
+  [85] bouton « Tu as retrouvé le web. Choisis la piste la plus utile pour mon mémoire sur le c… »
+  [86] bouton « La recherche web n'a pas abouti à nouveau — le service ne répond pas pour l'ins… » (ouvert)

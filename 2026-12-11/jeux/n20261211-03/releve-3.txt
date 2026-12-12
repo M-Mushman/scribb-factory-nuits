@@ -1,0 +1,101 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Choisis MAGIC MODE ou EXPERT MODE pour continuer »
+ERREUR : aucune
+FICHE « Précisions »
+  question « Choisir le parcours »
+  [1] choix « Éditer le plan » (choisi)
+  [2] choix « MAGIC MODE (recommandé) »
+  [3] choix « EXPERT MODE »
+  question « Générer les images ? »
+  [4] choix « Avec images (recommandé) » (choisi)
+  [5] choix « Sans images »
+  [6] bouton « Annuler »
+  [7] bouton « Passer »
+  [8] bouton « Envoyer » (recommandé)
+SAISIE
+  [9] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [10] bouton « Plus d'actions »
+  [11] bouton « Écouter »
+  [12] bouton « Dicter »
+PAGE
+  [13] bouton « Maximiser : mode concentration »
+  [14] bouton « Texte » (ouvert)
+  [15] bouton « Map »
+  [16] bouton « Nodes »
+  [17] bouton « Ajouter »
+  [18] bouton « Écouter »
+  [19] bouton « Voix »
+  [20] bouton « Aa à empattements » (ouvert)
+  [21] bouton « Aa sans empattements »
+  [22] champ « Titre du plan » (« Calendrier des semis de potager — mars à… »)
+  [23] champ « Titre de la partie 1 » (« Mars »)
+  [24] bouton « Avancer la partie » (désactivé)
+  [25] bouton « Reculer la partie »
+  [26] bouton « Retirer la partie »
+  [27] champ « Résumé de la partie 1 » (« Semis en semissois pour la tomate, l'aub… »)
+  [28] champ « Titre de la partie 2 » (« Avril »)
+  [29] bouton « Avancer la partie »
+  [30] bouton « Reculer la partie »
+  [31] bouton « Retirer la partie »
+  [32] champ « Résumé de la partie 2 » (« Semis direct en terre pour la carotte, l… »)
+  [33] champ « Titre de la partie 3 » (« Mai »)
+  [34] bouton « Avancer la partie »
+  [35] bouton « Reculer la partie »
+  [36] bouton « Retirer la partie »
+  [37] champ « Résumé de la partie 3 » (« Semis de la salade, du chou-flor et du b… »)
+  [38] champ « Titre de la partie 4 » (« Juin ») (plus bas, faire défiler)
+  [39] bouton « Avancer la partie » (plus bas, faire défiler)
+  [40] bouton « Reculer la partie » (plus bas, faire défiler)
+  [41] bouton « Retirer la partie » (plus bas, faire défiler)
+  [42] champ « Résumé de la partie 4 » (« Sowing successifs du haricot, de la cour… ») (plus bas, faire défiler)
+  [43] champ « Titre de la partie 5 » (« Juillet ») (plus bas, faire défiler)
+  [44] bouton « Avancer la partie » (plus bas, faire défiler)
+  [45] bouton « Reculer la partie » (plus bas, faire défiler)
+  [46] bouton « Retirer la partie » (plus bas, faire défiler)
+  [47] champ « Résumé de la partie 5 » (« Derniers semis de la betterave, du radis… ») (plus bas, faire défiler)
+  [48] champ « Titre de la partie 6 » (« Août ») (plus bas, faire défiler)
+  [49] bouton « Avancer la partie » (plus bas, faire défiler)
+  [50] bouton « Reculer la partie » (plus bas, faire défiler)
+  [51] bouton « Retirer la partie » (plus bas, faire défiler)
+  [52] champ « Résumé de la partie 6 » (« Semis direct de la salade, du radis, du … ») (plus bas, faire défiler)
+  [53] champ « Titre de la partie 7 » (« Septembre ») (plus bas, faire défiler)
+  [54] bouton « Avancer la partie » (plus bas, faire défiler)
+  [55] bouton « Reculer la partie » (désactivé) (plus bas, faire défiler)
+  [56] bouton « Retirer la partie » (plus bas, faire défiler)
+  [57] champ « Résumé de la partie 7 » (« Derniers semis de la salade, du radis et… ») (plus bas, faire défiler)
+FIL (fin) : « arcours Éditer le plan MAGIC MODE (recommandé) EXPERT MODE Générer les images ? Générer les images ? Avec images (recommandé) Sans images Annuler Passer Envoyer »
+  [58] bouton « Lire la réponse »
+  [59] bouton « Éditer »
+  [60] bouton « Annoter »
+  [61] bouton « Copier la réponse (Markdown) »
+  [62] bouton « Écouter »
+ONGLETS
+  [63] onglet « Paramètres »
+  [64] onglet « Ma bibliothèque »
+  [65] onglet « La Une »
+  [66] onglet « Contexte projet »
+  [67] onglet « Notes »
+  [68] onglet « Plan » (ouvert)
+  [69] onglet « Carte »
+  [70] onglet « Documenter »
+  [71] onglet « Sommaire »
+  [72] onglet « Produire »
+  [73] onglet « Illustrer »
+BANDEAU
+  [74] bouton « Crédits : 2 166 / 5 500 »
+  [75] bouton « Affiche calendrier semis potager mars à septembre »
+  [76] case « Mode clair ou sombre »
+  [77] bouton « Menu utilisateur — compte connecté »
+  [78] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 23 748 jetons Jetons de cette conversation : entrée, sortie — Conver »
+  [79] bouton « Azoth · MAESTRO_A »
+  [80] bouton « Inconnu »
+  [81] bouton « 23 748 jetons »
+  [82] case « Modèle local ou API » (ouvert)
+  [83] case « Pseudonymisation »
+AUTRE
+  [84] bouton « Afficher le menu »
+  [85] bouton « Fils et projets »
+  [86] bouton « Outils »

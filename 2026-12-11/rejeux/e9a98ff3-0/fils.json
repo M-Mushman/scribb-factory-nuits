@@ -1,0 +1,79 @@
+{
+ "v": [
+  {
+   "meta": {
+    "mode": "document",
+    "updated_at": 1797047099439,
+    "persona_id": "nabu",
+    "search_mode": "web",
+    "project_id": null,
+    "retrieval_scope": null,
+    "id": "1797046997230-099xhbk",
+    "chat_web": true,
+    "context_servers": null,
+    "title": "Synthèse sur le compost à partir du carnet de jardin",
+    "message_count": 3,
+    "created_at": 1797046997230
+   },
+   "messages": [
+    {
+     "kara_debit": null,
+     "completion_tokens": null,
+     "safo_like": null,
+     "role": "user",
+     "tool_calls_json": null,
+     "intent": "document",
+     "model": null,
+     "sent_to_plan": null,
+     "content": "Je te dépose mon dossier « Carnet de jardin » d'Obsidian. Trouve-y tout ce que j'y ai écrit sur le compost. En fais-moi une note de synthèse qui renvoie à mes notes d'origine.",
+     "id": "1797047003965-z1od0vk",
+     "provider_id": null,
+     "followups_json": null,
+     "prompt_tokens": null,
+     "session_id": "1797046997230-099xhbk",
+     "timestamp": 1797047003844,
+     "sources_json": null,
+     "layout_id": null
+    },
+    {
+     "kara_debit": 2,
+     "completion_tokens": 1193,
+     "safo_like": "",
+     "role": "assistant",
+     "tool_calls_json": null,
+     "intent": "document",
+     "model": "orchestrateur/SAFO",
+     "sent_to_plan": null,
+     "content": "---\n```strada-ask-user\n{}\n```\n\n]",
+     "id": "1797047003965-r491cgd",
+     "provider_id": "karayan_cloud",
+     "followups_json": null,
+     "prompt_tokens": 21861,
+     "session_id": "1797046997230-099xhbk",
+     "timestamp": 1797047003844,
+     "sources_json": null,
+     "layout_id": "strada:doc/rapport"
+    },
+    {
+     "kara_debit": null,
+     "completion_tokens": null,
+     "safo_like": null,
+     "role": "user",
+     "tool_calls_json": null,
+     "intent": "document",
+     "model": null,
+     "sent_to_plan": null,
+     "content": "Je te dépose mon dossierJe te dépose mon dossier « Carnet de jardin » d'Obsidian. Trouve-y tout ce que j'y ai écrit sur le compost. En fais-moi une note de synthèse qui renvoie à mes notes d'origine. Annuler Enregistrer « Carnet de jardin » d'Obsidian. Trouve-y tout ce que j'y ai écrit sur le compost. En fais-moi une note de synthèse qui renvoie à mes notes d'origine.",
+     "id": "1797047099441-57zqk31",
+     "provider_id": null,
+     "followups_json": null,
+     "prompt_tokens": null,
+     "session_id": "1797046997230-099xhbk",
+     "timestamp": 1797047099439,
+     "sources_json": null,
+     "layout_id": null
+    }
+   ]
+  }
+ ]
+}

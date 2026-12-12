@@ -1,0 +1,76 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Réponds pour affiner ton document »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Texte » (ouvert)
+  [7] bouton « Map »
+  [8] bouton « Nodes »
+  [9] bouton « Ajouter »
+  [10] bouton « Écouter »
+  [11] bouton « Voix »
+  [12] bouton « Aa à empattements » (ouvert)
+  [13] bouton « Aa sans empattements »
+  [14] champ « Titre du plan » (« Compte rendu sur l'avancement des toits … »)
+  [15] champ « Titre de la partie 1 » (« Ce que l'on plante sur les toits »)
+  [16] bouton « Avancer la partie » (désactivé)
+  [17] bouton « Reculer la partie »
+  [18] bouton « Retirer la partie »
+  [19] champ « Résumé de la partie 1 » (« Un toit végétalisé est une couverture vi… »)
+  [20] champ « Titre de la partie 2 » (« Où l'on en est dans les villes »)
+  [21] bouton « Avancer la partie »
+  [22] bouton « Reculer la partie »
+  [23] bouton « Retirer la partie »
+  [24] champ « Résumé de la partie 2 » (« La pratique s'est stabilisée sur plusieu… ») (plus bas, faire défiler)
+  [25] champ « Titre de la partie 3 » (« Ce que cela rend concret ») (plus bas, faire défiler)
+  [26] bouton « Avancer la partie » (plus bas, faire défiler)
+  [27] bouton « Reculer la partie » (plus bas, faire défiler)
+  [28] bouton « Retirer la partie » (plus bas, faire défiler)
+  [29] champ « Résumé de la partie 3 » (« Les effets les plus cités sont la retenu… ») (plus bas, faire défiler)
+  [30] champ « Titre de la partie 4 » (« Ce qui freine encore ») (plus bas, faire défiler)
+  [31] bouton « Avancer la partie » (plus bas, faire défiler)
+  [32] bouton « Reculer la partie » (désactivé) (plus bas, faire défiler)
+  [33] bouton « Retirer la partie » (plus bas, faire défiler)
+  [34] champ « Résumé de la partie 4 » (« Trois obstacles reviennent. La charge à … ») (plus bas, faire défiler)
+FIL (fin) : « hèse en quatre parties, dans le ton d'un compte rendu simple et complet. Un texte : Compte rendu sur l'avancement des toits végétalisés en ville Lire la réponse »
+  [35] bouton « Lire la réponse »
+  [36] bouton « Copier la réponse (Markdown) »
+  [37] bouton « Éditer »
+  [38] bouton « Annoter »
+  [39] bouton « Écouter »
+ONGLETS
+  [40] onglet « Paramètres »
+  [41] onglet « Ma bibliothèque »
+  [42] onglet « La Une »
+  [43] onglet « Contexte projet »
+  [44] onglet « Notes »
+  [45] onglet « Plan » (ouvert)
+  [46] onglet « Carte »
+  [47] onglet « Documenter »
+  [48] onglet « Sommaire »
+  [49] onglet « Produire »
+  [50] onglet « Illustrer »
+BANDEAU
+  [51] bouton « Crédits : 2 166 / 5 500 »
+  [52] bouton « SYNTHÈSE DES TOITS VÉGÉTALISÉS EN VILLE »
+  [53] case « Mode clair ou sombre »
+  [54] bouton « Menu utilisateur — compte connecté »
+  [55] bouton « Aide du mode Plan »
+  [56] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 58 086 jetons Jetons de cette conversation : entrée, sortie — Conver »
+  [57] bouton « Azoth · MAESTRO_A »
+  [58] bouton « Inconnu »
+  [59] bouton « 58 086 jetons »
+  [60] case « Modèle local ou API » (ouvert)
+  [61] case « Pseudonymisation »
+AUTRE
+  [62] bouton « Afficher le menu »
+  [63] bouton « Fils et projets »
+  [64] bouton « Outils »

@@ -1,0 +1,60 @@
+{
+ "v": [
+  {
+   "meta": {
+    "mode": "chat",
+    "updated_at": 1797045280834,
+    "persona_id": "nabu",
+    "search_mode": "standard",
+    "project_id": null,
+    "retrieval_scope": null,
+    "id": "1797045280331-5qakazj",
+    "chat_web": false,
+    "context_servers": null,
+    "title": "Je veux un carrousel LinkedIn de six pag…",
+    "message_count": 2,
+    "created_at": 1797045280331
+   },
+   "messages": [
+    {
+     "kara_debit": null,
+     "completion_tokens": null,
+     "safo_like": null,
+     "role": "user",
+     "tool_calls_json": null,
+     "intent": "chat",
+     "model": null,
+     "sent_to_plan": null,
+     "content": "Je veux un carrousel LinkedIn de six pages : « cinq conseils pour bien composter en appartement », une idée par page.",
+     "id": "1797045280926-40x8fwz",
+     "provider_id": null,
+     "followups_json": null,
+     "prompt_tokens": null,
+     "session_id": "1797045280331-5qakazj",
+     "timestamp": 1797045280834,
+     "sources_json": null,
+     "layout_id": null
+    },
+    {
+     "kara_debit": null,
+     "completion_tokens": 4851,
+     "safo_like": null,
+     "role": "assistant",
+     "tool_calls_json": null,
+     "intent": "chat",
+     "model": "orchestrateur/MAESTRO_A",
+     "sent_to_plan": null,
+     "content": "# Page 1 — Accroche\n\n**Composter en appartement, c'est possible. Mais mal fait, ça attire les mouches, les odeurs et l'impatience.**\n\nVoici cinq règles simples pour que votre bac devienne votre meilleur allié du balcon ou de la loggia, sans transformer l'escalier en zone de conflit.\n\nEnfin, la première.\n\n---\n\n# Page 2 — Conseil 1 : Broyer, broyer, broyer\n\n**Taille des résidus : le facteur n°1 de la vitesse.**\n\nUn écorce de pomme de 3 cm met des mois à disparaître. Le même écorce coupé en lamelles de 1 cm se décompose en quelques semaines. Plus petit, plus vite, plus propre.\n\n*Concret* : coupez vos résidus avant de les jeter dans le bac. Un couteau dans la main, une minute de travail, des mois gagnés.\n\n---\n\n# Page 3 — Conseil 2 : Alterner vert et brun\n\n**Le compost, c'est un équilibre entre matières azotées (vertes) et carbonées (brunes).**\n\n- **Verts** : peaux de fruits et légumes, feuilles fraîches, tontes\n- **Bruns** : feuilles mortes, carton sans encre, sciure, paille\n\nLa règle pratique : pour chaque couche de vert, une couche de brun. Ni trop vert (odeur, mouches), ni trop brun (lenteur, blocage).\n\n*Concret* : commencez par une base de brun au fond du bac. Chaque fois que vous ajoutez, alternez.\n\n---\n\n# Page 4 — Conseil 3 : Aérer sans attendre\n\n**Un bac stagnant devient une boîtier d'odeur. Un bac aéré, c'est un compost qui respire.**\n\nLe composant invisible du bon compost est l'oxygène. Sans aération, les bactéries basculent en mode anaérobe : c'est là que ça sent.\n\n*Concret* : piquez une fourchette ou une bêche fine dans le compost 2 fois par semaine. Mélangez les bords vers le centre, le centre vers les bords. Pas besoin de force : un mouvement de pénétration et de retournement léger suffit.\n\n---\n\n# Page 5 — Conseil 4 : L'eau, c'est un dosage, pas un déluge\n\n**Un compost trop sec ne se décompose pas. Un compost trop mouillé devient une marée.**\n\nLa bonne humidité ressemble à une éponge bien exprimée : il faut pouvoir serrer la poignée, quelques gouttes s'échappent, mais rien ne coule.\n\n*Concret* : arrosez par petites quantités, uniquement si le compost semble sec en surface. Sur un balcon ou une loggia, le bac ne doit pas retenir d'eau en excès. Un bac avec drainage au fond est un choix décisif.\n\n---\n\n# Page 6 — Conseil 5 : Ce qu'on ne met JAMAIS dans le bac\n\n**Les résidus qui font basculer le compost dans l'échec.**\n\n- Viande, poisson, os\n- Produits laitiers (lait, fromage, yaourt)\n- Huile, graisse, fritures\n- Plastique, verre, métaux\n- Plantes malades ou parasites\n\nCes résidus attirent les racoons, les rats et les insectes indésirables. En appartement, le risque est multiplicé : un seul morceau de viande peut transformer un mois de travail propre en désastre.\n\n*Concret* : quand en doute, ne mettez pas. Le compost en appartement est un exercice de sélectivité.\n\n---\n\n**Cinq conseils, cinq gestes simples. Composter en appartement, ce n'est pas une affaire de jardinier : c'est une affaire de routine.**\n\n📌 Enregistrez ce carrousel pour le retrouver quand votre bac sent un peu trop.\n💬 Quel résidu refusez-vous d'ajouter au bac ? Dites-le en commentaire.\n\n#compostage #compost #écologie #apartment #durabilité #zéro-déchets",
+     "id": "1797045280926-15m3xzo",
+     "provider_id": "custom_azoth",
+     "followups_json": null,
+     "prompt_tokens": 43052,
+     "session_id": "1797045280331-5qakazj",
+     "timestamp": 1797045280834,
+     "sources_json": null,
+     "layout_id": null
+    }
+   ]
+  }
+ ]
+}

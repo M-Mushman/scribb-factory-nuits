@@ -1,0 +1,22 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Bonjour ! Clique sur ENTRER pour commencer »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (désactivé)
+  [2] bouton « Plus d'actions » (désactivé)
+FIL (fin) : « Régler Visiter Entrer Afficher au démarrage »
+  [3] bouton « Régler »
+  [4] bouton « Visiter »
+  [5] bouton « Entrer »
+  [6] bouton « Entrer »
+  [7] case « Afficher au démarrage » (ouvert)
+BANDEAU
+  [8] case « Mode clair ou sombre » (ouvert)
+  [9] bouton « Menu utilisateur — compte connecté »
+  [10] bouton « Aide du mode La Une »
+PIED : « SAFO Choisir le modèle — Hébergé en Suisse | CH | Crédits 2 201 Solde de crédits du compte, relu après chaque réponse Pack suisse : modèles hébergés en Suisse | »
+AUTRE
+  [11] bouton « Fils et projets » (désactivé)
+  [12] bouton « Outils » (désactivé)

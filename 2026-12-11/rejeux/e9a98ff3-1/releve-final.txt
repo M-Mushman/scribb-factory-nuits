@@ -1,0 +1,56 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Attends, attends, je ne suis pas sûre... »
+ERREUR : aucune
+FICHE « Précisions »
+  [1] bouton « Réduire »
+  question « Préfères-tu une note de synthèse concise ou détaillée sur le compost ? »
+  [2] choix « Note courte Synthèse concise, 5 à 10 lignes maximum. »
+  [3] choix « Note longue Synthèse détaillée, 15 à 20 lignes. »
+  [4] choix « Autre »
+  question « À quel public destine-t-on cette note de synthèse ? »
+  [5] choix « Documentation Pour toi, afin de vérifier et d’enregistrer l’information. »
+  [6] choix « Partage Pour toi et pour partager avec d’autres jardinier·e·s. »
+  [7] choix « Usage pro Pour un usage professionnel, en tant que fiche ou note interne. »
+  [8] choix « Autre » (plus bas, faire défiler)
+  [9] bouton « Annuler » (plus bas, faire défiler)
+  [10] bouton « Passer » (plus bas, faire défiler)
+  [11] bouton « Envoyer » (désactivé) (recommandé) (plus bas, faire défiler)
+SAISIE
+  [12] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (désactivé)
+  [13] bouton « Plus d'actions » (désactivé)
+  [14] bouton « Arrêter »
+PAGE
+  [15] bouton « Maximiser : mode concentration »
+  [16] bouton « Aa à empattements » (ouvert)
+  [17] bouton « Aa sans empattements »
+FIL (fin) : « ge Pour toi et pour partager avec d’autres jardinier·e·s. Usage pro Pour un usage professionnel, en tant que fiche ou note interne. Autre Annuler Passer Envoyer »
+  [18] bouton « Précisions · en attente » (plus haut, faire défiler)
+ONGLETS
+  [19] onglet « Paramètres » (désactivé)
+  [20] onglet « Ma bibliothèque »
+  [21] onglet « La Une » (désactivé)
+  [22] onglet « Contexte projet »
+  [23] onglet « Notes » (désactivé)
+  [24] onglet « Plan » (désactivé)
+  [25] onglet « Carte »
+  [26] onglet « Documenter » (désactivé)
+  [27] onglet « Produire » (désactivé)
+  [28] onglet « Illustrer » (désactivé)
+BANDEAU
+  [29] bouton « Crédits : 2 147 / 5 500 »
+  [30] bouton « Je te dépose mon dossier « Carnet de jar… »
+  [31] case « Mode clair ou sombre » (ouvert)
+  [32] bouton « Menu utilisateur — compte connecté »
+  [33] bouton « Aide du mode Plan »
+PIED : « SAFO Choisir le modèle — Hébergé en Suisse | CH | Crédits 2 147 Solde de crédits du compte, relu après chaque réponse Pack suisse : modèles hébergés en Suisse L »
+  [34] bouton « SAFO »
+  [35] bouton « CH »
+  [36] bouton « Crédits 2 147 »
+  [37] case « Modèle local ou API » (désactivé)
+  [38] case « Pseudonymisation »
+AUTRE
+  [39] bouton « Afficher le menu »
+  [40] bouton « Fils et projets »
+  [41] bouton « Outils » (désactivé)

@@ -1,0 +1,47 @@
+{
+ "id": "n20261211-05",
+ "graine": 633899049,
+ "intention": "recherche-etat-des-lieux",
+ "texte": "Je veux savoir où en sont les toits végétalisés en ville : au moins quatre sources gardées, puis une synthèse en quatre parties, rédigée.",
+ "persona": "novice",
+ "matiere": "input:pdf",
+ "profil": "neuf",
+ "reglages": [
+  "setting:theme=light",
+  "setting:pseudo=off",
+  "setting:web=on"
+ ],
+ "detours": [
+  "annuler-fiche"
+ ],
+ "detour_pas": [
+  47
+ ],
+ "couverture": [
+  "tool:plan",
+  "tool:deepen"
+ ],
+ "jalons": [
+  {
+   "sources": {
+    "min": 4
+   }
+  },
+  {
+   "plan": {
+    "parties_min": 4
+   }
+  },
+  {
+   "redaction": {
+    "parties_min": 4
+   }
+  }
+ ],
+ "publics": [],
+ "budgets": {
+  "gestes": 80,
+  "minutes": 15,
+  "credits": 40
+ }
+}

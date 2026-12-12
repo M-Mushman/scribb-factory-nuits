@@ -1,0 +1,603 @@
+{
+ "id": "p20261211-03",
+ "intention": "coffre-jardin",
+ "persona": "novice",
+ "meneur": "azoth",
+ "modele": "MAESTRO_A",
+ "abouti": false,
+ "fin": "meneur_invalide",
+ "gestes": 20,
+ "invalides": 3,
+ "credits_depenses": 0,
+ "jalons_atteints": 0,
+ "jalons_total": 9,
+ "parcours": "coffre-jardin",
+ "temoin": {
+  "phrase": "Le potager de Verdelame a donné 15 kilos de tomates en 1810, d'après le carnet de Léa Castagne.",
+  "cle": "Verdelame"
+ },
+ "etapes": [],
+ "restants": [
+  {
+   "export": {
+    "ext": "pdf",
+    "pages_min": 1,
+    "mots": [
+     "Verdelame"
+    ]
+   }
+  }
+ ],
+ "detours": {
+  "annonces": [],
+  "joues": []
+ },
+ "duree_s": 967,
+ "duree_sans_blocage_s": 967,
+ "signaux": [
+  {
+   "detecteur": "safo_sans_proposition",
+   "gravite": "majeur",
+   "detail": "étape « chercher-notes » : rien de proposé après la demande",
+   "pas": 2
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Référence »",
+   "pas": 4
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Questions ouvertes »",
+   "pas": 4
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Citations »",
+   "pas": 4
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Positions »",
+   "pas": 4
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Sujets annexes »",
+   "pas": 4
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Mots »",
+   "pas": 4
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Référence »",
+   "pas": 5
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Questions ouvertes »",
+   "pas": 5
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Citations »",
+   "pas": 5
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Positions »",
+   "pas": 5
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Sujets annexes »",
+   "pas": 5
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Mots »",
+   "pas": 5
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Dis-moi ce que mes notes disent sur les tomates. »",
+   "pas": 5
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Référence »",
+   "pas": 6
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Questions ouvertes »",
+   "pas": 6
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Citations »",
+   "pas": 6
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Positions »",
+   "pas": 6
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Mots »",
+   "pas": 6
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Dis-moi ce que mes notes disent sur les tomates. »",
+   "pas": 6
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Référence »",
+   "pas": 7
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Questions ouvertes »",
+   "pas": 7
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Citations »",
+   "pas": 7
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Sujets annexes »",
+   "pas": 7
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Positions »",
+   "pas": 7
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Mots »",
+   "pas": 7
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Dis-moi ce que mes notes disent sur les tomates. »",
+   "pas": 7
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Référence »",
+   "pas": 8
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Questions ouvertes »",
+   "pas": 8
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Citations »",
+   "pas": 8
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Sujets annexes »",
+   "pas": 8
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Positions »",
+   "pas": 8
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Mots »",
+   "pas": 8
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Dis-moi ce que mes notes disent sur les tomates. »",
+   "pas": 8
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Référence »",
+   "pas": 9
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Questions ouvertes »",
+   "pas": 9
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Citations »",
+   "pas": 9
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Positions »",
+   "pas": 9
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Mots »",
+   "pas": 9
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Dis-moi ce que mes notes disent sur les tomates. »",
+   "pas": 9
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Référence »",
+   "pas": 10
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Questions ouvertes »",
+   "pas": 10
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Images du sujet »",
+   "pas": 10
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Positions »",
+   "pas": 10
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Sujets annexes »",
+   "pas": 10
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Mots »",
+   "pas": 10
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Dis-moi ce que mes notes disent sur les tomates. »",
+   "pas": 10
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Référence »",
+   "pas": 11
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Questions ouvertes »",
+   "pas": 11
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Images du sujet »",
+   "pas": 11
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Positions »",
+   "pas": 11
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Sujets annexes »",
+   "pas": 11
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Mots »",
+   "pas": 11
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Dis-moi ce que mes notes disent sur les tomates. »",
+   "pas": 11
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Référence »",
+   "pas": 12
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Questions ouvertes »",
+   "pas": 12
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Images du sujet »",
+   "pas": 12
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Positions »",
+   "pas": 12
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Sujets annexes »",
+   "pas": 12
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Mots »",
+   "pas": 12
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Dis-moi ce que mes notes disent sur les tomates. »",
+   "pas": 12
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Référence »",
+   "pas": 13
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Questions ouvertes »",
+   "pas": 13
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Images du sujet »",
+   "pas": 13
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Sujets annexes »",
+   "pas": 13
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Positions »",
+   "pas": 13
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Mots »",
+   "pas": 13
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Dis-moi ce que mes notes disent sur les tomates. »",
+   "pas": 13
+  },
+  {
+   "detecteur": "safo_sans_proposition",
+   "gravite": "bloquant",
+   "detail": "étape « chercher-notes » : rien de proposé après la demande",
+   "pas": 14
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Référence »",
+   "pas": 14
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Questions ouvertes »",
+   "pas": 14
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Images du sujet »",
+   "pas": 14
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Positions »",
+   "pas": 14
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Sujets annexes »",
+   "pas": 14
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Mots »",
+   "pas": 14
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Dis-moi ce que mes notes disent sur les tomates. »",
+   "pas": 14
+  },
+  {
+   "detecteur": "safo_sans_proposition",
+   "gravite": "bloquant",
+   "detail": "étape « chercher-notes » : rien de proposé après la demande",
+   "pas": 15
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Référence »",
+   "pas": 15
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Questions ouvertes »",
+   "pas": 15
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Images du sujet »",
+   "pas": 15
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Sujets annexes »",
+   "pas": 15
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Positions »",
+   "pas": 15
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Mots »",
+   "pas": 15
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Dis-moi ce que mes notes disent sur les tomates. »",
+   "pas": 15
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Référence »",
+   "pas": 16
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Questions ouvertes »",
+   "pas": 16
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Images du sujet »",
+   "pas": 16
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Sujets annexes »",
+   "pas": 16
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Positions »",
+   "pas": 16
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Recherche dans les notes sur les tomates » et « Mots »",
+   "pas": 16
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Dis-moi ce que mes notes disent sur les tomates. »",
+   "pas": 16
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Dis-moi ce que mes notes disent sur les tomates. »",
+   "pas": 17
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Dis-moi ce que mes notes disent sur les tomates. »",
+   "pas": 18
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Dis-moi ce que mes notes disent sur les tomates. »",
+   "pas": 19
+  }
+ ]
+}

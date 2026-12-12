@@ -1,0 +1,92 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Attends, attends, je ne suis pas sûre... »
+ERREUR : aucune
+FICHE « Précisions »
+  [1] bouton « Réduire »
+  question « Votre troisième recette était les pâtes au pesto. La brioche au romarin ne figure pas parmi les troi »
+  [2] choix « Pâtes au pesto (recommandé) » (choisi)
+  [3] choix « J'ai une autre recette Je colle le texte ici. »
+  [4] choix « Autre »
+  [5] bouton « Annuler »
+  [6] bouton « Passer »
+  [7] bouton « Envoyer » (recommandé)
+SAISIE
+  [8] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (désactivé)
+  [9] bouton « Plus d'actions » (désactivé)
+  [10] bouton « Montrer les documents joints (1) »
+  [11] bouton « Arrêter »
+PAGE
+  [12] bouton « Maximiser : mode concentration »
+  [13] bouton « Aa à empattements » (ouvert)
+  [14] bouton « Aa sans empattements »
+FIL (fin) : « e recette souhaitez-vous que je rédige pour la partie 3 ? Pâtes au pesto (recommandé) J'ai une autre recette Je colle le texte ici. Autre Annuler Passer Envoyer »
+  [15] bouton « Précisions · répondues » (plus haut, faire défiler)
+  [16] bouton « Éditer » (désactivé) (plus haut, faire défiler)
+  [17] bouton « Annoter » (désactivé) (plus haut, faire défiler)
+  [18] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [19] bouton « Écouter » (désactivé) (plus haut, faire défiler)
+  [20] bouton « 1 source » (plus haut, faire défiler)
+  [21] bouton « Éditer » (désactivé) (plus haut, faire défiler)
+  [22] bouton « Annoter » (désactivé) (plus haut, faire défiler)
+  [23] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [24] bouton « Écouter » (désactivé) (plus haut, faire défiler)
+  [25] bouton « 1 source » (plus haut, faire défiler)
+  [26] bouton « Éditer » (désactivé) (plus haut, faire défiler)
+  [27] bouton « Annoter » (désactivé) (plus haut, faire défiler)
+  [28] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [29] bouton « Écouter » (désactivé) (plus haut, faire défiler)
+  [30] bouton « 2 sources » (plus haut, faire défiler)
+  [31] bouton « Éditer » (désactivé) (plus haut, faire défiler)
+  [32] bouton « Annoter » (désactivé) (plus haut, faire défiler)
+  [33] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [34] bouton « Écouter » (désactivé) (plus haut, faire défiler)
+  [35] bouton « 1 source » (plus haut, faire défiler)
+  [36] bouton « Éditer » (désactivé) (plus haut, faire défiler)
+  [37] bouton « Annoter » (désactivé) (plus haut, faire défiler)
+  [38] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [39] bouton « Écouter » (désactivé) (plus haut, faire défiler)
+  [40] bouton « 1 source » (plus haut, faire défiler)
+  [41] bouton « Précisions · en attente »
+ONGLETS
+  [42] onglet « Paramètres » (désactivé)
+  [43] onglet « Ma bibliothèque »
+  [44] onglet « La Une » (désactivé)
+  [45] onglet « Contexte projet »
+  [46] onglet « Notes » (désactivé)
+  [47] onglet « Plan » (désactivé)
+  [48] onglet « Carte »
+  [49] onglet « Documenter » (désactivé)
+  [50] onglet « Produire » (désactivé)
+  [51] onglet « Illustrer » (désactivé)
+BANDEAU
+  [52] bouton « Crédits : 2 166 / 5 500 »
+  [53] bouton « LIVRET DE TROIS RECETTES FAMILIALES »
+  [54] case « Mode clair ou sombre » (ouvert)
+  [55] bouton « Menu utilisateur — compte connecté »
+  [56] bouton « Aide du mode Plan »
+  [57] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 1 doc. · 1 439 / 200 000 car. 1 439 caractères | 236 686 jetons Jeto »
+  [58] bouton « Azoth · MAESTRO_A »
+  [59] bouton « Inconnu »
+  [60] bouton « 1 doc. · 1 439 / 200 000 car. »
+  [61] bouton « 236 686 jetons »
+  [62] case « Modèle local ou API » (désactivé)
+  [63] case « Pseudonymisation »
+AUTRE
+  [64] bouton « Afficher le menu »
+  [65] bouton « Fils et projets »
+  [66] bouton « Outils » (désactivé)
+  [67] bouton « J'ai trois recettes de famille dans mes notes (je les fournis). Je veux un peti… »
+  [68] bouton « Je n'ai pas les trois recettes sous les yeux : le seul document joint reste le … »
+  [69] bouton « Réunir les trois receVoici mes trois recettes. 1) Gâteau au miel : 100g miel, 2… »
+  [70] bouton « --- # Recettes de famille ## 1 — Gâteau au miel **Ingrédients** - 100 g de miel… »
+  [71] bouton « J'ai déjà mes trois recettes dans le plan. Je veux maintenant rédiger chaque pa… »
+  [72] bouton « ## 1 — Gâteau au miel **Ingrédients** - 100 g de miel - 2 œufs - 150 g de farin… »
+  [73] bouton « Rédige chaque recette de façon claire et complète, avec ingrédients et préparat… »
+  [74] bouton « ## 1 — Gâteau au miel **Ingrédients** - 100 g de miel - 2 œufs - 150 g de farin… »
+  [75] bouton « Maintenant rédige la partie 2, la Soupe de courge, de façon claire et complète,… »
+  [76] bouton « ## 2 — Soupe de courge **Ingrédients** - 1 kg de courge (type butternut ou musc… »
+  [77] bouton « Maintenant rédige la partie 3, la Brioche au romarin, de façon claire et complè… »
+  [78] bouton « sans nom » (ouvert)

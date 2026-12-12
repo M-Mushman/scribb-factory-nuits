@@ -1,0 +1,67 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta réponse est prête »
+ERREUR : aucune
+FICHE « Précisions »
+  question « J'ai un texte. Je le mets dans tes Notes ? »
+  [1] choix « Go (recommandé) » (choisi)
+  [2] choix « On continue à discuter »
+  [3] bouton « Envoyer » (recommandé)
+SAISIE
+  [4] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [5] bouton « Plus d'actions »
+  [6] bouton « Écouter »
+  [7] bouton « Dicter »
+PAGE
+  [8] bouton « carnet de jardin · verger · gardant »
+  [9] bouton « Garder la Une »
+  [10] bouton « Écouter »
+  [11] bouton « Voix »
+  [12] bouton « Mots » (ouvert)
+  [13] bouton « carnet de jardin »
+  [14] bouton « verger »
+  [15] bouton « gardant »
+  [16] bouton « idées »
+  [17] bouton « nouvelle »
+  [18] bouton « page »
+  [19] bouton « carnet »
+  [20] bouton « écrit »
+  [21] bouton « retrouve »
+  [22] bouton « arbres »
+FIL (fin) : «  Lire la réponse Précisions J'ai un texte. Je le mets dans tes Notes ? J'ai un texte. Je le mets dans tes Notes ? Go (recommandé) On continue à discuter Envoyer »
+  [23] bouton « Lire la réponse »
+  [24] bouton « Éditer »
+  [25] bouton « Annoter »
+  [26] bouton « Copier la réponse (Markdown) »
+  [27] bouton « Écouter »
+ONGLETS
+  [28] onglet « Paramètres »
+  [29] onglet « Ma bibliothèque »
+  [30] onglet « La Une » (ouvert)
+  [31] onglet « Contexte projet »
+  [32] onglet « Notes »
+  [33] onglet « Plan »
+  [34] onglet « Carte »
+  [35] onglet « Documenter »
+  [36] onglet « Sommaire »
+  [37] onglet « Produire »
+  [38] onglet « Illustrer »
+BANDEAU
+  [39] bouton « Crédits : 2 132 / 5 500 »
+  [40] bouton « J'importe mon carnet de jardin : « Carne… »
+  [41] case « Mode clair ou sombre » (ouvert)
+  [42] bouton « Menu utilisateur — compte connecté »
+  [43] bouton « Aide du mode La Une »
+PIED : « SAFO Choisir le modèle — Hébergé en Suisse | CH | Crédits 2 132 −2 Solde de crédits du compte, relu après chaque réponse Pack suisse : modèles hébergés en Suiss »
+  [44] bouton « SAFO »
+  [45] bouton « CH »
+  [46] bouton « Crédits 2 132 −2 »
+  [47] bouton « Web » (ouvert)
+  [48] bouton « 18 947 jetons »
+  [49] case « Modèle local ou API » (ouvert)
+  [50] case « Pseudonymisation »
+AUTRE
+  [51] bouton « Afficher le menu »
+  [52] bouton « Fils et projets »
+  [53] bouton « Outils »

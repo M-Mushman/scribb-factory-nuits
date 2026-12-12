@@ -1,0 +1,46 @@
+{
+ "id": "n20261211-14",
+ "graine": 589954132,
+ "intention": "ecrire-nouvelle",
+ "texte": "J'écris une nouvelle : une gardienne de phare qui trouve une lettre. Je veux noter mes idées, puis un plan en trois temps.",
+ "persona": "distrait",
+ "matiere": "input:aucune",
+ "profil": "habite",
+ "reglages": [
+  "setting:theme=light",
+  "setting:pseudo=off",
+  "setting:web=off"
+ ],
+ "detours": [
+  "renommer",
+  "revenir-onglet"
+ ],
+ "detour_pas": [
+  52,
+  48
+ ],
+ "couverture": [
+  "tool:bibliography",
+  "pass:chat>document"
+ ],
+ "jalons": [
+  {
+   "note": {
+    "mots_min": 60
+   }
+  },
+  {
+   "plan": {
+    "parties_min": 3
+   }
+  }
+ ],
+ "publics": [
+  "romanciere"
+ ],
+ "budgets": {
+  "gestes": 80,
+  "minutes": 15,
+  "credits": 40
+ }
+}

@@ -1,0 +1,731 @@
+{
+ "id": "p20261211-02",
+ "intention": "randonnee-guide",
+ "persona": "distrait",
+ "meneur": "azoth",
+ "modele": "MAESTRO_A",
+ "abouti": false,
+ "fin": "temps",
+ "gestes": 92,
+ "invalides": 4,
+ "credits_depenses": 11,
+ "jalons_atteints": 3,
+ "jalons_total": 11,
+ "parcours": "randonnee-guide",
+ "temoin": {
+  "phrase": "Le col de Fontgrise se franchit en 14 minutes depuis le refuge que garde Léa Marchal depuis 1815.",
+  "cle": "Fontgrise"
+ },
+ "etapes": [
+  {
+   "rang": 1,
+   "id": "question",
+   "ok": true,
+   "gestes": 15,
+   "duree_s": 648,
+   "detail": "305 mots",
+   "tape": "Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pour le club. Dis-moi ce qu'il faut mettre dans un bon guide de randonnée pour débutants. | Pour un petit groupe de débutants, sans région précise. Donne-moi la liste des éléments à inclure dans un bon guide de randonnée pour débutants. | Bien vu. Je vais lire la réponse complète pour bien saisir les cinq éléments. Puis je"
+  },
+  {
+   "rang": 2,
+   "id": "note-main",
+   "ok": true,
+   "gestes": 2,
+   "duree_s": 57,
+   "detail": "18 mots de note, témoin présent",
+   "tape": "Le col de Fontgrise se franchit en 14 minutes depuis le refuge que garde Léa Marchal depuis 1815."
+  },
+  {
+   "rang": 3,
+   "id": "documenter",
+   "ok": false,
+   "gestes": 40,
+   "duree_s": 1363,
+   "detail": "1 source(s)",
+   "tape": "Dis-moi trois conseils de sécurité pour une randonnée en montagne de débutants, en précisant la source de chacun (un site officiel ou une association reconnue). J'en garderai deux pour le guide du clu | Oui, garde-en deux et rattaché-les à la page sécurité du plan, avec l'association source sous chaque. | Conseils de sécurité pour débutants en montagne : (1) préviens quelqu'un au sol et donne ton "
+  },
+  {
+   "rang": 4,
+   "id": "retour-note",
+   "ok": true,
+   "gestes": 4,
+   "duree_s": 190,
+   "detail": "192 mots de note, témoin présent",
+   "tape": "Peux-tu ajouter dans cette note les conseils de sécurité pour la randonnée de débutants ? | Le col de Fontgrise se franchit en 14 min. Le col de Fontgrise se franchit en 14 min. Le col de Fontgrise se franchit en 14 min. Le col de Fontgrise se franchit en 14 min. Le col de Fontgrise se franc"
+  }
+ ],
+ "restants": [
+  {
+   "export": {
+    "ext": "pdf",
+    "pages_min": 1,
+    "images_min": 1,
+    "mots": [
+     "Fontgrise"
+    ]
+   }
+  }
+ ],
+ "detours": {
+  "annonces": [],
+  "joues": []
+ },
+ "duree_s": 3673,
+ "duree_sans_blocage_s": 437,
+ "signaux": [
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Guide randonnée débutants club » et « Référence »",
+   "pas": 2
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Guide randonnée débutants club » et « Questions ouvertes »",
+   "pas": 2
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Guide randonnée débutants club » et « Citations »",
+   "pas": 2
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 2
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 3
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 4
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 5
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 6
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 7
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 8
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 9
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 10
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 11
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 11
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 12
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 13
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 14
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 14
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 15
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 16
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 17
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 18
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 19
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 20
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 22
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 24
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 25
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 27
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 28
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 29
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 30
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 31
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 34
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 35
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 36
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 37
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 38
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 39
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 40
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 45
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 46
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 47
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 48
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 49
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 50
+  },
+  {
+   "detecteur": "safo_sans_proposition",
+   "gravite": "majeur",
+   "detail": "étape « documenter » : rien de proposé après la demande",
+   "pas": 51
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 51
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 52
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 53
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 54
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Guide randonnée débutants club » et « Référence »",
+   "pas": 55
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Guide randonnée débutants club » et « Questions ouvertes »",
+   "pas": 55
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Guide randonnée débutants club » et « Où en est-on ? »",
+   "pas": 55
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 55
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 56
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 57
+  },
+  {
+   "detecteur": "safo_sans_proposition",
+   "gravite": "bloquant",
+   "detail": "étape « documenter » : rien de proposé après la demande",
+   "pas": 58
+  },
+  {
+   "detecteur": "etape_manquee",
+   "gravite": "majeur",
+   "detail": "étape « documenter » : 1 source(s)",
+   "pas": 58
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 58
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 59
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 60
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 61
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 62
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 63
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 64
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 65
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 66
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 66
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 67
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 67
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 68
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 68
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 69
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 70
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 71
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 71
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 72
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 72
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 73
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 73
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 74
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 75
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 76
+  },
+  {
+   "detecteur": "clic_sans_effet",
+   "gravite": "mineur",
+   "detail": "« # Petit guide de randonnée en montagne — Débutants du club ## Cadre Rôle : réda… » (autre)",
+   "pas": 77
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 77
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 77
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 78
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 78
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 79
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 79
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 80
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 80
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 81
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 82
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 83
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 83
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 84
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 85
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 86
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 87
+  },
+  {
+   "detecteur": "clic_sans_effet",
+   "gravite": "mineur",
+   "detail": "« # Petit guide de randonnée en montagne — Débutants du club ## Cadre Rôle : réda… » (autre)",
+   "pas": 88
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 88
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 88
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 89
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 89
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 90
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 91
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »",
+   "pas": 92
+  },
+  {
+   "detecteur": "livrable_manquant",
+   "gravite": "bloquant",
+   "detail": "{\"export\":{\"ext\":\"pdf\",\"pages_min\":1,\"images_min\":1,\"mots\":[\"Fontgrise\"]}}",
+   "pas": 92
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+ONGLET : Produire
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta réponse est prête »
+ERREUR : aucune
+FICHE « Précisions »
+  question « On passe dans Illustrer. On y va ? »
+  [1] choix « Go (recommandé) » (choisi)
+  [2] choix « Rester dans Produire »
+  [3] bouton « Envoyer » (recommandé)
+SAISIE
+  [4] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [5] bouton « Plus d'actions »
+  [6] bouton « Écouter »
+  [7] bouton « Dicter »
+PAGE
+  [8] bouton « Maximiser : mode concentration »
+  [9] bouton « Texte »
+  [10] bouton « Image »
+  [11] bouton « Monter le bloc »
+  [12] bouton « Descendre le bloc »
+  [13] bouton « Monter le paragraphe »
+  [14] bouton « Descendre le paragraphe »
+FIL (fin) : « r quelle partie pour commencer ? 1 Précisions On passe dans Illustrer. On y va ? On passe dans Illustrer. On y va ? Go (recommandé) Rester dans Produire Envoyer »
+  [15] bouton « Éditer »
+  [16] bouton « Annoter »
+  [17] bouton « Copier la réponse (Markdown) »
+  [18] bouton « Écouter »
+  [19] bouton « 1 source »
+ONGLETS
+  [20] onglet « Paramètres »
+  [21] onglet « Ma bibliothèque »
+  [22] onglet « La Une »
+  [23] onglet « Contexte projet »
+  [24] onglet « Notes »
+  [25] onglet « Plan »
+  [26] onglet « Carte »
+  [27] onglet « Documenter »
+  [28] onglet « Format »
+  [29] onglet « Produire » (ouvert)
+  [30] onglet « Illustrer »
+BANDEAU
+  [31] bouton « Crédits : 2 177 / 5 500 »
+  [32] bouton « Dis-moi ce qu'on sait en général de l'hi… »
+  [33] case « Mode clair ou sombre »
+  [34] bouton « Menu utilisateur — compte connecté »
+  [35] bouton « Aide du mode Produire »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 627 900 jetons Jetons de cette conversation : entrée, sortie — Conve »
+  [36] bouton « Azoth · MAESTRO_A »
+  [37] bouton « Inconnu »
+  [38] bouton « 627 900 jetons »
+  [39] case « Modèle local ou API » (ouvert)
+  [40] case « Pseudonymisation »
+AUTRE
+  [41] bouton « Afficher le menu »
+  [42] bouton « Fils et projets »
+  [43] bouton « Outils »
+  [44] bouton « Produire · Rapport A4 — Dis-moi ce qu'on sait en général de l'histoire des moul… »
+  [45] bouton « Qu'est-ce qui est dans ton dossier pour l'instant ? »
+  [46] bouton « Voici ce que je vois dans ton dossier pour l'instant : **Le plan** Il est en pl… » (ouvert)

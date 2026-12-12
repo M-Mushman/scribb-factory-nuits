@@ -1,0 +1,66 @@
+ONGLET : Notes
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Réponds pour affiner ton document »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Titre 2 »
+  [7] bouton « Gras »
+  [8] bouton « Italique »
+  [9] bouton « Souligné »
+  [10] bouton « Aligner à gauche » (ouvert)
+  [11] bouton « Centrer »
+  [12] bouton « Aligner à droite »
+  [13] bouton « Justifier »
+  [14] bouton « Citation »
+  [15] bouton « Lien » (désactivé)
+  [16] bouton « Annuler la frappe » (désactivé)
+  [17] bouton « Rétablir la frappe » (désactivé)
+  [18] bouton « Ajouter une photo »
+  [19] bouton « Source Markdown »
+  [20] bouton « Aa à empattements » (ouvert)
+  [21] bouton « Aa sans empattements »
+  [22] champ « Titre de la note » (« Itinéraire jour par jour à Lyon pour 3 j… »)
+  [23] bouton « Écouter »
+  [24] bouton « Voix »
+  [25] champ « Texte de la note » (vide)
+FIL (fin) : « s du marché Règles : vérifier la veille du jour concerné. Noter le numéro de téléphone de l'établissement. Conserver une copie du billet. Précisions · répondues »
+  [26] bouton « Précisions · répondues »
+  [27] bouton « Éditer »
+  [28] bouton « Annoter »
+  [29] bouton « Copier la réponse (Markdown) »
+  [30] bouton « Écouter »
+ONGLETS
+  [31] onglet « Paramètres »
+  [32] onglet « Ma bibliothèque »
+  [33] onglet « La Une »
+  [34] onglet « Contexte projet »
+  [35] onglet « Notes » (ouvert)
+  [36] onglet « Plan »
+  [37] onglet « Carte »
+  [38] onglet « Documenter »
+  [39] onglet « Produire »
+  [40] onglet « Illustrer »
+BANDEAU
+  [41] bouton « Crédits : 2 166 / 5 500 »
+  [42] bouton « Itinéraire jour par jour à Lyon pour 3 j… »
+  [43] case « Mode clair ou sombre »
+  [44] bouton « Menu utilisateur — compte connecté »
+  [45] bouton « Aide du mode Notes »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 0 mot | 124 606 jetons Jetons de cette conversation : entrée, sortie »
+  [46] bouton « Azoth · MAESTRO_A »
+  [47] bouton « Inconnu »
+  [48] bouton « 0 mot »
+  [49] bouton « 124 606 jetons »
+  [50] case « Modèle local ou API » (ouvert)
+  [51] case « Pseudonymisation »
+AUTRE
+  [52] bouton « Afficher le menu »
+  [53] bouton « Fils et projets »
+  [54] bouton « Outils »

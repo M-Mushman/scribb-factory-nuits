@@ -1,0 +1,48 @@
+{
+ "id": "n20261211-12",
+ "graine": 995618296,
+ "intention": "maison-notice-chauffage",
+ "texte": "J'ai noté comment purger mes radiateurs. Je veux en faire une fiche claire en cinq étapes, à garder en PDF.",
+ "persona": "methodique",
+ "matiere": "input:md",
+ "profil": "habite",
+ "reglages": [
+  "setting:theme=dark",
+  "setting:pseudo=off",
+  "setting:web=on"
+ ],
+ "detours": [
+  "fermer-rouvrir",
+  "changer-format"
+ ],
+ "detour_pas": [
+  30,
+  51
+ ],
+ "couverture": [
+  "tool:images",
+  "pass:chat>layout"
+ ],
+ "jalons": [
+  {
+   "note": {
+    "mots_min": 60
+   }
+  },
+  {
+   "export": {
+    "ext": "pdf",
+    "pages_min": 1,
+    "mots": [
+     "radiateur"
+    ]
+   }
+  }
+ ],
+ "publics": [],
+ "budgets": {
+  "gestes": 80,
+  "minutes": 15,
+  "credits": 40
+ }
+}

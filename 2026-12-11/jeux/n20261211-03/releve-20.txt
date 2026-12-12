@@ -1,0 +1,75 @@
+ONGLET : Produire
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Choisis un format : post, carrousel, rapport… »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Texte »
+  [7] bouton « Image »
+  [8] bouton « Monter le bloc »
+  [9] bouton « Descendre le bloc »
+  [10] bouton « Monter le paragraphe »
+  [11] bouton « Descendre le paragraphe »
+  [12] bouton « Grille des faces »
+  [13] bouton « CALENDRIER SEMIS POTAGER — MARS À SEPTEMBRE »
+  [14] champ « Retoucher la face 1 : une phrase » (vide)
+  [15] bouton « Retoucher » (désactivé)
+FIL (fin) : « cent call last): File "<calcule>", line 8 ax.add_patch(Rectangle((0, 0), 1, 1), facecolor='#f7f5e9', edgecolor='none', zorder=0)) ^ SyntaxError: unmatched ')' 1 »
+  [16] bouton « Éditer » (plus haut, faire défiler)
+  [17] bouton « Annoter » (plus haut, faire défiler)
+  [18] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [19] bouton « Écouter » (plus haut, faire défiler)
+  [20] bouton « 4 outils appelés » (plus haut, faire défiler)
+  [21] bouton « Code » (plus haut, faire défiler)
+  [22] bouton « figure-1.png » (plus haut, faire défiler)
+  [23] bouton « Code » (plus haut, faire défiler)
+  [24] bouton « figure-1.png »
+  [25] bouton « Code »
+  [26] bouton « Code »
+  [27] bouton « Éditer » (plus bas, faire défiler)
+  [28] bouton « Annoter » (plus bas, faire défiler)
+  [29] bouton « Faire de cette réponse un plan » (plus bas, faire défiler)
+  [30] bouton « Copier la réponse (Markdown) » (plus bas, faire défiler)
+  [31] bouton « Écouter » (plus bas, faire défiler)
+  [32] bouton « 1 source » (plus bas, faire défiler)
+ONGLETS
+  [33] onglet « Paramètres »
+  [34] onglet « Ma bibliothèque »
+  [35] onglet « La Une »
+  [36] onglet « Contexte projet »
+  [37] onglet « Notes »
+  [38] onglet « Plan »
+  [39] onglet « Carte »
+  [40] onglet « Documenter »
+  [41] onglet « Sommaire »
+  [42] onglet « Produire » (ouvert)
+  [43] onglet « Format »
+  [44] onglet « Illustrer »
+BANDEAU
+  [45] bouton « Crédits : 2 166 / 5 500 »
+  [46] bouton « Affiche calendrier semis potager mars à septembre »
+  [47] case « Mode clair ou sombre »
+  [48] bouton « Menu utilisateur — compte connecté »
+  [49] bouton « Aide du mode Produire »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 303 264 jetons Jetons de cette conversation : entrée, sortie — Conve »
+  [50] bouton « Azoth · MAESTRO_A »
+  [51] bouton « Inconnu »
+  [52] bouton « 303 264 jetons »
+  [53] case « Modèle local ou API » (ouvert)
+  [54] case « Pseudonymisation »
+AUTRE
+  [55] bouton « Afficher le menu »
+  [56] bouton « Fils et projets »
+  [57] bouton « Outils »
+  [58] bouton « Fais-moi une affiche en une page, type calendrier des semis de potager, mois pa… »
+  [59] bouton « Écris un contenu complet et organisé pour chaque mois, de mars à septembre, ave… »
+  [60] bouton « Calendrier des semis de potager de mars à septembre Mars Sous verre ou en serre… »
+  [61] bouton « Produire · Affiche A3 — Affiche calendrier semis potager mars à septembre — L'u… »
+  [62] bouton « Fais-moi une affiche PDF en une page, type calendrier des semis de potager, moi… »
+  [63] bouton « Voici le contenu complet et prêt pour l'affiche A3, une seule page, organisé mo… » (ouvert)

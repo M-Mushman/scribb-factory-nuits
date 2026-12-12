@@ -1,0 +1,56 @@
+ONGLET : Documenter
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Affine ta recherche, ou passe-la à un autre mode »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (« Je veux une affiche pour la bourse aux p… »)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+  [5] bouton « Envoyer »
+PAGE
+  [6] bouton « Maximiser : mode concentration »
+  [7] bouton « Aa à empattements » (ouvert)
+  [8] bouton « Aa sans empattements »
+  [9] bouton « Objectif »
+  [10] champ « Objectif » (« Je veux une affiche pour la bourse aux p… »)
+  [11] bouton « Contraintes »
+  [12] champ « Contraintes » (vide)
+  [13] bouton « Hypothèses »
+  [14] champ « Hypothèses » (vide)
+  [15] bouton « Période : Toute période · Sites : tout le web » (plus bas, faire défiler)
+FIL (fin) : «  en format poster avec l'image de fleurs, je te propose de passer vers l'onglet Illustrer : SCRIBB y générera l'image et mettra en page le texte sur le fond A3. »
+  [16] bouton « Éditer »
+  [17] bouton « Annoter »
+  [18] bouton « Copier la réponse (Markdown) »
+  [19] bouton « Écouter »
+ONGLETS
+  [20] onglet « Paramètres »
+  [21] onglet « Ma bibliothèque »
+  [22] onglet « La Une »
+  [23] onglet « Contexte projet »
+  [24] onglet « Notes »
+  [25] onglet « Plan »
+  [26] onglet « Carte »
+  [27] onglet « Documenter » (ouvert)
+  [28] onglet « Sommaire »
+  [29] onglet « Produire »
+  [30] onglet « Illustrer »
+BANDEAU
+  [31] bouton « Crédits : 2 166 / 5 500 »
+  [32] bouton « Je veux une affiche pour la bourse aux p… »
+  [33] case « Mode clair ou sombre »
+  [34] bouton « Menu utilisateur — compte connecté »
+  [35] bouton « Aide du mode Documenter »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 23 156 jetons Jetons de cette conversation : entrée, sortie —  »
+  [36] bouton « Azoth · MAESTRO_A »
+  [37] bouton « Inconnu »
+  [38] bouton « Web »
+  [39] bouton « 23 156 jetons »
+  [40] case « Modèle local ou API » (ouvert)
+  [41] case « Pseudonymisation » (ouvert)
+AUTRE
+  [42] bouton « Afficher le menu »
+  [43] bouton « Fils et projets »
+  [44] bouton « Outils »

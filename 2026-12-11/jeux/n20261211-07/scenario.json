@@ -1,0 +1,45 @@
+{
+ "id": "n20261211-07",
+ "graine": 741506237,
+ "intention": "reseaux-banniere-x",
+ "texte": "Je veux une bannière pour mon compte « Vélo et Ville », avec une image de piste cyclable et le nom bien lisible, en image JPEG.",
+ "persona": "methodique",
+ "matiere": "input:aucune",
+ "profil": "habite",
+ "reglages": [
+  "setting:theme=dark",
+  "setting:pseudo=on",
+  "setting:web=on"
+ ],
+ "detours": [],
+ "detour_pas": [],
+ "couverture": [
+  "tool:tosheet",
+  "tool:face"
+ ],
+ "jalons": [
+  {
+   "image": {
+    "min": 1
+   }
+  },
+  {
+   "production": {
+    "formats": [
+     "format:x-banner"
+    ]
+   }
+  },
+  {
+   "export": {
+    "ext": "jpeg"
+   }
+  }
+ ],
+ "publics": [],
+ "budgets": {
+  "gestes": 80,
+  "minutes": 15,
+  "credits": 40
+ }
+}

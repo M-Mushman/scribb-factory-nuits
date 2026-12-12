@@ -1,0 +1,44 @@
+{
+ "id": "n20261211-15",
+ "graine": 487701697,
+ "intention": "etudes-dissertation-plan",
+ "texte": "Mon sujet de dissertation : « Peut-on apprendre à être heureux ? ». Je veux un plan détaillé en trois parties, que je rends dans un document au format OpenDocument.",
+ "persona": "novice",
+ "matiere": "input:aucune",
+ "profil": "neuf",
+ "reglages": [
+  "setting:theme=light",
+  "setting:pseudo=off",
+  "setting:web=off"
+ ],
+ "detours": [
+  "fenetre-droite"
+ ],
+ "detour_pas": [
+  55
+ ],
+ "couverture": [
+  "tool:apply",
+  "tool:face"
+ ],
+ "jalons": [
+  {
+   "plan": {
+    "parties_min": 3
+   }
+  },
+  {
+   "export": {
+    "ext": "odt"
+   }
+  }
+ ],
+ "publics": [
+  "etudiant"
+ ],
+ "budgets": {
+  "gestes": 80,
+  "minutes": 15,
+  "credits": 40
+ }
+}

@@ -1,0 +1,64 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Je dois y voir plus clair. »
+ERREUR : aucune
+FICHE « Précisions »
+  [1] bouton « Réduire »
+  question « Veux-tu que je »
+  [2] choix « Synthétiser uniquement les informations existantes »
+  [3] choix « Ajouter une mise en forme (titre, sous-titres, etc.) si le J »
+  [4] choix « Conserver les informations dans l'ordre où elles figurent »
+  [5] choix « Autre »
+  question « Préfères-tu un format de »
+  [6] choix « Un résumé structuré en paragraphes »
+  [7] choix « Un résumé sous forme de liste pointillée »
+  [8] choix « Un résumé détaillé et littéraire »
+  [9] choix « Autre »
+  question « Souhaites-tu que le résumé »
+  [10] choix « Conserver le vocabulaire et le style personnel » (plus bas, faire défiler)
+  [11] choix « Adapter le style pour un public plus large » (plus bas, faire défiler)
+  [12] choix « Autre » (plus bas, faire défiler)
+  question « Dois-je »
+  [13] choix « Approfondir les idées sans interprétation » (plus bas, faire défiler)
+  [14] choix « Ajouter une réflexion personnelle si utile ou éducatif » (plus bas, faire défiler)
+  [15] choix « Autre » (plus bas, faire défiler)
+  [16] bouton « Annuler » (plus bas, faire défiler)
+  [17] bouton « Passer » (plus bas, faire défiler)
+  [18] bouton « Envoyer » (désactivé) (recommandé) (plus bas, faire défiler)
+SAISIE
+  [19] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (désactivé)
+  [20] bouton « Plus d'actions » (désactivé)
+  [21] bouton « Arrêter »
+PAGE
+  [22] bouton « J'importe mon carnet de jardin : « Carne… »
+FIL (fin) : « c plus large Autre Dois-je Dois-je Approfondir les idées sans interprétation Ajouter une réflexion personnelle si utile ou éducatif Autre Annuler Passer Envoyer »
+  [23] bouton « Précisions · en attente » (plus haut, faire défiler)
+ONGLETS
+  [24] onglet « Paramètres » (désactivé)
+  [25] onglet « Ma bibliothèque »
+  [26] onglet « La Une » (désactivé)
+  [27] onglet « Contexte projet »
+  [28] onglet « Notes » (désactivé)
+  [29] onglet « Plan » (désactivé)
+  [30] onglet « Carte »
+  [31] onglet « Documenter » (désactivé)
+  [32] onglet « Produire » (désactivé)
+  [33] onglet « Illustrer » (désactivé)
+BANDEAU
+  [34] bouton « Crédits : 2 137 / 5 500 »
+  [35] bouton « J'importe mon carnet de jardin : « Carne… »
+  [36] case « Mode clair ou sombre » (ouvert)
+  [37] bouton « Menu utilisateur — compte connecté »
+  [38] bouton « Aide du mode La Une »
+PIED : « SAFO Choisir le modèle — Hébergé en Suisse | CH | Crédits 2 137 Solde de crédits du compte, relu après chaque réponse Pack suisse : modèles hébergés en Suisse | »
+  [39] bouton « SAFO »
+  [40] bouton « CH »
+  [41] bouton « Crédits 2 137 »
+  [42] bouton « Web » (ouvert)
+  [43] case « Modèle local ou API » (désactivé)
+  [44] case « Pseudonymisation »
+AUTRE
+  [45] bouton « Afficher le menu »
+  [46] bouton « Fils et projets »
+  [47] bouton « Outils » (désactivé)

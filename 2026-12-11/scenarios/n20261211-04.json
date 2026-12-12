@@ -1,0 +1,48 @@
+{
+ "id": "n20261211-04",
+ "graine": 898483527,
+ "intention": "famille-livret-recettes",
+ "texte": "J'ai trois recettes de famille dans mes notes (je les fournis). Je veux un petit livret, une recette par partie, à imprimer.",
+ "persona": "methodique",
+ "matiere": "input:md",
+ "profil": "habite",
+ "reglages": [
+  "setting:theme=dark",
+  "setting:pseudo=on",
+  "setting:web=off"
+ ],
+ "detours": [
+  "revenir-onglet"
+ ],
+ "detour_pas": [
+  48
+ ],
+ "couverture": [
+  "tool:complete",
+  "tool:summarize"
+ ],
+ "jalons": [
+  {
+   "plan": {
+    "parties_min": 3
+   }
+  },
+  {
+   "redaction": {
+    "parties_min": 3
+   }
+  },
+  {
+   "export": {
+    "ext": "pdf",
+    "pages_min": 2
+   }
+  }
+ ],
+ "publics": [],
+ "budgets": {
+  "gestes": 80,
+  "minutes": 15,
+  "credits": 40
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "v": [
+  {
+   "meta": {
+    "mode": "chat",
+    "updated_at": 1797046503042,
+    "persona_id": "nabu",
+    "search_mode": "standard",
+    "project_id": null,
+    "retrieval_scope": null,
+    "id": "1797046502848-rxh4nxb",
+    "chat_web": true,
+    "context_servers": null,
+    "title": "Compte rendu d'une photo de notes",
+    "message_count": 2,
+    "created_at": 1797046502848
+   },
+   "messages": [
+    {
+     "kara_debit": null,
+     "completion_tokens": null,
+     "safo_like": null,
+     "role": "user",
+     "tool_calls_json": null,
+     "intent": "chat",
+     "model": null,
+     "sent_to_plan": null,
+     "content": "Voici ma photo des notes de la réunion du bureau. Fais-en un compte rendu propre, d'une page, et exporte-le en PDF.",
+     "id": "1797046503226-0gy35hh",
+     "provider_id": null,
+     "followups_json": null,
+     "prompt_tokens": null,
+     "session_id": "1797046502848-rxh4nxb",
+     "timestamp": 1797046503042,
+     "sources_json": null,
+     "layout_id": null
+    },
+    {
+     "kara_debit": null,
+     "completion_tokens": 4510,
+     "safo_like": null,
+     "role": "assistant",
+     "tool_calls_json": "[{\"call_id\":\"1797046503042-4settzm:c1\",\"server_name\":\"orchestrateur/MAESTRO_A\",\"tool_name\":\"ask_user\",\"arguments\":null,\"risk\":\"read_only_declared\",\"decision\":\"auto\",\"clarification\":{\"pivot\":{\"v\":1,\"request_id\":\"1797046503042-4settzm:c1\",\"kind\":\"questions\",\"source\":{\"kind\":\"orchestrator\",\"name\":\"orchestrateur/MAESTRO_A\",\"provider_id\":\"custom_azoth\",\"server_id\":null,\"pseudonymized\":false},\"message\":\"\",\"plan\":null,\"questions\":[{\"id\":\"documents\",\"header\":\"Vos notes\",\"question\":\"Je ne vois pas la photo dans votre message. Pour rédiger un compte rendu fidèle, j'ai besoin du contenu des notes. Pouvez-vous le recopier ici, même imparfait, je me chargerai de la mise en forme ?\",\"select\":\"single\",\"required\":true,\"options\":[{\"value\":\"1\",\"label\":\"Je les colle en réponse\",\"description\":\"Le texte des notes de la réunion, tel que lu sur la photo.\",\"recommended\":true},{\"value\":\"2\",\"label\":\"Travailler sans eux\",\"description\":\"\",\"recommended\":false}],\"allow_other\":true,\"text\":null,\"min_items\":null,\"max_items\":null}],\"warning\":null,\"round\":1},\"asked_at\":1797046529827,\"answer\":{\"outcome\":\"decline\",\"answers\":{},\"other\":{},\"note\":\"\"},\"outcome\":\"decline\",\"line\":\"Précisions demandées : l'utilisateur a passé la question.\",\"closed_at\":1797046535333},\"mode\":\"chat\",\"step\":null}]",
+     "intent": "chat",
+     "model": "orchestrateur/MAESTRO_A",
+     "sent_to_plan": null,
+     "content": "Je ne vois pas les notes de ta réunion dans ce message — aucun fichier, aucune image n'est arrivé. Sans ce contenu, je ne peux pas rédiger un compte rendu : j'y inventerais noms, décisions et chiffres que tu ne me as pas transmis. Envoie-moi la photo (ou un texte des notes) et j'écris immédiatement le compte rendu, une page, prêt à exporter.",
+     "id": "1797046503226-xz5yavk",
+     "provider_id": "custom_azoth",
+     "followups_json": null,
+     "prompt_tokens": 33600,
+     "session_id": "1797046502848-rxh4nxb",
+     "timestamp": 1797046503042,
+     "sources_json": null,
+     "layout_id": null
+    }
+   ]
+  }
+ ]
+}

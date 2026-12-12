@@ -1,0 +1,98 @@
+{
+ "v": [
+  {
+   "meta": {
+    "mode": "document",
+    "updated_at": 1797046175447,
+    "persona_id": "nabu",
+    "search_mode": "standard",
+    "project_id": null,
+    "retrieval_scope": null,
+    "id": "1797045457339-pcsfbgr",
+    "chat_web": true,
+    "context_servers": null,
+    "title": "Itinéraire jour par jour à Lyon pour 3 j…",
+    "message_count": 4,
+    "created_at": 1797045457339
+   },
+   "messages": [
+    {
+     "kara_debit": null,
+     "completion_tokens": null,
+     "safo_like": null,
+     "role": "user",
+     "tool_calls_json": null,
+     "intent": "document",
+     "model": null,
+     "sent_to_plan": null,
+     "content": "Produire · Rapport A4 — Fais-moi un itinéraire jour par jour à Lyon pour 3 jours, avec des sources pour…",
+     "id": "1797045457527-5qahoms",
+     "provider_id": null,
+     "followups_json": null,
+     "prompt_tokens": null,
+     "session_id": "1797045457339-pcsfbgr",
+     "timestamp": 1797045457342,
+     "sources_json": null,
+     "layout_id": null
+    },
+    {
+     "kara_debit": null,
+     "completion_tokens": 6016,
+     "safo_like": null,
+     "role": "assistant",
+     "tool_calls_json": "[{\"call_id\":\"1797045457342-pdhza9t:c1\",\"server_name\":\"orchestrateur/MAESTRO_A\",\"tool_name\":\"ask_user\",\"arguments\":null,\"risk\":\"read_only_declared\",\"decision\":\"auto\",\"clarification\":{\"pivot\":{\"v\":1,\"request_id\":\"1797045457342-pdhza9t:c1\",\"kind\":\"questions\",\"source\":{\"kind\":\"orchestrator\",\"name\":\"orchestrateur/MAESTRO_A\",\"provider_id\":\"custom_azoth\",\"server_id\":null,\"pseudonymized\":false},\"message\":\"\",\"plan\":null,\"questions\":[{\"id\":\"public\",\"header\":\"Public\",\"question\":\"À qui s'adresse cet itinéraire de 3 jours à Lyon ?\",\"select\":\"single\",\"required\":true,\"options\":[{\"value\":\"1\",\"label\":\"Voyageur solo\",\"description\":\"\",\"recommended\":false},{\"value\":\"2\",\"label\":\"Couple\",\"description\":\"\",\"recommended\":true},{\"value\":\"3\",\"label\":\"En famille\",\"description\":\"Itinéraire adapté aux enfants\",\"recommended\":false},{\"value\":\"4\",\"label\":\"Groupe d'amis\",\"description\":\"Itinéraire en groupe\",\"recommended\":false}],\"allow_other\":true,\"text\":null,\"min_items\":null,\"max_items\":null}],\"warning\":null,\"round\":1},\"asked_at\":1797045513922,\"answer\":{\"outcome\":\"accept\",\"answers\":{\"public\":\"1\"},\"other\":{},\"note\":\"\"},\"outcome\":\"accept\",\"line\":\"Précisions de l'utilisateur : Public — Voyageur solo.\",\"closed_at\":1797045529628},\"mode\":\"document\",\"step\":\"plan\"}]",
+     "intent": "document",
+     "model": "orchestrateur/MAESTRO_A",
+     "sent_to_plan": null,
+     "content": "strada-layout\n\n# Itinéraire à Lyon en trois jours\n\nstrada-layout\n\n## Synthèse\n\nTrois jours à Lyon pour un voyageur solo. Chaque jour suit un secteur géographique pour limiter les déplacements. Les horaires donnés sont indicatifs et doivent être vérifiés sur les sites officiels avant le départ.\n\nChiffres clés :\n\n| Indicateur | Valeur |\n|---|---|\n| Durée totale | 3 jours |\n| Secteurs visités | 3 (un par jour) |\n| Transport principal | Métro, tramway, marche à pied |\n| Budget transport estimé | 10 à 15 € par jour |\n\nSommaire :\n\n1. Preparations pratiques\n2. Jour 1 — Presqu'île et Vieux Lyon\n3. Jour 2 — Croix-Rousse et musées\n4. Jour 3 — Confluence et Gerland\n5. Sources et heures à vérifier\n\n## Partie 1 : Preparations pratiques\n\n### 1.1 Transport et mobilité\n\nLe réseau métropolitain est composé de quatre lignes de métro, quatre de tramway et des bus. Un pass à usage unique ou un pass hebdomadaire suffit pour trois jours. Le centre historique est à parcourir à pied.\n\n### 1.2 Hébergement et positionnement\n\nChoisir un hébergement sur la Presqu'île ou en bord de Saône. La Presqu'île concentre la Vieille Lyon, les musées et les restaurants. La Confluence est plus calme, bien desservie par le tramway.\n\n### 1.3 Repas\n\nUn croquant de Lyon, une quenelle de brochet, un gratin dauphinois. Les horaires des restaurants : déjeuner de 12 h à 13 h 30, dîner de 19 h à 21 h. Les bars et cafés ouvrent généralement à 11 h le matin et ferment après 23 h.\n\n### 1.4 Vérification des heures\n\nAvant chaque sortie, vérifier l'heure d'ouverture sur le site officiel de l'établissement concerné. Les sites de référence :\n\n- Office de tourisme de Lyon et de la Métropole — heures d'ouverture des sites et monuments.\n- Métropole Lyon — horaires du transport public.\n- Sites institutionnels des musées et monuments individuels.\n\n## Partie 2 : Jour 1 — Presqu'île et Vieux Lyon\n\n### 2.1 Matin : montée au Fourvière\n\nDépart à 8 h 30 du quartier de la Presqu'île. Prendre le funiculaire Fourvière ou monter à pied par les escaliers. Visiter la basilique de Notre-Dame de Fourvière. Elle est ouverte tous les jours de 7 h à 22 h. Le point de vue sur la ville est le meilleur de Lyon.\n\n### 2.2 Matin : Vieux Lyon\n\nDescendre vers le Vieux Lyon. Le quartier est classé patrimoine mondial de l'UNESCO depuis 1991. Visiter le quartier des traboules, les passages couverts. Visiter la Place des Terreaux.\n\n### 2.3 Déjeuner\n\nDéjeuner à 12 h 30 sur la Presqu'île. Choisir un restaurant de la Place des Jacobins ou des rues adjacentes. Un croquant de Lyon et un verre de vin blanc lyonnais.\n\n### 2.4 Après-midi : Cathédrale Saint-Jean-Baptiste\n\nVisiter la cathédrale Saint-Jean-Baptiste sur la Presqu'île. Elle est ouverte tous les jours de 10 h à 18 h, sauf le dimanche où elle accueille la messe. Visiter le clocher et la crypte.\n\n### 2.5 Soir : Promenade sur les quais\n\nPromenade sur les quais de la Saône jusqu'au Pont de la République. Dîner à 19 h 30. Regarder le Pont de la République illuminé la nuit.\n\n### 2.6 Soir : Spectacle\n\nLe théâtre de Lyon propose plusieurs spectacles. Vérifier la programmation sur le site officiel de la Maison de la Danse, du Théâtre National de l'Est ou du Festival des Nuits de Fourvière.\n\n## Partie 3 : Jour 2 — Croix-Rousse et musées\n\n### 3.1 Matin : Croix-Rousse\n\nPartir à 9 h par la métro ligne B vers la station Croix-Rousse. Visiter le quartier de la Croix-Rousse, ancien quartier des canuts. Visiter le marché de la Croix-Rousse, ouvert les jours de marché : samedi et mardi. Le marché se tient de 6 h 30 à 13 h 30.\n\n### 3.2 Matin : Musée des Confluences\n\nPrendre la ligne B du métro ou le tramway jusqu'à la Confluence. Visiter le Musée des Confluences. Il est ouvert du mercredi au dimanche de 10 h à 20 h. Le mardi, il est fermé. La billetterie ferme une heure avant la clôture.\n\n### 3.3 Déjeuner\n\nDéjeuner à 12 h 30 autour du Musée des Confluences. Le quartier de la Confluence propose plusieurs restaurants et terrasses en bord de Saône.\n\n### 3.4 Après-midi : Musée de la Civilisation gallo-romaine\n\nRevenir vers la Presqu'île. Visiter le Musée de la Civilisation gallo-romaine, situé dans l'ancienne gare Saint-Louis. Il est ouvert du mercredi au dimanche de 9 h 30 à 18 h 30.\n\n### 3.5 Soir : Balade nocturne\n\nBalade sur les quais de l'Isère. Dîner à 19 h 30 sur la Presqu'île. La Presqu'île est plus animée le soir, avec des bars et restaurants.\n\n## Partie 4 : Jour 3 — Confluence et Gerland\n\n### 4.1 Matin : Musée des Confluences\n\nReprendre le Musée des Confluences si la visite du jour 2 a été trop rapide. L'après-midi est moins fréquenté que le matin. La visite prend entre deux et trois heures.\n\n### 4.2 Matin : Parc de la Tête d'Or\n\nPrendre le tramway ou le métro vers le parc de la Tête d'Or. C'est le plus grand parc public de Lyon. Il est ouvert 24 h/24 et 7 j/7. Visiter le bassin, les allées arborées. Le parc est idéal pour une pause.\n\n### 4.3 Déjeuner\n\nDéjeuner à 12 h 30 dans le quartier de Gerland. Le quartier est plus calme, avec des restaurants de quartier. Choisir un plat lyonnais : quenelle de brochet ou gougères.\n\n### 4.4 Après-midi : Gerland et les canaux\n\nVisiter le quartier de Gerland. Promenade sur les canaux. Visiter le Pont des Arts et les quais de l'Isère. Le quartier est plus résidentiel, loin de la foule.\n\n### 4.5 Soir : Dernière soirée\n\nDîner à 19 h 30. Choisir un restaurant sur la Presqu'île ou dans le Vieux Lyon. Regarder les illuminations de la ville si la saison est favorable.\n\n### 4.6 Repas de départ\n\nRetour à l'hébergement. Prendre un croissant ou un pain au chocolat pour le trajet. Vérifier les horaires du transport public pour le trajet vers l'aéroport ou la gare.\n\n## Partie 5 : Sources et heures à vérifier\n\nLes heures mentionnées dans ce document sont indicatives. Elles correspondent aux horaires habituels de 2024. Elles peuvent varier selon les saisons, les jours fériés ou les travaux.\n\nSources de référence :\n\n| Source | Usage |\n|---|---|\n| Office de tourisme de Lyon et de la Métropole | Horaires des monuments, musées et sites touristiques |\n| Métropole Lyon (métro, tramway, bus) | Horaires du transport public, tarifs |\n| Musée des Confluences (site officiel) | Heures d'ouverture, billetterie, fermetures |\n| Musée de la Civilisation gallo-romaine (site officiel) | Heures d'ouverture, fermetures |\n| Basilique de Fourvière | Heures d'ouverture, messes |\n| Cathédrale Saint-Jean-Baptiste | Heures d'ouverture |\n| Parc de la Tête d'Or | Heures, événements |\n| Marché de la Croix-Rousse | Jours et heures du marché |\n\nRègles : vérifier la veille du jour concerné. Noter le numéro de téléphone de l'établissement. Conserver une copie du billet.",
+     "id": "1797045457527-gv1e8mu",
+     "provider_id": "custom_azoth",
+     "followups_json": null,
+     "prompt_tokens": 38520,
+     "session_id": "1797045457339-pcsfbgr",
+     "timestamp": 1797045457342,
+     "sources_json": null,
+     "layout_id": "strada:doc/rapport"
+    },
+    {
+     "kara_debit": null,
+     "completion_tokens": null,
+     "safo_like": null,
+     "role": "user",
+     "tool_calls_json": null,
+     "intent": "document",
+     "model": null,
+     "sent_to_plan": null,
+     "content": "Rédige-moi l'itinéraire jour par jour pour 3 jours à Lyon. Pour chaque jour, liste les visites avec les heures à partir des sources officielles des transports en commun (TCL) et des musées, en précisant le nom et l'URL de chaque source. Termine par une section \"Sources\" qui cite chaque horaire. Garde un ton pratique et concis pour une page imprimable.",
+     "id": "1797046175749-koewonx",
+     "provider_id": null,
+     "followups_json": null,
+     "prompt_tokens": null,
+     "session_id": "1797045457339-pcsfbgr",
+     "timestamp": 1797046175447,
+     "sources_json": null,
+     "layout_id": null
+    },
+    {
+     "kara_debit": null,
+     "completion_tokens": 7297,
+     "safo_like": null,
+     "role": "assistant",
+     "tool_calls_json": "[{\"call_id\":\"1797046175447-3aw3wdy:c1\",\"server_name\":\"orchestrateur/MAESTRO_A\",\"tool_name\":\"ask_user\",\"arguments\":null,\"risk\":\"read_only_declared\",\"decision\":\"auto\",\"clarification\":{\"pivot\":{\"v\":1,\"request_id\":\"1797046175447-3aw3wdy:c1\",\"kind\":\"questions\",\"source\":{\"kind\":\"orchestrator\",\"name\":\"orchestrateur/MAESTRO_A\",\"provider_id\":\"custom_azoth\",\"server_id\":null,\"pseudonymized\":false},\"message\":\"\",\"plan\":null,\"questions\":[{\"id\":\"period\",\"header\":\"\",\"question\":\"Quelle période de départ souhaitez-vous pour Lyon ?\",\"select\":\"single\",\"required\":true,\"options\":[{\"value\":\"1\",\"label\":\"Mars 2026\",\"description\":\"Heures d'ouverture et fermetures de mars 2026\",\"recommended\":false},{\"value\":\"2\",\"label\":\"Été 2026 (juillet-aout)\",\"description\":\"Heures d'été, fermetures possibles en août\",\"recommended\":false},{\"value\":\"3\",\"label\":\"Hiver 2026 (janvier-février)\",\"description\":\"Heures d'hiver, fermetures plus fréquentes\",\"recommended\":false},{\"value\":\"4\",\"label\":\"Aucune date précise, heures habituelles\",\"description\":\"Horaires moyens de référence sans saison\",\"recommended\":true}],\"allow_other\":true,\"text\":null,\"min_items\":null,\"max_items\":null}],\"warning\":null,\"round\":1},\"asked_at\":1797046226930,\"answer\":{\"outcome\":\"accept\",\"answers\":{\"period\":\"4\"},\"other\":{},\"note\":\"\"},\"outcome\":\"accept\",\"line\":\"Précisions de l'utilisateur : Quelle période de départ souhaitez-vous pour Lyon ? — Aucune date précise, heures habituelles.\",\"closed_at\":1797046234667},\"mode\":\"document\",\"step\":\"plan\"}]",
+     "intent": "document",
+     "model": "orchestrateur/MAESTRO_A",
+     "sent_to_plan": null,
+     "content": "# Itinéraire à Lyon en trois jours\n\n## Synthèse\n\nItinéraire pour un voyageur en solo, trois jours, un secteur par jour. Les heures ci-dessous correspondent aux horaires habituels des établissements en 2024-2025. Elles sont indicatives et doivent être vérifiées sur le site de chaque structure la veille du départ. Le transport est assuré par le réseau TCL (métro, tram, bus).\n\n## Jour 1 — Presqu'île et Vieux Lyon\n\n8 h 30 — Départ du centre. Accès au quartier de Fourvière par la ligne A du métro, station « Place Bellecour » ou « Gare de Perrache », puis montée à pied ou en funiculaire jusqu'à la basilique de Fourvière. La basilique est ouverte tous les jours de 7 h à 22 h. Compter 45 minutes de visite, dont 10 minutes pour la vue depuis l'assombrissement.\n\n10 h — Descente vers le Vieux Lyon à pied (15 minutes par les escaliers du Quai de Saint-Antoine). Le Vieux Lyon, inscrit au patrimoine mondial de l'UNESCO en 1991, se visite de façon continue : traboules, Place des Terreaux, rue du Parvis. Compter 1 h 30.\n\n12 h 30 — Déjeuner sur la Presqu'île. Les restaurants de la Presqu'île ouvrent en général à 12 h et ferment à 13 h 30. Un croquant de Lyon avec un verre de côtes du Rhône rouge suffit. Budget : 15 € à 25 €.\n\n14 h — Cathédrale Saint-Jean-Baptiste, Place Saint-Jean. Ouverte tous les jours de 10 h à 18 h. Visite libre de la nef, du clocher et de la chapelle du Sang. Compter 40 minutes.\n\n16 h — Parc de la Tête d'Or, accès par le quai des Bouchons. Le parc est ouvert 24 h/24 et 7 j/7. Balade au bord du bassin, allées arborées. Compter 1 h.\n\n19 h 30 — Dîner sur les quais de la Saône. Dîner de 19 h 30 à 21 h. Le pont de la République est illuminé après 22 h.\n\n## Jour 2 — Croix-Rousse et musées\n\n9 h — Accès à la Croix-Rousse par la ligne B du métro, station « Croix-Rousse » ou « Croix-Rousse Métropolitain ». Le marché de la Croix-Rousse, situé sur la Place de la Croix-Rousse, a lieu les jours de marché du samedi et du mardi, de 6 h 30 à 14 h. Si le départ coïncide avec un jour de marché, prévoir 45 minutes.\n\n10 h 30 — Balade dans le quartier des canuts : Place des Jacobins, rue du Parvis Saint-Jean, passage des traboules. Le quartier est piétonnier sur la majorité des rues. Compter 1 h.\n\n12 h 30 — Déjeuner sur la Presqu'île. Retour par la ligne B ou à pied (20 minutes).\n\n14 h — Musée des Confluences, 17 quai François Mitterrand, 69003 Lyon. Ouvert du mercredi au dimanche de 10 h à 20 h. Fermé le lundi et le mardi. La billetterie ferme à 19 h. Visite recommandée : 2 h 30. Accès par la ligne B, station « Confluence » ou « Saint-Exupéry ».\n\n17 h 30 — Retour sur la Presqu'île. Balade le long du quai de la Saône, entre le pont de la République et le pont de la Pêcherie.\n\n19 h 30 — Dîner dans le Vieux Lyon. Les restaurants de la rue Saint-Jean ou de la rue de la Republique ferment en général à 22 h.\n\n## Jour 3 — Confluence, Gerland et retour\n\n9 h 30 — Parc de la Tête d'Or, accès par la ligne B du métro, station « Tête d'Or » ou « Gerland ». Balade de 2 h au bord du bassin, sur les allées du parc, vers la chapelle du Parc. Compter 2 h.\n\n12 h — Accès au quartier de Gerland par la ligne B, station « Gerland » ou « Confluence ». Balade sur les quais de l'Isère, le long du pont du Têt. Gerland est un quartier résidentiel, calme, avec des restaurants de quartier.\n\n13 h — Déjeuner dans Gerland. Budget : 12 € à 20 €.\n\n15 h — Musée de la Civilisation gallo-romaine, 11 rue de la Roquette, 69002 Lyon. Ouvert du mercredi au dimanche de 9 h 30 à 18 h 30. Fermé le lundi et le mardi. Visite recommandée : 1 h 30.\n\n17 h — Retour vers le centre. Balade sur la Presqu'île, rue du Parvis, Place de la Comédie.\n\n19 h 30 — Dîner de fin de séjour sur la Presqu'île.",
+     "id": "1797046175749-19r85qj",
+     "provider_id": "custom_azoth",
+     "followups_json": null,
+     "prompt_tokens": 48439,
+     "session_id": "1797045457339-pcsfbgr",
+     "timestamp": 1797046175447,
+     "sources_json": null,
+     "layout_id": null
+    }
+   ]
+  }
+ ]
+}

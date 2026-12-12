@@ -1,0 +1,48 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Laisse-moi deux secondes... »
+ERREUR : aucune
+PAGE
+  [1] bouton « 3 Rédaction » (ouvert)
+  [2] bouton « Maximiser : mode concentration »
+  [3] lien « Notre assiette serait vide sans elles »
+  [4] lien « Diapo 2 — Les trois castes de la ruche »
+ONGLETS
+  [5] onglet « Paramètres » (désactivé)
+  [6] onglet « Ma bibliothèque »
+  [7] onglet « La Une » (désactivé)
+  [8] onglet « Contexte projet »
+  [9] onglet « Notes » (désactivé)
+  [10] onglet « Plan » (désactivé)
+  [11] onglet « Carte »
+  [12] onglet « Documenter » (désactivé)
+  [13] onglet « Sommaire »
+  [14] onglet « Produire » (désactivé)
+  [15] onglet « Illustrer » (désactivé)
+BANDEAU
+  [16] bouton « Crédits : 2 166 / 5 500 »
+  [17] bouton « L'IMPORTANCE DES ABEILLES POUR L'ALIMENTATION »
+  [18] case « Mode clair ou sombre » (ouvert)
+  [19] bouton « Menu utilisateur — compte connecté »
+  [20] bouton « Aide du mode Plan »
+  [21] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 352 mots | Web | 1 868 822 jetons Jetons de cette conversation : ent »
+  [22] bouton « Azoth · MAESTRO_A »
+  [23] bouton « Inconnu »
+  [24] bouton « 352 mots »
+  [25] bouton « Web »
+  [26] bouton « 1 868 822 jetons »
+  [27] case « Modèle local ou API » (désactivé)
+  [28] case « Pseudonymisation »
+AUTRE
+  [29] bouton « Afficher le menu »
+  [30] bouton « Fils et projets »
+  [31] bouton « Outils » (désactivé)
+  [32] bouton « Fermer »
+  [33] bouton « Écrit dans le document : Notre assiette serait vide sans elles, Diapo 2 — Les tr »
+  [34] bouton « Rétablir la version d'avant » (désactivé)
+  [35] champ « Demander au modèle » (désactivé)
+  [36] bouton « Plus d'actions » (désactivé)
+  [37] bouton « Écouter »
+  [38] bouton « Envoyer » (désactivé)

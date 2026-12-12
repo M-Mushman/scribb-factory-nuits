@@ -1,0 +1,78 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Corrige le texte ; SAFO te proposera Produire »
+ERREUR : aucune
+PAGE
+  [1] bouton « Annuler la frappe » (plus haut, faire défiler)
+  [2] bouton « Rétablir la frappe » (plus haut, faire défiler)
+  [3] bouton « Tableau » (plus haut, faire défiler)
+  [4] bouton « Séparateur » (plus haut, faire défiler)
+  [5] bouton « Saut de page » (plus haut, faire défiler)
+  [6] bouton « Diagramme » (plus haut, faire défiler)
+  [7] bouton « Bloc » (plus haut, faire défiler)
+  [8] bouton « Figure » (plus haut, faire défiler)
+  [9] champ « Texte de la partie 1 » (« CherLe moulin de Corbenoue a été constru… »)
+  [10] bouton « 3 Rédaction » (ouvert)
+  [11] bouton « Maximiser : mode concentration »
+  [12] champ « Texte de la partie 2 » (vide) (plus bas, faire défiler)
+  [13] champ « Texte de la partie 3 » (vide) (plus bas, faire défiler)
+  [14] champ « Texte de la partie 4 » (vide) (plus bas, faire défiler)
+  [15] champ « Texte de la partie 5 » (vide) (plus bas, faire défiler)
+  [16] champ « Texte de la partie 6 » (vide) (plus bas, faire défiler)
+  [17] champ « Texte de la partie 7 » (vide) (plus bas, faire défiler)
+ONGLETS
+  [18] onglet « Paramètres »
+  [19] onglet « Ma bibliothèque »
+  [20] onglet « La Une »
+  [21] onglet « Contexte projet »
+  [22] onglet « Notes »
+  [23] onglet « Plan » (ouvert)
+  [24] onglet « Carte »
+  [25] onglet « Documenter »
+  [26] onglet « Produire »
+  [27] onglet « Illustrer »
+BANDEAU
+  [28] bouton « Crédits : 2 177 / 5 500 »
+  [29] bouton « Dis-moi ce qu'on sait en général de l'hi… »
+  [30] case « Mode clair ou sombre »
+  [31] bouton « Menu utilisateur — compte connecté »
+  [32] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 318 mots | 283 606 jetons Jetons de cette conversation : entrée, sor »
+  [33] bouton « Azoth · MAESTRO_A »
+  [34] bouton « Inconnu »
+  [35] bouton « 318 mots »
+  [36] bouton « 283 606 jetons »
+  [37] case « Modèle local ou API » (ouvert)
+  [38] case « Pseudonymisation »
+AUTRE
+  [39] bouton « Afficher le menu »
+  [40] bouton « Fils et projets »
+  [41] bouton « Outils »
+  [42] bouton « Fermer »
+  [43] bouton « Gras »
+  [44] bouton « Italique »
+  [45] bouton « Souligné »
+  [46] bouton « Barré »
+  [47] bouton « Code »
+  [48] bouton « Exposant »
+  [49] bouton « Indice »
+  [50] bouton « Couleur du texte »
+  [51] bouton « Surlignage »
+  [52] bouton « Effacer la mise en forme » (désactivé)
+  [53] bouton « Lien » (désactivé)
+  [54] bouton « Titres »
+  [55] bouton « Listes »
+  [56] bouton « Paragraphe »
+  [57] bouton « Appliquer au bloc « Partie 1 » »
+  [58] bouton « Appliquer au bloc « Partie 2 » »
+  [59] bouton « Appliquer au bloc « Partie 3 » »
+  [60] bouton « Appliquer au bloc « Partie 4 » »
+  [61] bouton « Appliquer au bloc « Partie 5 » »
+  [62] bouton « Appliquer au bloc « Partie 6 » »
+  [63] bouton « Appliquer au bloc « Partie 7 » »
+  [64] bouton « Effacer »
+  [65] champ « Demander au modèle » (vide)
+  [66] bouton « Plus d'actions »
+  [67] bouton « Écouter »
+  [68] bouton « Envoyer » (désactivé)

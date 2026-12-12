@@ -1,0 +1,109 @@
+{
+ "id": "n20261211-16",
+ "intention": "famille-faire-part",
+ "persona": "presse",
+ "meneur": "azoth",
+ "modele": "MAESTRO_A",
+ "abouti": false,
+ "fin": "abandon",
+ "gestes": 23,
+ "invalides": 2,
+ "credits_depenses": 0,
+ "jalons_atteints": 2,
+ "jalons_total": 3,
+ "restants": [
+  {
+   "export": {
+    "ext": "pdf",
+    "pages_min": 1,
+    "images_min": 1
+   }
+  }
+ ],
+ "detours": {
+  "annonces": [],
+  "joues": []
+ },
+ "duree_s": 570,
+ "duree_sans_blocage_s": 564,
+ "signaux": [
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi un faire-part de naissance pour ma fille Léa, née le 3 mai. Je veux qu… »",
+   "pas": 5
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi un faire-part de naissance pour ma fille Léa, née le 3 mai. Je veux qu… »",
+   "pas": 6
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi un faire-part de naissance pour ma fille Léa, née le 3 mai. Je veux qu… »",
+   "pas": 7
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi un faire-part de naissance pour ma fille Léa, née le 3 mai. Je veux qu… »",
+   "pas": 8
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi un faire-part de naissance pour ma fille Léa, née le 3 mai. Je veux qu… »",
+   "pas": 9
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi un faire-part de naissance pour ma fille Léa, née le 3 mai. Je veux qu… »",
+   "pas": 10
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi un faire-part de naissance pour ma fille Léa, née le 3 mai. Je veux qu… »",
+   "pas": 11
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi un faire-part de naissance pour ma fille Léa, née le 3 mai. Je veux qu… »",
+   "pas": 12
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi un faire-part de naissance pour ma fille Léa, née le 3 mai. Je veux qu… »",
+   "pas": 13
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi un faire-part de naissance pour ma fille Léa, née le 3 mai. Je veux qu… »",
+   "pas": 14
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 22
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "SAFO ne propose pas : faire-part de naissance de Léa, née le 3 mai, avec une illustration douce, prêt à imprimer ; SAFO me demande seulement de corriger le texte dans la partie 1 et n'offre ni image ni bouton Produire à accepter.",
+   "pas": 23
+  },
+  {
+   "detecteur": "livrable_manquant",
+   "gravite": "bloquant",
+   "detail": "{\"export\":{\"ext\":\"pdf\",\"pages_min\":1,\"images_min\":1}}",
+   "pas": 23
+  }
+ ]
+}

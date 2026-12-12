@@ -1,0 +1,75 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta réponse est prête »
+ERREUR : aucune
+FICHE « Précisions »
+  question « C'est un plan. On va le voir dans l'atelier de Plan ? »
+  [1] choix « Go (recommandé) » (choisi)
+  [2] choix « On continue à discuter »
+  [3] bouton « Envoyer » (recommandé)
+SAISIE
+  [4] bouton « Retirer compte-rendu_AG-2025.md »
+  [5] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [6] bouton « Plus d'actions »
+  [7] bouton « Replier les documents joints » (ouvert)
+  [8] bouton « Écouter »
+  [9] bouton « Dicter »
+PAGE
+  [10] bouton « titres · adopté · compte-rendu »
+  [11] bouton « Garder la Une »
+  [12] bouton « Écouter »
+  [13] bouton « Voix »
+  [14] bouton « Mots » (ouvert)
+  [15] bouton « titres »
+  [16] bouton « adopté »
+  [17] bouton « compte-rendu »
+  [18] bouton « rapport moral »
+  [19] bouton « rapport »
+  [20] bouton « séance »
+  [21] bouton « abri »
+  [22] bouton « classant »
+  [23] bouton « mars »
+  [24] bouton « résultat »
+  [25] bouton « unanimité »
+  [26] bouton « Bernard »
+  [27] bouton « déposé »
+  [28] bouton « format »
+FIL (fin) : « sions C'est un plan. On va le voir dans l'atelier de Plan ? C'est un plan. On va le voir dans l'atelier de Plan ? Go (recommandé) On continue à discuter Envoyer »
+  [29] bouton « Lire la réponse »
+  [30] bouton « Éditer »
+  [31] bouton « Annoter »
+  [32] bouton « Faire de cette réponse un plan »
+  [33] bouton « Copier la réponse (Markdown) »
+  [34] bouton « Écouter »
+  [35] bouton « 1 source »
+ONGLETS
+  [36] onglet « Paramètres »
+  [37] onglet « Ma bibliothèque »
+  [38] onglet « La Une » (ouvert)
+  [39] onglet « Contexte projet »
+  [40] onglet « Notes »
+  [41] onglet « Plan »
+  [42] onglet « Carte »
+  [43] onglet « Documenter »
+  [44] onglet « Sommaire »
+  [45] onglet « Produire »
+  [46] onglet « Illustrer »
+BANDEAU
+  [47] bouton « Crédits : 2 166 / 5 500 »
+  [48] bouton « Avec le compte-rendu déposé, remets mes … »
+  [49] case « Mode clair ou sombre » (ouvert)
+  [50] bouton « Menu utilisateur — compte connecté »
+  [51] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 1 doc. · 1 439 / 200 000 car. 1 439 caractères | 24 153 jetons »
+  [52] bouton « Azoth · MAESTRO_A »
+  [53] bouton « Inconnu »
+  [54] bouton « Web » (ouvert)
+  [55] bouton « 1 doc. · 1 439 / 200 000 car. »
+  [56] bouton « 24 153 jetons »
+  [57] case « Modèle local ou API » (ouvert)
+  [58] case « Pseudonymisation »
+AUTRE
+  [59] bouton « Afficher le menu »
+  [60] bouton « Fils et projets »
+  [61] bouton « Outils »

@@ -1,0 +1,900 @@
+état 1 : accueil (avant ENTRER)
+état 2 : Paramètres, fil neuf
+profil restauré sans compte connecté : reconnexion du compte de recette
+  lancement manqué, nouvel essai : délai dépassé (15000 ms) : [role=menu] [role^=menuitem] « Se connecter »
+robot : 1 états, 8 clics, 0 signaux
+file:///home/lea/factory-scripts/scripts/recette-reelle/wd.mjs:33
+      const err = new Error(`WebDriver ${method} ${path} : ${json.value?.error ?? res.status} ${json.value?.message ?? ""}`.trim());
+                  ^
+
+Error: WebDriver POST /session : session not created Maximum number of active sessions
+    at Driver.call (file:///home/lea/factory-scripts/scripts/recette-reelle/wd.mjs:33:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async Driver.start (file:///home/lea/factory-scripts/scripts/recette-reelle/wd.mjs:41:19)
+    at async lancer (file:///home/lea/factory-scripts/factory/user-test/execution/lancer.mjs:25:3)
+    at async relancer (file:///home/lea/factory-scripts/factory/user-test/execution/robot.mjs:179:9)
+    at async file:///home/lea/factory-scripts/factory/user-test/execution/robot.mjs:256:5 {
+  code: 'session not created'
+}
+
+Node.js v20.20.2
+état 11 : Notes, note écrite
+état 16 : fenêtre Ma bibliothèque ouverte
+état 17 : fenêtre Contexte projet ouverte
+état 25 : outils ouverts dans Notes
+état 26 : outils ouverts dans Plan
+état 27 : outils ouverts dans Documenter
+état 28 : outils ouverts dans Produire
+état 29 : outils ouverts dans Illustrer
+état 31 : outils ouverts : Notes, note écrite
+robot : 8 états, 10 clics, 0 signaux
+projet « Potager 2027 »
+projet « Voyage à Lisbonne »
+projet « Club de lecture »
+projet « Rénovation de la cuisine »
+projet « Association du quartier »
+projet « Cours de photographie »
+projet « Mariage de Jean Dupont »
+projet « Recettes de famille »
+projet « Course à pied »
+projet « Déménagement »
+file:///home/lea/factory-scripts/scripts/recette-reelle/wd.mjs:109
+    throw new Error(`délai dépassé (${timeoutMs} ms) : ${label}${last instanceof Error ? ` — ${last.message}` : ""}`);
+          ^
+
+Error: délai dépassé (20000 ms) : confirmation de l'import
+    at Driver.until (file:///home/lea/factory-scripts/scripts/recette-reelle/wd.mjs:109:11)
+    at async importerCarnet (file:///home/lea/factory-scripts/factory/user-test/lib/profils.mjs:112:3)
+    at async file:///home/lea/factory-scripts/factory/user-test/lib/profils.mjs:129:7
+
+Node.js v20.20.2
+profil coffre inachevé : non archivé
+20 scénarios dans /home/lea/factory-scripts/factory/user-test/../nuits/2026-12-11/scenarios
+4 parcours dans /home/lea/factory-scripts/factory/user-test/../nuits/2026-12-11/scenarios
+pas 1 deposer → —
+pas 2 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 3 cliquer « Go (recommandé) » → —
+pas 4 cliquer « Envoyer » → —
+pas 5 cliquer « Chercher des sources → Documenter (recommandé) » → —
+pas 6 cliquer « Plan » → —
+pas 7 cliquer « Éditer » → —
+pas 8 ecrire « Éditer » → impasse(bloquant)
+pas 9 attendre → impasse(bloquant)
+pas 10 attendre → impasse(bloquant)
+pas 11 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → chevauchement(mineur)
+pas 12 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → chevauchement(mineur)
+pas 13 abandonner → impasse(bloquant)
+NON ABOUTI n20261211-01 (abandon) — 13 gestes, 1/2 jalons, 115 s sans blocage
+pas 1 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 2 cliquer « Envoyer » → —
+pas 3 cliquer « Rapport A4 » → —
+pas 4 cliquer « Reprendre la main » → —
+pas 5 ecrire « Demander au modèle » → —
+pas 6 cliquer « Envoyer » → —
+pas 7 attendre → —
+pas 8 attendre → —
+pas 9 cliquer « Texte de la partie 1 » → —
+pas 10 ecrire « Texte de la partie 1 » → —
+pas 11 abandonner → impasse(bloquant)
+pas 12 ecrire « Texte de la partie 1 » → —
+pas 13 ecrire « Texte de la partie 1 » → —
+pas 14 ecrire « Texte de la partie 1 » → —
+pas 15 ecrire « Texte de la partie 1 » → —
+pas 16 cliquer « Texte de la partie 1 » → —
+pas 17 ecrire « Texte de la partie 1 » → —
+pas 18 cliquer « Texte de la partie 1 » → —
+pas 19 cliquer « Texte de la partie 1 » → —
+pas 20 ecrire « Texte de la partie 1 » → —
+pas 21 cliquer « Texte de la partie 1 » → —
+pas 22 ecrire « Texte de la partie 1 » → —
+pas 23 ecrire « Texte de la partie 1 » → —
+pas 24 ecrire « Texte de la partie 1 » → —
+pas 25 ecrire « Texte de la partie 1 » → —
+pas 26 ecrire « Texte de la partie 1 » → —
+pas 27 ecrire « Texte de la partie 1 » → —
+pas 28 cliquer « Texte de la partie 1 » → —
+pas 29 cliquer « Texte de la partie 1 » → —
+pas 30 cliquer « Texte de la partie 1 » → impasse(bloquant)
+pas 31 ecrire « Texte de la partie 1 » → —
+pas 32 ecrire « Texte de la partie 1 » → —
+pas 33 ecrire « Texte de la partie 1 » → —
+pas 34 cliquer « Texte de la partie 1 » → —
+pas 35 cliquer « Texte de la partie 1 » → —
+pas 36 cliquer « Texte de la partie 1 » → —
+pas 37 ecrire « Texte de la partie 1 » → —
+pas 38 cliquer « Texte de la partie 1 » → —
+pas 39 ecrire « Texte de la partie 1 » → chevauchement(mineur)
+pas 40 cliquer « Texte de la partie 1 » → chevauchement(mineur)
+pas 41 ecrire « Texte de la partie 1 » → —
+pas 42 cliquer « Texte de la partie 1 » → chevauchement(mineur)
+pas 43 cliquer « Texte de la partie 1 » → chevauchement(mineur)
+pas 44 ecrire « Texte de la partie 1 » → —
+pas 45 ecrire « Texte de la partie 1 » → —
+pas 46 ecrire « Texte de la partie 1 » → chevauchement(mineur)
+pas 47 ecrire « Texte de la partie 1 » → chevauchement(mineur)
+pas 48 ecrire « Texte de la partie 1 » → —
+pas 49 cliquer « Texte de la partie 1 » → chevauchement(mineur)
+pas 50 cliquer « Texte de la partie 1 » → chevauchement(mineur)
+pas 51 cliquer « Texte de la partie 1 » → impasse(bloquant), chevauchement(mineur)
+pas 52 ecrire « Demander au modèle » → chevauchement(mineur)
+pas 53 cliquer « Envoyer » → chevauchement(mineur)
+pas 54 attendre → chevauchement(mineur)
+pas 55 attendre → impasse(bloquant), chevauchement(mineur)
+pas 56 attendre → chevauchement(mineur)
+pas 57 cliquer « Texte de la partie 1 » → chevauchement(mineur)
+pas 58 cliquer « Texte de la partie 1 » → chevauchement(mineur)
+pas 59 ecrire « Demander au modèle » → chevauchement(mineur)
+pas 60 cliquer « Envoyer » → chevauchement(mineur)
+pas 61 attendre → chevauchement(mineur)
+pas 62 attendre → chevauchement(mineur)
+pas 63 cliquer « Dis-moi ce qu'on sait en général de l'hi… » → chevauchement(mineur)
+pas 64 ecrire « Demander au modèle » → chevauchement(mineur)
+pas 65 cliquer « Envoyer » → chevauchement(mineur)
+pas 66 attendre → chevauchement(mineur)
+pas 67 attendre → chevauchement(mineur)
+pas 68 cliquer « Texte de la partie 1 » → —
+pas 69 attendre → —
+pas 70 cliquer « Texte de la partie 1 » → impasse(bloquant)
+pas 71 cliquer « Écrit dans le document : Partie 1 » → —
+pas 72 attendre → —
+pas 73 ecrire « Demander au modèle » → —
+pas 74 cliquer « Envoyer » → —
+pas 75 attendre → —
+pas 76 attendre → impasse(bloquant)
+pas 77 attendre → —
+pas 78 cliquer « Texte de la partie 1 » → —
+pas 79 attendre → —
+pas 80 cliquer « Appliquer au bloc « Partie 1 » » → —
+pas 81 attendre → —
+pas 82 ecrire « Demander au modèle » → —
+pas 83 cliquer « Envoyer » → —
+pas 84 attendre → —
+pas 85 attendre → impasse(bloquant)
+pas 86 attendre → impasse(bloquant)
+pas 87 attendre → —
+pas 88 cliquer « Texte de la partie 1 » → —
+pas 89 cliquer « Texte de la partie 1 » → —
+pas 90 ecrire « Texte de la partie 1 » → —
+pas 91 ecrire « Demander au modèle » → —
+pas 92 cliquer « Envoyer » → —
+pas 93 attendre → —
+pas 94 attendre → —
+pas 95 cliquer « Texte de la partie 1 » → —
+pas 96 cliquer « Demander au modèle » → —
+pas 97 ecrire « Demander au modèle » → —
+pas 98 cliquer « Demander au modèle » → —
+pas 99 ecrire « Demander au modèle » → impasse(bloquant)
+pas 100 ecrire « Demander au modèle » → impasse(bloquant)
+pas 101 cliquer « Demander au modèle » → impasse(bloquant)
+pas 102 cliquer « Texte de la partie 1 » → —
+pas 103 ecrire « Texte de la partie 1 » → —
+pas 104 ecrire « Demander au modèle » → —
+pas 105 cliquer « Texte de la partie 1 » → —
+pas 106 ecrire « Texte de la partie 1 » → —
+pas 107 cliquer « Demander au modèle » → —
+pas 108 ecrire « Demander au modèle » → —
+pas 109 ecrire « Demander au modèle » → impasse(bloquant)
+pas 110 ecrire « Demander au modèle » → impasse(bloquant)
+pas 111 ecrire « Texte de la partie 1 » → —
+pas 112 ecrire « Texte de la partie 1 » → —
+pas 113 ecrire « Demander au modèle » → —
+pas 114 ecrire « Texte de la partie 1 » → chevauchement(mineur)
+pas 115 ecrire « Texte de la partie 1 » → chevauchement(mineur)
+pas 116 ecrire « Texte de la partie 1 » → chevauchement(mineur)
+pas 117 cliquer « Demander au modèle » → chevauchement(mineur)
+pas 118 ecrire « Texte de la partie 1 » → chevauchement(mineur)
+pas 119 ecrire « Demander au modèle » → chevauchement(mineur)
+pas 120 cliquer « Texte de la partie 1 » → chevauchement(mineur)
+pas 121 ecrire « Texte de la partie 1 » → chevauchement(mineur)
+pas 122 ecrire « Demander au modèle » → chevauchement(mineur)
+pas 123 cliquer « Produire » → —
+pas 124 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → chevauchement(mineur)
+pas 125 cliquer « Rester dans Produire » → chevauchement(mineur)
+pas 126 attendre → chevauchement(mineur)
+pas 127 cliquer « Voici ce que je vois dans ton dossier pour l'instant : **Le plan** Il est en pl… » → impasse(bloquant), chevauchement(mineur)
+pas 128 attendre → impasse(bloquant), chevauchement(mineur)
+pas 129 abandonner → impasse(bloquant)
+pas 130 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → chevauchement(mineur)
+pas 131 cliquer « Illustrer » → chevauchement(mineur)
+pas 132 ecrire « Consigne » → chevauchement(mineur)
+pas 133 cliquer « Générer » → chevauchement(mineur)
+pas 134 cliquer « Plan » → —
+pas 135 ecrire « Texte de la partie 2 » → —
+NON ABOUTI p20261211-01 (temps) — 135 gestes, 2/12 jalons, 310 s sans blocage
+pas 1 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 2 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur)
+pas 3 cliquer « Envoyer » → chevauchement(mineur)
+pas 4 cliquer « Écouter » → chevauchement(mineur)
+pas 5 attendre → chevauchement(mineur)
+pas 6 cliquer « Un guide pour débutants repose sur cinq éléments : le profil de la marche (dist… » → chevauchement(mineur)
+pas 7 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → chevauchement(mineur)
+pas 8 cliquer « Envoyer » → chevauchement(mineur)
+pas 9 cliquer « Un guide pour débutants doit contenir : le profil de la marche (distance, déniv… » → chevauchement(mineur)
+pas 10 cliquer « Un guide pour débutants doit contenir : le profil de la marche (distance, déniv… » → chevauchement(mineur)
+pas 11 attendre → impasse(bloquant), chevauchement(mineur)
+pas 12 cliquer « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… » → chevauchement(mineur)
+pas 13 attendre → chevauchement(mineur)
+pas 14 attendre → impasse(bloquant), chevauchement(mineur)
+pas 15 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → chevauchement(mineur)
+pas 16 cliquer « Notes » → chevauchement(mineur)
+pas 17 ecrire « Texte de la note » → chevauchement(mineur)
+pas 18 cliquer « Non merci » → chevauchement(mineur)
+pas 19 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → chevauchement(mineur)
+pas 20 cliquer « Faire le plan → Plan (recommandé) » → chevauchement(mineur)
+pas 21 cliquer « 1 source » → —
+pas 22 cliquer « Ma recherche web est en panne, je ne peux donc pas vérifier en ce moment les pa… » → chevauchement(mineur)
+pas 23 cliquer « 1 source » → —
+pas 24 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → chevauchement(mineur)
+pas 25 cliquer « Envoyer » → chevauchement(mineur)
+pas 26 cliquer « 1 source » → —
+pas 27 cliquer « Envoyer » → chevauchement(mineur)
+pas 28 cliquer « Envoyer » → chevauchement(mineur)
+pas 29 cliquer « **Page 4 : Sécurité et règles du groupe** - Numéroté 1 — Informed quelqu'un ava… » → chevauchement(mineur)
+pas 30 cliquer « Notes » → chevauchement(mineur)
+pas 31 cliquer « Dis-moi trois conseils de sécurité pour une randonnée en montagne de débutants,… » → chevauchement(mineur)
+pas 32 cliquer « 1 source » → —
+pas 33 attendre → —
+pas 34 cliquer « Oui, garde-en deux et rattaché-les à la page sécurité du plan, avec l'associati… » → chevauchement(mineur)
+pas 35 cliquer « Texte de la note » → chevauchement(mineur)
+pas 36 cliquer « Plan » → chevauchement(mineur)
+pas 37 cliquer « Éditer » → chevauchement(mineur)
+pas 38 ecrire « Éditer » → chevauchement(mineur)
+pas 39 cliquer « Enregistrer » → chevauchement(mineur)
+pas 40 attendre → chevauchement(mineur)
+pas 41 cliquer « 1 source » → —
+pas 42 cliquer « Sources · 1 » → —
+pas 43 cliquer « Sources · 1 » → —
+pas 44 cliquer « [1] Texte de la page entier » → —
+pas 45 cliquer « Oui, garde-en deux et rattaché-les à la page sécurité du plan, avec l'associati… » → chevauchement(mineur)
+pas 46 cliquer « **Page 4 : Sécurité et règles du groupe** - Numéroté 1 — Informed quelqu'un ava… » → chevauchement(mineur)
+pas 47 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → chevauchement(mineur)
+pas 48 cliquer « Envoyer » → chevauchement(mineur)
+pas 49 cliquer « Envoyer » → chevauchement(mineur)
+pas 50 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → chevauchement(mineur)
+pas 51 cliquer « Illustrer » → chevauchement(mineur)
+pas 52 ecrire « Consigne » → chevauchement(mineur)
+pas 53 cliquer « Générer » → chevauchement(mineur)
+pas 54 cliquer « Plan » → chevauchement(mineur)
+pas 55 cliquer « La Une » → chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur)
+pas 56 cliquer « Plan » → chevauchement(mineur)
+pas 57 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → chevauchement(mineur)
+pas 58 cliquer « Notes » → chevauchement(mineur)
+pas 59 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → chevauchement(mineur)
+pas 60 cliquer « Rester dans Notes » → chevauchement(mineur)
+pas 61 ecrire « Texte de la note » → chevauchement(mineur)
+pas 62 deposer → chevauchement(mineur)
+pas 63 cliquer « Plan » → chevauchement(mineur)
+pas 64 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → chevauchement(mineur)
+pas 65 touche → chevauchement(mineur)
+pas 66 attendre → impasse(bloquant), chevauchement(mineur)
+pas 67 attendre → impasse(bloquant), chevauchement(mineur)
+pas 68 attendre → impasse(bloquant), chevauchement(mineur)
+pas 69 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → chevauchement(mineur)
+pas 70 attendre → chevauchement(mineur)
+pas 71 attendre → impasse(bloquant), chevauchement(mineur)
+pas 72 cliquer « # Petit guide de randonnée en montagne — Débutants du club ## Cadre Rôle : réda… » → impasse(bloquant), chevauchement(mineur)
+pas 73 attendre → impasse(bloquant), chevauchement(mineur)
+pas 74 cliquer « Notes » → chevauchement(mineur)
+pas 75 cliquer « Plan » → chevauchement(mineur)
+pas 76 cliquer « # Petit guide de randonnée en montagne — Débutants du club ## Cadre Rôle : réda… » → chevauchement(mineur)
+pas 77 cliquer « # Petit guide de randonnée en montagne — Débutants du club ## Cadre Rôle : réda… » → clic_sans_effet(mineur), impasse(bloquant), chevauchement(mineur)
+pas 78 attendre → impasse(bloquant), chevauchement(mineur)
+pas 79 attendre → impasse(bloquant), chevauchement(mineur)
+pas 80 attendre → impasse(bloquant), chevauchement(mineur)
+pas 81 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → chevauchement(mineur)
+pas 82 attendre → chevauchement(mineur)
+pas 83 cliquer « # Petit guide de randonnée en montagne — Débutants du club strada-layout ## Cad… » → impasse(bloquant), chevauchement(mineur)
+pas 84 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → chevauchement(mineur)
+pas 85 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → chevauchement(mineur)
+pas 86 cliquer « Fais-moi le plan du guide en quatre étapes de marche. » → chevauchement(mineur)
+pas 87 cliquer « # Petit guide de randonnée en montagne — Débutants du club ## Cadre Rôle : réda… » → chevauchement(mineur)
+pas 88 cliquer « # Petit guide de randonnée en montagne — Débutants du club ## Cadre Rôle : réda… » → clic_sans_effet(mineur), impasse(bloquant), chevauchement(mineur)
+pas 89 attendre → impasse(bloquant), chevauchement(mineur)
+pas 90 cliquer « Fais-moi le plan du guide en quatre étapes de marche. » → chevauchement(mineur)
+pas 91 attendre → chevauchement(mineur)
+pas 92 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → chevauchement(mineur)
+NON ABOUTI p20261211-02 (temps) — 92 gestes, 3/11 jalons, 437 s sans blocage
+pas 1 cliquer « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 2 deposer → —
+pas 3 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 4 cliquer « Garder la Une » → chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur)
+pas 5 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur)
+pas 6 cliquer « Envoyer » → chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur)
+pas 7 cliquer « Le carnet n'est pas encore arrivé dans la conversation : ton message dit que tu… » → chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur)
+pas 8 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur)
+pas 9 cliquer « Envoyer » → chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur)
+pas 10 cliquer « Copier la réponse (Markdown) » → chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur)
+pas 11 deposer → chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur)
+pas 12 cliquer « Recherche dans les notes sur les tomates » → chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur)
+pas 13 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur)
+pas 14 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur)
+pas 15 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur)
+pas 16 cliquer « Envoyer » → chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur)
+pas 17 cliquer « Notes » → chevauchement(mineur)
+pas 18 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → chevauchement(mineur)
+pas 19 cliquer « Rester dans Notes » → chevauchement(mineur)
+pas 20 cliquer « Outils » → —
+pas 21 arrêt du meneur (action invalide : cible 0 absente du relevé — {"action":"ecrire","attendu":"J'ai besoin de déposer le carnet de jardin pour que SAFO puisse le lire. Je vais écrire dans le champ de saisie pour demander de le déposer et relancer la lecture.","cibl | cible 0 absente du relevé — {"action":"ecrire","attendu":"SAFO reçoit ma réponse au choix qu'elle propose et continue à traiter le carnet de jardin pour me répondre sur les tomates.","cible":0,"texte":"Je veux qu'il soit déposé )
+NON ABOUTI p20261211-03 (meneur_invalide) — 20 gestes, 0/9 jalons, 967 s sans blocage
+pas 1 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 2 cliquer « Go (recommandé) » → —
+pas 3 cliquer « Non merci » → —
+pas 4 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → chevauchement(mineur)
+pas 5 cliquer « Envoyer » → chevauchement(mineur)
+pas 6 cliquer « « site institutionnel apiculture ruche vie de la ruche INRAE » — un article sur  » → chevauchement(mineur)
+pas 7 cliquer « « site de la fédération française de l'apiculture ruche vie de la ruche » — une  » → chevauchement(mineur)
+pas 8 cliquer « Envoyer » → chevauchement(mineur)
+pas 9 cliquer « « INRAE fiche pédagogique abeille ruche biologie collégien » — page pédagogique  » → chevauchement(mineur)
+pas 10 cliquer « Envoyer » → chevauchement(mineur)
+pas 11 cliquer « « INRAE abeille cycle de vie reine ouvrières drones production miel PDF schéma » » → chevauchement(mineur)
+pas 12 cliquer « Envoyer » → chevauchement(mineur)
+pas 13 cliquer « « INRAE Abes biologie abeille cycle de vie reine ouvrières drones schéma » — rec » → chevauchement(mineur)
+pas 14 cliquer « « INRAE Abes fiche pédagogique abeille ruche collégien PDF » — recherche sur le  » → chevauchement(mineur)
+pas 15 cliquer « Envoyer » → chevauchement(mineur)
+pas 16 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → chevauchement(mineur)
+pas 17 cliquer « « INRAE Abes abeille ruche biologie collégien PDF schéma caste » — recherche sur » → chevauchement(mineur)
+pas 18 cliquer « Envoyer » → chevauchement(mineur)
+pas 19 cliquer « « INRAE Abes abeille ruche schéma caste PDF téléchargement » — recherche sur le  » → chevauchement(mineur)
+pas 20 cliquer « Envoyer » → chevauchement(mineur)
+pas 21 cliquer « « INRAE Abes la vie de la ruche PDF schéma ouvrières drones reine » — recherche  » → chevauchement(mineur)
+pas 22 cliquer « Envoyer » → chevauchement(mineur)
+pas 23 cliquer « Je vais chercher ce document directement sur le web. » → chevauchement(mineur)
+pas 24 abandonner → impasse(bloquant)
+pas 25 cliquer « Notes » → chevauchement(mineur)
+pas 26 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → attente_sans_fin(majeur)
+pas 27 attendre → chevauchement(mineur)
+pas 28 cliquer « Envoyer » → chevauchement(mineur)
+pas 29 cliquer « Plan » → chevauchement(mineur)
+pas 30 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → chevauchement(mineur)
+pas 31 cliquer « Envoyer » → chevauchement(mineur)
+pas 32 cliquer « Rester dans Notes » → chevauchement(mineur)
+pas 33 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → chevauchement(mineur)
+pas 34 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → chevauchement(mineur)
+pas 35 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → chevauchement(mineur)
+pas 36 abandonner → impasse(bloquant)
+pas 37 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → chevauchement(mineur)
+pas 38 cliquer « Envoyer » → —
+pas 39 cliquer « Envoyer » → —
+pas 40 attendre → —
+pas 41 attendre → —
+pas 42 attendre → impasse(bloquant)
+pas 43 attendre → impasse(bloquant)
+pas 44 cliquer « Arrêter » → —
+pas 45 ecrire « Demander au modèle » → —
+pas 46 cliquer « Envoyer » → —
+pas 47 attendre → —
+pas 48 attendre → impasse(bloquant)
+pas 49 attendre → —
+pas 50 ecrire « Demander au modèle » → —
+pas 51 cliquer « Envoyer » → —
+pas 52 attendre → —
+pas 53 attendre → impasse(bloquant)
+pas 54 attendre → —
+pas 55 cliquer « Notre assiette serait vide sans elles » → —
+pas 56 ecrire « Demander au modèle » → —
+pas 57 cliquer « Envoyer » → —
+pas 58 attendre → —
+pas 59 attendre → —
+pas 60 attendre → —
+pas 61 cliquer « Illustrer » → chevauchement(mineur)
+pas 62 cliquer « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → chevauchement(mineur)
+pas 63 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → chevauchement(mineur)
+pas 64 cliquer « Je cherche une image libre de droits » → chevauchement(mineur)
+pas 65 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → chevauchement(mineur)
+pas 66 cliquer « Contexte projet » → —
+pas 67 cliquer « Fermer » → chevauchement(mineur)
+pas 68 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 69 cliquer « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 70 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 71 cliquer « Contexte projet » → —
+pas 72 attendre → —
+pas 73 cliquer « Illustrer » → —
+pas 74 cliquer « Illustrer » → —
+pas 75 cliquer « Contexte projet » → —
+pas 76 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 77 attendre → —
+pas 78 attendre → impasse(bloquant)
+pas 79 cliquer « La Une » → —
+pas 80 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 81 cliquer « Envoyer » → —
+pas 82 cliquer « La Une » → —
+NON ABOUTI p20261211-04 (temps) — 82 gestes, 3/10 jalons, 1394 s sans blocage
+pas 1 deposer → —
+pas 2 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 3 cliquer « Je les colle en réponse (recommandé) » → —
+pas 4 cliquer « Envoyer » → —
+pas 5 cliquer « azoth.tailaae476.ts.net:8443 » → —
+pas 6 attendre → chevauchement(mineur), chevauchement(mineur), chevauchement(mineur)
+pas 7 cliquer « Quel fichier du carnet couvrir exactement ? » → chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur)
+pas 8 attendre → chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur)
+pas 9 abandonner → impasse(bloquant)
+NON ABOUTI n20261211-02 (abandon) — 9 gestes, 1/2 jalons, 331 s sans blocage
+pas 1 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 2 cliquer « Envoyer » → —
+pas 3 cliquer « Éditer le plan » → —
+pas 4 cliquer « Envoyer » → chevauchement(mineur)
+pas 5 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → chevauchement(mineur), chevauchement(mineur)
+pas 6 cliquer « Plan » → chevauchement(mineur), chevauchement(mineur)
+pas 7 cliquer « Produire » → chevauchement(mineur)
+pas 8 cliquer « Affiche A3 » → chevauchement(mineur)
+pas 9 cliquer « PRODUIRE » → —
+pas 10 attendre → —
+pas 11 attendre → —
+pas 12 attendre → —
+pas 13 attendre → impasse(bloquant)
+pas 14 cliquer « Reprendre la main » → —
+pas 15 attendre → —
+pas 16 cliquer « Produire » → chevauchement(mineur)
+pas 17 cliquer « Envoyer » → chevauchement(mineur)
+pas 18 attendre → chevauchement(mineur)
+pas 19 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → chevauchement(mineur)
+pas 20 cliquer « figure-1.png » → chevauchement(mineur)
+pas 21 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → chevauchement(mineur)
+pas 22 cliquer « CALENDRIER SEMIS POTAGER mars → septembre MARS Oignons — poireaux — betteraves … » → chevauchement(mineur)
+pas 23 cliquer « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → impasse(bloquant), chevauchement(mineur)
+pas 24 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → chevauchement(mineur)
+pas 25 cliquer « Faire de cette réponse un plan » → —
+pas 26 ecrire « Texte de la partie 2 » → chevauchement(mineur)
+pas 27 cliquer « Affiche calendrier semis potager mars à septembre » → chevauchement(mineur)
+pas 28 ecrire « Texte de la partie 2 » → —
+pas 29 cliquer « Texte de la partie 1 » → —
+pas 30 cliquer « Tableau » → —
+pas 31 cliquer « Produire » → chevauchement(mineur)
+pas 32 cliquer « Format » → —
+pas 33 cliquer « Fermer » → chevauchement(mineur)
+pas 34 abandonner → impasse(bloquant)
+NON ABOUTI n20261211-03 (abandon) — 34 gestes, 1/3 jalons, 366 s sans blocage
+profil restauré sans compte connecté : reconnexion du compte de recette
+compte de recette reconnecté
+pas 1 deposer → —
+pas 2 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 3 cliquer « Envoyer » → —
+pas 4 cliquer « Go (recommandé) » → —
+pas 5 cliquer « Texte de la note » → —
+pas 6 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → chevauchement(mineur)
+pas 7 cliquer « Faire de cette réponse un plan » → chevauchement(mineur)
+pas 8 cliquer « Notes » → chevauchement(mineur)
+pas 9 cliquer « --- # Recettes de famille ## 1 — Gâteau au miel **Ingrédients** - 100 g de miel… » → chevauchement(mineur)
+pas 10 ecrire « Texte de la note » → chevauchement(mineur)
+pas 11 ecrire « Texte de la note » → chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur)
+pas 12 ecrire « Texte de la note » → chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur)
+pas 13 cliquer « --- # Recettes de famille ## 1 — Gâteau au miel **Ingrédients** - 100 g de miel… » → impasse(bloquant), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur), chevauchement(mineur)
+pas 14 cliquer « Plan » → chevauchement(mineur)
+pas 15 attendre → chevauchement(mineur)
+pas 16 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → chevauchement(mineur)
+pas 17 cliquer « ## 1 — Gâteau au miel **Ingrédients** - 100 g de miel - 2 œufs - 150 g de farin… » → chevauchement(mineur)
+pas 18 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → chevauchement(mineur)
+pas 19 cliquer « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → chevauchement(mineur)
+pas 20 attendre → chevauchement(mineur)
+pas 21 attendre → chevauchement(mineur)
+pas 22 cliquer « ## 1 — Gâteau au miel **Ingrédients** - 100 g de miel - 2 œufs - 150 g de farin… » → impasse(bloquant), chevauchement(mineur)
+pas 23 cliquer « Titre de la partie 2 » → chevauchement(mineur)
+pas 24 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → chevauchement(mineur)
+pas 25 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → chevauchement(mineur)
+NON ABOUTI n20261211-04 (temps) — 25 gestes, 1/3 jalons, 478 s sans blocage
+pas 1 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 2 cliquer « Envoyer » → —
+pas 3 cliquer « Non merci » → —
+pas 4 cliquer « Faire de cette réponse un plan » → —
+pas 5 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → chevauchement(mineur)
+pas 6 cliquer « 1 source » → —
+pas 7 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → chevauchement(mineur)
+pas 8 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → chevauchement(mineur)
+pas 9 cliquer « C'est confirmé : la synthèse fait bien quatre parties rédigées — « Ce que l'on … » → chevauchement(mineur)
+pas 10 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → chevauchement(mineur)
+pas 11 cliquer « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → chevauchement(mineur)
+pas 12 attendre → impasse(bloquant), chevauchement(mineur)
+pas 13 attendre → impasse(bloquant), chevauchement(mineur)
+pas 14 attendre → impasse(bloquant), chevauchement(mineur)
+pas 15 attendre → impasse(bloquant), chevauchement(mineur)
+pas 16 attendre → impasse(bloquant), chevauchement(mineur)
+pas 17 cliquer « Documenter » → chevauchement(mineur)
+pas 18 attendre → chevauchement(mineur)
+pas 19 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → chevauchement(mineur)
+pas 20 cliquer « Envoyer » → chevauchement(mineur)
+pas 21 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → chevauchement(mineur)
+NON ABOUTI n20261211-05 (temps) — 21 gestes, 1/3 jalons, 667 s sans blocage
+profil restauré sans compte connecté : reconnexion du compte de recette
+compte de recette reconnecté
+pas 1 deposer → —
+pas 2 cliquer « Montrer les documents joints (1) » → —
+pas 3 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 4 cliquer « Go (recommandé) » → —
+pas 5 cliquer « Envoyer » → —
+pas 6 attendre → —
+pas 7 attendre → impasse(bloquant)
+pas 8 attendre → impasse(bloquant)
+pas 9 cliquer « Arrêter » → —
+pas 10 abandonner → impasse(bloquant)
+NON ABOUTI n20261211-06 (abandon) — 10 gestes, 0/1 jalons, 132 s sans blocage
+profil restauré sans compte connecté : reconnexion du compte de recette
+compte de recette reconnecté
+pas 1 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 2 cliquer « Go (recommandé) » → —
+pas 3 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 4 cliquer « Je cherche une image libre de droits » → —
+pas 5 cliquer « Je la génère » → erreur_montree(majeur), erreur_cachee(majeur), chevauchement(mineur)
+pas 6 cliquer « Envoyer » → —
+pas 7 cliquer « Réessayer » → —
+pas 8 attendre → —
+pas 9 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → chevauchement(mineur)
+pas 10 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → chevauchement(mineur)
+pas 11 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → chevauchement(mineur)
+pas 12 attendre → chevauchement(mineur)
+pas 13 cliquer « Générer » → chevauchement(mineur)
+pas 14 cliquer « ![Fais-moi une bannière pour mon compte « Vélo et Ville » : image de piste cycl… » → chevauchement(mineur)
+pas 15 cliquer « ![Fais-moi une bannière pour mon compte « Vélo et Ville » : image de piste cycl… » → clic_sans_effet(mineur), impasse(bloquant), chevauchement(mineur)
+pas 16 cliquer « ![Bannière JPEG pour le coJe veux une bannière pour mon compte Vélo et Ville : … » → chevauchement(mineur)
+pas 17 cliquer « Exporter l'image » → chevauchement(mineur)
+pas 18 cliquer « JPEG » → chevauchement(mineur)
+pas 19 cliquer « Produire » → chevauchement(mineur)
+pas 20 cliquer « Bannière X ou Bluesky » → chevauchement(mineur)
+pas 21 cliquer « PRODUIRE » → —
+ABOUTI n20261211-07 (abouti) — 21 gestes, 3/3 jalons, 466 s sans blocage
+pas 1 cliquer « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 2 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 3 cliquer « Envoyer » → —
+pas 4 cliquer « Sur cet ordinateur » → —
+pas 5 cliquer « Lire la réponse » → —
+pas 6 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 7 cliquer « Go (recommandé) » → chevauchement(mineur)
+pas 8 cliquer « « circularité économie des déchets alimentaires compostage municipal programme i » → chevauchement(mineur)
+pas 9 cliquer « « bibliographie compostage urbain mémoire environnement gestion organique urbain » → chevauchement(mineur)
+pas 10 cliquer « Envoyer » → chevauchement(mineur)
+pas 11 cliquer « La recherche web ne répond toujours pas, je ne peux donc pas vérifier ces deux … » → chevauchement(mineur)
+pas 12 cliquer « « revue de littérature compostage urbain état de l'art processus qualité compost » → chevauchement(mineur)
+pas 13 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → chevauchement(mineur)
+pas 14 cliquer « « revue littérature compostage urbain processus qualité compost publications sci » → chevauchement(mineur)
+pas 15 cliquer « « étude cas compostage urbain quartier performance coûts acceptation rapport ins » → chevauchement(mineur)
+pas 16 cliquer « Le web est-il de retour ? Si oui, cherche cinq sources fiables récentes sur le … » → chevauchement(mineur)
+pas 17 cliquer « Envoyer » → chevauchement(mineur)
+pas 18 cliquer « « revue synthèse compostage processus thermique rapport carbone-nitrogène qualit » → chevauchement(mineur)
+pas 19 cliquer « Envoyer » → chevauchement(mineur)
+NON ABOUTI n20261211-08 (temps) — 19 gestes, 1/2 jalons, 922 s sans blocage
+profil restauré sans compte connecté : reconnexion du compte de recette
+compte de recette reconnecté
+pas 1 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 2 cliquer « Go (recommandé) » → —
+pas 3 cliquer « Je cherche une image libre de droits » → erreur_cachee(majeur)
+pas 4 cliquer « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 5 cliquer « Domaine public · Studio d’ Eugène Pirou » → —
+pas 6 cliquer « Produire » → chevauchement(mineur)
+pas 7 cliquer « PRODUIRE » → —
+pas 8 abandonner → impasse(bloquant)
+NON ABOUTI n20261211-09 (abandon) — 8 gestes, 2/3 jalons, 238 s sans blocage
+pas 1 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 2 cliquer « Envoyer » → —
+pas 3 cliquer « Illustrer » → —
+pas 4 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 5 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 6 cliquer « Image seule » → —
+pas 7 attendre → —
+pas 8 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 9 cliquer « Je la génère » → chevauchement(mineur)
+pas 10 cliquer « Go (recommandé) » → chevauchement(mineur)
+pas 11 cliquer « PRODUIRE » → —
+pas 12 attendre → —
+pas 13 attendre → —
+pas 14 attendre → —
+pas 15 attendre → impasse(bloquant)
+pas 16 cliquer « Reprendre la main » → —
+pas 17 cliquer « Produire » → chevauchement(mineur)
+pas 18 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → chevauchement(mineur)
+pas 19 cliquer « Rester dans Produire » → chevauchement(mineur)
+pas 20 cliquer « Outils » → —
+pas 21 cliquer « export » → chevauchement(mineur)
+pas 22 cliquer « Envoyer » → chevauchement(mineur)
+Traceback (most recent call last):
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 246, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 192, in main
+    text = pdf_text(path)
+           ^^^^^^^^^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 53, in pdf_text
+    return run(["pdftotext", "-layout", str(pdf), "-"]).stdout
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 42, in run
+    return subprocess.run(cmd, capture_output=True, text=True, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/usr/lib/python3.12/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: 'pdftotext'
+pas 23 abandonner → impasse(bloquant)
+Traceback (most recent call last):
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 246, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 192, in main
+    text = pdf_text(path)
+           ^^^^^^^^^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 53, in pdf_text
+    return run(["pdftotext", "-layout", str(pdf), "-"]).stdout
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 42, in run
+    return subprocess.run(cmd, capture_output=True, text=True, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/usr/lib/python3.12/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: 'pdftotext'
+NON ABOUTI n20261211-10 (abandon) — 23 gestes, 2/3 jalons, 318 s sans blocage
+profil restauré sans compte connecté : reconnexion du compte de recette
+compte de recette reconnecté
+pas 1 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → deux_fiches(majeur)
+pas 2 cliquer « Envoyer » → —
+ABOUTI n20261211-11 (abouti) — 2 gestes, 2/2 jalons, 123 s sans blocage
+profil restauré sans compte connecté : reconnexion du compte de recette
+compte de recette reconnecté
+pas 1 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 2 arrêt du meneur (action invalide : texte absent — {"action":"ecrire","attendu":"Je dépose mes notes dans la case de saisie, puis je cliquerais Envoyer.","cible":8,"texte":""} | cible 0 absente du relevé — {"action":"ecrire","attendu":"SAFO reçoit mes notes et me propose de rédiger la fiche claire en cinq étapes, que je pourrai ensuite mettre en PDF.","cible":0,"texte":"Voici mes notes : 1) fermer le ro)
+NON ABOUTI n20261211-12 (meneur_invalide) — 1 gestes, 0/2 jalons, 45 s sans blocage
+pas 1 deposer → —
+pas 2 cliquer « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 3 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 4 abandonner → impasse(bloquant)
+NON ABOUTI n20261211-13 (abandon) — 4 gestes, 0/3 jalons, 50 s sans blocage
+profil restauré sans compte connecté : reconnexion du compte de recette
+compte de recette reconnecté
+pas 1 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 2 cliquer « Go (recommandé) » → —
+pas 3 cliquer « Répondre ici, sur la feuille » → —
+pas 4 cliquer « Envoyer » → —
+pas 5 cliquer « Ajouter » → —
+pas 6 cliquer « Partie » → —
+pas 7 ecrire « Titre de la partie 1 » → —
+pas 8 ecrire « Titre de la partie 1 » → —
+pas 9 ecrire « Titre de la partie 1 » → —
+pas 10 cliquer « Titre de la partie 1 » → —
+pas 11 cliquer « Titre de la partie 1 » → impasse(bloquant)
+pas 12 ecrire « Titre de la partie 1 » → —
+pas 13 ecrire « Titre de la partie 1 » → —
+pas 14 cliquer « Résumé de la partie 1 » → impasse(bloquant)
+pas 15 ecrire « Titre de la partie 1 » → —
+pas 16 cliquer « Titre de la partie 1 » → —
+pas 17 cliquer « Titre de la partie 1 » → impasse(bloquant)
+pas 18 cliquer « Titre de la partie 1 » → impasse(bloquant)
+pas 19 cliquer « Titre de la partie 1 » → impasse(bloquant)
+pas 20 cliquer « Titre de la partie 1 » → impasse(bloquant)
+pas 21 ecrire « Titre de la partie 1 » → —
+pas 22 ecrire « Titre de la partie 1 » → —
+pas 23 attendre → —
+pas 24 ecrire « Titre de la partie 1 » → impasse(bloquant)
+pas 25 ecrire « Titre de la partie 1 » → impasse(bloquant)
+pas 26 attendre → impasse(bloquant)
+pas 27 attendre → impasse(bloquant)
+pas 28 ecrire « Titre de la partie 1 » → impasse(bloquant)
+pas 29 cliquer « Plan » → impasse(bloquant)
+pas 30 cliquer « Texte » → impasse(bloquant)
+pas 31 cliquer « Titre de la partie 1 » → impasse(bloquant)
+pas 32 cliquer « Titre de la partie 1 » → impasse(bloquant)
+pas 33 ecrire « Titre de la partie 1 » → impasse(bloquant)
+pas 34 ecrire « Titre de la partie 1 » → impasse(bloquant)
+pas 35 ecrire « Titre de la partie 1 » → impasse(bloquant)
+pas 36 ecrire « Titre de la partie 1 » → impasse(bloquant)
+pas 37 ecrire « Titre de la partie 1 » → impasse(bloquant)
+pas 38 ecrire « Titre de la partie 1 » → impasse(bloquant)
+pas 39 ecrire « Titre de la partie 1 » → impasse(bloquant)
+pas 40 ecrire « Titre de la partie 1 » → impasse(bloquant)
+pas 41 cliquer « Plan » → impasse(bloquant)
+pas 42 attendre → impasse(bloquant)
+pas 43 ecrire « Titre de la partie 1 » → impasse(bloquant)
+pas 44 ecrire « Titre de la partie 1 » → impasse(bloquant)
+pas 45 cliquer « Titre de la partie 1 » → impasse(bloquant)
+pas 46 cliquer « Résumé de la partie 1 » → impasse(bloquant)
+pas 47 cliquer « Titre de la partie 1 » → impasse(bloquant)
+pas 48 cliquer « Notes » → impasse(bloquant)
+pas 49 ecrire « Titre de la partie 1 » → impasse(bloquant)
+pas 50 ecrire « Titre de la partie 1 » → impasse(bloquant)
+pas 51 cliquer « Titre de la partie 1 » → impasse(bloquant)
+pas 52 abandonner → impasse(bloquant)
+NON ABOUTI n20261211-14 (abandon) — 52 gestes, 1/2 jalons, 167 s sans blocage
+pas 1 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 2 cliquer « Envoyer » → —
+pas 3 cliquer « Envoyer » → —
+pas 4 cliquer « Envoyer » → —
+pas 5 attendre → —
+pas 6 attendre → —
+pas 7 attendre → impasse(bloquant)
+pas 8 attendre → impasse(bloquant)
+pas 9 attendre → impasse(bloquant)
+pas 10 cliquer « Arrêter » → —
+pas 11 cliquer « Produire » → —
+pas 12 cliquer « Outils » → —
+pas 13 ecrire « export » → —
+pas 14 cliquer « OpenDocument » → —
+Traceback (most recent call last):
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 246, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 201, in main
+    text = pdf_text(pdf)
+           ^^^^^^^^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 53, in pdf_text
+    return run(["pdftotext", "-layout", str(pdf), "-"]).stdout
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 42, in run
+    return subprocess.run(cmd, capture_output=True, text=True, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/usr/lib/python3.12/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: 'pdftotext'
+pas 15 abandonner → impasse(bloquant)
+Traceback (most recent call last):
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 246, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 201, in main
+    text = pdf_text(pdf)
+           ^^^^^^^^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 53, in pdf_text
+    return run(["pdftotext", "-layout", str(pdf), "-"]).stdout
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 42, in run
+    return subprocess.run(cmd, capture_output=True, text=True, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/usr/lib/python3.12/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: 'pdftotext'
+NON ABOUTI n20261211-15 (abandon) — 15 gestes, 1/2 jalons, 195 s sans blocage
+profil restauré sans compte connecté : reconnexion du compte de recette
+compte de recette reconnecté
+pas 1 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 2 cliquer « Prénoms uniquement On mentionne uniquement les prénoms, sans nom de famille. » → —
+pas 3 cliquer « Cette année Léa est née cette année. » → —
+pas 4 cliquer « Passer » → —
+pas 5 cliquer « Envoyer » → chevauchement(mineur)
+pas 6 cliquer « Carte pliée, illustration douce » → chevauchement(mineur)
+pas 7 cliquer « Passer » → chevauchement(mineur)
+pas 8 cliquer « Plan » → chevauchement(mineur)
+pas 9 cliquer « Illustrer » → chevauchement(mineur)
+pas 10 ecrire « Consigne » → chevauchement(mineur)
+pas 11 cliquer « Générer » → chevauchement(mineur)
+pas 12 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → chevauchement(mineur)
+pas 13 cliquer « Go (recommandé) » → chevauchement(mineur)
+pas 14 cliquer « Enthousiaste » → chevauchement(mineur)
+pas 15 cliquer « PRODUIRE » → —
+pas 16 cliquer « Reprendre la main » → —
+pas 17 cliquer « Texte de la partie 1 » → —
+pas 18 ecrire « Texte de la partie 1 » → —
+pas 19 ecrire « Texte de la partie 1 » → —
+pas 20 ecrire « Texte de la partie 1 » → —
+pas 21 ecrire « Texte de la partie 1 » → —
+pas 22 ecrire « Texte de la partie 1 » → impasse(bloquant)
+pas 23 abandonner → impasse(bloquant)
+NON ABOUTI n20261211-16 (abandon) — 23 gestes, 2/3 jalons, 564 s sans blocage
+pas 1 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 2 abandonner → impasse(bloquant)
+NON ABOUTI n20261211-17 (abandon) — 2 gestes, 0/3 jalons, 95 s sans blocage
+pas 1 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 2 cliquer « Go (recommandé) » → —
+pas 3 cliquer « Rapport A4 » → —
+pas 4 cliquer « Voyageur solo » → —
+pas 5 cliquer « Envoyer » → —
+pas 6 cliquer « Reprendre la main » → —
+pas 7 ecrire « Texte de la partie 1 » → —
+pas 8 ecrire « Texte de la partie 1 » → —
+pas 9 ecrire « Texte de la partie 1 » → —
+pas 10 cliquer « La Une » → —
+pas 11 cliquer « Plan » → —
+pas 12 ecrire « Texte de la partie 1 » → —
+pas 13 ecrire « Texte de la partie 1 » → —
+pas 14 ecrire « Demander au modèle » → —
+pas 15 cliquer « Envoyer » → —
+pas 16 attendre → —
+pas 17 attendre → impasse(bloquant)
+pas 18 attendre → impasse(bloquant)
+pas 19 attendre → impasse(bloquant)
+pas 20 attendre → —
+pas 21 attendre → —
+pas 22 cliquer « Notes » → —
+pas 23 ecrire « Demander au modèle » → —
+pas 24 attendre → —
+pas 25 attendre → impasse(bloquant)
+pas 26 ecrire « Demander au modèle » → impasse(bloquant)
+pas 27 attendre → impasse(bloquant)
+pas 28 cliquer « Fermer » → —
+pas 29 cliquer « Plan » → —
+pas 30 cliquer « Titre de la partie 1 » → —
+pas 31 attendre → impasse(bloquant)
+pas 32 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → chevauchement(mineur)
+pas 33 cliquer « Envoyer » → chevauchement(mineur)
+pas 34 cliquer « MAGIC MODE (recommandé) » → chevauchement(mineur)
+pas 35 cliquer « Envoyer » → —
+pas 36 attendre → —
+NON ABOUTI n20261211-18 (temps) — 36 gestes, 0/2 jalons, 471 s sans blocage
+pas 1 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 2 cliquer « Réduire » → —
+pas 3 abandonner → impasse(bloquant)
+NON ABOUTI n20261211-19 (abandon) — 3 gestes, 0/2 jalons, 62 s sans blocage
+pas 1 ecrire « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » → —
+pas 2 cliquer « Passer » → —
+pas 3 cliquer « Envoyer » → chevauchement(mineur), chevauchement(mineur), chevauchement(mineur)
+Traceback (most recent call last):
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 246, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 192, in main
+    text = pdf_text(path)
+           ^^^^^^^^^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 53, in pdf_text
+    return run(["pdftotext", "-layout", str(pdf), "-"]).stdout
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 42, in run
+    return subprocess.run(cmd, capture_output=True, text=True, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/usr/lib/python3.12/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: 'pdftotext'
+pas 4 deposer → chevauchement(mineur), chevauchement(mineur), chevauchement(mineur)
+Traceback (most recent call last):
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 246, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 192, in main
+    text = pdf_text(path)
+           ^^^^^^^^^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 53, in pdf_text
+    return run(["pdftotext", "-layout", str(pdf), "-"]).stdout
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 42, in run
+    return subprocess.run(cmd, capture_output=True, text=True, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/usr/lib/python3.12/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: 'pdftotext'
+pas 5 abandonner → impasse(bloquant)
+Traceback (most recent call last):
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 246, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 192, in main
+    text = pdf_text(path)
+           ^^^^^^^^^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 53, in pdf_text
+    return run(["pdftotext", "-layout", str(pdf), "-"]).stdout
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lea/factory-scripts/scripts/recette-reelle/juge.py", line 42, in run
+    return subprocess.run(cmd, capture_output=True, text=True, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/usr/lib/python3.12/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: 'pdftotext'
+NON ABOUTI n20261211-20 (abandon) — 5 gestes, 0/2 jalons, 141 s sans blocage
+tri : 591 signaux, 74 bug(s) vus cette nuit, 74 au registre
+destinataires : orchestrateur 26, scribb 4, meneur 0
+rapport : /home/lea/factory-scripts/factory/nuits/2026-12-11/rapport.md

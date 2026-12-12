@@ -1,0 +1,100 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta réponse est prête »
+ERREUR : aucune
+FICHE « Précisions »
+  question « On passe dans Plan. On y va ? »
+  [1] choix « Go (recommandé) » (choisi)
+  [2] choix « Rester dans La Une »
+  [3] bouton « Envoyer » (recommandé)
+SAISIE
+  [4] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [5] bouton « Plus d'actions »
+  [6] bouton « Écouter »
+  [7] bouton « Dicter »
+PAGE
+  [8] bouton « Guide randonnée débutants club » (ouvert)
+  [9] bouton « Guide randonnée débutants club »
+  [10] bouton « Garder la Une »
+  [11] bouton « Écouter »
+  [12] bouton « Voix »
+  [13] bouton « Référence »
+  [14] bouton « Questions ouvertes »
+  [15] bouton « Citations »
+  [16] bouton « Positions »
+  [17] bouton « Mots »
+  [18] bouton « Questions ouvertes » (ouvert)
+  [19] bouton « Référence » (ouvert)
+  [20] bouton « Quel massif ou quelle région choisir pour la randonnée ? »
+  [21] bouton « W fr.wikipedia.org Fédération française de la randonnée pédestre La Fédération f »
+  [22] bouton « Faut-il inclure des conseils sécurité pour les enfants ? »
+  [23] bouton « Quel niveau de détail pour la carte à inclure ? »
+  [24] bouton « Faut-il prévoir une version imprimable et une version numérique ? »
+  [25] bouton « Citations » (ouvert)
+  [26] bouton « « Dis-moi ce qu'il faut mettre dans un bon guide de randonnée pour débutants. »  »
+  [27] bouton « « La randonnée porte-t-elle sur un massif ou une région en particulier ? » Assis »
+  [28] bouton « Au contexte »
+  [29] bouton « Approfondir en Documenter »
+  [30] bouton « Positions » (ouvert) (plus bas, faire défiler)
+  [31] bouton « Mots » (ouvert) (plus bas, faire défiler)
+  [32] bouton « massif précis » (plus bas, faire défiler)
+  [33] bouton « guide » (plus bas, faire défiler)
+  [34] bouton « petit » (plus bas, faire défiler)
+  [35] bouton « région large » (plus bas, faire défiler)
+  [36] bouton « guide de randonnée » (plus bas, faire défiler)
+  [37] bouton « matériel minimal » (plus bas, faire défiler)
+  [38] bouton « randonnée » (plus bas, faire défiler)
+  [39] bouton « groupe » (plus bas, faire défiler)
+  [40] bouton « matériel complet » (plus bas, faire défiler)
+  [41] bouton « éléments » (plus bas, faire défiler)
+  [42] bouton « liste » (plus bas, faire défiler)
+  [43] bouton « région » (plus bas, faire défiler)
+  [44] bouton « points » (plus bas, faire défiler)
+  [45] bouton « club » (plus bas, faire défiler)
+  [46] bouton « montagne » (plus bas, faire défiler)
+  [47] bouton « précise » (plus bas, faire défiler)
+  [48] bouton « marche » (plus bas, faire défiler)
+  [49] bouton « matériel » (plus bas, faire défiler)
+FIL (fin) : « tion de passer à l'onglet Documenter est faite Précisions On passe dans Plan. On y va ? On passe dans Plan. On y va ? Go (recommandé) Rester dans La Une Envoyer »
+  [50] bouton « Éditer » (plus haut, faire défiler)
+  [51] bouton « Annoter » (plus haut, faire défiler)
+  [52] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [53] bouton « Écouter » (plus haut, faire défiler)
+  [54] bouton « Éditer »
+  [55] bouton « Annoter »
+  [56] bouton « Copier la réponse (Markdown) »
+  [57] bouton « Écouter »
+ONGLETS
+  [58] onglet « Paramètres »
+  [59] onglet « Ma bibliothèque »
+  [60] onglet « La Une » (ouvert)
+  [61] onglet « Contexte projet »
+  [62] onglet « Notes »
+  [63] onglet « Plan »
+  [64] onglet « Carte »
+  [65] onglet « Documenter »
+  [66] onglet « Sommaire »
+  [67] onglet « Produire »
+  [68] onglet « Illustrer »
+BANDEAU
+  [69] bouton « Crédits : 2 177 / 5 500 »
+  [70] bouton « Guide randonnée débutants club »
+  [71] case « Mode clair ou sombre »
+  [72] bouton « Menu utilisateur — compte connecté »
+  [73] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 72 463 jetons Jetons de cette conversation : entrée, sortie —  »
+  [74] bouton « Azoth · MAESTRO_A »
+  [75] bouton « Inconnu »
+  [76] bouton « Web » (ouvert)
+  [77] bouton « 72 463 jetons »
+  [78] case « Modèle local ou API » (ouvert)
+  [79] case « Pseudonymisation »
+AUTRE
+  [80] bouton « Afficher le menu »
+  [81] bouton « Fils et projets »
+  [82] bouton « Outils »
+  [83] bouton « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »
+  [84] bouton « Un guide pour débutants repose sur cinq éléments : le profil de la marche (dist… »
+  [85] bouton « Pour un petit groupe de débutants, sans région précise. Donne-moi la liste des … »
+  [86] bouton « Un guide pour débutants doit contenir : le profil de la marche (distance, déniv… » (ouvert)

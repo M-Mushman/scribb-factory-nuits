@@ -1,0 +1,60 @@
+{
+ "v": [
+  {
+   "meta": {
+    "mode": "layout",
+    "updated_at": 1797044331535,
+    "persona_id": "nabu",
+    "search_mode": "standard",
+    "project_id": null,
+    "retrieval_scope": null,
+    "id": "1797044323130-n5xa7pe",
+    "chat_web": false,
+    "context_servers": null,
+    "title": "Dissertation sur apprendre le bonheur",
+    "message_count": 2,
+    "created_at": 1797044323130
+   },
+   "messages": [
+    {
+     "kara_debit": null,
+     "completion_tokens": null,
+     "safo_like": null,
+     "role": "user",
+     "tool_calls_json": null,
+     "intent": "document",
+     "model": null,
+     "sent_to_plan": null,
+     "content": "Je prépare une dissertation sur « Peut-on apprendre à être heureux ? ». Fais-moi un plan détaillé en trois parties.",
+     "id": "1797044331621-dpipp1g",
+     "provider_id": null,
+     "followups_json": null,
+     "prompt_tokens": null,
+     "session_id": "1797044323130-n5xa7pe",
+     "timestamp": 1797044331535,
+     "sources_json": null,
+     "layout_id": null
+    },
+    {
+     "kara_debit": null,
+     "completion_tokens": 3297,
+     "safo_like": null,
+     "role": "assistant",
+     "tool_calls_json": null,
+     "intent": "document",
+     "model": "orchestrateur/MAESTRO_A",
+     "sent_to_plan": null,
+     "content": "# Peut-on apprendre à être heureux ?\n\n## Cadre\n- **Rôle** : rédige une dissertation académique en trois parties, avec une introduction et une conclusion, qui aborde la question philosophique et psychologique de l'apprenant de bonheur.\n- **Public** : étudiant en licence ou en master d'université (sciences humaines, philosophie, psychologie).\n- **Ton** : analytique et rigoureux, avec des références précises (auteurs, courants, travaux) tout en restant lisible.\n- **Objectif** : répondre à la question « Peut-on apprendre à être heureux ? » en distinguant ce qui relève de la compétence acquisable de ce qui dépasse l'apprentissage, et en fondant une prise de position nuancée.\n- **Longueur totale** : 2 500 à 3 000 mots, dont 800 à 1 000 pour l'introduction et la conclusion.\n\n## Partie 1 : Qu'est-ce que le bonheur et peut-on l'apprendre ?\n- **Objectif** : définir le bonheur dans ses acceptions philosophiques et psychologiques, puis poser la question de l'apprentissage en identifiant ce qu'il y a à apprendre (mécanismes, dispositions, pratiques) et ce qu'il y a à acquérir (compétences, habitudes, cadres de référence).\n- **Contenu attendu** :\n  - Distinguer le bonheur comme état subjectif, comme plénitude existentielle et comme bien-être mesurable (bien-être subjectif, eudémonie).\n  - Citer les approches classiques (Épicure, stoïciens, Aristote sur l'eudaimonia) et les approches contemporaines (positive psychology de Seligman, travaux de Kabat-Zinn sur la pleine conscience).\n  - Définir ce que « apprendre » recouvre ici : une transmission de savoir, une entraînement, une pratique répétée, ou une transformation de la perception.\n  - Montrer que la question se pose sur trois niveaux : le niveau cognitif (croyances, attentes), le niveau comportemental (habitudes, routines) et le niveau existentiel (sens, relation au monde).\n- **Longueur visée** : 500 à 600 mots.\n- **Liens avec les autres parties** : Cette partie fournit le cadre conceptuel. Les parties 2 et 3 s'appuient sur ces définitions pour examiner concrètement ce qui est apprenable et ce qui ne l'est pas.\n\n## Partie 2 : Ce qui s'apprend : les leviers concrets du bonheur\n- **Objectif** : identifier et développer les dimensions du bonheur qui répondent effectivement à l'entraînement, avec des mécanismes explicites.\n- **Contenu attendu** :\n  - **La réorientation cognitive** : les techniques de recadrage (cognitive reframing), l'exercice de gratitude, la journaling, et les résultats de recherches sur l'attention (T. Hayes, R. Baumeister sur l'attention positive).\n  - **La pratique contemplative** : la méditation de pleine conscience comme discipline apprenable (études sur la réduction du stress, le travail de Kabat-Zinn, les méta-analyses de Tang et Zheng).\n  - **Les habitudes et les routines** : l'effet de la marche, du sommeil, de la relation sociale sur le bien-être (travaux de Diener sur le déterminisme social du bien-être).\n  - **Les cadres de sens** : l'apprentissage du service (eudaimonia), de l'engagement et de la compétence (travaux de Deci et Ryan sur l'autodétermination).\n  - Montrer que ces leviers fonctionnent par l'effet de répétition et de consolidation neuronale (neuroplasticité, travaux sur l'amygdale et la réactivité émotionnelle).\n- **Longueur visée** : 800 à 900 mots.\n- **Liens avec les autres parties** : Cette partie répond par l'affirmation à la question, mais elle introduit déjà les limites implicites (chaque levier suppose des conditions qui ne sont pas toujours remplies). La partie 3 approfondira ces limites.\n\n## Partie 3 : Les limites de l'apprentissage du bonheur\n- **Objectif** : montrer que certaines dimensions du bonheur échappent à l'apprentissage ou sont conditionnées par des facteurs extérieurs, et nuancer ainsi l'affirmation positive.\n- **Contenu attendu** :\n  - **Le facteur biologique et génétique** : les études de Javitt et de Lyubomirsky sur la part de stabilité des traits de personnalité dans la propension au bien-être (le « set point » de bonheur, environ 40 à 50 % hérité).\n  - **Le facteur social et politique** : l'inégalité, la pauvreté, la violence, le climat de société comme barrières structurelles (travaux de Kahneman et Deaton sur le seuil de revenu, les données de l'Index du bonheur du Royaume-unite).\n  - **Le facteur existentiel** : la mort, la perte, la trahison, les traumatismes graves ; le bonheur comme réponse au sens plutôt qu'à une technique (références à Kierkegaard, Sartre sur l'existence et la responsabilité, aux réflexions de Viktor Frankl sur le sens dans la souffrance).\n  - **Le risque de réductionnisme** : transformer le bonheur en compétence apprenable peut le vider de sa dimension de don, d'invitation, de surprise (critique d'un « bonheur au juste », références à Byung-Chul Han ou à l'éthique de l'accueil).\n  - Montrer que l'apprentissage ne supprime pas la question : il la déplace, mais ne la résout pas entièrement.\n- **Longueur visée** : 700 à 800 mots.\n- **Liens avec les autres parties** : Cette partie nuance l'affirmation de la partie 2 tout en reconnaissant sa validité partielle. Elle prépare la conclusion qui doit intégrer les trois niveaux (cognitif, comportemental, existentiel) sans nier le rôle de l'apprentissage ni le surévaluer.",
+     "id": "1797044331621-631e7d6",
+     "provider_id": "custom_azoth",
+     "followups_json": null,
+     "prompt_tokens": 21855,
+     "session_id": "1797044323130-n5xa7pe",
+     "timestamp": 1797044331535,
+     "sources_json": null,
+     "layout_id": "strada:doc/editorial"
+    }
+   ]
+  }
+ ]
+}

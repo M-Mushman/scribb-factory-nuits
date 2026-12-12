@@ -1,0 +1,79 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Attends la fin, ou ARRÊTER pour couper »
+ERREUR : aucune
+PAGE
+  [1] bouton « 3 Rédaction » (ouvert)
+  [2] bouton « Maximiser : mode concentration »
+  [3] bouton « Annuler la frappe »
+  [4] bouton « Rétablir la frappe »
+  [5] bouton « Tableau »
+  [6] bouton « Séparateur »
+  [7] bouton « Saut de page »
+  [8] bouton « Diagramme »
+  [9] bouton « Bloc »
+  [10] bouton « Figure »
+  [11] champ « Texte de la partie 1 » (« Ma bibliothèque n'est pas encore indexée… »)
+  [12] bouton « Réponse appliquée au bloc. La version d'avant se restaure ici. » (plus bas, faire défiler)
+  [13] bouton « Version précédente » (désactivé) (plus bas, faire défiler)
+  [14] champ « Texte de la partie 2 » (vide) (plus bas, faire défiler)
+  [15] champ « Texte de la partie 3 » (vide) (plus bas, faire défiler)
+  [16] champ « Texte de la partie 4 » (vide) (plus bas, faire défiler)
+  [17] champ « Texte de la partie 5 » (vide) (plus bas, faire défiler)
+  [18] champ « Texte de la partie 6 » (vide) (plus bas, faire défiler)
+  [19] champ « Texte de la partie 7 » (vide) (plus bas, faire défiler)
+ONGLETS
+  [20] onglet « Paramètres » (désactivé)
+  [21] onglet « Ma bibliothèque »
+  [22] onglet « La Une » (désactivé)
+  [23] onglet « Contexte projet »
+  [24] onglet « Notes » (désactivé)
+  [25] onglet « Plan » (désactivé)
+  [26] onglet « Carte »
+  [27] onglet « Documenter » (désactivé)
+  [28] onglet « Produire » (désactivé)
+  [29] onglet « Illustrer » (désactivé)
+BANDEAU
+  [30] bouton « Crédits : 2 177 / 5 500 »
+  [31] bouton « Dis-moi ce qu'on sait en général de l'hi… »
+  [32] case « Mode clair ou sombre »
+  [33] bouton « Menu utilisateur — compte connecté »
+  [34] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 180 mots | 434 016 jetons Jetons de cette conversation : entrée, sor »
+  [35] bouton « Azoth · MAESTRO_A »
+  [36] bouton « Inconnu »
+  [37] bouton « 180 mots »
+  [38] bouton « 434 016 jetons »
+  [39] case « Modèle local ou API » (désactivé)
+  [40] case « Pseudonymisation »
+AUTRE
+  [41] bouton « Appliquer au bloc « Partie 1 » » (désactivé) (plus haut, faire défiler)
+  [42] bouton « Appliquer au bloc « Partie 2 » » (désactivé) (plus haut, faire défiler)
+  [43] bouton « Appliquer au bloc « Partie 3 » » (désactivé) (plus haut, faire défiler)
+  [44] bouton « Appliquer au bloc « Partie 4 » » (désactivé) (plus haut, faire défiler)
+  [45] bouton « Appliquer au bloc « Partie 5 » » (désactivé) (plus haut, faire défiler)
+  [46] bouton « Appliquer au bloc « Partie 6 » » (désactivé) (plus haut, faire défiler)
+  [47] bouton « Appliquer au bloc « Partie 7 » » (désactivé) (plus haut, faire défiler)
+  [48] bouton « Effacer » (plus haut, faire défiler)
+  [49] bouton « Écrit dans le document : Partie 1 » (plus haut, faire défiler)
+  [50] bouton « Rétablir la version d'avant » (désactivé) (plus haut, faire défiler)
+  [51] bouton « Écrit dans le document : Partie 1 » (plus haut, faire défiler)
+  [52] bouton « Rétablir la version d'avant » (désactivé) (plus haut, faire défiler)
+  [53] bouton « Afficher le menu »
+  [54] bouton « Fils et projets »
+  [55] bouton « Outils » (désactivé)
+  [56] bouton « Fermer »
+  [57] bouton « Appliquer au bloc « Partie 1 » » (désactivé)
+  [58] bouton « Appliquer au bloc « Partie 2 » » (désactivé)
+  [59] bouton « Appliquer au bloc « Partie 3 » » (désactivé)
+  [60] bouton « Appliquer au bloc « Partie 4 » » (désactivé)
+  [61] bouton « Appliquer au bloc « Partie 5 » » (désactivé)
+  [62] bouton « Appliquer au bloc « Partie 6 » » (désactivé)
+  [63] bouton « Appliquer au bloc « Partie 7 » » (désactivé)
+  [64] bouton « Rétablir la version d'avant » (désactivé)
+  [65] bouton « Effacer »
+  [66] champ « Demander au modèle » (désactivé)
+  [67] bouton « Plus d'actions » (désactivé)
+  [68] bouton « Écouter »
+  [69] bouton « Envoyer » (désactivé)

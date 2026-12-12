@@ -1,0 +1,78 @@
+ONGLET : Notes
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « La poignée du haut : les outils de cet onglet »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Montrer les documents joints (1) »
+  [4] bouton « Écouter »
+  [5] bouton « Dicter »
+PAGE
+  [6] bouton « Maximiser : mode concentration »
+  [7] bouton « Titre 2 »
+  [8] bouton « Gras »
+  [9] bouton « Italique »
+  [10] bouton « Souligné »
+  [11] bouton « Aligner à gauche » (ouvert)
+  [12] bouton « Centrer »
+  [13] bouton « Aligner à droite »
+  [14] bouton « Justifier »
+  [15] bouton « Citation »
+  [16] bouton « Lien » (désactivé)
+  [17] bouton « Annuler la frappe » (désactivé)
+  [18] bouton « Rétablir la frappe » (désactivé)
+  [19] bouton « Ajouter une photo »
+  [20] bouton « Source Markdown »
+  [21] bouton « Aa à empattements » (ouvert)
+  [22] bouton « Aa sans empattements »
+  [23] champ « Titre de la note » (« Livret de trois recettes familiales »)
+  [24] bouton « Écouter »
+  [25] bouton « Voix »
+  [26] champ « Texte de la note » (vide)
+FIL (fin) : « n Cuire les pâtes. Émincer la gousse d'ail, ajouter le parmesan, les feuilles de basilic et la cuillère à soupe. Mixer le pesto, puis le servir sur les pâtes. 1 »
+  [27] bouton « Précisions · répondues » (plus haut, faire défiler)
+  [28] bouton « Éditer » (plus haut, faire défiler)
+  [29] bouton « Annoter » (plus haut, faire défiler)
+  [30] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [31] bouton « Écouter » (plus haut, faire défiler)
+  [32] bouton « 1 source » (plus haut, faire défiler)
+  [33] bouton « Éditer » (plus bas, faire défiler)
+  [34] bouton « Annoter » (plus bas, faire défiler)
+  [35] bouton « Copier la réponse (Markdown) » (plus bas, faire défiler)
+  [36] bouton « Écouter » (plus bas, faire défiler)
+  [37] bouton « 1 source » (plus bas, faire défiler)
+ONGLETS
+  [38] onglet « Paramètres »
+  [39] onglet « Ma bibliothèque »
+  [40] onglet « La Une »
+  [41] onglet « Contexte projet »
+  [42] onglet « Notes » (ouvert)
+  [43] onglet « Plan »
+  [44] onglet « Carte »
+  [45] onglet « Documenter »
+  [46] onglet « Produire »
+  [47] onglet « Illustrer »
+BANDEAU
+  [48] bouton « Crédits : 2 166 / 5 500 »
+  [49] bouton « Livret de trois recettes familiales »
+  [50] case « Mode clair ou sombre » (ouvert)
+  [51] bouton « Menu utilisateur — compte connecté »
+  [52] bouton « Aide du mode Notes »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 0 mot | 1 doc. · 1 439 / 200 000 car. 1 439 caractères | 142 521 jet »
+  [53] bouton « Azoth · MAESTRO_A »
+  [54] bouton « Inconnu »
+  [55] bouton « 0 mot »
+  [56] bouton « 1 doc. · 1 439 / 200 000 car. »
+  [57] bouton « 142 521 jetons »
+  [58] case « Modèle local ou API » (ouvert)
+  [59] case « Pseudonymisation »
+AUTRE
+  [60] bouton « Afficher le menu »
+  [61] bouton « Fils et projets »
+  [62] bouton « Outils »
+  [63] bouton « J'ai trois recettes de famille dans mes notes (je les fournis). Je veux un peti… »
+  [64] bouton « Je n'ai pas les trois recettes sous les yeux : le seul document joint reste le … »
+  [65] bouton « Réunir les trois receVoici mes trois recettes. 1) Gâteau au miel : 100g miel, 2… »
+  [66] bouton « --- # Recettes de famille ## 1 — Gâteau au miel **Ingrédients** - 100 g de miel… » (ouvert)

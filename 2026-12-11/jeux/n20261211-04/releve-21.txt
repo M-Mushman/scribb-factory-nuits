@@ -1,0 +1,97 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Réponds pour affiner ton document »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Montrer les documents joints (1) »
+  [4] bouton « Écouter »
+  [5] bouton « Dicter »
+PAGE
+  [6] bouton « Maximiser : mode concentration »
+  [7] bouton « Texte » (ouvert)
+  [8] bouton « Map »
+  [9] bouton « Nodes »
+  [10] bouton « Ajouter »
+  [11] bouton « Écouter »
+  [12] bouton « Voix »
+  [13] bouton « Aa à empattements » (ouvert)
+  [14] bouton « Aa sans empattements »
+  [15] champ « Titre du plan » (vide)
+  [16] champ « Titre de la partie 1 » (« 1 — Gâteau au miel »)
+  [17] bouton « Avancer la partie » (désactivé)
+  [18] bouton « Reculer la partie »
+  [19] bouton « Retirer la partie »
+  [20] champ « Résumé de la partie 1 » (« **Ingrédients** - 100 g de miel - 2 œufs… »)
+  [21] champ « Titre de la partie 2 » (« 2 — Soupe de courge ») (plus bas, faire défiler)
+  [22] bouton « Avancer la partie » (plus bas, faire défiler)
+  [23] bouton « Reculer la partie » (plus bas, faire défiler)
+  [24] bouton « Retirer la partie » (plus bas, faire défiler)
+  [25] champ « Résumé de la partie 2 » (« **Ingrédients** - 1 kg de courge - 1 oig… ») (plus bas, faire défiler)
+  [26] champ « Titre de la partie 3 » (« 3 — Pâtes au pesto ») (plus bas, faire défiler)
+  [27] bouton « Avancer la partie » (plus bas, faire défiler)
+  [28] bouton « Reculer la partie » (désactivé) (plus bas, faire défiler)
+  [29] bouton « Retirer la partie » (plus bas, faire défiler)
+  [30] champ « Résumé de la partie 3 » (« **Ingrédients** - 400 g de pâtes - 1 gou… ») (plus bas, faire défiler)
+FIL (fin) : « par-dessus si l'on souhaite. Note : le pesto ne doit surtout pas bouillir avec les pâtes. On le mélange à chaud, hors du feu, pour préserver sa couleur verte. 1 »
+  [31] bouton « Précisions · répondues » (plus haut, faire défiler)
+  [32] bouton « Éditer » (plus haut, faire défiler)
+  [33] bouton « Annoter » (plus haut, faire défiler)
+  [34] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [35] bouton « Écouter » (plus haut, faire défiler)
+  [36] bouton « 1 source » (plus haut, faire défiler)
+  [37] bouton « Éditer » (plus haut, faire défiler)
+  [38] bouton « Annoter » (plus haut, faire défiler)
+  [39] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [40] bouton « Écouter » (plus haut, faire défiler)
+  [41] bouton « 1 source » (plus haut, faire défiler)
+  [42] bouton « Éditer » (plus haut, faire défiler)
+  [43] bouton « Annoter » (plus haut, faire défiler)
+  [44] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [45] bouton « Écouter » (plus haut, faire défiler)
+  [46] bouton « 2 sources » (plus haut, faire défiler)
+  [47] bouton « Éditer »
+  [48] bouton « Annoter »
+  [49] bouton « Copier la réponse (Markdown) »
+  [50] bouton « Écouter »
+  [51] bouton « 1 source »
+ONGLETS
+  [52] onglet « Paramètres »
+  [53] onglet « Ma bibliothèque »
+  [54] onglet « La Une »
+  [55] onglet « Contexte projet »
+  [56] onglet « Notes »
+  [57] onglet « Plan » (ouvert)
+  [58] onglet « Carte »
+  [59] onglet « Documenter »
+  [60] onglet « Sommaire »
+  [61] onglet « Produire »
+  [62] onglet « Illustrer »
+BANDEAU
+  [63] bouton « Crédits : 2 166 / 5 500 »
+  [64] bouton « LIVRET DE TROIS RECETTES FAMILIALES »
+  [65] case « Mode clair ou sombre » (ouvert)
+  [66] bouton « Menu utilisateur — compte connecté »
+  [67] bouton « Aide du mode Plan »
+  [68] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 1 doc. · 1 439 / 200 000 car. 1 439 caractères | 204 511 jetons Jeto »
+  [69] bouton « Azoth · MAESTRO_A »
+  [70] bouton « Inconnu »
+  [71] bouton « 1 doc. · 1 439 / 200 000 car. »
+  [72] bouton « 204 511 jetons »
+  [73] case « Modèle local ou API » (ouvert)
+  [74] case « Pseudonymisation »
+AUTRE
+  [75] bouton « Afficher le menu »
+  [76] bouton « Fils et projets »
+  [77] bouton « Outils »
+  [78] bouton « J'ai trois recettes de famille dans mes notes (je les fournis). Je veux un peti… »
+  [79] bouton « Je n'ai pas les trois recettes sous les yeux : le seul document joint reste le … »
+  [80] bouton « Réunir les trois receVoici mes trois recettes. 1) Gâteau au miel : 100g miel, 2… »
+  [81] bouton « --- # Recettes de famille ## 1 — Gâteau au miel **Ingrédients** - 100 g de miel… »
+  [82] bouton « J'ai déjà mes trois recettes dans le plan. Je veux maintenant rédiger chaque pa… »
+  [83] bouton « ## 1 — Gâteau au miel **Ingrédients** - 100 g de miel - 2 œufs - 150 g de farin… »
+  [84] bouton « Rédige chaque recette de façon claire et complète, avec ingrédients et préparat… »
+  [85] bouton « ## 1 — Gâteau au miel **Ingrédients** - 100 g de miel - 2 œufs - 150 g de farin… » (ouvert)

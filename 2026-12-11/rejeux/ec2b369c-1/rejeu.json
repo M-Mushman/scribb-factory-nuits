@@ -1,0 +1,74 @@
+{
+ "journal": "/home/lea/factory-scripts/factory/nuits/2026-12-11/jeux/n20261211-01/journal.jsonl",
+ "pas": [
+  {
+   "n": 1,
+   "action": "deposer",
+   "label": null,
+   "empreinte": "4c50c30f0812508f558dd28cece22ae26aa169a4",
+   "signaux": []
+  },
+  {
+   "n": 2,
+   "action": "ecrire",
+   "label": "Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne)",
+   "empreinte": "078d1123707d1f8f18a494f38db6f4b39bb46e82",
+   "signaux": []
+  },
+  {
+   "n": 3,
+   "action": "cliquer",
+   "label": "Go (recommandé)",
+   "empreinte": "e0a7d0a31bd285855c969edf55752284d03c4c6b",
+   "signaux": []
+  },
+  {
+   "n": 4,
+   "action": "cliquer",
+   "label": "Envoyer",
+   "empreinte": "725d9b067262d1088b7d0072ff5fb86cc2a4edbe",
+   "signaux": []
+  },
+  {
+   "n": 5,
+   "action": "cliquer",
+   "label": "Chercher des sources → Documenter (recommandé)",
+   "empreinte": "9bbc1154ec80bac8bccf1b0f2a045e354f9903e3",
+   "signaux": []
+  },
+  {
+   "n": 6,
+   "action": "cliquer",
+   "label": "Plan",
+   "empreinte": "49421e53a84fdba671b4402a512c04c8f8f9c6ca",
+   "signaux": []
+  },
+  {
+   "n": 7,
+   "action": "cliquer",
+   "label": "Éditer",
+   "empreinte": "49421e53a84fdba671b4402a512c04c8f8f9c6ca",
+   "signaux": []
+  },
+  {
+   "n": 8,
+   "action": "ecrire",
+   "label": "Éditer",
+   "empreinte": "49421e53a84fdba671b4402a512c04c8f8f9c6ca",
+   "signaux": [
+    "impasse"
+   ]
+  }
+ ],
+ "signaux": [
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 8
+  }
+ ],
+ "empreinte_finale": "49421e53a84fdba671b4402a512c04c8f8f9c6ca",
+ "diverge": null,
+ "forme_finale": "b66344bc6d3c635625cb31469a7edd753244c22d"
+}

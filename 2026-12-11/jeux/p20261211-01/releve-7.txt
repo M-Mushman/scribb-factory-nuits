@@ -1,0 +1,48 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Attends la fin, ou ARRÊTER pour couper »
+ERREUR : aucune
+PAGE
+  [1] bouton « 3 Rédaction » (ouvert)
+  [2] bouton « Maximiser : mode concentration »
+  [3] champ « Texte de la partie 1 » (vide)
+  [4] champ « Texte de la partie 2 » (vide)
+  [5] champ « Texte de la partie 3 » (vide)
+  [6] champ « Texte de la partie 4 » (vide)
+  [7] champ « Texte de la partie 5 » (vide)
+  [8] champ « Texte de la partie 6 » (vide)
+  [9] champ « Texte de la partie 7 » (vide)
+ONGLETS
+  [10] onglet « Paramètres » (désactivé)
+  [11] onglet « Ma bibliothèque »
+  [12] onglet « La Une » (désactivé)
+  [13] onglet « Contexte projet »
+  [14] onglet « Notes » (désactivé)
+  [15] onglet « Plan » (désactivé)
+  [16] onglet « Carte »
+  [17] onglet « Documenter » (désactivé)
+  [18] onglet « Produire » (désactivé)
+  [19] onglet « Illustrer » (désactivé)
+BANDEAU
+  [20] bouton « Crédits : 2 177 / 5 500 »
+  [21] bouton « Dis-moi ce qu'on sait en général de l'hi… »
+  [22] case « Mode clair ou sombre »
+  [23] bouton « Menu utilisateur — compte connecté »
+  [24] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 0 mot | 27 160 jetons Jetons de cette conversation : entrée, sortie  »
+  [25] bouton « Azoth · MAESTRO_A »
+  [26] bouton « Inconnu »
+  [27] bouton « 0 mot »
+  [28] bouton « 27 160 jetons »
+  [29] case « Modèle local ou API » (désactivé)
+  [30] case « Pseudonymisation »
+AUTRE
+  [31] bouton « Afficher le menu »
+  [32] bouton « Fils et projets »
+  [33] bouton « Outils » (désactivé)
+  [34] bouton « Fermer »
+  [35] champ « Demander au modèle » (désactivé)
+  [36] bouton « Plus d'actions » (désactivé)
+  [37] bouton « Écouter »
+  [38] bouton « Envoyer » (désactivé)

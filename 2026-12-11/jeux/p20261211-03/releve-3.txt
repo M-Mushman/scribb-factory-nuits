@@ -1,0 +1,52 @@
+ONGLET : La Une
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta réponse est prête »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « tomates · disent »
+  [6] bouton « Garder la Une »
+  [7] bouton « Écouter »
+  [8] bouton « Voix »
+  [9] bouton « Mots » (ouvert)
+  [10] bouton « tomates »
+  [11] bouton « disent »
+FIL (fin) : « s indexées dans ton brain pour le moment ; il n'y a donc pas de texte disponible sur les tomates. Si tu m'en transmets l'un, je pourrai te dire ce qu'il en dit. »
+  [12] bouton « Éditer »
+  [13] bouton « Annoter »
+  [14] bouton « Copier la réponse (Markdown) »
+  [15] bouton « Écouter »
+ONGLETS
+  [16] onglet « Paramètres »
+  [17] onglet « Ma bibliothèque »
+  [18] onglet « La Une » (ouvert)
+  [19] onglet « Contexte projet »
+  [20] onglet « Notes »
+  [21] onglet « Plan »
+  [22] onglet « Carte »
+  [23] onglet « Documenter »
+  [24] onglet « Sommaire »
+  [25] onglet « Produire »
+  [26] onglet « Illustrer »
+BANDEAU
+  [27] bouton « Crédits : 2 166 / 5 500 »
+  [28] bouton « Dis-moi ce que mes notes disent sur les … »
+  [29] case « Mode clair ou sombre » (ouvert)
+  [30] bouton « Menu utilisateur — compte connecté »
+  [31] bouton « Aide du mode La Une »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 29 160 jetons Jetons de cette conversation : entrée, sortie —  »
+  [32] bouton « Azoth · MAESTRO_A »
+  [33] bouton « Inconnu »
+  [34] bouton « Web » (ouvert)
+  [35] bouton « 29 160 jetons »
+  [36] case « Modèle local ou API » (ouvert)
+  [37] case « Pseudonymisation »
+AUTRE
+  [38] bouton « Afficher le menu »
+  [39] bouton « Fils et projets »
+  [40] bouton « Outils »

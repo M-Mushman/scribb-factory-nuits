@@ -1,0 +1,111 @@
+ONGLET : Illustrer
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « La poignée du haut : les outils de cet onglet »
+ERREUR : Aucune sortie son n'est disponible : branchez un casque ou des haut-parleurs, puis réessayez.
+SAISIE
+  [1] bouton « Aucune sortie son n'est disponible : branchez un casque ou des haut-parleurs, pu »
+  [2] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Image seule » (ouvert) (plus haut, faire défiler)
+  [6] bouton « Images du document » (plus haut, faire défiler)
+  [7] bouton « Aa à empattements » (ouvert) (plus haut, faire défiler)
+  [8] bouton « Aa sans empattements » (plus haut, faire défiler)
+  [9] bouton « Ouvrir une image »
+  [10] bouton « ImgSampler : un style tiré d'une image »
+  [11] bouton « Zone » (désactivé)
+  [12] bouton « Pinceau » (désactivé)
+  [13] bouton « Gomme » (désactivé)
+  [14] bouton « Variante » (désactivé)
+  [15] bouton « Agrandir ×4 » (désactivé)
+  [16] bouton « Vectoriser en SVG » (désactivé)
+  [17] bouton « Exporter l'image » (désactivé)
+  [18] bouton « Chercher une image libre de droits »
+  [19] bouton « Annuler la frappe » (désactivé)
+  [20] bouton « Rétablir la frappe » (désactivé)
+  [21] champ « Consigne » (« Paysage de montagne avec un sentier de r… »)
+  [22] bouton « Générer »
+  [23] bouton « Enregistré » (ouvert)
+FIL (fin) : « d'urgence cité ici est le même que celui de la Partie 4 et de la Partie 6 ; le plan de décision s'appuie sur le nombre maximum de participants de la Partie 2. 1 »
+  [24] bouton « Éditer » (plus haut, faire défiler)
+  [25] bouton « Annoter » (plus haut, faire défiler)
+  [26] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [27] bouton « Écouter » (plus haut, faire défiler)
+  [28] bouton « Éditer » (plus haut, faire défiler)
+  [29] bouton « Annoter » (plus haut, faire défiler)
+  [30] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [31] bouton « Écouter » (plus haut, faire défiler)
+  [32] bouton « Éditer » (plus haut, faire défiler)
+  [33] bouton « Annoter » (plus haut, faire défiler)
+  [34] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [35] bouton « Écouter » (plus haut, faire défiler)
+  [36] bouton « Éditer » (plus haut, faire défiler)
+  [37] bouton « Annoter » (plus haut, faire défiler)
+  [38] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [39] bouton « Écouter » (plus haut, faire défiler)
+  [40] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [41] bouton « Écouter » (plus haut, faire défiler)
+  [42] bouton « 1 source » (plus haut, faire défiler)
+  [43] bouton « Éditer » (plus haut, faire défiler)
+  [44] bouton « Annoter » (plus haut, faire défiler)
+  [45] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [46] bouton « Écouter » (plus haut, faire défiler)
+  [47] bouton « 1 source » (plus haut, faire défiler)
+  [48] bouton « Éditer » (plus haut, faire défiler)
+  [49] bouton « Annoter » (plus haut, faire défiler)
+  [50] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [51] bouton « Écouter » (plus haut, faire défiler)
+  [52] bouton « 1 source » (plus haut, faire défiler)
+  [53] bouton « Éditer »
+  [54] bouton « Annoter »
+  [55] bouton « Copier la réponse (Markdown) »
+  [56] bouton « Écouter »
+  [57] bouton « 1 source »
+ONGLETS
+  [58] onglet « Paramètres »
+  [59] onglet « Ma bibliothèque »
+  [60] onglet « La Une »
+  [61] onglet « Contexte projet »
+  [62] onglet « Notes »
+  [63] onglet « Plan »
+  [64] onglet « Carte »
+  [65] onglet « Documenter »
+  [66] onglet « Style d'image »
+  [67] onglet « Produire »
+  [68] onglet « Illustrer » (ouvert)
+BANDEAU
+  [69] bouton « Crédits : 2 166 / 5 500 »
+  [70] bouton « GUIDE RANDONNÉE DÉBUTANTS CLUB »
+  [71] case « Mode clair ou sombre »
+  [72] bouton « Menu utilisateur — compte connecté »
+  [73] bouton « Aide du mode Illustrer »
+  [74] bouton « Ce fil »
+PIED : « Azoth · image/flux2-klein-4b Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 302 133 jetons Jetons de cette conversation : entré »
+  [75] bouton « Azoth · image/flux2-klein-4b »
+  [76] bouton « Inconnu »
+  [77] bouton « Web »
+  [78] bouton « 302 133 jetons »
+  [79] case « Modèle local ou API » (ouvert)
+  [80] case « Pseudonymisation »
+AUTRE
+  [81] bouton « Afficher le menu »
+  [82] bouton « Fils et projets »
+  [83] bouton « Outils »
+  [84] bouton « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »
+  [85] bouton « Un guide pour débutants repose sur cinq éléments : le profil de la marche (dist… »
+  [86] bouton « Pour un petit groupe de débutants, sans région précise. Donne-moi la liste des … »
+  [87] bouton « Un guide pour débutants doit contenir : le profil de la marche (distance, déniv… »
+  [88] bouton « Élaborer le plan d'un guide illustré de randonnée en montagne pour débutants, s… »
+  [89] bouton « Tu as raison, le fil Documenter montre bien comment on structure un guide : cad… »
+  [90] bouton « Élaborer le plan d'un guide illustré de randonnée en montagne pour débutants, s… »
+  [91] bouton « Pour un guide illustré à plier en livret, voici les éléments à inclure, dans l'… »
+  [92] bouton « Dis-moi trois conseils de sécurité pour une randonnée en montagne de débutants,… »
+  [93] bouton « Ma recherche web est en panne, je ne peux donc pas vérifier en ce moment les pa… »
+  [94] bouton « Oui, garde-en deux et rattaché-les à la page sécurité du plan, avec l'associati… »
+  [95] bouton « **Page 4 : Sécurité et règles du groupe** - Numéroté 1 — Informed quelqu'un ava… »
+  [96] bouton « Peux-tu confirmer que la page sécurité du plan contient bien les deux conseils … »
+  [97] bouton « Oui, confirmée. La page 4 du plan (Sécurité et règles du groupe) porte deux con… »
+  [98] bouton « Fais-moi maintenant le plan complet du guide, en tenant compte de la page sécur… »
+  [99] bouton « # Petit guide de randonnée en montagne — Débutants du club ## Cadre Rôle : réda… » (ouvert)

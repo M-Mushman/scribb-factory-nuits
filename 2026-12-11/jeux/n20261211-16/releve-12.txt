@@ -1,0 +1,88 @@
+ONGLET : Illustrer
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta demande va mieux dans un autre onglet »
+ERREUR : aucune
+FICHE « Précisions »
+  question « On passe dans Produire. On y va ? »
+  [1] choix « Go (recommandé) » (choisi)
+  [2] choix « Rester dans Illustrer »
+  [3] bouton « Envoyer » (recommandé)
+SAISIE
+  [4] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [5] bouton « Plus d'actions »
+  [6] bouton « Écouter »
+  [7] bouton « Dicter »
+PAGE
+  [8] bouton « Image seule » (ouvert) (plus haut, faire défiler)
+  [9] bouton « Images du document » (plus haut, faire défiler)
+  [10] bouton « Aa à empattements » (ouvert) (plus haut, faire défiler)
+  [11] bouton « Aa sans empattements » (plus haut, faire défiler)
+  [12] bouton « Maximiser : mode concentration »
+  [13] bouton « Ouvrir une image »
+  [14] bouton « ImgSampler : un style tiré d'une image »
+  [15] bouton « Zone »
+  [16] bouton « Pinceau »
+  [17] bouton « Gomme » (désactivé)
+  [18] bouton « Variante »
+  [19] bouton « Agrandir ×4 »
+  [20] bouton « Vectoriser en SVG »
+  [21] bouton « Exporter l'image »
+  [22] bouton « Chercher une image libre de droits »
+  [23] bouton « Annuler la frappe » (désactivé)
+  [24] bouton « Rétablir la frappe » (désactivé)
+  [25] champ « Consigne » (« Illustration douce pour un faire-part de… ») (plus bas, faire défiler)
+  [26] bouton « Générer » (plus bas, faire défiler)
+  [27] bouton « Enregistré » (ouvert) (plus bas, faire défiler)
+FIL (fin) : « porter, cela se fait dans Produire. Précisions On passe dans Produire. On y va ? On passe dans Produire. On y va ? Go (recommandé) Rester dans Illustrer Envoyer »
+  [28] bouton « Précisions · passées » (plus haut, faire défiler)
+  [29] bouton « Éditer » (plus haut, faire défiler)
+  [30] bouton « Annoter » (plus haut, faire défiler)
+  [31] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [32] bouton « Écouter » (plus haut, faire défiler)
+  [33] bouton « Précisions · passées » (plus haut, faire défiler)
+  [34] bouton « Éditer » (plus haut, faire défiler)
+  [35] bouton « Annoter » (plus haut, faire défiler)
+  [36] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [37] bouton « Écouter » (plus haut, faire défiler)
+  [38] bouton « Copier l'image » (plus haut, faire défiler)
+  [39] bouton « Éditer »
+  [40] bouton « Annoter »
+  [41] bouton « Copier la réponse (Markdown) »
+  [42] bouton « Écouter »
+ONGLETS
+  [43] onglet « Paramètres »
+  [44] onglet « Ma bibliothèque »
+  [45] onglet « La Une »
+  [46] onglet « Contexte projet »
+  [47] onglet « Notes »
+  [48] onglet « Plan »
+  [49] onglet « Carte »
+  [50] onglet « Documenter »
+  [51] onglet « Style d'image »
+  [52] onglet « Produire »
+  [53] onglet « Illustrer » (ouvert)
+BANDEAU
+  [54] bouton « Crédits : 2 166 / 5 500 »
+  [55] bouton « Faire-part de naissance de Léa »
+  [56] case « Mode clair ou sombre » (ouvert)
+  [57] bouton « Menu utilisateur — compte connecté »
+  [58] bouton « Aide du mode Illustrer »
+PIED : « Azoth · image/flux2-klein-4b Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 113 414 jetons Jetons de cette conversation : entrée, sor »
+  [59] bouton « Azoth · image/flux2-klein-4b »
+  [60] bouton « Inconnu »
+  [61] bouton « 113 414 jetons »
+  [62] case « Modèle local ou API » (ouvert)
+  [63] case « Pseudonymisation »
+AUTRE
+  [64] bouton « Afficher le menu »
+  [65] bouton « Fils et projets »
+  [66] bouton « Outils »
+  [67] bouton « Fais-moi un faire-part de naissance pour ma fille Léa, née le 3 mai. Je veux qu… »
+  [68] bouton « *Hypothèses : carte pliée, illustration en pastels (rose poudré, bleu ciel), to… »
+  [69] bouton « Faire-part de naissance »
+  [70] bouton « *Hypothèses : aucun nom de famille, de lieu de naissance ou d'année n'a été com… »
+  [71] bouton « Génère l'image. »
+  [72] bouton « ![Illustration douce pour un faire-part de naissance : Léa, petite fille née le… »
+  [73] bouton « Fais-moi une image douce pour le faire-part : petite fille née le 3 mai, pastel… »
+  [74] bouton « La consigne ne change pas. Mettre l'image dans la page avec ton texte, puis l'e… » (ouvert)

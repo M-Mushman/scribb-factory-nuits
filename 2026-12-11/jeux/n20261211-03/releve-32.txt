@@ -1,0 +1,105 @@
+ONGLET : Produire
+FENÊTRE : Format
+OCCUPÉ : non
+BULLE DE SAFO : « Illustre une figure, ou exporte depuis Outils »
+ERREUR : aucune
+FENÊTRE
+  [1] bouton « Épingler »
+  [2] bouton « Fermer »
+  [3] bouton « Imprimé » (ouvert)
+  [4] bouton « Diapositives »
+  [5] bouton « Web »
+  [6] bouton « A4 »
+  [7] bouton « A5 »
+  [8] bouton « A3 » (ouvert)
+  [9] bouton « Carré 21 cm »
+  [10] bouton « Lettre US »
+  [11] bouton « A6 »
+  [12] bouton « A6 paysage »
+  [13] bouton « Modèle Word »
+  [14] choix « Affiche » (ouvert)
+  [15] bouton « Format » (ouvert)
+  [16] bouton « Affiche A3 · 297 × 420 mm » (ouvert)
+  [17] bouton « Décliner »
+  [18] bouton « Style Affiche »
+  [19] bouton « Mise en page » (ouvert)
+  [20] champ « Titre » (« Calendrier semis potager — mars à septem… »)
+  [21] bouton « Orientation : Portrait » (plus bas, faire défiler)
+  [22] champ « Marges (mm) » (« 20 ») (plus bas, faire défiler)
+  [23] bouton « Bordure des blocs : Aucune » (plus bas, faire défiler)
+  [24] case « Page de garde » (plus bas, faire défiler)
+  [25] bouton « Informations » (ouvert) (plus bas, faire défiler)
+  [26] champ « Surtitre » (vide) (plus bas, faire défiler)
+  [27] champ « Auteur » (vide) (plus bas, faire défiler)
+  [28] champ « Date » (vide) (plus bas, faire défiler)
+  [29] bouton « Style d'image du document : Sans style » (plus bas, faire défiler)
+PAGE
+  [30] bouton « Maximiser : mode concentration »
+  [31] bouton « Texte »
+  [32] bouton « Image »
+  [33] bouton « Monter le bloc »
+  [34] bouton « Descendre le bloc »
+  [35] bouton « Monter le paragraphe »
+  [36] bouton « Descendre le paragraphe »
+  [37] bouton « Grille des faces »
+  [38] bouton « CALENDRIER SEMIS POTAGER — MARS À SEPTEMBRE »
+  [39] champ « Retoucher la face 1 : une phrase » (vide)
+  [40] bouton « Retoucher » (désactivé)
+FIL (fin) : «  — échalotes Dates indicatives selon la région et la protection. 1 Fais-moi un plan en 3 parties pour cette affiche de calendrier des semis de mars à septembre. »
+  [41] bouton « Éditer » (plus haut, faire défiler)
+  [42] bouton « Annoter » (plus haut, faire défiler)
+  [43] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [44] bouton « Écouter » (plus haut, faire défiler)
+  [45] bouton « 4 outils appelés » (plus haut, faire défiler)
+  [46] bouton « Code » (plus haut, faire défiler)
+  [47] bouton « figure-1.png » (plus haut, faire défiler)
+  [48] bouton « Code » (plus haut, faire défiler)
+  [49] bouton « Code » (plus bas, faire défiler)
+  [50] bouton « Éditer » (plus bas, faire défiler)
+  [51] bouton « Annoter » (plus bas, faire défiler)
+  [52] bouton « Faire de cette réponse un plan » (plus bas, faire défiler)
+  [53] bouton « Copier la réponse (Markdown) » (plus bas, faire défiler)
+  [54] bouton « Écouter » (plus bas, faire défiler)
+  [55] bouton « 1 source » (plus bas, faire défiler)
+  [56] bouton « Éditer » (plus bas, faire défiler)
+  [57] bouton « Annoter » (plus bas, faire défiler)
+  [58] bouton « Copier la réponse (Markdown) » (plus bas, faire défiler)
+  [59] bouton « Écouter » (plus bas, faire défiler)
+  [60] bouton « 1 source » (plus bas, faire défiler)
+ONGLETS
+  [61] onglet « Paramètres »
+  [62] onglet « Ma bibliothèque »
+  [63] onglet « La Une »
+  [64] onglet « Contexte projet »
+  [65] onglet « Notes »
+  [66] onglet « Plan »
+  [67] onglet « Carte »
+  [68] onglet « Documenter »
+  [69] onglet « Sommaire »
+  [70] onglet « Produire » (ouvert)
+  [71] onglet « Format » (ouvert)
+  [72] onglet « Illustrer »
+BANDEAU
+  [73] bouton « Crédits : 2 166 / 5 500 »
+  [74] bouton « Affiche calendrier semis potager mars à septembre »
+  [75] case « Mode clair ou sombre »
+  [76] bouton « Menu utilisateur — compte connecté »
+  [77] bouton « Aide du mode Produire »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 336 462 jetons Jetons de cette conversation : entrée, sortie — Conve »
+  [78] bouton « Azoth · MAESTRO_A »
+  [79] bouton « Inconnu »
+  [80] bouton « 336 462 jetons »
+  [81] case « Modèle local ou API » (ouvert)
+  [82] case « Pseudonymisation »
+AUTRE
+  [83] bouton « Afficher le menu »
+  [84] bouton « Fils et projets »
+  [85] bouton « Outils »
+  [86] bouton « Écris un contenu complet et organisé pour chaque mois, de mars à septembre, ave… »
+  [87] bouton « Calendrier des semis de potager de mars à septembre Mars Sous verre ou en serre… »
+  [88] bouton « Produire · Affiche A3 — Affiche calendrier semis potager mars à septembre — L'u… »
+  [89] bouton « Fais-moi une affiche PDF en une page, type calendrier des semis de potager, moi… »
+  [90] bouton « Voici le contenu complet et prêt pour l'affiche A3, une seule page, organisé mo… » (ouvert)
+  [91] bouton « Fais-moi une affiche en une page, type calendrier des semis de potager, mois pa… »
+  [92] bouton « CALENDRIER SEMIS POTAGER mars → septembre MARS Oignons — poireaux — betteraves … »
+  [93] bouton « Fais-moi un plan en 3 parties pour cette affiche de calendrier des semis de mar… »

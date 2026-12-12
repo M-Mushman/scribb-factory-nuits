@@ -1,0 +1,174 @@
+{
+ "id": "n20261211-05",
+ "intention": "recherche-etat-des-lieux",
+ "persona": "novice",
+ "meneur": "azoth",
+ "modele": "MAESTRO_A",
+ "abouti": false,
+ "fin": "temps",
+ "gestes": 21,
+ "invalides": 0,
+ "credits_depenses": 0,
+ "jalons_atteints": 1,
+ "jalons_total": 3,
+ "restants": [
+  {
+   "sources": {
+    "min": 4
+   }
+  },
+  {
+   "redaction": {
+    "parties_min": 4
+   }
+  }
+ ],
+ "detours": {
+  "annonces": [],
+  "joues": [
+   "annuler-fiche"
+  ]
+ },
+ "duree_s": 935,
+ "duree_sans_blocage_s": 667,
+ "signaux": [
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Je veux savoir où en sont les toits végétalisés en ville. Cherche et garde au m… »",
+   "pas": 5
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Je veux savoir où en sont les toits végétalisés en ville. Cherche et garde au m… »",
+   "pas": 7
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Je veux savoir où en sont les toits végétalisés en ville. Cherche et garde au m… »",
+   "pas": 8
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Je veux savoir où en sont les toits végétalisés en ville. Cherche et garde au m… »",
+   "pas": 9
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Je veux savoir où en sont les toits végétalisés en ville. Cherche et garde au m… »",
+   "pas": 10
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Je veux savoir où en sont les toits végétalisés en ville. Cherche et garde au m… »",
+   "pas": 11
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 12
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Je veux savoir où en sont les toits végétalisés en ville. Cherche et garde au m… »",
+   "pas": 12
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 13
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Je veux savoir où en sont les toits végétalisés en ville. Cherche et garde au m… »",
+   "pas": 13
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 14
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Je veux savoir où en sont les toits végétalisés en ville. Cherche et garde au m… »",
+   "pas": 14
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 15
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Je veux savoir où en sont les toits végétalisés en ville. Cherche et garde au m… »",
+   "pas": 15
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 16
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Je veux savoir où en sont les toits végétalisés en ville. Cherche et garde au m… »",
+   "pas": 16
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Je veux savoir où en sont les toits végétalisés en ville. Cherche et garde au m… »",
+   "pas": 17
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Je veux savoir où en sont les toits végétalisés en ville. Cherche et garde au m… »",
+   "pas": 18
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Je veux savoir où en sont les toits végétalisés en ville. Cherche et garde au m… »",
+   "pas": 19
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Je veux savoir où en sont les toits végétalisés en ville. Cherche et garde au m… »",
+   "pas": 20
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Je veux savoir où en sont les toits végétalisés en ville. Cherche et garde au m… »",
+   "pas": 21
+  },
+  {
+   "detecteur": "livrable_manquant",
+   "gravite": "bloquant",
+   "detail": "{\"sources\":{\"min\":4}}",
+   "pas": 21
+  },
+  {
+   "detecteur": "livrable_manquant",
+   "gravite": "bloquant",
+   "detail": "{\"redaction\":{\"parties_min\":4}}",
+   "pas": 21
+  }
+ ]
+}

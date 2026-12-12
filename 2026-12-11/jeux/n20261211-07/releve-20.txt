@@ -1,0 +1,89 @@
+ONGLET : Produire
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Dis le sujet et le ton, puis PRODUIRE »
+ERREUR : aucune
+FICHE « Production »
+  question « Sujet »
+  [1] champ « Sujet » (« Création d'une bannière JPEG pour le com… »)
+  question « Source »
+  [2] choix « Ce fil (recommandé) » (choisi)
+  [3] choix « La Bibliothèque »
+  [4] choix « Une consigne seulement »
+  question « Ton »
+  [5] choix « Professionnel (recommandé) » (choisi)
+  [6] choix « Pédagogique »
+  [7] choix « Enthousiaste »
+  [8] choix « Sobre »
+  question « Images »
+  [9] choix « Générer les images · coût lu après la première image (recommandé) » (choisi) (plus bas, faire défiler)
+  [10] choix « Sans images » (plus bas, faire défiler)
+  [11] bouton « Annuler » (plus bas, faire défiler)
+  [12] bouton « Passer » (plus bas, faire défiler)
+  [13] bouton « PRODUIRE » (recommandé) (plus bas, faire défiler)
+SAISIE
+  [14] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [15] bouton « Plus d'actions »
+  [16] bouton « Écouter »
+  [17] bouton « Dicter »
+PAGE
+  [18] bouton « Maximiser : mode concentration »
+FIL (fin) : «  (recommandé) Pédagogique Enthousiaste Sobre Images Images Générer les images · coût lu après la première image (recommandé) Sans images Annuler Passer PRODUIRE »
+  [19] bouton « Éditer » (plus haut, faire défiler)
+  [20] bouton « Annoter » (plus haut, faire défiler)
+  [21] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [22] bouton « Écouter » (plus haut, faire défiler)
+  [23] bouton « Copier l'image » (plus haut, faire défiler)
+  [24] bouton « Éditer » (plus haut, faire défiler)
+  [25] bouton « Annoter » (plus haut, faire défiler)
+  [26] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [27] bouton « Écouter » (plus haut, faire défiler)
+  [28] bouton « Éditer » (plus haut, faire défiler)
+  [29] bouton « Annoter » (plus haut, faire défiler)
+  [30] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [31] bouton « Écouter » (plus haut, faire défiler)
+  [32] bouton « Éditer » (plus haut, faire défiler)
+  [33] bouton « Annoter » (plus haut, faire défiler)
+  [34] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [35] bouton « Écouter » (plus haut, faire défiler)
+  [36] bouton « Copier l'image » (plus haut, faire défiler)
+ONGLETS
+  [37] onglet « Paramètres »
+  [38] onglet « Ma bibliothèque »
+  [39] onglet « La Une »
+  [40] onglet « Contexte projet »
+  [41] onglet « Notes »
+  [42] onglet « Plan »
+  [43] onglet « Carte »
+  [44] onglet « Documenter »
+  [45] onglet « Format »
+  [46] onglet « Produire » (ouvert)
+  [47] onglet « Illustrer »
+BANDEAU
+  [48] bouton « Crédits : 2 166 / 5 500 »
+  [49] bouton « Création d'une bannière JPEG pour le compte « Vélo et Ville »
+  [50] case « Mode clair ou sombre » (ouvert)
+  [51] bouton « Menu utilisateur — compte connecté »
+  [52] bouton « Aide du mode Produire »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 48 059 jetons Jetons de cette conversation : entrée, sortie — Conver »
+  [53] bouton « Azoth · MAESTRO_A »
+  [54] bouton « Inconnu »
+  [55] bouton « 48 059 jetons »
+  [56] case « Modèle local ou API » (ouvert)
+  [57] case « Pseudonymisation »
+AUTRE
+  [58] bouton « Afficher le menu »
+  [59] bouton « Fils et projets »
+  [60] bouton « Outils »
+  [61] bouton « Fais-moi une bannière pour mon compte Vélo et Ville : image de piste cyclable, … »
+  [62] bouton « Je prépare la bannière : piste cyclable, le nom « Vélo et Ville » bien lisible,… »
+  [63] bouton « Génère l'image. »
+  [64] bouton « ![Bannière JPEG pour le coJe veux une bannière pour mon compte Vélo et Ville : … »
+  [65] bouton « Fais-moi une bannière pour mon compte Vélo et Ville : image de piste cyclable, … »
+  [66] bouton « C'est noté dans la consigne, en bas de la page. Tu peux la modifier ; je génère… »
+  [67] bouton « Je veux une bannière pour mon compte « Vélo et Ville » : une image de piste cyc… »
+  [68] bouton « C'est noté dans la consigne, en bas de la page. Tu peux la modifier ; je génère… »
+  [69] bouton « Fais-moi une bannière pour mon compte « Vélo et Ville » : image de piste cyclab… »
+  [70] bouton « C'est noté dans la consigne, en bas de la page. Tu peux la modifier ; je génère… »
+  [71] bouton « Génère l'image. »
+  [72] bouton « ![Fais-moi une bannière pour mon compte « Vélo et Ville » : image de piste cycl… » (ouvert)

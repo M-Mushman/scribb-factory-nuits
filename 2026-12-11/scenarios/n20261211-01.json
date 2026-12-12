@@ -1,0 +1,46 @@
+{
+ "id": "n20261211-01",
+ "graine": 538375914,
+ "intention": "obsidian-relier-notes",
+ "texte": "J'importe le dossier de notes que je tiens dans Obsidian. Je veux retrouver tout ce que j'y ai écrit sur le compost, et en faire une note de synthèse qui renvoie à mes notes d'origine.",
+ "persona": "presse",
+ "matiere": "input:coffre",
+ "profil": "coffre",
+ "reglages": [
+  "setting:theme=light",
+  "setting:pseudo=off",
+  "setting:web=on"
+ ],
+ "detours": [
+  "fenetre-droite",
+  "revenir-onglet"
+ ],
+ "detour_pas": [
+  43,
+  30
+ ],
+ "couverture": [
+  "pass:chat>notes",
+  "tool:noteplan"
+ ],
+ "jalons": [
+  {
+   "reponse": {
+    "mots_min": 60
+   }
+  },
+  {
+   "note": {
+    "mots_min": 80
+   }
+  }
+ ],
+ "publics": [
+  "obsidian"
+ ],
+ "budgets": {
+  "gestes": 80,
+  "minutes": 15,
+  "credits": 40
+ }
+}

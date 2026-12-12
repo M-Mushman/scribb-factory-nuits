@@ -1,0 +1,131 @@
+ONGLET : Illustrer
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Dis ce qu'il faut changer : je l'ajoute à la consigne »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+FIL (fin) : « x la modifier ; je génère ? Une photo d'un rucher avec des abeilles autour, cadrage moyen, lumière naturelle douce, ambiance paisible, palette de tons naturels. »
+  [5] bouton « Lire la réponse » (plus haut, faire défiler)
+  [6] bouton « Éditer » (plus haut, faire défiler)
+  [7] bouton « Annoter » (plus haut, faire défiler)
+  [8] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [9] bouton « Écouter » (plus haut, faire défiler)
+  [10] bouton « Éditer » (plus haut, faire défiler)
+  [11] bouton « Annoter » (plus haut, faire défiler)
+  [12] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [13] bouton « Écouter » (plus haut, faire défiler)
+  [14] bouton « 1 source » (plus haut, faire défiler)
+  [15] bouton « Éditer » (plus haut, faire défiler)
+  [16] bouton « Annoter » (plus haut, faire défiler)
+  [17] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [18] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [19] bouton « Écouter » (plus haut, faire défiler)
+  [20] bouton « Éditer » (plus haut, faire défiler)
+  [21] bouton « Annoter » (plus haut, faire défiler)
+  [22] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [23] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [24] bouton « Écouter » (plus haut, faire défiler)
+  [25] bouton « Éditer » (plus haut, faire défiler)
+  [26] bouton « Annoter » (plus haut, faire défiler)
+  [27] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [28] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [29] bouton « Écouter » (plus haut, faire défiler)
+  [30] bouton « Éditer » (plus haut, faire défiler)
+  [31] bouton « Annoter » (plus haut, faire défiler)
+  [32] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [33] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [34] bouton « Écouter » (plus haut, faire défiler)
+  [35] bouton « Éditer » (plus haut, faire défiler)
+  [36] bouton « Annoter » (plus haut, faire défiler)
+  [37] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [38] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [39] bouton « Écouter » (plus haut, faire défiler)
+  [40] bouton « Éditer » (plus haut, faire défiler)
+  [41] bouton « Annoter » (plus haut, faire défiler)
+  [42] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [43] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [44] bouton « Écouter » (plus haut, faire défiler)
+  [45] bouton « Éditer » (plus haut, faire défiler)
+  [46] bouton « Annoter » (plus haut, faire défiler)
+  [47] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [48] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [49] bouton « Écouter » (plus haut, faire défiler)
+  [50] bouton « Éditer » (plus haut, faire défiler)
+  [51] bouton « Annoter » (plus haut, faire défiler)
+  [52] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [53] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [54] bouton « Écouter » (plus haut, faire défiler)
+  [55] bouton « Éditer » (plus haut, faire défiler)
+  [56] bouton « Annoter » (plus haut, faire défiler)
+  [57] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [58] bouton « Écouter » (plus haut, faire défiler)
+  [59] bouton « Éditer » (plus haut, faire défiler)
+  [60] bouton « Annoter » (plus haut, faire défiler)
+  [61] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [62] bouton « Écouter » (plus haut, faire défiler)
+  [63] bouton « 1 source » (plus haut, faire défiler)
+  [64] bouton « Éditer » (plus haut, faire défiler)
+  [65] bouton « Annoter » (plus haut, faire défiler)
+  [66] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [67] bouton « Écouter » (plus haut, faire défiler)
+  [68] bouton « 1 source » (plus haut, faire défiler)
+  [69] bouton « Éditer » (plus haut, faire défiler)
+  [70] bouton « Annoter » (plus haut, faire défiler)
+  [71] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [72] bouton « Écouter » (plus haut, faire défiler)
+  [73] bouton « 1 source » (plus haut, faire défiler)
+  [74] bouton « Éditer » (plus haut, faire défiler)
+  [75] bouton « Annoter » (plus haut, faire défiler)
+  [76] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [77] bouton « Écouter » (plus haut, faire défiler)
+  [78] bouton « 1 source » (plus haut, faire défiler)
+  [79] bouton « Éditer » (plus haut, faire défiler)
+  [80] bouton « Annoter » (plus haut, faire défiler)
+  [81] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [82] bouton « Écouter » (plus haut, faire défiler)
+  [83] bouton « 1 source » (plus haut, faire défiler)
+  [84] bouton « Éditer »
+  [85] bouton « Annoter »
+  [86] bouton « Copier la réponse (Markdown) »
+  [87] bouton « Écouter »
+  [88] bouton « 1 source »
+  [89] bouton « Éditer »
+  [90] bouton « Annoter »
+  [91] bouton « Copier la réponse (Markdown) »
+  [92] bouton « Écouter »
+ONGLETS
+  [93] onglet « Paramètres »
+  [94] onglet « Ma bibliothèque »
+  [95] onglet « La Une »
+  [96] onglet « Contexte projet »
+  [97] onglet « Notes »
+  [98] onglet « Plan »
+  [99] onglet « Carte »
+  [100] onglet « Documenter »
+  [101] onglet « Style d'image »
+  [102] onglet « Produire »
+  [103] onglet « Illustrer » (ouvert)
+BANDEAU
+  [104] bouton « Crédits : 2 166 / 5 500 »
+  [105] bouton « L'IMPORTANCE DES ABEILLES POUR L'ALIMENTATION »
+  [106] case « Mode clair ou sombre » (ouvert)
+  [107] bouton « Menu utilisateur — compte connecté »
+  [108] bouton « Aide du mode Illustrer »
+  [109] bouton « Ce fil »
+PIED : « Azoth · image/flux2-klein-4b Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 1 908 078 jetons Jetons de cette conversation : ent »
+  [110] bouton « Azoth · image/flux2-klein-4b »
+  [111] bouton « Inconnu »
+  [112] bouton « Web »
+  [113] bouton « 1 908 078 jetons »
+  [114] case « Modèle local ou API » (ouvert)
+  [115] case « Pseudonymisation »
+AUTRE
+  [116] bouton « Afficher le menu »
+  [117] bouton « Fils et projets »
+  [118] bouton « Outils »
+  [119] bouton « Explique-moi pourquoi les abeilles sont importantes, en mots simples, pour un e… »
+  [120] bouton « Les abeilles sont des petites ouvrières sans lesquelles notre assiette serait b… »

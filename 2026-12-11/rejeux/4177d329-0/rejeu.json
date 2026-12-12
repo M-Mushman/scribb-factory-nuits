@@ -1,0 +1,39 @@
+{
+ "journal": "/home/lea/factory-scripts/factory/nuits/2026-12-11/jeux/n20261211-02/journal.jsonl",
+ "pas": [
+  {
+   "n": 1,
+   "action": "deposer",
+   "label": null,
+   "empreinte": "f29673f509a64ee003f2f7b44d0d7e62f0a1e395",
+   "signaux": []
+  },
+  {
+   "n": 2,
+   "action": "ecrire",
+   "label": "Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne)",
+   "empreinte": "9368e5a1686bae7ce772bc4a1e7996d2e5a4e520",
+   "signaux": []
+  }
+ ],
+ "signaux": [
+  {
+   "detecteur": "rejeu_diverge",
+   "gravite": "mineur",
+   "detail": "« Je les colle en réponse (recommandé) » introuvable",
+   "pas": 3
+  }
+ ],
+ "empreinte_finale": "9368e5a1686bae7ce772bc4a1e7996d2e5a4e520",
+ "diverge": {
+  "pas": 3,
+  "cible": {
+   "role": "choix",
+   "label": "Je les colle en réponse (recommandé)",
+   "zone": "fiche",
+   "testid": "clarify-option-documents-1",
+   "chemin": "[data-testid='clarify-option-documents-1']"
+  }
+ },
+ "forme_finale": "4da13ce85ed8a52ab2f7027b7bd25a4c29e6fddc"
+}

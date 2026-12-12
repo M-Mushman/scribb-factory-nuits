@@ -1,0 +1,72 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Corrige le texte ; SAFO te proposera Produire »
+ERREUR : aucune
+MENU
+  [1] menu « Nouveau projet avec ce fil »
+PAGE
+  [2] bouton « Annuler la frappe » (plus haut, faire défiler)
+  [3] bouton « Rétablir la frappe » (plus haut, faire défiler)
+  [4] bouton « Tableau » (plus haut, faire défiler)
+  [5] bouton « Séparateur » (plus haut, faire défiler)
+  [6] bouton « Saut de page » (plus haut, faire défiler)
+  [7] bouton « Diagramme » (plus haut, faire défiler)
+  [8] bouton « Bloc » (plus haut, faire défiler)
+  [9] bouton « Figure » (plus haut, faire défiler)
+  [10] champ « Texte de la partie 1 » (« Le travail du meunier dans le moulin à e… »)
+  [11] bouton « 3 Rédaction » (ouvert)
+  [12] bouton « Maximiser : mode concentration »
+  [13] bouton « Réponse appliquée au bloc. La version d'avant se restaure ici. »
+  [14] bouton « Version précédente »
+  [15] champ « Texte de la partie 2 » (vide)
+  [16] champ « Texte de la partie 3 » (vide)
+  [17] champ « Texte de la partie 4 » (vide)
+  [18] champ « Texte de la partie 5 » (vide)
+  [19] champ « Texte de la partie 6 » (vide)
+  [20] champ « Texte de la partie 7 » (vide)
+ONGLETS
+  [21] onglet « Paramètres »
+  [22] onglet « Ma bibliothèque »
+  [23] onglet « La Une »
+  [24] onglet « Contexte projet »
+  [25] onglet « Notes »
+  [26] onglet « Plan » (ouvert)
+  [27] onglet « Carte »
+  [28] onglet « Documenter »
+  [29] onglet « Produire »
+  [30] onglet « Illustrer »
+BANDEAU
+  [31] bouton « Crédits : 2 177 / 5 500 »
+  [32] bouton « Dis-moi ce qu'on sait en général de l'hi… » (ouvert)
+  [33] case « Mode clair ou sombre »
+  [34] bouton « Menu utilisateur — compte connecté »
+  [35] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 150 mots | 355 200 jetons Jetons de cette conversation : entrée, sor »
+  [36] bouton « Azoth · MAESTRO_A »
+  [37] bouton « Inconnu »
+  [38] bouton « 150 mots »
+  [39] bouton « 355 200 jetons »
+  [40] case « Modèle local ou API » (ouvert)
+  [41] case « Pseudonymisation »
+AUTRE
+  [42] bouton « Afficher le menu »
+  [43] bouton « Fils et projets »
+  [44] bouton « Outils »
+  [45] bouton « Fermer »
+  [46] bouton « Appliquer au bloc « Partie 1 » »
+  [47] bouton « Appliquer au bloc « Partie 2 » »
+  [48] bouton « Appliquer au bloc « Partie 3 » »
+  [49] bouton « Appliquer au bloc « Partie 4 » »
+  [50] bouton « Appliquer au bloc « Partie 5 » »
+  [51] bouton « Appliquer au bloc « Partie 6 » »
+  [52] bouton « Appliquer au bloc « Partie 7 » »
+  [53] bouton « Effacer »
+  [54] bouton « Écrit dans le document : Partie 1 »
+  [55] bouton « Rétablir la version d'avant »
+  [56] bouton « Écrit dans le document : Partie 1 »
+  [57] bouton « Rétablir la version d'avant »
+  [58] champ « Demander au modèle » (vide)
+  [59] bouton « Plus d'actions »
+  [60] bouton « Écouter »
+  [61] bouton « Envoyer » (désactivé)

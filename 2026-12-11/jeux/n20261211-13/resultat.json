@@ -1,0 +1,64 @@
+{
+ "id": "n20261211-13",
+ "intention": "famille-carnet-vacances",
+ "persona": "novice",
+ "meneur": "azoth",
+ "modele": "MAESTRO_A",
+ "abouti": false,
+ "fin": "abandon",
+ "gestes": 4,
+ "invalides": 0,
+ "credits_depenses": 0,
+ "jalons_atteints": 0,
+ "jalons_total": 3,
+ "restants": [
+  {
+   "plan": {
+    "parties_min": 3
+   }
+  },
+  {
+   "redaction": {
+    "parties_min": 3
+   }
+  },
+  {
+   "export": {
+    "ext": "pdf",
+    "pages_min": 2
+   }
+  }
+ ],
+ "detours": {
+  "annonces": [],
+  "joues": []
+ },
+ "duree_s": 51,
+ "duree_sans_blocage_s": 50,
+ "signaux": [
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "SAFO ne propose pas : transformer mes notes de vacances en Bretagne (fichier « notes-manuscrites.jpg » à déposer) en un petit récit de trois chapitres, à imprimer en PDF de 2 pages minimum. Je voulais que SAFO propose de lire mes notes manuscrites et de rédiger le récit, mais elle ne fait que me proposer de créer ou de lire une image, sans lire mon fichier de notes.",
+   "pas": 4
+  },
+  {
+   "detecteur": "livrable_manquant",
+   "gravite": "bloquant",
+   "detail": "{\"plan\":{\"parties_min\":3}}",
+   "pas": 4
+  },
+  {
+   "detecteur": "livrable_manquant",
+   "gravite": "bloquant",
+   "detail": "{\"redaction\":{\"parties_min\":3}}",
+   "pas": 4
+  },
+  {
+   "detecteur": "livrable_manquant",
+   "gravite": "bloquant",
+   "detail": "{\"export\":{\"ext\":\"pdf\",\"pages_min\":2}}",
+   "pas": 4
+  }
+ ]
+}

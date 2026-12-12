@@ -1,0 +1,55 @@
+{
+ "id": "n20261211-09",
+ "intention": "famille-faire-part",
+ "persona": "presse",
+ "meneur": "azoth",
+ "modele": "MAESTRO_A",
+ "abouti": false,
+ "fin": "abandon",
+ "gestes": 8,
+ "invalides": 0,
+ "credits_depenses": 0,
+ "jalons_atteints": 2,
+ "jalons_total": 3,
+ "restants": [
+  {
+   "export": {
+    "ext": "pdf",
+    "pages_min": 1,
+    "images_min": 1
+   }
+  }
+ ],
+ "detours": {
+  "annonces": [],
+  "joues": []
+ },
+ "duree_s": 239,
+ "duree_sans_blocage_s": 238,
+ "signaux": [
+  {
+   "detecteur": "erreur_cachee",
+   "gravite": "majeur",
+   "detail": "ipc-refus free_image_thumb unreachable",
+   "pas": 3
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Fais-moi un faire-part de naissance de Léa, née le 3 mai, avec une illustration… »",
+   "pas": 6
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "SAFO ne propose pas : l'export PDF avec image et faire-part de Léa. Le plan est prêt mais aucun fichier PDF n'existe encore.",
+   "pas": 8
+  },
+  {
+   "detecteur": "livrable_manquant",
+   "gravite": "bloquant",
+   "detail": "{\"export\":{\"ext\":\"pdf\",\"pages_min\":1,\"images_min\":1}}",
+   "pas": 8
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Attends, attends, je ne suis pas sûre... »
+ERREUR : aucune
+FICHE « Précisions »
+  [1] bouton « Réduire »
+  question « Comment veux-tu que la note de synthèse sur le compost soit composée ? Les deux options s'appuient s »
+  [2] choix « Répondre sans plan (recommandé) » (choisi)
+  [3] choix « Préparer un plan de document »
+  [4] choix « Autre »
+  [5] bouton « Annuler »
+  [6] bouton « Passer »
+  [7] bouton « Envoyer » (recommandé)
+SAISIE
+  [8] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (désactivé)
+  [9] bouton « Plus d'actions » (désactivé)
+  [10] bouton « Arrêter »
+PAGE
+  [11] bouton « Maximiser : mode concentration »
+  [12] bouton « Aa à empattements » (ouvert)
+  [13] bouton « Aa sans empattements »
+FIL (fin) : « t soit composée ? Les deux options s'appuient sur tes notes d'origine. Répondre sans plan (recommandé) Préparer un plan de document Autre Annuler Passer Envoyer »
+  [14] bouton « Précisions · en attente »
+ONGLETS
+  [15] onglet « Paramètres » (désactivé)
+  [16] onglet « Ma bibliothèque »
+  [17] onglet « La Une » (désactivé)
+  [18] onglet « Contexte projet »
+  [19] onglet « Notes » (désactivé)
+  [20] onglet « Plan » (désactivé)
+  [21] onglet « Carte »
+  [22] onglet « Documenter » (désactivé)
+  [23] onglet « Produire » (désactivé)
+  [24] onglet « Illustrer » (désactivé)
+BANDEAU
+  [25] bouton « Crédits : 2 166 / 5 500 »
+  [26] bouton « Je te dépose mon dossier « Carnet de jar… »
+  [27] case « Mode clair ou sombre » (ouvert)
+  [28] bouton « Menu utilisateur — compte connecté »
+  [29] bouton « Aide du mode Plan »
+PIED : « SAFO Choisir le modèle — Hébergé en Suisse | CH | Crédits 2 166 Solde de crédits du compte, relu après chaque réponse Pack suisse : modèles hébergés en Suisse L »
+  [30] bouton « SAFO »
+  [31] bouton « CH »
+  [32] bouton « Crédits 2 166 »
+  [33] case « Modèle local ou API » (désactivé)
+  [34] case « Pseudonymisation »
+AUTRE
+  [35] bouton « Afficher le menu »
+  [36] bouton « Fils et projets »
+  [37] bouton « Outils » (désactivé)

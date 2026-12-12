@@ -1,0 +1,57 @@
+ONGLET : Documenter
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « /rapport, dans les outils, en fait un document »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (« Je te dépose mon dossier « Carnet de jar… »)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+  [5] bouton « Envoyer »
+PAGE
+  [6] bouton « Maximiser : mode concentration »
+  [7] bouton « Aa à empattements » (ouvert)
+  [8] bouton « Aa sans empattements »
+  [9] bouton « Objectif »
+  [10] champ « Objectif » (« Je te dépose mon dossier « Carnet de jar… »)
+  [11] bouton « Contraintes »
+  [12] champ « Contraintes » (vide)
+  [13] bouton « Hypothèses »
+  [14] champ « Hypothèses » (vide)
+  [15] bouton « Période : Toute période · Sites : tout le web »
+FIL (fin) : « ossier « Carnet de jardin » d'Obsidian. Trouve-y tout ce que j'y ai écrit sur le compost. En fais-moi une note de synthèse qui renvoie à mes notes d'origine. 1. »
+  [16] bouton « Éditer »
+  [17] bouton « Annoter »
+  [18] bouton « Copier la réponse (Markdown) »
+  [19] bouton « Écouter »
+ONGLETS
+  [20] onglet « Paramètres »
+  [21] onglet « Ma bibliothèque »
+  [22] onglet « La Une »
+  [23] onglet « Contexte projet »
+  [24] onglet « Notes »
+  [25] onglet « Plan »
+  [26] onglet « Carte »
+  [27] onglet « Documenter » (ouvert)
+  [28] onglet « Sommaire »
+  [29] onglet « Produire »
+  [30] onglet « Illustrer »
+BANDEAU
+  [31] bouton « Crédits : 2 187 / 5 500 »
+  [32] bouton « Synthèse du compost dans mon carnet de jardin »
+  [33] case « Mode clair ou sombre »
+  [34] bouton « Menu utilisateur — compte connecté »
+  [35] bouton « Aide du mode Documenter »
+PIED : « SAFO Choisir le modèle — Hébergé en Suisse | CH | Crédits 2 187 −1 Solde de crédits du compte, relu après chaque réponse Pack suisse : modèles hébergés en Suiss »
+  [36] bouton « SAFO »
+  [37] bouton « CH »
+  [38] bouton « Crédits 2 187 −1 »
+  [39] bouton « Web »
+  [40] bouton « 31 812 jetons »
+  [41] case « Modèle local ou API » (ouvert)
+  [42] case « Pseudonymisation »
+AUTRE
+  [43] bouton « Afficher le menu »
+  [44] bouton « Fils et projets »
+  [45] bouton « Outils »

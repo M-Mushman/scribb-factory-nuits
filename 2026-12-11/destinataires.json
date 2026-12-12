@@ -1,0 +1,14 @@
+{
+ "orchestrateur": {
+  "constats": 26,
+  "fichier": "pour-orchestrateur.md"
+ },
+ "scribb": {
+  "constats": 4,
+  "fichier": "pour-scribb.md"
+ },
+ "meneur": {
+  "constats": 0,
+  "fichier": null
+ }
+}

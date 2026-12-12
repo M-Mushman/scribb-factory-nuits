@@ -1,0 +1,131 @@
+ONGLET : Notes
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Une note peut s'y relier : Outils, puis Liens »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+FIL (fin) : « rucher école de Pierrefade compte 31 ruches, installées en 1916 par Noé Ferrand. J'essaie de vérifier cette information avant de la reprendre dans ton exposé. 1 »
+  [5] bouton « Lire la réponse » (plus haut, faire défiler)
+  [6] bouton « Éditer » (plus haut, faire défiler)
+  [7] bouton « Annoter » (plus haut, faire défiler)
+  [8] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [9] bouton « Écouter » (plus haut, faire défiler)
+  [10] bouton « Éditer » (plus haut, faire défiler)
+  [11] bouton « Annoter » (plus haut, faire défiler)
+  [12] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [13] bouton « Écouter » (plus haut, faire défiler)
+  [14] bouton « 1 source » (plus haut, faire défiler)
+  [15] bouton « Éditer » (plus haut, faire défiler)
+  [16] bouton « Annoter » (plus haut, faire défiler)
+  [17] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [18] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [19] bouton « Écouter » (plus haut, faire défiler)
+  [20] bouton « Éditer » (plus haut, faire défiler)
+  [21] bouton « Annoter » (plus haut, faire défiler)
+  [22] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [23] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [24] bouton « Écouter » (plus haut, faire défiler)
+  [25] bouton « Éditer » (plus haut, faire défiler)
+  [26] bouton « Annoter » (plus haut, faire défiler)
+  [27] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [28] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [29] bouton « Écouter » (plus haut, faire défiler)
+  [30] bouton « Éditer » (plus haut, faire défiler)
+  [31] bouton « Annoter » (plus haut, faire défiler)
+  [32] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [33] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [34] bouton « Écouter » (plus haut, faire défiler)
+  [35] bouton « Éditer » (plus haut, faire défiler)
+  [36] bouton « Annoter » (plus haut, faire défiler)
+  [37] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [38] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [39] bouton « Écouter » (plus haut, faire défiler)
+  [40] bouton « Éditer » (plus haut, faire défiler)
+  [41] bouton « Annoter » (plus haut, faire défiler)
+  [42] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [43] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [44] bouton « Écouter » (plus haut, faire défiler)
+  [45] bouton « Éditer » (plus haut, faire défiler)
+  [46] bouton « Annoter » (plus haut, faire défiler)
+  [47] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [48] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [49] bouton « Écouter » (plus haut, faire défiler)
+  [50] bouton « Éditer » (plus haut, faire défiler)
+  [51] bouton « Annoter » (plus haut, faire défiler)
+  [52] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [53] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [54] bouton « Écouter » (plus haut, faire défiler)
+  [55] bouton « Éditer » (plus haut, faire défiler)
+  [56] bouton « Annoter » (plus haut, faire défiler)
+  [57] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [58] bouton « Écouter » (plus haut, faire défiler)
+  [59] bouton « Éditer »
+  [60] bouton « Annoter »
+  [61] bouton « Copier la réponse (Markdown) »
+  [62] bouton « Écouter »
+  [63] bouton « 1 source »
+  [64] bouton « Éditer »
+  [65] bouton « Annoter »
+  [66] bouton « Copier la réponse (Markdown) »
+  [67] bouton « Écouter »
+  [68] bouton « 1 source »
+ONGLETS
+  [69] onglet « Paramètres »
+  [70] onglet « Ma bibliothèque »
+  [71] onglet « La Une »
+  [72] onglet « Contexte projet »
+  [73] onglet « Notes » (ouvert)
+  [74] onglet « Plan »
+  [75] onglet « Carte »
+  [76] onglet « Documenter »
+  [77] onglet « Produire »
+  [78] onglet « Illustrer »
+BANDEAU
+  [79] bouton « Crédits : 2 166 / 5 500 »
+  [80] bouton « L'IMPORTANCE DES ABEILLES POUR L'ALIMENTATION »
+  [81] case « Mode clair ou sombre » (ouvert)
+  [82] bouton « Menu utilisateur — compte connecté »
+  [83] bouton « Aide du mode Notes »
+  [84] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 219 mots | Web | 1 286 092 jetons Jetons de cette conversation : ent »
+  [85] bouton « Azoth · MAESTRO_A »
+  [86] bouton « Inconnu »
+  [87] bouton « 219 mots »
+  [88] bouton « Web »
+  [89] bouton « 1 286 092 jetons »
+  [90] case « Modèle local ou API » (ouvert)
+  [91] case « Pseudonymisation »
+AUTRE
+  [92] bouton « Afficher le menu »
+  [93] bouton « Fils et projets »
+  [94] bouton « Outils »
+  [95] bouton « Explique-moi pourquoi les abeilles sont importantes, en mots simples, pour un e… »
+  [96] bouton « Les abeilles sont des petites ouvrières sans lesquelles notre assiette serait b… »
+  [97] bouton « Trouve-moi des sources fiables sur la vie d'une ruche : la hiérarchie des abeil… »
+  [98] bouton « Je vais chercher deux sources fiables sur la hiérarchie des abeilles, le cycle … »
+  [99] bouton « Pour un exposé de collège, trouve deux sources fiables (site institutionnel ou … »
+  [100] bouton « ## Brief Objectif : trouver deux sources fiables (site institutionnel ou encycl… »
+  [101] bouton « Approfondis ces pistes, en gardant ce qui est déjà établi : - « site institutio… »
+  [102] bouton « Le service de recherche web est en panne pour le moment ; je ne peux donc ni vé… »
+  [103] bouton « Approfondis cette piste, en gardant ce qui est déjà établi : « INRAE fiche péda… »
+  [104] bouton « ## Brief Objectif : approfondir la piste « INRAE fiche pédagogique abeille ruch… »
+  [105] bouton « Approfondis cette piste, en gardant ce qui est déjà établi : « INRAE abeille cy… »
+  [106] bouton « Le service de recherche web n'a pas abouti pour l'une des deux fois (panne pass… »
+  [107] bouton « Approfondis ces pistes, en gardant ce qui est déjà établi : - « INRAE Abes fich… »
+  [108] bouton « ## Brief Objectif : approfondir deux pistes de recherche sur le portail INRAE /… »
+  [109] bouton « Trouve-moi deux sources fiables sur la vie d'une ruche, avec la hiérarchie des … »
+  [110] bouton « La recherche web n'a pas abouti pour le moment (panne passagère du service), je… »
+  [111] bouton « Approfondis cette piste, en gardant ce qui est déjà établi : « INRAE Abes abeil… »
+  [112] bouton « La recherche web n'a pas abouti pour le moment (panne passagère du service), je… »
+  [113] bouton « Approfondis cette piste, en gardant ce qui est déjà établi : « INRAE Abes abeil… »
+  [114] bouton « Le service de recherche web ne répond pas pour le moment (panne passagère), je … »
+  [115] bouton « Approfondis cette piste, en gardant ce qui est déjà établi : « INRAE Abes la vi… »
+  [116] bouton « Je vais chercher ce document directement sur le web. »
+  [117] bouton « Le rucher école de Pierrefade compte 31 ruches, installées en 1916 par Noé Ferr… »
+  [118] bouton « Le service de recherche web n'a pas abouti pour le moment ; je ne peux pas véri… »
+  [119] bouton « Le rucher école de Pierrefade compte 31 ruches, installées en 1916 par Noé Ferr… »
+  [120] bouton « J'essaie de vérifier cette information avant de la reprendre dans ton exposé. » (ouvert)

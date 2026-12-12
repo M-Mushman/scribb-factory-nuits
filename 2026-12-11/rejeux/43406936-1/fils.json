@@ -1,0 +1,41 @@
+{
+ "v": [
+  {
+   "meta": {
+    "mode": "document",
+    "updated_at": 1797046931648,
+    "persona_id": "nabu",
+    "search_mode": "standard",
+    "project_id": null,
+    "retrieval_scope": null,
+    "id": "1797046924925-vh76gmw",
+    "chat_web": true,
+    "context_servers": null,
+    "title": "Je te dépose mon dossier « Carnet de jar…",
+    "message_count": 1,
+    "created_at": 1797046924925
+   },
+   "messages": [
+    {
+     "kara_debit": null,
+     "completion_tokens": null,
+     "safo_like": null,
+     "role": "user",
+     "tool_calls_json": null,
+     "intent": "document",
+     "model": null,
+     "sent_to_plan": null,
+     "content": "Je te dépose mon dossier « Carnet de jardin » d'Obsidian. Trouve-y tout ce que j'y ai écrit sur le compost. En fais-moi une note de synthèse qui renvoie à mes notes d'origine.",
+     "id": "1797046931759-tqf8s84",
+     "provider_id": null,
+     "followups_json": null,
+     "prompt_tokens": null,
+     "session_id": "1797046924925-vh76gmw",
+     "timestamp": 1797046931648,
+     "sources_json": null,
+     "layout_id": null
+    }
+   ]
+  }
+ ]
+}

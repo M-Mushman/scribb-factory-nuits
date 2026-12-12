@@ -1,0 +1,69 @@
+ONGLET : Illustrer
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Écris ici, puis Entrée pour envoyer »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Image seule » (ouvert)
+  [6] bouton « Images du document »
+  [7] bouton « Aa à empattements » (ouvert)
+  [8] bouton « Aa sans empattements »
+  [9] bouton « Ouvrir une image »
+  [10] bouton « ImgSampler : un style tiré d'une image »
+  [11] bouton « Zone » (désactivé)
+  [12] bouton « Pinceau » (désactivé)
+  [13] bouton « Gomme » (désactivé)
+  [14] bouton « Variante » (désactivé)
+  [15] bouton « Agrandir ×4 » (désactivé)
+  [16] bouton « Vectoriser en SVG » (désactivé)
+  [17] bouton « Exporter l'image » (désactivé)
+  [18] bouton « Chercher une image libre de droits » (ouvert)
+  [19] bouton « Annuler la frappe » (désactivé)
+  [20] bouton « Rétablir la frappe » (désactivé)
+  [21] bouton « Fais-moi un faire-part de naissance de Léa, née le 3 mai, avec une illustration  »
+  [22] bouton « Fermer les images libres »
+  [23] bouton « Domaine public · Studio d’ Eugène Pirou »
+  [24] bouton « CC BY-SA 3.0 · Fletcher6 »
+  [25] bouton « Domaine public · Auteur inconnu Unknown author »
+  [26] champ « Consigne » (vide)
+  [27] bouton « Générer » (désactivé)
+  [28] bouton « Enregistré » (ouvert)
+FIL (fin) : « Fais-moi un faire-part de naissance de Léa, née le 3 mai, avec une illustration douce et prêt à imprimer. Un texte : Elle est née Lire la réponse »
+  [29] bouton « Lire la réponse »
+  [30] bouton « Éditer »
+  [31] bouton « Annoter »
+  [32] bouton « Copier la réponse (Markdown) »
+  [33] bouton « Écouter »
+ONGLETS
+  [34] onglet « Paramètres »
+  [35] onglet « Ma bibliothèque »
+  [36] onglet « La Une »
+  [37] onglet « Contexte projet »
+  [38] onglet « Notes »
+  [39] onglet « Plan »
+  [40] onglet « Carte »
+  [41] onglet « Documenter »
+  [42] onglet « Style d'image »
+  [43] onglet « Produire »
+  [44] onglet « Illustrer » (ouvert)
+BANDEAU
+  [45] bouton « Crédits : 2 166 / 5 500 »
+  [46] bouton « Faire-part de naissance de Léa »
+  [47] case « Mode clair ou sombre »
+  [48] bouton « Menu utilisateur — compte connecté »
+  [49] bouton « Aide du mode Illustrer »
+PIED : « Azoth · image/flux2-klein-4b Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 50 443 jetons Jetons de cette conversation : entrée, sort »
+  [50] bouton « Azoth · image/flux2-klein-4b »
+  [51] bouton « Inconnu »
+  [52] bouton « 50 443 jetons »
+  [53] case « Modèle local ou API » (ouvert)
+  [54] case « Pseudonymisation »
+AUTRE
+  [55] bouton « Afficher le menu »
+  [56] bouton « Fils et projets »
+  [57] bouton « Outils »

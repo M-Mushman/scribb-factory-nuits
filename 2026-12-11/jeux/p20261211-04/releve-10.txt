@@ -1,0 +1,108 @@
+ONGLET : Documenter
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta réponse est prête »
+ERREUR : aucune
+FICHE « Précisions »
+  question « Quelle piste approfondir ? — plusieurs choix »
+  [1] case « « INRAE abeille ruche biologie collégien PDF schéma caste » — recherche sur le p »
+  [2] case « « INRAE abeille cycle de vie reine ouvrières drones production miel PDF schéma » »
+  [3] case « « INRAE abeille pollinisation butinage alvéole miel schéma ruche » — recherche s »
+  [4] bouton « Passer »
+  [5] bouton « Envoyer » (désactivé) (recommandé)
+SAISIE
+  [6] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [7] bouton « Plus d'actions »
+  [8] bouton « Écouter »
+  [9] bouton « Dicter »
+PAGE
+  [10] bouton « Maximiser : mode concentration »
+  [11] bouton « Pour un exposé de collège, trouve deux sources fiables (site institutionnel ou… » (ouvert)
+  [12] bouton « Brief »
+  [13] bouton « Synthèse »
+  [14] bouton « Structure typique d'une fiche INRAE « vie de la ruche » »
+  [15] bouton « Écouter »
+  [16] bouton « Voix »
+  [17] bouton « Aa à empattements » (ouvert)
+  [18] bouton « Aa sans empattements »
+  [19] bouton « Les chiffres les plus souvent présents dans ce type de fiche »
+  [20] bouton « Ce que ce type de fiche t'apporte par rapport à la fédération »
+  [21] bouton « Points à vérifier »
+  [22] bouton « Pistes »
+  [23] bouton « Objectif »
+  [24] champ « Objectif » (« approfondir la piste « INRAE fiche pédag… »)
+  [25] bouton « Contraintes »
+  [26] champ « Contraintes » (« exposé de collège, explication accessibl… »)
+  [27] bouton « Hypothèses »
+  [28] champ « Hypothèses » (« tu cherches à savoir ce que ce type de f… »)
+  [29] bouton « Période : Toute période · Sites : tout le web »
+  [30] bouton « Vérifier » (plus bas, faire défiler)
+  [31] bouton « Vérifier » (plus bas, faire défiler)
+  [32] bouton « Vérifier » (plus bas, faire défiler)
+  [33] bouton « Vérifier » (plus bas, faire défiler)
+  [34] bouton « Approfondir » (plus bas, faire défiler)
+FIL (fin) : « éma ruche » — recherche sur le portail INRAE, rubrique « Environnement / Biodiversité » ; on y trouve des fiches sur le rôle des abeilles dans l' Passer Envoyer »
+  [35] bouton « Éditer » (plus haut, faire défiler)
+  [36] bouton « Annoter » (plus haut, faire défiler)
+  [37] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [38] bouton « Écouter » (plus haut, faire défiler)
+  [39] bouton « Éditer » (plus haut, faire défiler)
+  [40] bouton « Annoter » (plus haut, faire défiler)
+  [41] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [42] bouton « Écouter » (plus haut, faire défiler)
+  [43] bouton « 1 source » (plus haut, faire défiler)
+  [44] bouton « Éditer » (plus haut, faire défiler)
+  [45] bouton « Annoter » (plus haut, faire défiler)
+  [46] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [47] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [48] bouton « Écouter » (plus haut, faire défiler)
+  [49] bouton « Éditer » (plus haut, faire défiler)
+  [50] bouton « Annoter » (plus haut, faire défiler)
+  [51] bouton « Faire de cette réponse un plan » (plus haut, faire défiler)
+  [52] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [53] bouton « Écouter » (plus haut, faire défiler)
+  [54] bouton « Éditer »
+  [55] bouton « Annoter »
+  [56] bouton « Faire de cette réponse un plan »
+  [57] bouton « Copier la réponse (Markdown) »
+  [58] bouton « Écouter »
+ONGLETS
+  [59] onglet « Paramètres »
+  [60] onglet « Ma bibliothèque »
+  [61] onglet « La Une »
+  [62] onglet « Contexte projet »
+  [63] onglet « Notes »
+  [64] onglet « Plan »
+  [65] onglet « Carte »
+  [66] onglet « Documenter » (ouvert)
+  [67] onglet « Sommaire »
+  [68] onglet « Produire »
+  [69] onglet « Illustrer »
+BANDEAU
+  [70] bouton « Crédits : 2 166 / 5 500 »
+  [71] bouton « L'IMPORTANCE DES ABEILLES POUR L'ALIMENTATION »
+  [72] case « Mode clair ou sombre » (ouvert)
+  [73] bouton « Menu utilisateur — compte connecté »
+  [74] bouton « Aide du mode Documenter »
+  [75] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 569 119 jetons Jetons de cette conversation : entrée, sortie — »
+  [76] bouton « Azoth · MAESTRO_A »
+  [77] bouton « Inconnu »
+  [78] bouton « Web »
+  [79] bouton « 569 119 jetons »
+  [80] case « Modèle local ou API » (ouvert)
+  [81] case « Pseudonymisation »
+AUTRE
+  [82] bouton « Afficher le menu »
+  [83] bouton « Fils et projets »
+  [84] bouton « Outils »
+  [85] bouton « Explique-moi pourquoi les abeilles sont importantes, en mots simples, pour un e… »
+  [86] bouton « Les abeilles sont des petites ouvrières sans lesquelles notre assiette serait b… »
+  [87] bouton « Trouve-moi des sources fiables sur la vie d'une ruche : la hiérarchie des abeil… »
+  [88] bouton « Je vais chercher deux sources fiables sur la hiérarchie des abeilles, le cycle … »
+  [89] bouton « Pour un exposé de collège, trouve deux sources fiables (site institutionnel ou … »
+  [90] bouton « ## Brief Objectif : trouver deux sources fiables (site institutionnel ou encycl… »
+  [91] bouton « Approfondis ces pistes, en gardant ce qui est déjà établi : - « site institutio… »
+  [92] bouton « Le service de recherche web est en panne pour le moment ; je ne peux donc ni vé… »
+  [93] bouton « Approfondis cette piste, en gardant ce qui est déjà établi : « INRAE fiche péda… »
+  [94] bouton « ## Brief Objectif : approfondir la piste « INRAE fiche pédagogique abeille ruch… » (ouvert)

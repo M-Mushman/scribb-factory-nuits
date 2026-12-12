@@ -1,0 +1,35 @@
+{
+ "id": "n20261211-06",
+ "graine": 480390623,
+ "intention": "etudes-resume-cours",
+ "texte": "Voici mes notes de cours, en vrac. Je veux les remettre en ordre dans une note propre, avec des titres, et la garder.",
+ "persona": "presse",
+ "matiere": "input:md",
+ "profil": "habite",
+ "reglages": [
+  "setting:theme=dark",
+  "setting:pseudo=off",
+  "setting:web=on"
+ ],
+ "detours": [],
+ "detour_pas": [],
+ "couverture": [
+  "tool:complete",
+  "tool:synthesize"
+ ],
+ "jalons": [
+  {
+   "note": {
+    "mots_min": 120
+   }
+  }
+ ],
+ "publics": [
+  "etudiant"
+ ],
+ "budgets": {
+  "gestes": 80,
+  "minutes": 15,
+  "credits": 40
+ }
+}

@@ -1,0 +1,62 @@
+ONGLET : Notes
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Décris ton document, ou écris sur la feuille »
+ERREUR : aucune
+FICHE « Précisions »
+  question « Un document : par où commencer ? »
+  [1] choix « Commencer par un plan (recommandé) » (choisi)
+  [2] choix « Répondre ici, sur la feuille »
+  [3] bouton « Envoyer » (recommandé)
+  [4] bouton « Annuler »
+SAISIE
+  [5] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [6] bouton « Plus d'actions »
+  [7] bouton « Dicter »
+PAGE
+  [8] bouton « Maximiser : mode concentration »
+  [9] bouton « Titre 2 »
+  [10] bouton « Gras »
+  [11] bouton « Italique »
+  [12] bouton « Souligné »
+  [13] bouton « Aligner à gauche » (ouvert)
+  [14] bouton « Centrer »
+  [15] bouton « Aligner à droite »
+  [16] bouton « Justifier »
+  [17] bouton « Citation »
+  [18] bouton « Lien » (désactivé)
+  [19] bouton « Annuler la frappe » (désactivé)
+  [20] bouton « Rétablir la frappe » (désactivé)
+  [21] bouton « Ajouter une photo »
+  [22] bouton « Source Markdown »
+  [23] bouton « Aa à empattements » (ouvert)
+  [24] bouton « Aa sans empattements »
+  [25] champ « Titre de la note » (vide)
+  [26] champ « Texte de la note » (vide)
+FIL (fin) : « là. Précisions Un document : par où commencer ? Un document : par où commencer ? Commencer par un plan (recommandé) Répondre ici, sur la feuille Annuler Envoyer »
+ONGLETS
+  [27] onglet « Paramètres »
+  [28] onglet « Ma bibliothèque »
+  [29] onglet « La Une »
+  [30] onglet « Contexte projet »
+  [31] onglet « Notes » (ouvert)
+  [32] onglet « Plan »
+  [33] onglet « Carte »
+  [34] onglet « Documenter »
+  [35] onglet « Produire »
+  [36] onglet « Illustrer »
+BANDEAU
+  [37] bouton « Crédits : 2 166 / 5 500 »
+  [38] case « Mode clair ou sombre »
+  [39] bouton « Menu utilisateur — compte connecté »
+  [40] bouton « Aide du mode Notes »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 0 mot Local API Privé Public »
+  [41] bouton « Azoth · MAESTRO_A »
+  [42] bouton « Inconnu »
+  [43] bouton « 0 mot »
+  [44] case « Modèle local ou API » (ouvert)
+  [45] case « Pseudonymisation »
+AUTRE
+  [46] bouton « Afficher le menu »
+  [47] bouton « Fils et projets »
+  [48] bouton « Outils »

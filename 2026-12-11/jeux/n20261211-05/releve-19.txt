@@ -1,0 +1,99 @@
+ONGLET : Documenter
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta réponse est prête »
+ERREUR : aucune
+FICHE « Précisions »
+  question « Et ensuite ? »
+  [1] choix « Rédiger 4 parties → Plan (recommandé) » (choisi)
+  [2] choix « Rester dans Documenter »
+  [3] bouton « Envoyer » (recommandé)
+SAISIE
+  [4] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [5] bouton « Plus d'actions »
+  [6] bouton « Écouter »
+  [7] bouton « Dicter »
+PAGE
+  [8] bouton « Maximiser : mode concentration »
+  [9] bouton « Et garde deux sources fiables sur les toits végétalisés en ville dans le fil » (ouvert)
+  [10] bouton « Brief »
+  [11] bouton « Synthèse »
+  [12] bouton « Écouter »
+  [13] bouton « Voix »
+  [14] bouton « Aa à empattements » (ouvert)
+  [15] bouton « Aa sans empattements »
+  [16] bouton « Objectif »
+  [17] champ « Objectif » (« Cherche et garde deux sources fiables su… »)
+  [18] bouton « Contraintes »
+  [19] champ « Contraintes » (vide)
+  [20] bouton « Hypothèses »
+  [21] champ « Hypothèses » (vide)
+  [22] bouton « Période : Toute période · Sites : tout le web »
+FIL (fin) : «  rapport avec ta demande ni avec les consignes du fil. Précisions Et ensuite ? Et ensuite ? Rédiger 4 parties → Plan (recommandé) Rester dans Documenter Envoyer »
+  [23] bouton « Éditer » (plus haut, faire défiler)
+  [24] bouton « Annoter » (plus haut, faire défiler)
+  [25] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [26] bouton « Écouter » (plus haut, faire défiler)
+  [27] bouton « Éditer » (plus haut, faire défiler)
+  [28] bouton « Annoter » (plus haut, faire défiler)
+  [29] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [30] bouton « Écouter » (plus haut, faire défiler)
+  [31] bouton « 1 source » (plus haut, faire défiler)
+  [32] bouton « Éditer » (plus haut, faire défiler)
+  [33] bouton « Annoter » (plus haut, faire défiler)
+  [34] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [35] bouton « Écouter » (plus haut, faire défiler)
+  [36] bouton « Éditer » (plus haut, faire défiler)
+  [37] bouton « Annoter » (plus haut, faire défiler)
+  [38] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [39] bouton « Écouter » (plus haut, faire défiler)
+  [40] bouton « Éditer » (plus haut, faire défiler)
+  [41] bouton « Annoter » (plus haut, faire défiler)
+  [42] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [43] bouton « Écouter » (plus haut, faire défiler)
+  [44] bouton « Éditer »
+  [45] bouton « Annoter »
+  [46] bouton « Copier la réponse (Markdown) »
+  [47] bouton « Écouter »
+ONGLETS
+  [48] onglet « Paramètres »
+  [49] onglet « Ma bibliothèque »
+  [50] onglet « La Une »
+  [51] onglet « Contexte projet »
+  [52] onglet « Notes »
+  [53] onglet « Plan »
+  [54] onglet « Carte »
+  [55] onglet « Documenter » (ouvert)
+  [56] onglet « Sommaire »
+  [57] onglet « Produire »
+  [58] onglet « Illustrer »
+BANDEAU
+  [59] bouton « Crédits : 2 166 / 5 500 »
+  [60] bouton « SYNTHÈSE DES TOITS VÉGÉTALISÉS EN VILLE »
+  [61] case « Mode clair ou sombre »
+  [62] bouton « Menu utilisateur — compte connecté »
+  [63] bouton « Aide du mode Documenter »
+  [64] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 663 300 jetons Jetons de cette conversation : entrée, sortie — »
+  [65] bouton « Azoth · MAESTRO_A »
+  [66] bouton « Inconnu »
+  [67] bouton « Web »
+  [68] bouton « 663 300 jetons »
+  [69] case « Modèle local ou API » (ouvert)
+  [70] case « Pseudonymisation »
+AUTRE
+  [71] bouton « Afficher le menu »
+  [72] bouton « Fils et projets »
+  [73] bouton « Outils »
+  [74] bouton « Je veux savoir où en sont les toits végétalisés en ville. Cherche et garde au m… »
+  [75] bouton « # Compte rendu sur l'avancement des toits végétalisés en ville ## Ce que l'on p… »
+  [76] bouton « Rédige la synthèse en quatre parties, dans le ton d'un compte rendu simple et c… »
+  [77] bouton « # Compte rendu sur l'avancement des toits végétalisés en ville ## Partie 1 : Ce… »
+  [78] bouton « Garde deux autres sources dans le fil, puis vérifie que la synthèse fait bien q… »
+  [79] bouton « La synthèse fait bien quatre parties : « Ce que l'on plante sur les toits », « … »
+  [80] bouton « Oui, passe sur l'onglet Documenter, cherche deux autres sources fiables sur les… »
+  [81] bouton « C'est confirmé : la synthèse fait bien quatre parties rédigées — « Ce que l'on … »
+  [82] bouton « Maintenant, mets dans le fil deux autres sources fiables sur les toits végétali… »
+  [83] bouton « Je passe sur l'onglet Documenter pour y chercher et y garder deux sources fiabl… »
+  [84] bouton « Cherche et garde deux sources fiables sur les toits végétalisés en ville dans l… »
+  [85] bouton « Le service de recherche web n'a pas répondu à aucun de mes quatre essais : une … » (ouvert)

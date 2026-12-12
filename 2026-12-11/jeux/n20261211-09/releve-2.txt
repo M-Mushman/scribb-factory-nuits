@@ -1,0 +1,70 @@
+ONGLET : Illustrer
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ce travail attend un plan validé : je m'arrête. »
+ERREUR : aucune
+FICHE « Précisions »
+  question « Je cherche une image libre de droits, ou je la génère ? »
+  [1] choix « Je cherche une image libre de droits »
+  [2] choix « Je la génère »
+  [3] bouton « Non »
+  [4] bouton « Confirmer » (désactivé) (recommandé)
+SAISIE
+  [5] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [6] bouton « Plus d'actions »
+  [7] bouton « Écouter »
+  [8] bouton « Dicter »
+PAGE
+  [9] bouton « Image seule » (ouvert)
+  [10] bouton « Images du document »
+  [11] bouton « Aa à empattements » (ouvert)
+  [12] bouton « Aa sans empattements »
+  [13] bouton « Ouvrir une image »
+  [14] bouton « ImgSampler : un style tiré d'une image »
+  [15] bouton « Zone » (désactivé)
+  [16] bouton « Pinceau » (désactivé)
+  [17] bouton « Gomme » (désactivé)
+  [18] bouton « Variante » (désactivé)
+  [19] bouton « Agrandir ×4 » (désactivé)
+  [20] bouton « Vectoriser en SVG » (désactivé)
+  [21] bouton « Exporter l'image » (désactivé)
+  [22] bouton « Chercher une image libre de droits »
+  [23] bouton « Annuler la frappe » (désactivé)
+  [24] bouton « Rétablir la frappe » (désactivé)
+  [25] champ « Consigne » (vide)
+  [26] bouton « Générer » (désactivé) (plus bas, faire défiler)
+  [27] bouton « Enregistré » (ouvert) (plus bas, faire défiler)
+FIL (fin) : « image libre de droits, ou je la génère ? Je cherche une image libre de droits, ou je la génère ? Je cherche une image libre de droits Je la génère Non Confirmer »
+  [28] bouton « Lire la réponse »
+  [29] bouton « Éditer »
+  [30] bouton « Annoter »
+  [31] bouton « Copier la réponse (Markdown) »
+  [32] bouton « Écouter »
+ONGLETS
+  [33] onglet « Paramètres »
+  [34] onglet « Ma bibliothèque »
+  [35] onglet « La Une »
+  [36] onglet « Contexte projet »
+  [37] onglet « Notes »
+  [38] onglet « Plan »
+  [39] onglet « Carte »
+  [40] onglet « Documenter »
+  [41] onglet « Style d'image »
+  [42] onglet « Produire »
+  [43] onglet « Illustrer » (ouvert)
+BANDEAU
+  [44] bouton « Crédits : 2 166 / 5 500 »
+  [45] bouton « Faire-part de naissance de Léa »
+  [46] case « Mode clair ou sombre »
+  [47] bouton « Menu utilisateur — compte connecté »
+  [48] bouton « Aide du mode Illustrer »
+PIED : « Azoth · image/flux2-klein-4b Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 50 443 jetons Jetons de cette conversation : entrée, sort »
+  [49] bouton « Azoth · image/flux2-klein-4b »
+  [50] bouton « Inconnu »
+  [51] bouton « 50 443 jetons »
+  [52] case « Modèle local ou API » (ouvert)
+  [53] case « Pseudonymisation »
+AUTRE
+  [54] bouton « Afficher le menu »
+  [55] bouton « Fils et projets »
+  [56] bouton « Outils »

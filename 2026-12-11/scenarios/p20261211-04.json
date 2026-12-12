@@ -1,0 +1,156 @@
+{
+ "id": "p20261211-04",
+ "graine": 434698693,
+ "parcours": "college-abeilles",
+ "intention": "college-abeilles",
+ "texte": "Je prépare un exposé de collège sur les abeilles, en diapositives, avec des images.",
+ "persona": "novice",
+ "matiere": "input:aucune",
+ "profil": "neuf",
+ "reglages": [
+  "setting:theme=dark",
+  "setting:pseudo=off",
+  "setting:web=on"
+ ],
+ "detours": [],
+ "detour_pas": [],
+ "couverture": [],
+ "temoin": {
+  "phrase": "Le rucher école de Pierrefade compte 31 ruches, installées en 1916 par Noé Ferrand.",
+  "cle": "Pierrefade"
+ },
+ "etapes": [
+  {
+   "id": "question",
+   "onglet": "chat",
+   "dire": "Demande à SAFO pourquoi les abeilles sont importantes, en mots simples.",
+   "jalon": {
+    "reponse": {
+     "mots_min": 100
+    }
+   }
+  },
+  {
+   "id": "documenter",
+   "onglet": "search",
+   "dire": "Demande des sources fiables sur la vie d'une ruche et garde-en deux.",
+   "jalon": {
+    "sources": {
+     "min": 2
+    }
+   },
+   "outil_attendu": [
+    "tool:search",
+    "tool:keep",
+    "tool:web_search"
+   ]
+  },
+  {
+   "id": "note-main",
+   "onglet": "notes",
+   "dire": "Écris toi-même une note sur le rucher que ta classe est allée voir.",
+   "ecrire": "temoin",
+   "jalon": {
+    "note": {
+     "contient": "temoin"
+    }
+   }
+  },
+  {
+   "id": "plan",
+   "onglet": "document",
+   "dire": "Demande un plan de l'exposé en cinq diapositives, dont une sur la visite du rucher.",
+   "jalon": {
+    "plan": {
+     "parties_min": 5,
+     "contient": "temoin"
+    }
+   }
+  },
+  {
+   "id": "image-contexte",
+   "onglet": "image",
+   "dire": "Demande une image du rucher que vous avez visité, sans redonner les détails.",
+   "jalon": {
+    "image": {
+     "min": 1
+    }
+   },
+   "verifier": {
+    "image": {
+     "invite_contient": "temoin"
+    }
+   }
+  },
+  {
+   "id": "retour-une",
+   "onglet": "chat",
+   "dire": "Reviens à la discussion et demande à SAFO combien de ruches il y avait au rucher.",
+   "jalon": {
+    "reponse": {
+     "contient": "temoin"
+    }
+   },
+   "verifier": {
+    "une": {
+     "contient": "temoin"
+    }
+   }
+  },
+  {
+   "id": "ordre",
+   "onglet": "document",
+   "dire": "Change l'ordre : la visite du rucher passe en deuxième.",
+   "jalon": {
+    "plan": {
+     "ordre_change": true
+    }
+   }
+  },
+  {
+   "id": "rediger",
+   "onglet": "document",
+   "dire": "Demande à SAFO de rédiger le texte des diapositives, court et simple.",
+   "jalon": {
+    "redaction": {
+     "parties_min": 4
+    }
+   }
+  },
+  {
+   "id": "figure",
+   "onglet": "layout",
+   "dire": "Demande que l'image du rucher soit mise sur la diapositive de la visite.",
+   "jalon": {
+    "figure": {
+     "min": 1
+    }
+   }
+  },
+  {
+   "id": "exporter",
+   "onglet": "layout",
+   "dire": "Demande l'exposé en diapositives PowerPoint.",
+   "jalon": {
+    "export": {
+     "ext": "pptx"
+    }
+   }
+  }
+ ],
+ "jalons": [
+  {
+   "export": {
+    "ext": "pptx"
+   }
+  }
+ ],
+ "publics": [
+  "etudiant"
+ ],
+ "budgets": {
+  "gestes": 250,
+  "minutes": 60,
+  "credits": 120
+ }
+}

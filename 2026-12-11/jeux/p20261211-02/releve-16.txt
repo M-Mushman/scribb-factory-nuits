@@ -1,0 +1,86 @@
+ONGLET : Notes
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Réponds pour affiner ton document »
+ERREUR : Aucune sortie son n'est disponible : branchez un casque ou des haut-parleurs, puis réessayez.
+SAISIE
+  [1] bouton « Aucune sortie son n'est disponible : branchez un casque ou des haut-parleurs, pu »
+  [2] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Titre 2 »
+  [7] bouton « Gras »
+  [8] bouton « Italique »
+  [9] bouton « Souligné »
+  [10] bouton « Aligner à gauche » (ouvert)
+  [11] bouton « Centrer »
+  [12] bouton « Aligner à droite »
+  [13] bouton « Justifier »
+  [14] bouton « Citation »
+  [15] bouton « Lien » (désactivé)
+  [16] bouton « Annuler la frappe » (désactivé)
+  [17] bouton « Rétablir la frappe » (désactivé)
+  [18] bouton « Ajouter une photo »
+  [19] bouton « Source Markdown »
+  [20] bouton « Aa à empattements » (ouvert)
+  [21] bouton « Aa sans empattements »
+  [22] champ « Titre de la note » (« Guide randonnée débutants club »)
+  [23] bouton « Écouter »
+  [24] bouton « Voix »
+  [25] champ « Texte de la note » (vide)
+FIL (fin) : « à inclure, dans l'ordre de lecture : L'ouverture (une face de couverture) Nom du guide, logo du club, date de l'opération, niveau (débutant), et la mention « D… »
+  [26] bouton « Éditer » (plus haut, faire défiler)
+  [27] bouton « Annoter » (plus haut, faire défiler)
+  [28] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [29] bouton « Écouter » (plus haut, faire défiler)
+  [30] bouton « Éditer »
+  [31] bouton « Annoter »
+  [32] bouton « Copier la réponse (Markdown) »
+  [33] bouton « Écouter »
+  [34] bouton « Éditer »
+  [35] bouton « Annoter »
+  [36] bouton « Copier la réponse (Markdown) »
+  [37] bouton « Écouter »
+  [38] bouton « Éditer » (plus bas, faire défiler)
+  [39] bouton « Annoter » (plus bas, faire défiler)
+  [40] bouton « Copier la réponse (Markdown) » (plus bas, faire défiler)
+  [41] bouton « Écouter » (plus bas, faire défiler)
+ONGLETS
+  [42] onglet « Paramètres »
+  [43] onglet « Ma bibliothèque »
+  [44] onglet « La Une »
+  [45] onglet « Contexte projet »
+  [46] onglet « Notes » (ouvert)
+  [47] onglet « Plan »
+  [48] onglet « Carte »
+  [49] onglet « Documenter »
+  [50] onglet « Produire »
+  [51] onglet « Illustrer »
+BANDEAU
+  [52] bouton « Crédits : 2 166 / 5 500 »
+  [53] bouton « Guide randonnée débutants club »
+  [54] case « Mode clair ou sombre »
+  [55] bouton « Menu utilisateur — compte connecté »
+  [56] bouton « Aide du mode Notes »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 0 mot | Web | 153 158 jetons Jetons de cette conversation : entrée,  »
+  [57] bouton « Azoth · MAESTRO_A »
+  [58] bouton « Inconnu »
+  [59] bouton « 0 mot »
+  [60] bouton « Web »
+  [61] bouton « 153 158 jetons »
+  [62] case « Modèle local ou API » (ouvert)
+  [63] case « Pseudonymisation »
+AUTRE
+  [64] bouton « Afficher le menu »
+  [65] bouton « Fils et projets »
+  [66] bouton « Outils »
+  [67] bouton « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »
+  [68] bouton « Un guide pour débutants repose sur cinq éléments : le profil de la marche (dist… »
+  [69] bouton « Pour un petit groupe de débutants, sans région précise. Donne-moi la liste des … »
+  [70] bouton « Un guide pour débutants doit contenir : le profil de la marche (distance, déniv… »
+  [71] bouton « Élaborer le plan d'un guide illustré de randonnée en montagne pour débutants, s… » (ouvert)
+  [72] bouton « Tu as raison, le fil Documenter montre bien comment on structure un guide : cad… »
+  [73] bouton « Élaborer le plan d'un guide illustré de randonnée en montagne pour débutants, s… »
+  [74] bouton « Pour un guide illustré à plier en livret, voici les éléments à inclure, dans l'… »

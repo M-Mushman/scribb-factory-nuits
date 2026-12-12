@@ -1,0 +1,91 @@
+{
+ "id": "n20261211-10",
+ "intention": "asso-affiche",
+ "persona": "distrait",
+ "meneur": "azoth",
+ "modele": "MAESTRO_A",
+ "abouti": false,
+ "fin": "abandon",
+ "gestes": 23,
+ "invalides": 0,
+ "credits_depenses": 0,
+ "jalons_atteints": 2,
+ "jalons_total": 3,
+ "restants": [
+  {
+   "export": {
+    "ext": "pdf",
+    "pages_min": 1,
+    "images_min": 1
+   }
+  }
+ ],
+ "detours": {
+  "annonces": [],
+  "joues": []
+ },
+ "duree_s": 511,
+ "duree_sans_blocage_s": 318,
+ "signaux": [
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Je veux une affiche pour la bourse aux plantes du 12 avril, salle des fêtes, en… »",
+   "pas": 9
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Je veux une affiche pour la bourse aux plantes du 12 avril, salle des fêtes, en… »",
+   "pas": 10
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 15
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Je veux une affiche pour la bourse aux plantes du 12 avril, salle des fêtes, en… »",
+   "pas": 17
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Je veux une affiche pour la bourse aux plantes du 12 avril, salle des fêtes, en… »",
+   "pas": 18
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Je veux une affiche pour la bourse aux plantes du 12 avril, salle des fêtes, en… »",
+   "pas": 19
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Je veux une affiche pour la bourse aux plantes du 12 avril, salle des fêtes, en… »",
+   "pas": 21
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Je veux une affiche pour la bourse aux plantes du 12 avril, salle des fêtes, en… »",
+   "pas": 22
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "SAFO ne propose pas : l'image de fleurs dans le PDF. Je vois seulement « Fichier écrit : n20261211-10-01.pdf », mais l'affiche est-elle bien 1 page avec au moins 1 image ? Je veux vérifier avant de conclure.",
+   "pas": 23
+  },
+  {
+   "detecteur": "livrable_manquant",
+   "gravite": "bloquant",
+   "detail": "{\"export\":{\"ext\":\"pdf\",\"pages_min\":1,\"images_min\":1}}",
+   "pas": 23
+  }
+ ]
+}

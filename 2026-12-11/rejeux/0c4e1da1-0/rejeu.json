@@ -1,0 +1,134 @@
+{
+ "journal": "/home/lea/factory-scripts/factory/nuits/2026-12-11/jeux/n20261211-01/journal.jsonl",
+ "pas": [
+  {
+   "n": 1,
+   "action": "deposer",
+   "label": null,
+   "empreinte": "a3a5744f97d8a87f6891cb53beb51e14ebd81233",
+   "signaux": []
+  },
+  {
+   "n": 2,
+   "action": "ecrire",
+   "label": "Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne)",
+   "empreinte": "aba0f5e2ac24f2b1c50ef5a2934169b20ff4b298",
+   "signaux": []
+  },
+  {
+   "n": 3,
+   "action": "cliquer",
+   "label": "Go (recommandé)",
+   "empreinte": "c3e423091adc424cc1b8040b6ebb5aa93c22a637",
+   "signaux": []
+  },
+  {
+   "n": 4,
+   "action": "cliquer",
+   "label": "Envoyer",
+   "empreinte": "fbf7bc18d2ab1ae28284a7f5208fa75379215c72",
+   "signaux": []
+  },
+  {
+   "n": 5,
+   "action": "cliquer",
+   "label": "Chercher des sources → Documenter (recommandé)",
+   "empreinte": "23534d0c954d94c8c5839538acd2612a24552028",
+   "signaux": []
+  },
+  {
+   "n": 6,
+   "action": "cliquer",
+   "label": "Plan",
+   "empreinte": "ea54b72dafb6f8f17f536582cbe607ea892cd040",
+   "signaux": []
+  },
+  {
+   "n": 7,
+   "action": "cliquer",
+   "label": "Éditer",
+   "empreinte": "ea54b72dafb6f8f17f536582cbe607ea892cd040",
+   "signaux": []
+  },
+  {
+   "n": 8,
+   "action": "ecrire",
+   "label": "Éditer",
+   "empreinte": "ea54b72dafb6f8f17f536582cbe607ea892cd040",
+   "signaux": [
+    "impasse"
+   ]
+  },
+  {
+   "n": 9,
+   "action": "attendre",
+   "label": null,
+   "empreinte": "ea54b72dafb6f8f17f536582cbe607ea892cd040",
+   "signaux": [
+    "impasse"
+   ]
+  },
+  {
+   "n": 10,
+   "action": "attendre",
+   "label": null,
+   "empreinte": "ea54b72dafb6f8f17f536582cbe607ea892cd040",
+   "signaux": [
+    "impasse"
+   ]
+  },
+  {
+   "n": 11,
+   "action": "ecrire",
+   "label": "Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne)",
+   "empreinte": "16cd124a9042c678cd37f42f3f955b184fdb6052",
+   "signaux": [
+    "chevauchement"
+   ]
+  },
+  {
+   "n": 12,
+   "action": "ecrire",
+   "label": "Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne)",
+   "empreinte": "dfa8e022a531f741884f81263a3b171d699c47b2",
+   "signaux": [
+    "chevauchement"
+   ]
+  }
+ ],
+ "signaux": [
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 8
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 9
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 10
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Je te dépose mon dossier « Carnet de jardin » d'Obsidian. Trouve-y tout ce que … »",
+   "pas": 11
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Je te dépose mon dossier « Carnet de jardin » d'Obsidian. Trouve-y tout ce que … »",
+   "pas": 12
+  }
+ ],
+ "empreinte_finale": "dfa8e022a531f741884f81263a3b171d699c47b2",
+ "diverge": null,
+ "forme_finale": "6259ca2bfe42692c2fc0778f2edffed20ae85eb6"
+}

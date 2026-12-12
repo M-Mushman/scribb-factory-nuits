@@ -1,0 +1,57 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Je dois y voir plus clair. »
+ERREUR : aucune
+FICHE « Précisions »
+  [1] bouton « Réduire »
+  question « Quel contenu veux-tu explorer dans ton dossier Obsidian ? Compost ou autre chose ? RTE (Toutes les n »
+  [2] choix « Notes du carnet Je cherche uniquement les notes sur le compost. »
+  [3] choix « Toutes les notes Je cherche toutes les notes du dossier. »
+  [4] choix « Autre »
+  question « Quel type de document veux-tu obtenir ? RDE (Report), RNO (Note), CMP (Compost) ou autre ? (au plus  »
+  [5] choix « Rédigé »
+  [6] choix « Note de synthèse Je veux une note de synthèse sur le compost. » (plus bas, faire défiler)
+  [7] choix « Synthèse Je veux synthétiser le carnet. » (plus bas, faire défiler)
+  [8] choix « Rapport Je veux un rapport sur le carnet. » (plus bas, faire défiler)
+  [9] choix « Autre » (plus bas, faire défiler)
+  [10] bouton « Annuler » (plus bas, faire défiler)
+  [11] bouton « Passer » (plus bas, faire défiler)
+  [12] bouton « Envoyer » (désactivé) (recommandé) (plus bas, faire défiler)
+SAISIE
+  [13] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (désactivé)
+  [14] bouton « Plus d'actions » (désactivé)
+  [15] bouton « Arrêter »
+PAGE
+  [16] bouton « Maximiser : mode concentration »
+  [17] bouton « Aa à empattements » (ouvert)
+  [18] bouton « Aa sans empattements »
+FIL (fin) : « hèse Je veux une note de synthèse sur le compost. Synthèse Je veux synthétiser le carnet. Rapport Je veux un rapport sur le carnet. Autre Annuler Passer Envoyer »
+  [19] bouton « Précisions · en attente » (plus haut, faire défiler)
+ONGLETS
+  [20] onglet « Paramètres » (désactivé)
+  [21] onglet « Ma bibliothèque »
+  [22] onglet « La Une » (désactivé)
+  [23] onglet « Contexte projet »
+  [24] onglet « Notes » (désactivé)
+  [25] onglet « Plan » (désactivé)
+  [26] onglet « Carte »
+  [27] onglet « Documenter » (désactivé)
+  [28] onglet « Produire » (désactivé)
+  [29] onglet « Illustrer » (désactivé)
+BANDEAU
+  [30] bouton « Crédits : 2 160 / 5 500 »
+  [31] bouton « Je te dépose mon dossier « Carnet de jar… »
+  [32] case « Mode clair ou sombre » (ouvert)
+  [33] bouton « Menu utilisateur — compte connecté »
+  [34] bouton « Aide du mode Plan »
+PIED : « SAFO Choisir le modèle — Hébergé en Suisse | CH | Crédits 2 160 Solde de crédits du compte, relu après chaque réponse Pack suisse : modèles hébergés en Suisse L »
+  [35] bouton « SAFO »
+  [36] bouton « CH »
+  [37] bouton « Crédits 2 160 »
+  [38] case « Modèle local ou API » (désactivé)
+  [39] case « Pseudonymisation »
+AUTRE
+  [40] bouton « Afficher le menu »
+  [41] bouton « Fils et projets »
+  [42] bouton « Outils » (désactivé)

@@ -1,0 +1,75 @@
+ONGLET : Notes
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Réponds pour affiner ton document »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Aa à empattements » (ouvert) (plus haut, faire défiler)
+  [6] bouton « Aa sans empattements » (plus haut, faire défiler)
+  [7] champ « Titre de la note » (« Compte rendu sur l'avancement des toits … ») (plus haut, faire défiler)
+  [8] bouton « Enregistrer » (plus haut, faire défiler)
+  [9] bouton « Écouter » (plus haut, faire défiler)
+  [10] bouton « Voix » (plus haut, faire défiler)
+  [11] champ « Texte de la note » (« Compte rendu sur l'avancement des toits … ») (plus haut, faire défiler)
+  [12] bouton « Maximiser : mode concentration »
+  [13] bouton « Compte rendu sur l'avancement des toits végétalisés en ville »
+  [14] bouton « Ce que l'on plante sur les toits »
+  [15] bouton « Titre 2 »
+  [16] bouton « Gras »
+  [17] bouton « Italique »
+  [18] bouton « Souligné »
+  [19] bouton « Aligner à gauche » (ouvert)
+  [20] bouton « Centrer »
+  [21] bouton « Aligner à droite »
+  [22] bouton « Justifier »
+  [23] bouton « Citation »
+  [24] bouton « Lien » (désactivé)
+  [25] bouton « Annuler la frappe » (désactivé)
+  [26] bouton « Rétablir la frappe » (désactivé)
+  [27] bouton « Ajouter une photo »
+  [28] bouton « Source Markdown »
+  [29] bouton « Où l'on en est dans les villes »
+  [30] bouton « Ce que cela rend concret »
+  [31] bouton « Ce qui freine encore » (ouvert)
+FIL (fin) : « hèse en quatre parties, dans le ton d'un compte rendu simple et complet. Un texte : Compte rendu sur l'avancement des toits végétalisés en ville Lire la réponse »
+  [32] bouton « Lire la réponse »
+  [33] bouton « Éditer »
+  [34] bouton « Annoter »
+  [35] bouton « Faire de cette réponse un plan »
+  [36] bouton « Copier la réponse (Markdown) »
+  [37] bouton « Écouter »
+ONGLETS
+  [38] onglet « Paramètres »
+  [39] onglet « Ma bibliothèque »
+  [40] onglet « La Une »
+  [41] onglet « Contexte projet »
+  [42] onglet « Notes » (ouvert)
+  [43] onglet « Plan »
+  [44] onglet « Carte »
+  [45] onglet « Documenter »
+  [46] onglet « Sommaire »
+  [47] onglet « Produire »
+  [48] onglet « Illustrer »
+BANDEAU
+  [49] bouton « Crédits : 2 166 / 5 500 »
+  [50] bouton « SYNTHÈSE DES TOITS VÉGÉTALISÉS EN VILLE »
+  [51] case « Mode clair ou sombre »
+  [52] bouton « Menu utilisateur — compte connecté »
+  [53] bouton « Aide du mode Notes »
+  [54] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 464 mots | 58 086 jetons Jetons de cette conversation : entrée, sort »
+  [55] bouton « Azoth · MAESTRO_A »
+  [56] bouton « Inconnu »
+  [57] bouton « 464 mots »
+  [58] bouton « 58 086 jetons »
+  [59] case « Modèle local ou API » (ouvert)
+  [60] case « Pseudonymisation »
+AUTRE
+  [61] bouton « Afficher le menu »
+  [62] bouton « Fils et projets »
+  [63] bouton « Outils »

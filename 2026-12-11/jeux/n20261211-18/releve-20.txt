@@ -1,0 +1,60 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta réponse est prête »
+ERREUR : aucune
+PAGE
+  [1] bouton « Annuler la frappe » (plus haut, faire défiler)
+  [2] bouton « Rétablir la frappe » (plus haut, faire défiler)
+  [3] bouton « Tableau »
+  [4] bouton « Séparateur »
+  [5] bouton « Saut de page »
+  [6] bouton « Diagramme »
+  [7] bouton « Bloc »
+  [8] bouton « Figure »
+  [9] bouton « 3 Rédaction » (ouvert)
+  [10] bouton « Maximiser : mode concentration »
+  [11] champ « Texte de la partie 1 » (« ItinérItinéraire à Lyon, 3 jours.Jour 1 … »)
+  [12] champ « Texte de la partie 2 » (vide) (plus bas, faire défiler)
+  [13] champ « Texte de la partie 3 » (vide) (plus bas, faire défiler)
+  [14] champ « Texte de la partie 4 » (vide) (plus bas, faire défiler)
+  [15] champ « Texte de la partie 5 » (vide) (plus bas, faire défiler)
+ONGLETS
+  [16] onglet « Paramètres »
+  [17] onglet « Ma bibliothèque »
+  [18] onglet « La Une »
+  [19] onglet « Contexte projet »
+  [20] onglet « Notes »
+  [21] onglet « Plan » (ouvert)
+  [22] onglet « Carte »
+  [23] onglet « Documenter »
+  [24] onglet « Produire »
+  [25] onglet « Illustrer »
+BANDEAU
+  [26] bouton « Crédits : 2 166 / 5 500 »
+  [27] bouton « Itinéraire jour par jour à Lyon pour 3 j… »
+  [28] case « Mode clair ou sombre »
+  [29] bouton « Menu utilisateur — compte connecté »
+  [30] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 285 mots | 124 606 jetons Jetons de cette conversation : entrée, sor »
+  [31] bouton « Azoth · MAESTRO_A »
+  [32] bouton « Inconnu »
+  [33] bouton « 285 mots »
+  [34] bouton « 124 606 jetons »
+  [35] case « Modèle local ou API » (ouvert)
+  [36] case « Pseudonymisation »
+AUTRE
+  [37] bouton « Afficher le menu »
+  [38] bouton « Fils et projets »
+  [39] bouton « Outils »
+  [40] bouton « Fermer »
+  [41] bouton « Appliquer au bloc « Partie 1 » »
+  [42] bouton « Appliquer au bloc « Partie 2 » »
+  [43] bouton « Appliquer au bloc « Partie 3 » »
+  [44] bouton « Appliquer au bloc « Partie 4 » »
+  [45] bouton « Appliquer au bloc « Partie 5 » »
+  [46] bouton « Effacer »
+  [47] champ « Demander au modèle » (vide)
+  [48] bouton « Plus d'actions »
+  [49] bouton « Écouter »
+  [50] bouton « Envoyer » (désactivé)

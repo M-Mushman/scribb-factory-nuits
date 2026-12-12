@@ -1,0 +1,75 @@
+ONGLET : Notes
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Réponds pour affiner ton document »
+ERREUR : aucune
+FICHE « Précisions »
+  question « La complétion de vos phrases, en grisé pendant que vous écrivez, est éteinte sur ce poste. L'allumer »
+  [1] choix « Sur cet ordinateur »
+  [2] choix « En ligne (crédits) »
+  [3] choix « Non merci »
+  [4] bouton « Non »
+  [5] bouton « Confirmer » (désactivé) (recommandé)
+SAISIE
+  [6] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [7] bouton « Plus d'actions »
+  [8] bouton « Écouter »
+  [9] bouton « Dicter »
+PAGE
+  [10] bouton « Aa à empattements » (ouvert) (plus haut, faire défiler)
+  [11] bouton « Aa sans empattements » (plus haut, faire défiler)
+  [12] bouton « Maximiser : mode concentration »
+  [13] champ « Titre de la note » (« Je prépare un mémoire sur le compostage … »)
+  [14] bouton « Titre 2 »
+  [15] bouton « Gras »
+  [16] bouton « Italique »
+  [17] bouton « Souligné »
+  [18] bouton « Aligner à gauche » (ouvert)
+  [19] bouton « Centrer »
+  [20] bouton « Aligner à droite »
+  [21] bouton « Justifier »
+  [22] bouton « Citation »
+  [23] bouton « Lien » (désactivé)
+  [24] bouton « Annuler la frappe » (désactivé)
+  [25] bouton « Rétablir la frappe » (désactivé)
+  [26] bouton « Ajouter une photo »
+  [27] bouton « Source Markdown »
+  [28] bouton « Enregistrer »
+  [29] bouton « Écouter »
+  [30] bouton « Voix »
+  [31] champ « Texte de la note » (« La recherche web est en panne passagère,… »)
+FIL (fin) : « omplétion de vos phrases, en grisé pendant que vous écrivez, est éteinte sur ce poste. L'allumer ? Sur cet ordinateur En ligne (crédits) Non merci Non Confirmer »
+  [32] bouton « Lire la réponse »
+  [33] bouton « Éditer »
+  [34] bouton « Annoter »
+  [35] bouton « Copier la réponse (Markdown) »
+  [36] bouton « Écouter »
+ONGLETS
+  [37] onglet « Paramètres »
+  [38] onglet « Ma bibliothèque »
+  [39] onglet « La Une »
+  [40] onglet « Contexte projet »
+  [41] onglet « Notes » (ouvert)
+  [42] onglet « Plan »
+  [43] onglet « Carte »
+  [44] onglet « Documenter »
+  [45] onglet « Produire »
+  [46] onglet « Illustrer »
+BANDEAU
+  [47] bouton « Crédits : 2 166 / 5 500 »
+  [48] bouton « SOURCES FIABLES MÉMOIRE COMPOSTAGE URBAIN »
+  [49] case « Mode clair ou sombre » (ouvert)
+  [50] bouton « Menu utilisateur — compte connecté »
+  [51] bouton « Aide du mode Notes »
+  [52] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 164 mots | 49 273 jetons Jetons de cette conversation : entrée, sort »
+  [53] bouton « Azoth · MAESTRO_A »
+  [54] bouton « Inconnu »
+  [55] bouton « 164 mots »
+  [56] bouton « 49 273 jetons »
+  [57] case « Modèle local ou API » (ouvert)
+  [58] case « Pseudonymisation »
+AUTRE
+  [59] bouton « Afficher le menu »
+  [60] bouton « Fils et projets »
+  [61] bouton « Outils »

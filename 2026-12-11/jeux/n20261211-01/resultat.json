@@ -1,0 +1,73 @@
+{
+ "id": "n20261211-01",
+ "intention": "obsidian-relier-notes",
+ "persona": "presse",
+ "meneur": "azoth",
+ "modele": "SAFO",
+ "abouti": false,
+ "fin": "abandon",
+ "gestes": 13,
+ "invalides": 0,
+ "credits_depenses": 12,
+ "jalons_atteints": 1,
+ "jalons_total": 2,
+ "restants": [
+  {
+   "note": {
+    "mots_min": 80
+   }
+  }
+ ],
+ "detours": {
+  "annonces": [],
+  "joues": [
+   "revenir-onglet"
+  ]
+ },
+ "duree_s": 400,
+ "duree_sans_blocage_s": 115,
+ "signaux": [
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 8
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 9
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "trois actions sans effet ni progrès",
+   "pas": 10
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Je te dépose mon dossier « Carnet de jardin » d'Obsidian. Trouve-y tout ce que … »",
+   "pas": 11
+  },
+  {
+   "detecteur": "chevauchement",
+   "gravite": "mineur",
+   "detail": "« Outils » et « Je te dépose mon dossier « Carnet de jardin » d'Obsidian. Trouve-y tout ce que … »",
+   "pas": 12
+  },
+  {
+   "detecteur": "impasse",
+   "gravite": "bloquant",
+   "detail": "SAFO ne propose pas : un bouton ou une option pour importer un dossier externe (Obsidian) ou une action d'import. Je cherche une façon d'ajouter mes notes existantes dans le logiciel.",
+   "pas": 13
+  },
+  {
+   "detecteur": "livrable_manquant",
+   "gravite": "bloquant",
+   "detail": "{\"note\":{\"mots_min\":80}}",
+   "pas": 13
+  }
+ ]
+}

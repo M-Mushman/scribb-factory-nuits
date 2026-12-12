@@ -1,0 +1,76 @@
+ONGLET : Produire
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Ta réponse est prête »
+ERREUR : aucune
+FICHE « Précisions »
+  question « On y revient ? »
+  [1] choix « Rédiger 1 partie → Plan (recommandé) » (choisi)
+  [2] choix « Rester dans Produire »
+  [3] bouton « Envoyer » (recommandé)
+SAISIE
+  [4] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [5] bouton « Plus d'actions »
+  [6] bouton « Écouter »
+  [7] bouton « Dicter »
+PAGE
+  [8] bouton « Maximiser : mode concentration »
+  [9] bouton « Texte »
+  [10] bouton « Image »
+  [11] bouton « Monter le bloc »
+  [12] bouton « Descendre le bloc »
+  [13] bouton « Monter le paragraphe »
+  [14] bouton « Descendre le paragraphe »
+  [15] bouton « Grille des faces »
+  [16] champ « Retoucher la face 1 : une phrase » (vide)
+  [17] bouton « Retoucher » (désactivé)
+FIL (fin) : « ohérence print : CMYK, 300 dpi, marges de coupe 5 mm. Précisions On y revient ? On y revient ? Rédiger 1 partie → Plan (recommandé) Rester dans Produire Envoyer »
+  [18] bouton « Éditer » (plus haut, faire défiler)
+  [19] bouton « Annoter » (plus haut, faire défiler)
+  [20] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [21] bouton « Écouter » (plus haut, faire défiler)
+  [22] bouton « Éditer » (plus haut, faire défiler)
+  [23] bouton « Annoter » (plus haut, faire défiler)
+  [24] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [25] bouton « Écouter » (plus haut, faire défiler)
+  [26] bouton « Éditer »
+  [27] bouton « Annoter »
+  [28] bouton « Faire de cette réponse un plan »
+  [29] bouton « Copier la réponse (Markdown) »
+  [30] bouton « Écouter »
+ONGLETS
+  [31] onglet « Paramètres »
+  [32] onglet « Ma bibliothèque »
+  [33] onglet « La Une »
+  [34] onglet « Contexte projet »
+  [35] onglet « Notes »
+  [36] onglet « Plan »
+  [37] onglet « Carte »
+  [38] onglet « Documenter »
+  [39] onglet « Format »
+  [40] onglet « Produire » (ouvert)
+  [41] onglet « Illustrer »
+BANDEAU
+  [42] bouton « Crédits : 2 166 / 5 500 »
+  [43] bouton « Affiche pour la bourse aux plantes »
+  [44] case « Mode clair ou sombre »
+  [45] bouton « Menu utilisateur — compte connecté »
+  [46] bouton « Aide du mode Produire »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | Web | 83 367 jetons Jetons de cette conversation : entrée, sortie —  »
+  [47] bouton « Azoth · MAESTRO_A »
+  [48] bouton « Inconnu »
+  [49] bouton « Web »
+  [50] bouton « 83 367 jetons »
+  [51] case « Modèle local ou API » (ouvert)
+  [52] case « Pseudonymisation » (ouvert)
+AUTRE
+  [53] bouton « Afficher le menu »
+  [54] bouton « Fils et projets »
+  [55] bouton « Outils »
+  [56] bouton « Je veux une affiche pour la bourse aux plantes du 12 avril, salle des fêtes, en… »
+  [57] bouton « Pour te donner l'affiche en format poster avec l'image de fleurs, je te propose… »
+  [58] bouton « Je veux une affiche pour lAjoute une image de fleurs au fond de l'affiche, pour… »
+  [59] bouton « La consigne ne change pas. Mettre l'image dans la page avec ton texte, puis l'e… »
+  [60] bouton « Produire · Affiche A3 — Affiche pour la bourse aux plantes — L'utilisateur dema… »
+  [61] bouton « Je veux une affiche pour lAjoute une image de fleurs dans l'affiche, au fond, p… »
+  [62] bouton « # BOURS E AUX PLANTES **Le 12 avril — Salle des fêtes — Entrée libre** --- ## M… » (ouvert)

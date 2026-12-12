@@ -1,0 +1,55 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Relis le plan ; SAFO te propose la suite »
+ERREUR : aucune
+PAGE
+  [1] bouton « 1 Plan » (ouvert)
+  [2] bouton « Maximiser : mode concentration »
+  [3] bouton « Texte » (ouvert)
+  [4] bouton « Map »
+  [5] bouton « Nodes »
+  [6] bouton « Ajouter »
+  [7] bouton « Écouter »
+  [8] bouton « Voix »
+  [9] bouton « Aa à empattements » (ouvert)
+  [10] bouton « Aa sans empattements »
+  [11] champ « Titre du plan » (« Gardienne de phare, lettre découverte »)
+  [12] champ « Titre de la partie 1 » (« Nouvelle partieArriveeArrivéeArrivéeArri… »)
+  [13] bouton « Avancer la partie » (désactivé)
+  [14] bouton « Reculer la partie » (désactivé)
+  [15] bouton « Retirer la partie »
+  [16] champ « Résumé de la partie 1 » (vide)
+ONGLETS
+  [17] onglet « Paramètres »
+  [18] onglet « Ma bibliothèque »
+  [19] onglet « La Une »
+  [20] onglet « Contexte projet »
+  [21] onglet « Notes »
+  [22] onglet « Plan » (ouvert)
+  [23] onglet « Carte »
+  [24] onglet « Documenter »
+  [25] onglet « Produire »
+  [26] onglet « Illustrer »
+BANDEAU
+  [27] bouton « Crédits : 2 166 / 5 500 »
+  [28] bouton « GARDIENNE DE PHARE, LETTRE DÉCOUVERTE »
+  [29] case « Mode clair ou sombre »
+  [30] bouton « Menu utilisateur — compte connecté »
+  [31] bouton « Aide du mode Plan »
+  [32] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 44 305 jetons Jetons de cette conversation : entrée, sortie — Conver »
+  [33] bouton « Azoth · MAESTRO_A »
+  [34] bouton « Inconnu »
+  [35] bouton « 44 305 jetons »
+  [36] case « Modèle local ou API » (ouvert)
+  [37] case « Pseudonymisation »
+AUTRE
+  [38] bouton « Afficher le menu »
+  [39] bouton « Fils et projets »
+  [40] bouton « Outils »
+  [41] bouton « Fermer »
+  [42] champ « Demander au modèle » (vide)
+  [43] bouton « Plus d'actions »
+  [44] bouton « Écouter »
+  [45] bouton « Envoyer » (désactivé)

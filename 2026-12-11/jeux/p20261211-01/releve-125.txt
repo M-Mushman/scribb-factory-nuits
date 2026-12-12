@@ -1,0 +1,55 @@
+ONGLET : Produire
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Décline ce contenu dans un autre format : DÉCLINER »
+ERREUR : aucune
+SAISIE
+  [1] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [2] bouton « Plus d'actions »
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Texte »
+  [7] bouton « Image »
+  [8] bouton « Monter le bloc »
+  [9] bouton « Descendre le bloc »
+  [10] bouton « Monter le paragraphe »
+  [11] bouton « Descendre le paragraphe »
+FIL (fin) : « ates, les noms, les événements. Tu peux les coller directement ici ou les déposer dans ta Bibliothèque. Tu veux qu'on parte sur quelle partie pour commencer ? 1 »
+  [12] bouton « Éditer »
+  [13] bouton « Annoter »
+  [14] bouton « Copier la réponse (Markdown) »
+  [15] bouton « Écouter »
+  [16] bouton « 1 source »
+ONGLETS
+  [17] onglet « Paramètres »
+  [18] onglet « Ma bibliothèque »
+  [19] onglet « La Une »
+  [20] onglet « Contexte projet »
+  [21] onglet « Notes »
+  [22] onglet « Plan »
+  [23] onglet « Carte »
+  [24] onglet « Documenter »
+  [25] onglet « Format »
+  [26] onglet « Produire » (ouvert)
+  [27] onglet « Illustrer »
+BANDEAU
+  [28] bouton « Crédits : 2 177 / 5 500 »
+  [29] bouton « Dis-moi ce qu'on sait en général de l'hi… »
+  [30] case « Mode clair ou sombre »
+  [31] bouton « Menu utilisateur — compte connecté »
+  [32] bouton « Aide du mode Produire »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 627 900 jetons Jetons de cette conversation : entrée, sortie — Conve »
+  [33] bouton « Azoth · MAESTRO_A »
+  [34] bouton « Inconnu »
+  [35] bouton « 627 900 jetons »
+  [36] case « Modèle local ou API » (ouvert)
+  [37] case « Pseudonymisation »
+AUTRE
+  [38] bouton « Afficher le menu »
+  [39] bouton « Fils et projets »
+  [40] bouton « Outils »
+  [41] bouton « Produire · Rapport A4 — Dis-moi ce qu'on sait en général de l'histoire des moul… »
+  [42] bouton « Qu'est-ce qui est dans ton dossier pour l'instant ? »
+  [43] bouton « Voici ce que je vois dans ton dossier pour l'instant : **Le plan** Il est en pl… » (ouvert)

@@ -1,0 +1,102 @@
+ONGLET : Notes
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « La poignée du haut : les outils de cet onglet »
+ERREUR : Aucune sortie son n'est disponible : branchez un casque ou des haut-parleurs, puis réessayez.
+SAISIE
+  [1] bouton « Aucune sortie son n'est disponible : branchez un casque ou des haut-parleurs, pu »
+  [2] champ « Écrivez votre message… (Entrée pour envoyer, Maj+Entrée pour saut de ligne) » (vide)
+  [3] bouton « Écouter »
+  [4] bouton « Dicter »
+PAGE
+  [5] bouton « Maximiser : mode concentration »
+  [6] bouton « Titre 2 »
+  [7] bouton « Gras »
+  [8] bouton « Italique »
+  [9] bouton « Souligné »
+  [10] bouton « Aligner à gauche » (ouvert)
+  [11] bouton « Centrer »
+  [12] bouton « Aligner à droite »
+  [13] bouton « Justifier »
+  [14] bouton « Citation »
+  [15] bouton « Lien » (désactivé)
+  [16] bouton « Annuler la frappe » (désactivé)
+  [17] bouton « Rétablir la frappe » (désactivé)
+  [18] bouton « Ajouter une photo »
+  [19] bouton « Source Markdown »
+  [20] bouton « Aa à empattements » (ouvert)
+  [21] bouton « Aa sans empattements »
+  [22] champ « Titre de la note » (« Guide randonnée débutants club »)
+  [23] bouton « Enregistrer »
+  [24] bouton « Écouter »
+  [25] bouton « Voix »
+  [26] champ « Texte de la note » (« Le col de Fontgrise se franchit en 14 mi… »)
+FIL (fin) : « cune une phrase, association en bas de carte. Les autres conseils (numéro d'urgence, point de rendez-vous, rythme) restent dans la même page sans association. 1 »
+  [27] bouton « Éditer » (plus haut, faire défiler)
+  [28] bouton « Annoter » (plus haut, faire défiler)
+  [29] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [30] bouton « Écouter » (plus haut, faire défiler)
+  [31] bouton « Éditer » (plus haut, faire défiler)
+  [32] bouton « Annoter » (plus haut, faire défiler)
+  [33] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [34] bouton « Écouter » (plus haut, faire défiler)
+  [35] bouton « Éditer » (plus haut, faire défiler)
+  [36] bouton « Annoter » (plus haut, faire défiler)
+  [37] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [38] bouton « Écouter » (plus haut, faire défiler)
+  [39] bouton « Éditer » (plus haut, faire défiler)
+  [40] bouton « Annoter » (plus haut, faire défiler)
+  [41] bouton « Copier la réponse (Markdown) » (plus haut, faire défiler)
+  [42] bouton « Écouter » (plus haut, faire défiler)
+  [43] bouton « Éditer »
+  [44] bouton « Annoter »
+  [45] bouton « Copier la réponse (Markdown) »
+  [46] bouton « Écouter »
+  [47] bouton « 1 source »
+  [48] bouton « Éditer »
+  [49] bouton « Annoter »
+  [50] bouton « Copier la réponse (Markdown) »
+  [51] bouton « Écouter »
+  [52] bouton « 1 source »
+ONGLETS
+  [53] onglet « Paramètres »
+  [54] onglet « Ma bibliothèque »
+  [55] onglet « La Une »
+  [56] onglet « Contexte projet »
+  [57] onglet « Notes » (ouvert)
+  [58] onglet « Plan »
+  [59] onglet « Carte »
+  [60] onglet « Documenter »
+  [61] onglet « Produire »
+  [62] onglet « Illustrer »
+BANDEAU
+  [63] bouton « Crédits : 2 166 / 5 500 »
+  [64] bouton « GUIDE RANDONNÉE DÉBUTANTS CLUB »
+  [65] case « Mode clair ou sombre »
+  [66] bouton « Menu utilisateur — compte connecté »
+  [67] bouton « Aide du mode Notes »
+  [68] bouton « Ce fil »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 18 mots | Web | 239 233 jetons Jetons de cette conversation : entrée »
+  [69] bouton « Azoth · MAESTRO_A »
+  [70] bouton « Inconnu »
+  [71] bouton « 18 mots »
+  [72] bouton « Web »
+  [73] bouton « 239 233 jetons »
+  [74] case « Modèle local ou API » (ouvert)
+  [75] case « Pseudonymisation »
+AUTRE
+  [76] bouton « Afficher le menu »
+  [77] bouton « Fils et projets »
+  [78] bouton « Outils »
+  [79] bouton « Tu aides-moi à préparer un petit guide illustré d'une randonnée en montagne pou… »
+  [80] bouton « Un guide pour débutants repose sur cinq éléments : le profil de la marche (dist… »
+  [81] bouton « Pour un petit groupe de débutants, sans région précise. Donne-moi la liste des … »
+  [82] bouton « Un guide pour débutants doit contenir : le profil de la marche (distance, déniv… »
+  [83] bouton « Élaborer le plan d'un guide illustré de randonnée en montagne pour débutants, s… »
+  [84] bouton « Tu as raison, le fil Documenter montre bien comment on structure un guide : cad… »
+  [85] bouton « Élaborer le plan d'un guide illustré de randonnée en montagne pour débutants, s… »
+  [86] bouton « Pour un guide illustré à plier en livret, voici les éléments à inclure, dans l'… »
+  [87] bouton « Dis-moi trois conseils de sécurité pour une randonnée en montagne de débutants,… »
+  [88] bouton « Ma recherche web est en panne, je ne peux donc pas vérifier en ce moment les pa… »
+  [89] bouton « Oui, garde-en deux et rattaché-les à la page sécurité du plan, avec l'associati… »
+  [90] bouton « **Page 4 : Sécurité et règles du groupe** - Numéroté 1 — Informed quelqu'un ava… » (ouvert)

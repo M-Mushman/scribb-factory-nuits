@@ -1,0 +1,54 @@
+ONGLET : Plan
+FENÊTRE : aucune
+OCCUPÉ : non
+BULLE DE SAFO : « Corrige le texte ; SAFO te proposera Produire »
+ERREUR : aucune
+MENU
+  [1] menu « Nouveau projet avec ce fil »
+PAGE
+  [2] champ « Texte de la partie 1 » (« Calendrier semis potager — mars à septem… »)
+  [3] bouton « 3 Rédaction » (ouvert)
+  [4] bouton « Maximiser : mode concentration »
+  [5] bouton « Annuler la frappe »
+  [6] bouton « Rétablir la frappe »
+  [7] bouton « Tableau »
+  [8] bouton « Séparateur »
+  [9] bouton « Saut de page »
+  [10] bouton « Diagramme »
+  [11] bouton « Bloc »
+  [12] bouton « Figure »
+  [13] champ « Texte de la partie 2 » (« CALENDRIER SEMIS POTAGER — MARS À SEPTEM… »)
+ONGLETS
+  [14] onglet « Paramètres »
+  [15] onglet « Ma bibliothèque »
+  [16] onglet « La Une »
+  [17] onglet « Contexte projet »
+  [18] onglet « Notes »
+  [19] onglet « Plan » (ouvert)
+  [20] onglet « Carte »
+  [21] onglet « Documenter »
+  [22] onglet « Sommaire »
+  [23] onglet « Produire »
+  [24] onglet « Illustrer »
+BANDEAU
+  [25] bouton « Crédits : 2 166 / 5 500 »
+  [26] bouton « Affiche calendrier semis potager mars à septembre » (ouvert)
+  [27] case « Mode clair ou sombre »
+  [28] bouton « Menu utilisateur — compte connecté »
+  [29] bouton « Aide du mode Plan »
+PIED : « Azoth · MAESTRO_A Choisir le modèle — Destination inconnue : vérifiez l'adresse | Inconnu | 91 mots | 336 462 jetons Jetons de cette conversation : entrée, sort »
+  [30] bouton « Azoth · MAESTRO_A »
+  [31] bouton « Inconnu »
+  [32] bouton « 91 mots »
+  [33] bouton « 336 462 jetons »
+  [34] case « Modèle local ou API » (ouvert)
+  [35] case « Pseudonymisation »
+AUTRE
+  [36] bouton « Afficher le menu »
+  [37] bouton « Fils et projets »
+  [38] bouton « Outils »
+  [39] bouton « Fermer »
+  [40] champ « Demander au modèle » (vide)
+  [41] bouton « Plus d'actions »
+  [42] bouton « Écouter »
+  [43] bouton « Envoyer » (désactivé)
